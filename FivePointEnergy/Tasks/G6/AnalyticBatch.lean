@@ -46,10 +46,15 @@ private theorem tailCheck_sound {p : PotentialId} {b : Block} (h : tailCheck p b
   | g10Sharp => exact PairTangent.strictOnBlock_g10Sharp_of_x (cast_ratio_le 5 4 (of_decide_eq_true h))
   | g10SharpSharp => exact absurd h Bool.false_ne_true
 
+def regionalOpcode (p : PotentialId) (opcode : ℕ) : Bool :=
+  match p with
+  | .g10SharpSharp => false
+  | _ => opcode == 10
+
 /-- In this checker, opcode 10 on ordinary potentials calls the regional proof.
 Opcode 10 on the double-sharp potential retains the outside-competition test. -/
 def analyticLeafCheck (p : PotentialId) (opcode : ℕ) (b : Block) : Bool :=
-  if opcode == 10 && (match p with | .g10SharpSharp => false | _ => true) then Regional.check p b
+  if regionalOpcode p opcode then Regional.check p b
   else if opcode == 11 && tailCheck p b then true
   else packedLeafCheck Task_G6_3.energyLeafImplementation.check p opcode b
 

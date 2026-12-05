@@ -1,9 +1,9 @@
 window.PROJECT_PROGRESS = {
   "source": {
-    "revision": "117eba5982724b182635c1942c80b820abcba45c",
-    "asOf": "2026-12-05T15:04:31+08:00",
-    "activityAsOf": "2026-12-05T08:10:48+00:00",
-    "contributorsAsOf": "2026-12-05T08:10:49+00:00",
+    "revision": "afdd079e2ba58e9ce6e552066b46651be9885816",
+    "asOf": "2026-12-05T16:21:49+08:00",
+    "activityAsOf": "2026-12-05T08:22:09+00:00",
+    "contributorsAsOf": "2026-12-05T08:22:10+00:00",
     "repoUrl": "https://github.com/Phat-137/Schwartz-5PointEnergy"
   },
   "tasks": [
@@ -13,7 +13,7 @@ window.PROJECT_PROGRESS = {
       "group": "G0",
       "status": "complete",
       "note": "已验收并合并",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-1.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-1.md",
       "dependencyIds": [],
       "dependencyNote": "Mathlib 与随工程提供的球面几何模块"
     },
@@ -23,7 +23,7 @@ window.PROJECT_PROGRESS = {
       "group": "G0",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-2.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-2.md",
       "dependencyIds": [
         "G0-1"
       ],
@@ -35,7 +35,7 @@ window.PROJECT_PROGRESS = {
       "group": "G0",
       "status": "complete",
       "note": "已验收并合并",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-3.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-3.md",
       "dependencyIds": [
         "G0-1"
       ],
@@ -47,7 +47,7 @@ window.PROJECT_PROGRESS = {
       "group": "G0",
       "status": "partial",
       "note": "辅助势比较的组装已合并，待相变与闭右端点 · #66",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-4.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-4.md",
       "dependencyIds": [
         "G0-1",
         "G0-2",
@@ -69,7 +69,7 @@ window.PROJECT_PROGRESS = {
       "group": "G0",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-N.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-N.md",
       "dependencyIds": [
         "G0-1",
         "G0-2"
@@ -82,7 +82,7 @@ window.PROJECT_PROGRESS = {
       "group": "G0",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-N-A.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-N-A.md",
       "dependencyIds": [
         "G0-N",
         "G2-N",
@@ -99,7 +99,7 @@ window.PROJECT_PROGRESS = {
       "group": "G0",
       "status": "complete",
       "note": "已验收并合并",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-P.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G0-P.md",
       "dependencyIds": [
         "G0-1"
       ],
@@ -111,7 +111,7 @@ window.PROJECT_PROGRESS = {
       "group": "G1",
       "status": "complete",
       "note": "已验收并合并",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-1.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-1.md",
       "dependencyIds": [
         "G0-1"
       ],
@@ -123,7 +123,7 @@ window.PROJECT_PROGRESS = {
       "group": "G1",
       "status": "partial",
       "note": "Case 1 的两个正性引理已合并 · #56",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-2.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-2.md",
       "dependencyIds": [
         "G1-1",
         "C-2"
@@ -136,7 +136,7 @@ window.PROJECT_PROGRESS = {
       "group": "G1",
       "status": "complete",
       "note": "已验收并合并 · #71",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-3.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-3.md",
       "dependencyIds": [
         "G1-1"
       ],
@@ -148,7 +148,7 @@ window.PROJECT_PROGRESS = {
       "group": "G1",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-4.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-4.md",
       "dependencyIds": [
         "G0-1",
         "G1-1",
@@ -165,7 +165,7 @@ window.PROJECT_PROGRESS = {
       "group": "G1",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-5.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-5.md",
       "dependencyIds": [
         "G0-1"
       ],
@@ -177,7 +177,7 @@ window.PROJECT_PROGRESS = {
       "group": "G1",
       "status": "complete",
       "note": "已验收并合并 · #58",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-6.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-6.md",
       "dependencyIds": [
         "G1-5"
       ],
@@ -189,7 +189,7 @@ window.PROJECT_PROGRESS = {
       "group": "G1",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-7.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-7.md",
       "dependencyIds": [
         "G1-1",
         "C-1",
@@ -203,7 +203,7 @@ window.PROJECT_PROGRESS = {
       "group": "G1",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-8.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-8.md",
       "dependencyIds": [
         "G1-5"
       ],
@@ -215,7 +215,7 @@ window.PROJECT_PROGRESS = {
       "group": "G1",
       "status": "complete",
       "note": "已验收并合并",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-9.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-9.md",
       "dependencyIds": [],
       "dependencyNote": "§6 的清分母驻点方程及实参数条件，均列作显式输入"
     },
@@ -225,7 +225,7 @@ window.PROJECT_PROGRESS = {
       "group": "G1",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-10.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-10.md",
       "dependencyIds": [
         "G0-1",
         "G1-5",
@@ -241,7 +241,7 @@ window.PROJECT_PROGRESS = {
       "group": "G1",
       "status": "partial",
       "note": "两个数值分片已合并 · #31",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-N.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G1-N.md",
       "dependencyIds": [
         "G1-1",
         "C-2",
@@ -261,7 +261,7 @@ window.PROJECT_PROGRESS = {
       "group": "G2",
       "status": "complete",
       "note": "已验收并合并 · #25",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-1.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-1.md",
       "dependencyIds": [
         "G0-1"
       ],
@@ -273,7 +273,7 @@ window.PROJECT_PROGRESS = {
       "group": "G2",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-2.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-2.md",
       "dependencyIds": [
         "G2-1"
       ],
@@ -285,7 +285,7 @@ window.PROJECT_PROGRESS = {
       "group": "G2",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-3.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-3.md",
       "dependencyIds": [
         "G2-1"
       ],
@@ -297,7 +297,7 @@ window.PROJECT_PROGRESS = {
       "group": "G2",
       "status": "complete",
       "note": "已验收并合并 · #23",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-4.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-4.md",
       "dependencyIds": [
         "G2-1"
       ],
@@ -309,7 +309,7 @@ window.PROJECT_PROGRESS = {
       "group": "G2",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-5.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-5.md",
       "dependencyIds": [
         "G2-1",
         "G2-2",
@@ -326,7 +326,7 @@ window.PROJECT_PROGRESS = {
       "group": "G2",
       "status": "complete",
       "note": "已验收并合并 · #54",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-6.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-6.md",
       "dependencyIds": [
         "G2-1",
         "G2-4"
@@ -345,7 +345,7 @@ window.PROJECT_PROGRESS = {
       "group": "G2",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-N.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G2-N.md",
       "dependencyIds": [
         "G2-1",
         "G2-4",
@@ -359,7 +359,7 @@ window.PROJECT_PROGRESS = {
       "group": "G3",
       "status": "complete",
       "note": "已验收并合并 · #22",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G3-1.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G3-1.md",
       "dependencyIds": [
         "G0-1"
       ],
@@ -371,7 +371,7 @@ window.PROJECT_PROGRESS = {
       "group": "G3",
       "status": "complete",
       "note": "已验收并合并 · #63",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G3-2.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G3-2.md",
       "dependencyIds": [
         "G3-1"
       ],
@@ -383,7 +383,7 @@ window.PROJECT_PROGRESS = {
       "group": "G3",
       "status": "complete",
       "note": "已验收并合并 · #70",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G3-3.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G3-3.md",
       "dependencyIds": [
         "G3-1",
         "G3-2"
@@ -396,7 +396,7 @@ window.PROJECT_PROGRESS = {
       "group": "G3",
       "status": "complete",
       "note": "已验收并合并 · #68",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G3-4.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G3-4.md",
       "dependencyIds": [
         "G3-1"
       ],
@@ -408,7 +408,7 @@ window.PROJECT_PROGRESS = {
       "group": "G3",
       "status": "complete",
       "note": "已验收并合并 · #77",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G3-5.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G3-5.md",
       "dependencyIds": [
         "G3-1",
         "G3-2",
@@ -424,7 +424,7 @@ window.PROJECT_PROGRESS = {
       "group": "G3",
       "status": "complete",
       "note": "已验收并合并 · #76",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G3-6.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G3-6.md",
       "dependencyIds": [
         "G3-1",
         "G3-2"
@@ -437,7 +437,7 @@ window.PROJECT_PROGRESS = {
       "group": "G4",
       "status": "complete",
       "note": "已验收并合并",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-1.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-1.md",
       "dependencyIds": [
         "G0-1"
       ],
@@ -449,7 +449,7 @@ window.PROJECT_PROGRESS = {
       "group": "G4",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-2.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-2.md",
       "dependencyIds": [
         "G4-1",
         "G4-7",
@@ -463,7 +463,7 @@ window.PROJECT_PROGRESS = {
       "group": "G4",
       "status": "complete",
       "note": "已验收并合并 · #75 · #80",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-3.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-3.md",
       "dependencyIds": [
         "G4-1"
       ],
@@ -475,7 +475,7 @@ window.PROJECT_PROGRESS = {
       "group": "G4",
       "status": "partial",
       "note": "共用闭盒条件定理已合并 · #30",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-4.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-4.md",
       "dependencyIds": [
         "G4-3",
         "G4-8",
@@ -495,7 +495,7 @@ window.PROJECT_PROGRESS = {
       "group": "G4",
       "status": "complete",
       "note": "已验收并合并 · #24",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-5.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-5.md",
       "dependencyIds": [
         "G4-1",
         "C-2"
@@ -508,7 +508,7 @@ window.PROJECT_PROGRESS = {
       "group": "G4",
       "status": "conditional",
       "note": "条件证明已合并 · #38",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-6.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-6.md",
       "dependencyIds": [
         "G4-3",
         "G4-4",
@@ -523,7 +523,7 @@ window.PROJECT_PROGRESS = {
       "group": "G4",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-7.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-7.md",
       "dependencyIds": [
         "G4-1"
       ],
@@ -535,7 +535,7 @@ window.PROJECT_PROGRESS = {
       "group": "G4",
       "status": "complete",
       "note": "已验收并合并 · #27",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-8.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-8.md",
       "dependencyIds": [
         "G4-1",
         "C-2"
@@ -548,7 +548,7 @@ window.PROJECT_PROGRESS = {
       "group": "G4",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-9.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-9.md",
       "dependencyIds": [
         "G4-4",
         "C-2"
@@ -567,7 +567,7 @@ window.PROJECT_PROGRESS = {
       "group": "G4",
       "status": "complete",
       "note": "已验收并合并",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-10.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G4-10.md",
       "dependencyIds": [
         "G4-1",
         "C-2"
@@ -580,7 +580,7 @@ window.PROJECT_PROGRESS = {
       "group": "G5",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G5-1.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G5-1.md",
       "dependencyIds": [
         "G0-1"
       ],
@@ -592,7 +592,7 @@ window.PROJECT_PROGRESS = {
       "group": "G5",
       "status": "conditional",
       "note": "条件证明已合并，待 G5-1 · #47",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G5-2.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G5-2.md",
       "dependencyIds": [
         "G5-1",
         "G5-4"
@@ -605,7 +605,7 @@ window.PROJECT_PROGRESS = {
       "group": "G5",
       "status": "conditional",
       "note": "条件组装",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G5-3.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G5-3.md",
       "dependencyIds": [
         "G5-1",
         "G5-2"
@@ -618,7 +618,7 @@ window.PROJECT_PROGRESS = {
       "group": "G5",
       "status": "complete",
       "note": "已验收并合并 · #44",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G5-4.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G5-4.md",
       "dependencyIds": [
         "G0-1"
       ],
@@ -630,7 +630,7 @@ window.PROJECT_PROGRESS = {
       "group": "G6",
       "status": "complete",
       "note": "已验收并合并 · #40",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-1.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-1.md",
       "dependencyIds": [
         "G0-1",
         "G6-2"
@@ -643,7 +643,7 @@ window.PROJECT_PROGRESS = {
       "group": "G6",
       "status": "complete",
       "note": "已验收并合并 · #36",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-2.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-2.md",
       "dependencyIds": [
         "G0-1"
       ],
@@ -655,7 +655,7 @@ window.PROJECT_PROGRESS = {
       "group": "G6",
       "status": "complete",
       "note": "已验收并合并 · #73",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-3.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-3.md",
       "dependencyIds": [],
       "dependencyNote": "公共闭盒、球极投影与能量接口"
     },
@@ -665,7 +665,7 @@ window.PROJECT_PROGRESS = {
       "group": "G6",
       "status": "conditional",
       "note": "条件证明已合并 · #42",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-4.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-4.md",
       "dependencyIds": [
         "G6-2",
         "G6-3",
@@ -679,7 +679,7 @@ window.PROJECT_PROGRESS = {
       "group": "G6",
       "status": "conditional",
       "note": "条件组装",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-5.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-5.md",
       "dependencyIds": [
         "G6-6",
         "G6-7",
@@ -695,7 +695,7 @@ window.PROJECT_PROGRESS = {
       "group": "G6",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-6.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-6.md",
       "dependencyIds": [
         "G6-4"
       ],
@@ -713,7 +713,7 @@ window.PROJECT_PROGRESS = {
       "group": "G6",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-7.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-7.md",
       "dependencyIds": [
         "G6-4"
       ],
@@ -731,7 +731,7 @@ window.PROJECT_PROGRESS = {
       "group": "G6",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-8.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-8.md",
       "dependencyIds": [
         "G6-4"
       ],
@@ -749,7 +749,7 @@ window.PROJECT_PROGRESS = {
       "group": "G6",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-9.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-9.md",
       "dependencyIds": [
         "G6-4",
         "G0-1"
@@ -768,7 +768,7 @@ window.PROJECT_PROGRESS = {
       "group": "G6",
       "status": "partial",
       "note": "四盒覆盖定理和区域叶实例已合并，待四盒证书 · #81 · #79",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-10.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-10.md",
       "dependencyIds": [
         "G6-4",
         "G0-1"
@@ -787,7 +787,7 @@ window.PROJECT_PROGRESS = {
       "group": "G6",
       "status": "pending",
       "note": "待交付",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-N.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/G6-N.md",
       "dependencyIds": [
         "G6-4"
       ],
@@ -805,7 +805,7 @@ window.PROJECT_PROGRESS = {
       "group": "C",
       "status": "shared",
       "note": "完整共用",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/C-1.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/C-1.md",
       "dependencyIds": [],
       "dependencyNote": "Mathlib 的多项式与有限和"
     },
@@ -815,7 +815,7 @@ window.PROJECT_PROGRESS = {
       "group": "C",
       "status": "shared",
       "note": "完整共用",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/C-2.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/C-2.md",
       "dependencyIds": [],
       "dependencyNote": "Mathlib 的实幂、对数和 Taylor 工具"
     },
@@ -825,7 +825,7 @@ window.PROJECT_PROGRESS = {
       "group": "C",
       "status": "shared",
       "note": "完整共用",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/117eba5982724b182635c1942c80b820abcba45c/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/C-3.md",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/afdd079e2ba58e9ce6e552066b46651be9885816/%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B8%83/C-3.md",
       "dependencyIds": [],
       "dependencyNote": "Mathlib 的连续性与多项式 Descartes 法则"
     }
@@ -1156,6 +1156,9 @@ window.PROJECT_PROGRESS = {
     }
   },
   "directLeanLineCounts": {
+    "afdd079e2ba58e9ce6e552066b46651be9885816": 0,
+    "42e004cb5f90c7baae2216f643abbe0bf3a6b478": 0,
+    "991c60aad5969700a732b10cdf66cefcb366586c": 0,
     "117eba5982724b182635c1942c80b820abcba45c": 17,
     "6b69c1d548393af88a52c1a1a5ba154c3a016179": 0,
     "32289ffbe7368605a891db6de4d316fed95ca7bb": 0,

@@ -133,26 +133,41 @@ function setupDependencies(tasks) {
     for (const task of members) {
       const progress = task.sliceProgress;
       if (!progress || progress.total < 2) continue;
-      const key = progress.kind === "named" ? "具名分片已验收" : progress.label;
-      const sum = totals.get(key) ?? { label: key, done: 0, total: 0 };
-      sum.done += progress.done;
-      sum.total += progress.total;
-      totals.set(key, sum);
+      const { kind, label, done, total, analytic = 0, certificate = 0 } = progress;
+      const sum = totals.get(kind) ?? { kind, label, done: 0, total: 0, analytic: 0, certificate: 0 };
+      sum.done += done;
+      sum.total += total;
+      sum.analytic += analytic;
+      sum.certificate += certificate;
+      totals.set(kind, sum);
     }
     return Array.from(totals.values());
   }
 
-  function progressBox({ label, done, total }) {
+  function progressBox({ kind, label, done, total, analytic, certificate }) {
     const progress = element("span", "roadmap-progress");
     const legend = element("span", "roadmap-progress-legend");
     legend.append(element("span", "", label),
       element("strong", "", `${done} / ${total}`));
     const bar = element("span", "roadmap-progress-track");
     bar.setAttribute("aria-hidden", "true");
-    const fill = element("span", "roadmap-progress-fill");
-    fill.style.width = (100 * done / total) + "%";
-    bar.append(fill);
+    const segments = kind === "leaf" && analytic + certificate === done
+      ? [[analytic, "analytic"], [certificate, "certificate"]]
+      : [[done, ""]];
+    for (const [count, method] of segments) {
+      if (!count) continue;
+      const fill = element("span", "roadmap-progress-fill " + method);
+      fill.style.width = (100 * count / total) + "%";
+      bar.append(fill);
+    }
     progress.append(legend, bar);
+    if (kind === "leaf" && analytic + certificate === done) {
+      const breakdown = element("span", "roadmap-progress-breakdown");
+      breakdown.append(element("span", "analytic", `解析 ${analytic}`),
+        element("span", "certificate", `证书 ${certificate}`),
+        element("span", "remaining", `待交 ${total - done}`));
+      progress.append(breakdown);
+    }
     return progress;
   }
 

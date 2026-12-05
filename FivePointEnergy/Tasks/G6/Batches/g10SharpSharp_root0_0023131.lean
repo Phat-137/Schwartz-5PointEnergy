@@ -182,12 +182,13 @@ private theorem energy_as_ten (f : Fin 5 → Fin 5 → ℝ) :
   norm_num [Fin.lt_def]
   ring
 
-private theorem compares {q : Parameters} (hq : q ∈ upsilon) :
-    (14361 : ℝ) < Contracts.avatarEnergy PotentialId.g10SharpSharp.potential q := by
+/-- The horizontal comparison preserves the certified margin throughout the competition domain. -/
+public theorem energy_gt_14363 {q : Parameters} (hq : q ∈ upsilon) :
+    (14363 : ℝ) < Contracts.avatarEnergy PotentialId.g10SharpSharp.potential q := by
   have hy₀ : q 0 1 = 0 := hq.2.2.2.1
   have hy : coord q 0 1 = 0 := by simp [coord, inverseStereo_coord_one, hy₀]
   let f (i j : Fin 5) := pairPolynomial (4 - chordSq (avatar q i) (avatar q j))
-  change 14361 < ∑ i : Fin 5, ∑ j : Fin 5, if i < j then f i j else 0
+  change 14363 < ∑ i : Fin 5, ∑ j : Fin 5, if i < j then f i j else 0
   rw [energy_as_ten f]
   have h₀₁ : f 0 1 = pairPolynomial (2 + 2 * (points q).dot01) := by
     change f (0 : Fin 4).castSucc (1 : Fin 4).castSucc = _
@@ -223,14 +224,14 @@ private theorem compares {q : Parameters} (hq : q ∈ upsilon) :
   have hn₂ : f 2 4 = _ := hn 2
   have hn₃ : f 3 4 = _ := hn 3
   rw [h₀₁, h₀₃, h₁₂, h₂₃, hn₀, hn₂, hn₁, hn₃]
-  exact (partialEnergy_gt (points q) (bounds hq)).trans_le
+  exact (partialEnergy_gt_14363 (points q) (bounds hq)).trans_le
     (le_add_of_nonneg_right (add_nonneg (hnonneg 0 2) (hnonneg 1 3)))
 
 /-- The same two-height certificate covers the entire real competition domain. -/
 public theorem fullDomain : FullDomainComparison .g10SharpSharp := by
   intro q hq
   rw [PotentialId.tbpEnergy_eq]
-  exact compares hq
+  exact lt_trans (by norm_num : (14361 : ℝ) < 14363) (energy_gt_14363 hq)
 
 private theorem rootComparison : StrictOnBlock .g10SharpSharp (Coverage.shardRoot false false) :=
   fun _ _ hq => fullDomain _ hq

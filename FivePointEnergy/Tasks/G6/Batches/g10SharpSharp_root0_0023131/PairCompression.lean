@@ -58,7 +58,7 @@ def Points.partialEnergy (x : Points) :=
   pairPolynomial (2 + 2 * x.z₀) + pairPolynomial (2 + 2 * x.z₂) +
   pairPolynomial (2 + 2 * x.z₁) + pairPolynomial (2 + 2 * x.z₃)
 
-theorem partialEnergy_gt (x : Points) (h : Bounds x) : 14361 < x.partialEnergy := by
+theorem partialEnergy_gt_14363 (x : Points) (h : Bounds x) : 14363 < x.partialEnergy := by
   let p := -(x.z₀ + x.z₂)
   let q := -(x.z₁ + x.z₃)
   let d := x.z₀ - x.z₂
@@ -191,6 +191,9 @@ theorem partialEnergy_gt (x : Points) (h : Bounds x) : 14361 < x.partialEnergy :
         pairPolynomial (2 + 2 * x.z₀) + pairPolynomial (2 + 2 * x.z₂) +
         pairPolynomial (2 + 2 * x.z₁) + pairPolynomial (2 + 2 * x.z₃)
     linarith only [hadj, hnx, hny, budget]
-  exact (heightModel_gt hp₀ hp₁ hq₀ hq₁).trans_le lower
+  exact (heightModel_gt_14363 hp₀ hp₁ hq₀ hq₁).trans_le lower
+
+theorem partialEnergy_gt (x : Points) (h : Bounds x) : 14361 < x.partialEnergy :=
+  lt_trans (by norm_num : (14361 : ℝ) < 14363) (partialEnergy_gt_14363 x h)
 
 end FivePointEnergy.Tasks.G6.Batches.g10SharpSharp_root0_0023131

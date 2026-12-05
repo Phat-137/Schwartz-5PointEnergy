@@ -11,6 +11,7 @@ open FivePointEnergy.Tasks.G6.Task_G6_10.Coverage (shardPath)
 
 #audit_axioms
   FivePointEnergy.Tasks.G6.Task_G6_10.proof
+  FivePointEnergy.Tasks.G6.Task_G6_10.energy_gt_14363
   FivePointEnergy.Tasks.G6.Regional.retained_of_remaining
   FivePointEnergy.Tasks.G6.Regional.sound
   FivePointEnergy.Tasks.G6.Regional.ordinaryUpper

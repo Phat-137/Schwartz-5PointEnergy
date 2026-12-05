@@ -319,8 +319,20 @@ def read_activity(known_tasks, pulls):
     return datetime.now(timezone.utc).isoformat(timespec="seconds"), pull_requests, recent
 
 
-def retained_lean_lines(repo, revision):
+# #178 adopts the original contributor's height certificate and its proof of comparison.
+COMPETITION_BATCH = "FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131"
+COMPETITION_ADAPTED_FILES = {
+    f"{COMPETITION_BATCH}.lean",
+    f"{COMPETITION_BATCH}/Horizontal.lean",
+    f"{COMPETITION_BATCH}/PairCompression.lean",
+    f"{COMPETITION_BATCH}/TwoVariables.lean",
+    "FivePointEnergy/Tasks/G6/Task_G6_10.lean",
+}
+
+
+def retained_lean_lines(repo, revision, adopted_changes=None):
     """Attribute each tracked Lean line to its adoption commit on the main branch."""
+    adopted_changes = adopted_changes or {}
     paths = git(repo, "ls-tree", "-r", "--name-only", "-z", revision).split("\0")
     lean_paths = [path for path in paths if path.endswith(".lean")]
 
@@ -328,8 +340,10 @@ def retained_lean_lines(repo, revision):
         blame = git_bytes(repo, "blame", "--incremental", "--first-parent", "-w", "-M",
                           revision, "--", path)
         counts = Counter()
+        owners = adopted_changes.get(path, {})
         for sha, line_count in BLAME_SPAN.findall(blame):
-            counts[sha.decode("ascii")] += int(line_count)
+            commit = sha.decode("ascii")
+            counts[owners.get(commit, commit)] += int(line_count)
         return counts
 
     totals = Counter()
@@ -387,7 +401,13 @@ def read_contributors(pulls, output, repo, revision):
         if pull["merged_at"] and pull["base"]["ref"] == "main":
             merged[pull["merge_commit_sha"]] = user
 
-    counts = retained_lean_lines(repo, revision)
+    adopted_changes = {}
+    by_number = {pull["number"]: pull["merge_commit_sha"] for pull in pulls
+                 if pull["merged_at"] and pull["base"]["ref"] == "main"}
+    if 178 in by_number and 174 in by_number:
+        adopted_changes = {path: {by_number[178]: by_number[174]}
+                           for path in COMPETITION_ADAPTED_FILES}
+    counts = retained_lean_lines(repo, revision, adopted_changes)
     direct = counts.keys() - merged.keys()
     delegated = direct & HOST_DELEGATED_COMMITS
     direct_authors = dict(commit_authors(revision, direct - delegated))

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Schwartz 五点球面能量相变 Lean 形式化众包项目的任务和验收进度。">
+  <title>众包进度 · Schwartz 五点球面能量相变</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="dependencies.css">
+  <link rel="stylesheet" href="schwartz-theme.css">
+  <script src="progress-data.js" defer></script>
+  <script src="dependencies.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="layout">
+    <aside class="rail">
+      <a class="brand" href="#overview">
+        <span class="brand-mark">
+          <img class="logo-standard" src="lean-learning-meow.png" alt="">
+          <img class="logo-pixel" src="lean-learning-meow-pixel.png" alt="">
+        </span>
+        <span><strong>Lean Learning Meow</strong><small>Schwartz 五点能量</small></span>
+      </a>
+      <nav class="section-nav" aria-label="页面导航">
+        <a class="current" aria-current="location" href="#overview"><span class="nav-icon overview-icon" aria-hidden="true"></span>项目总览</a>
+        <a href="#groups"><span class="nav-icon groups-icon" aria-hidden="true"></span>七组进度</a>
+        <a href="#dependencies"><span class="nav-icon dependencies-icon" aria-hidden="true"></span>模块路线图</a>
+        <a href="#tasks"><span class="nav-icon tasks-icon" aria-hidden="true"></span>任务清单</a>
+        <a href="#activity"><span class="nav-icon leaderboard-icon" aria-hidden="true"></span>贡献人员</a>
+      </nav>
+      <div class="rail-links">
+        <a href="https://github.com/Phat-137/Schwartz-5PointEnergy">GitHub 仓库</a>
+        <a href="https://chaoli.club/">超理论坛</a>
+      </div>
+    </aside>
+    <main id="main" class="main">
+      <header class="topbar">
+        <p>Schwartz 五点能量 <span aria-hidden="true">/</span> <strong>众包进度</strong></p>
+        <div class="snapshot"><span id="preview-badge" class="tag local" hidden>本地预览</span><span id="snapshot-date"></span></div>
+      </header>
+      <div class="content">
+        <section id="overview" aria-labelledby="project-title">
+          <div class="hero">
+            <div class="hero-top">
+              <div class="hero-brand">
+                <span class="hero-brand-mark">
+                  <img class="logo-standard" src="lean-learning-meow.png" width="3486" height="2820" alt="Lean Learning Meow">
+                  <img class="logo-pixel" src="lean-learning-meow-pixel.png" width="128" height="128" alt="Lean Learning Meow">
+                </span>
+                <p class="hero-kicker">Lean 形式化众包项目</p>
+              </div>
+              <button type="button" class="theme-switch" id="theme-switch" hidden>
+                <span id="theme-switch-label">结界展开</span>
+                <img class="portrait-standard" src="schwartz-self-portrait-standard.webp" width="192" height="192" alt="">
+                <img class="portrait-retro" src="schwartz-self-portrait.webp" width="192" height="192" alt="">
+              </button>
+            </div>
+            <div class="hero-copy">
+              <h1 id="project-title"><span class="hero-author">Schwartz</span> <span class="hero-five"><span class="hero-five-text">五</span><span class="hero-five-art" aria-hidden="true"></span>点</span>球面<br class="desktop-break">能量相变</h1>
+              <p class="hero-lede">形式化 Schwartz 的计算机辅助证明。在论文给出的指数范围内，五点极小构型在临界值处由三角双锥转为正方形底棱锥。</p>
+              <div class="hero-links">
+                <a class="hero-button" href="#tasks">浏览任务</a>
+                <a class="paper-link" href="https://arxiv.org/html/2301.05090v4#S1">Schwartz 论文 v4</a>
+              </div>
+            </div>
+            <figure class="hero-figure" aria-label="单位球面上的三角双锥与正方形底棱锥，黄色标记表示构型的五个点">
+              <canvas id="configurations" width="620" height="260" aria-hidden="true">三角双锥与正方形底棱锥的球面示意图</canvas>
+              <figcaption><span>三角双锥</span><span>正方形底棱锥</span></figcaption>
+            </figure>
+          </div>
+          <div id="stats" class="stats" aria-label="任务统计"></div>
+          <p class="theme-credit">
+            <a href="https://www.math.brown.edu/reschwar/poster.html">《1–100 Factored》数字插图 © 2003 Richard Evan Schwartz</a>
+            <a href="https://www.math.brown.edu/reschwar/Poster1/portrait.png">Schwartz 自画像</a>
+            <a href="https://www.math.brown.edu/reschwar/Poster1/portrait2.png">自画像变体</a>
+          </p>
+        </section>
+
+        <section id="groups" aria-labelledby="groups-title">
+          <div class="section-heading">
+            <h2 id="groups-title">七组进度</h2>
+            <div class="legend" aria-label="图例"><span><i class="swatch complete"></i>已整项合并</span><span><i class="swatch conditional"></i>条件证明</span><span><i class="swatch pending"></i>待完整交付</span></div>
+          </div>
+          <div class="panel group-panel" id="group-rows"></div>
+        </section>
+
+        <section id="dependencies" aria-labelledby="dependencies-title">
+          <div class="section-heading">
+            <div><h2 id="dependencies-title">模块依赖路线图</h2><p>箭头从前置模块指向交付目标。进度条按已验收分片或整势定理计。点击方块查看任务。</p></div>
+            <a class="text-link" href="https://github.com/Phat-137/Schwartz-5PointEnergy/blob/main/FivePointEnergy/Contracts/SevenGroups.lean">Lean 组装接口</a>
+          </div>
+          <div class="panel dependency-panel">
+            <div class="dependency-switch" role="group" aria-label="证明路线">
+              <button type="button" data-route="positive" aria-pressed="true" aria-controls="dependency-route">正指数主定理</button>
+              <button type="button" data-route="numerical" aria-pressed="false" aria-controls="dependency-route">G5–G6 数值验证</button>
+              <button type="button" data-route="negative" aria-pressed="false" aria-controls="dependency-route">负指数与辅助势</button>
+            </div>
+            <div class="dependency-workbench">
+              <div id="dependency-route" class="dependency-route"></div>
+              <div class="dependency-inspector">
+                <div class="dependency-inspector-top">
+                  <label class="select-control"><span>查看任务</span><select id="dependency-task"></select></label>
+                  <div class="dependency-inspector-actions">
+                    <button type="button" id="dependency-root">查看此任务路线</button>
+                    <a id="dependency-link" class="text-link" href="https://github.com/Phat-137/Schwartz-5PointEnergy/blob/main/TASKS.md">打开任务卡</a>
+                  </div>
+                </div>
+                <div id="dependency-detail" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="tasks" aria-labelledby="tasks-title">
+          <div class="section-heading">
+            <div><h2 id="tasks-title">任务清单</h2><p id="task-summary">按编号、分组或交付状态查找。</p></div>
+            <a class="text-link" href="https://github.com/Phat-137/Schwartz-5PointEnergy/blob/main/TASKS.md">GitHub 任务登记</a>
+          </div>
+          <div class="panel">
+            <div class="filters">
+              <label class="search-control"><span class="sr-only">搜索任务</span><input id="task-search" type="search" placeholder="搜索任务编号或标题"></label>
+              <label class="select-control"><span class="sr-only">分组筛选</span><select id="group-filter"><option value="">全部分组</option></select></label>
+              <label class="select-control"><span class="sr-only">状态筛选</span><select id="status-filter">
+                <option value="">全部状态</option><option value="complete">已整项合并</option><option value="conditional">条件证明</option>
+                <option value="partial">部分已合并</option><option value="pending">待交付</option><option value="shared">共享证明</option>
+              </select></label>
+              <button type="button" id="clear-filters" class="clear" hidden>清除筛选</button>
+            </div>
+            <p class="result-count" id="task-count" role="status"></p>
+            <div class="table-wrap">
+              <table class="task-table">
+                <thead><tr><th scope="col">编号</th><th scope="col">任务</th><th scope="col">数学状态</th><th scope="col">交付进度</th></tr></thead>
+                <tbody id="task-rows"></tbody>
+              </table>
+            </div>
+            <div class="pagination" id="pagination" hidden>
+              <button type="button" id="prev-page">上一页</button><span id="page-label"></span><button type="button" id="next-page">下一页</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="activity" aria-labelledby="leaderboard-title">
+          <div class="section-heading">
+            <h2 id="leaderboard-title">贡献人员</h2>
+          </div>
+          <div class="panel">
+            <table class="leaderboard">
+              <thead><tr><th scope="col">名次</th><th scope="col">贡献者</th><th scope="col" aria-sort="descending">新增 Lean 行数</th></tr></thead>
+              <tbody id="leaderboard-rows"></tbody>
+            </table>
+          </div>
+          <p class="leaderboard-credit">
+            <a class="text-link" href="https://github.com/Phat-137/Schwartz-5PointEnergy/pulls?q=is%3Apr">GitHub PR 记录</a>
+            <a class="text-link" href="https://www.math.brown.edu/reschwar/poster.html">数字插图 · Richard Evan Schwartz</a>
+          </p>
+        </section>
+        <noscript><p class="notice">启用 JavaScript 后即可查看本地进度数据和使用筛选。</p></noscript>
+        <footer>
+          <p>超理论坛 · Lean Learning Meow 大语言模型众包形式化企划</p>
+          <a id="revision-link" class="text-link" href="https://github.com/Phat-137/Schwartz-5PointEnergy">GitHub 数据来源</a>
+        </footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

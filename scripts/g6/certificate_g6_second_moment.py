@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Reproduce the sextic batch using the quadratic north-pair bounds."""
+"""Reproduce clipped-root batches using the quadratic north-pair bounds."""
 
 from argparse import ArgumentParser
 from collections import Counter
+from dataclasses import dataclass
 from fractions import Fraction as Q
 from functools import cache
 import json
@@ -15,18 +16,28 @@ from shard_manifest import PROJECT, require_numerical_paths, shard_details
 from shared_pair_tree import pair_margin
 
 
-ROOTS = ("1102030", "1102032", "1103123", "1103130")
-CUTOFF = Q(43, 32)
-TWO_NORTH_NORM = Q(45, 32)
-TERMS = POTENTIALS["g6"]
-TBP = target(TERMS)
+@dataclass(frozen=True)
+class BatchSettings:
+    potential: str
+    paths: tuple[str, ...]
+    cutoff: Q
+    two_north_norm: Q
+    width_weight: Q
+
+
+BATCHES = {
+    "g6": BatchSettings("g6", ("1102030", "1102032", "1103123", "1103130"), Q(43, 32), Q(45, 32), Q(1, 50)),
+    "g10Sharp": BatchSettings("g10Sharp", ("1133023", "1133032"), Q(39, 32), Q(41, 32), Q(1, 10)),
+}
 BATCH_DIRECTORY = PROJECT / "FivePointEnergy/Tasks/G6/Batches"
 PART_LEAVES = 24
 OPCODES = OPCODES | {"regional": 10, "twoNorth": 11}
 
 
-def make_tree(bounds):
+def make_tree(bounds, settings):
     counts = Counter()
+    terms = POTENTIALS[settings.potential.lower()]
+    tbp = target(terms)
 
     @cache
     def analyze(box):
@@ -36,9 +47,9 @@ def make_tree(bounds):
             return action, Q(0)
         if regional(box):
             return "regional", Q(0)
-        if any(lo - 1 >= TWO_NORTH_NORM for lo, _ in norms[1:]):
+        if any(lo - 1 >= settings.two_north_norm for lo, _ in norms[1:]):
             return "twoNorth", Q(0)
-        margin = pair_margin(tuple(pair_bases(box, norms)), TBP, TERMS)
+        margin = pair_margin(tuple(pair_bases(box, norms)), tbp, terms)
         return ("pairInterval" if margin > 0 else None), margin
 
     def visit(box, result, depth):
@@ -56,7 +67,7 @@ def make_tree(bounds):
                 continue
             branches = [(child, analyze(child)) for child in bisect(box, axis)]
             margins = [lower for _, (_, lower) in branches]
-            score = min(margins) + sum(margins) / (4 * len(margins)) + width / 50
+            score = min(margins) + sum(margins) / (4 * len(margins)) + settings.width_weight * width
             options.append((score, -axis, branches))
         _, neg_axis, branches = max(options)
         children = tuple(visit(child, checked, depth + 1) for child, checked in branches)
@@ -65,17 +76,17 @@ def make_tree(bounds):
     return visit(bounds, analyze(bounds), 0), counts
 
 
-def partition(tree, proofs, path=()):
+def partition(tree, proofs, potential, path=()):
     if tree.leaves <= PART_LEAVES:
         name = f"part{len(proofs)}"
         commands = list(preorder(tree))
         encoded = ", ".join(words(commands))
         proofs.append(
-            f"private theorem {name} : StrictOnBlock .g6 (subBox {render(path)}) :=\n"
-            f"  SecondMomentReplay.replay_sound .g6 _ {len(commands)} [{encoded}] (by decide +kernel)\n"
+            f"private theorem {name} : StrictOnBlock .{potential} (subBox {render(path)}) :=\n"
+            f"  SecondMomentReplay.replay_sound .{potential} _ {len(commands)} [{encoded}] (by decide +kernel)\n"
         )
         return name
-    children = [partition(child, proofs, path + ((tree.opcode, index),))
+    children = [partition(child, proofs, potential, path + ((tree.opcode, index),))
                 for index, child in enumerate(tree.children)]
     box = f"(b := subBox {render(path)})"
     lemma = (f"Task_G6_4.strictOnBlock_of_bisect {box}" if tree.opcode == 0 else
@@ -88,11 +99,12 @@ def path_literal(path):
     return "[" + ", ".join(path) + "]"
 
 
-def root_source(tree, namespace, path):
+def root_source(tree, namespace, path, settings):
     proofs = []
-    expression = partition(tree, proofs)
+    potential = settings.potential
+    expression = partition(tree, proofs, potential)
     parts = "\n".join(proofs)
-    cutoff = f"{CUTOFF.numerator} / {CUTOFF.denominator}"
+    cutoff = f"{settings.cutoff.numerator} / {settings.cutoff.denominator}"
     return f"""module
 
 public import FivePointEnergy.Tasks.G6.PairBatches.SecondMomentReplay
@@ -119,12 +131,12 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 5000000
 
 {parts}
-private theorem clippedComparison : StrictOnBlock .g6 (subBox []) :=
+private theorem clippedComparison : StrictOnBlock .{potential} (subBox []) :=
   {expression}
 
-theorem rootComparison : StrictOnBlock .g6 shardRoot :=
+theorem rootComparison : StrictOnBlock .{potential} shardRoot :=
   SecondMomentReplay.full_root_sound (cutoff := {cutoff})
-    (fun q h => SecondMomentTail.energy_g6_gt_of_x q
+    (fun q h => SecondMomentTail.energy_{potential}_gt_of_x q
       (by simpa only [Rat.cast_div, Rat.cast_ofNat] using h))
     clippedComparison
 
@@ -132,7 +144,8 @@ end {namespace}
 """
 
 
-def batch_source(namespace, paths):
+def batch_source(namespace, paths, potential):
+    label = "Sextic" if potential == "g6" else "Sharp-potential"
     imports = "\n".join(f"import {namespace}.Root{path}" for path in paths)
     path_list = ", ".join(map(path_literal, paths))
     cases = "\n".join(f"  · exact ⟨Root{path}.shardRoot, Root{path}.leaf_decoded, Root{path}.rootComparison⟩"
@@ -148,8 +161,8 @@ namespace {namespace}
 
 open FivePointEnergy.G6 FivePointEnergy.TaskStatements.G6
 
-/-- Sextic comparisons on the retained roots, including the closed cutoff faces. -/
-public theorem proof : BatchComparison .g6 initial [{path_list}] := by
+/-- {label} comparisons on the retained roots, including the closed cutoff faces. -/
+public theorem proof : BatchComparison .{potential} initial [{path_list}] := by
   intro path h
   simp only [List.mem_cons, List.not_mem_nil, or_false] at h
 {split}
@@ -159,23 +172,24 @@ end {namespace}
 """
 
 
-def generate(paths, output):
-    require_numerical_paths("g6", "root0", paths)
-    module = f"g6_root0_{paths[0]}"
+def generate(paths, output, settings):
+    potential = settings.potential
+    require_numerical_paths(potential, "root0", paths)
+    module = f"{potential}_root0_{paths[0]}"
     namespace = f"FivePointEnergy.Tasks.G6.Batches.{module}"
     folder = output / module
     files = {}
     leaf_counts = []
     for path in paths:
-        bounds = shard_details("g6", "root0", path)["replay_bounds"]
+        bounds = shard_details(potential, "root0", path)["replay_bounds"]
         box = tuple(tuple(map(Q, row)) for row in bounds)
         lo, hi, yl, yu = box[0]
-        clipped = ((lo, min(hi, CUTOFF), yl, yu), *box[1:])
-        tree, counts = make_tree(clipped)
-        files[folder / f"Root{path}.lean"] = root_source(tree, f"{namespace}.Root{path}", path)
+        clipped = ((lo, min(hi, settings.cutoff), yl, yu), *box[1:])
+        tree, counts = make_tree(clipped, settings)
+        files[folder / f"Root{path}.lean"] = root_source(tree, f"{namespace}.Root{path}", path, settings)
         leaf_counts.append(tree.leaves)
         print(f"{path}: {tree.leaves} terminal leaves, {dict(sorted(counts.items()))}", flush=True)
-    files[output / f"{module}.lean"] = batch_source(namespace, paths)
+    files[output / f"{module}.lean"] = batch_source(namespace, paths, potential)
     roster = {"kind": "energy", "paths": paths, "leaf_counts": leaf_counts}
     files[output / f"{module}.json"] = json.dumps(roster, indent=2) + "\n"
     folder.mkdir(parents=True, exist_ok=True)
@@ -185,14 +199,16 @@ def generate(paths, output):
 
 def main():
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("paths", nargs="*", help="registered retained paths (default: this batch)")
+    parser.add_argument("paths", nargs="*", help="registered retained paths (default: selected batch)")
+    parser.add_argument("--potential", choices=BATCHES, default="g6", help="potential and clipping parameters")
     parser.add_argument("--output", type=Path, default=BATCH_DIRECTORY,
                         help="directory for the generated Lean modules and roster")
     args = parser.parse_args()
-    paths = sorted(args.paths or ROOTS)
+    settings = BATCHES[args.potential]
+    paths = sorted(args.paths or settings.paths)
     if len(set(paths)) != len(paths):
         parser.error("repeat-free retained paths are required")
-    generate(paths, args.output)
+    generate(paths, args.output, settings)
 
 
 if __name__ == "__main__":

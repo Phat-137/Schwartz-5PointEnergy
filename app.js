@@ -259,10 +259,10 @@ function drawLeaderboard({ contributors = [] }) {
     return;
   }
 
-  const sorted = [...contributors].sort((a, b) => b.leanAdded - a.leanAdded || a.login.localeCompare(b.login));
+  const sorted = [...contributors].sort((a, b) => b.leanLines - a.leanLines || a.login.localeCompare(b.login));
   let rank = 0;
   for (const [index, contributor] of sorted.entries()) {
-    if (contributor.leanAdded !== sorted[index - 1]?.leanAdded) rank = index + 1;
+    if (contributor.leanLines !== sorted[index - 1]?.leanLines) rank = index + 1;
     const row = element("tr");
     row.dataset.rank = rank;
 
@@ -283,7 +283,7 @@ function drawLeaderboard({ contributors = [] }) {
     profile.append(contributorAvatar(contributor), label);
     name.append(profile);
 
-    const lines = element("td", "lean-line-count", contributor.leanAdded);
+    const lines = element("td", "lean-line-count", contributor.leanLines);
     row.append(place, name, lines);
     rows.append(row);
   }

@@ -1,6 +1,6 @@
 module
 
-public import FivePointEnergy.Tasks.G6.Batch
+public import FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.Replay
 import FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.Data
 
 namespace FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020

@@ -19,6 +19,8 @@ from g6.shard_manifest import LEAF_DIRECTORY, MANIFEST, retained_paths
 
 REPO = "Phat-137/Schwartz-5PointEnergy"
 HOST_LOGIN = REPO.split("/", 1)[0]
+# Repository maintenance committed with the delegated Codex identity.
+HOST_DELEGATED_COMMITS = {"53fb007c6a6f30250cceecea0147acf076811929"}
 REPO_URL = f"https://github.com/{REPO}"
 API = f"https://api.github.com/repos/{REPO}"
 RAW = f"https://raw.githubusercontent.com/{REPO}"
@@ -46,11 +48,12 @@ NAMED_SLICE_ROW = re.compile(
 SHARED_SLICE_SUPPORT = {("G4-4", "BoxSoundness")}
 SHARD_MANIFEST = f"scripts/g6/{MANIFEST.name}"
 LEAF_FILE = re.compile(r"(?P<potential>[A-Za-z][A-Za-z0-9]*)_(?P<root>root[01])_(?P<path>[0-3]+)\.lean")
+BLAME_SPAN = re.compile(rb"(?m)^([0-9a-f]{40}) [0-9]+ [0-9]+ ([0-9]+)$")
 
 
 def get_bytes(url):
     request = Request(url, headers={"User-Agent": "Schwartz-5PointEnergy-progress"})
-    if url.startswith(f"{API}/"):
+    if url == API or url.startswith(f"{API}/"):
         token = os.environ.get("GH_TOKEN")
         if token:
             request.add_unredirected_header("Authorization", f"Bearer {token}")
@@ -152,7 +155,7 @@ def leaf_slice_progress(repo, revision):
         path = BATCH_DIRECTORY + file
         source = git(repo, "show", f"{revision}:{path}") if repo else get(f"{RAW}/{revision}/{quote(path)}")
         key = BATCH_PREFIX + file.removesuffix(".json").replace("_", "-")
-        potential, root, _, paths = parse_batch(manifest, key, source)
+        potential, root, _, paths, _ = parse_batch(manifest, key, source)
         accepted.setdefault(potential, set()).update((root, path) for path in paths)
 
     counts = {}
@@ -319,71 +322,40 @@ def read_activity(known_tasks, pulls):
     return datetime.now(timezone.utc).isoformat(timespec="seconds"), pull_requests, recent
 
 
-def lean_lines_from_files(resource, key=None):
-    total = 0
-    for page in range(1, 31):
-        response = api(f"{resource}?per_page=100&page={page}")
-        files = response[key] if key else response
-        total += sum(file["additions"] for file in files if file["filename"].endswith(".lean"))
-        if len(files) < 100:
-            return total
-    raise ValueError(f"{resource} 达到 GitHub 文件清单上限。")
+def retained_lean_lines(repo, revision):
+    """Attribute each tracked Lean line to its adoption commit on the main branch."""
+    paths = git(repo, "ls-tree", "-r", "--name-only", "-z", revision).split("\0")
+    lean_paths = [path for path in paths if path.endswith(".lean")]
+
+    def file_counts(path):
+        blame = git_bytes(repo, "blame", "--incremental", "--first-parent", "-w", "-M",
+                          revision, "--", path)
+        counts = Counter()
+        for sha, line_count in BLAME_SPAN.findall(blame):
+            counts[sha.decode("ascii")] += int(line_count)
+        return counts
+
+    totals = Counter()
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for counts in pool.map(file_counts, lean_paths):
+            totals.update(counts)
+    return totals
 
 
-def lean_lines_from_numstat(stats):
-    entries = iter(stats.rstrip(b"\0").split(b"\0"))
-    total = 0
-    for record in entries:
-        if not record:
-            continue
-        added, _, filename = record.split(b"\t", 2)
-        if not filename:
-            next(entries)  # Previous path of a renamed or copied file.
-            filename = next(entries)
-        if filename.endswith(b".lean") and added.isdigit():
-            total += int(added)
-    return total
-
-
-def lean_lines_added(number):
-    # Git parses quoted paths, renames, binary changes and hunk counts in the public diff.
-    try:
-        diff = get_bytes(f"https://patch-diff.githubusercontent.com/raw/{REPO}/pull/{number}.diff")
-        stats = subprocess.check_output(["git", "apply", "--numstat", "-z", "-"], input=diff, stderr=subprocess.PIPE)
-        return lean_lines_from_numstat(stats)
-    except (OSError, ValueError, StopIteration, subprocess.CalledProcessError):
-        # Large PRs can exceed the raw diff limit. File metadata keeps per-file totals.
-        return lean_lines_from_files(f"pulls/{number}/files")
-
-
-def main_direct_commits(merged_shas):
-    first_page = api("commits?sha=main&per_page=100")
-    head = current = first_page[0]["sha"]
-    history = {commit["sha"]: commit for commit in first_page}
+def commit_authors(revision, commits):
+    """Resolve Git history authors through GitHub's account association."""
+    remaining = set(commits)
     page = 1
-    while current:
-        while current not in history:
-            page += 1
-            batch = api(f"commits?sha={head}&per_page=100&page={page}")
-            if not batch:
-                raise ValueError(f"{current} 缺少主分支提交记录。")
-            history.update((commit["sha"], commit) for commit in batch)
-        commit = history[current]
-        parents = commit["parents"]
-        if len(parents) <= 1 and current not in merged_shas and commit.get("author"):
-            yield commit
-        current = parents[0]["sha"] if parents else None
-
-
-def direct_lean_lines_added(sha, repo):
-    if repo:
-        try:
-            stats = git_bytes(repo, "diff-tree", "--root", "--no-commit-id", "-r", "--numstat", "-M", "-z", sha)
-            return lean_lines_from_numstat(stats)
-        except subprocess.CalledProcessError:
-            # The local checkout can trail GitHub's main branch.
-            pass
-    return lean_lines_from_files(f"commits/{sha}", key="files")
+    while remaining:
+        batch = api(f"commits?sha={revision}&per_page=100&page={page}")
+        if not batch:
+            raise ValueError(f"GitHub 缺少 {len(remaining)} 条提交的作者记录。")
+        for commit in batch:
+            sha = commit["sha"]
+            if sha in remaining:
+                remaining.remove(sha)
+                yield sha, commit.get("author")
+        page += 1
 
 
 def cached_avatar(user, output):
@@ -407,7 +379,7 @@ def cached_avatar(user, output):
     return source
 
 
-def read_contributors(pulls, previous_counts, previous_direct_counts, output, repo):
+def read_contributors(pulls, output, repo, revision):
     authors = {}
     merged = {}
     for pull in pulls:
@@ -416,54 +388,39 @@ def read_contributors(pulls, previous_counts, previous_direct_counts, output, re
             continue
         authors.setdefault(user["id"], user)
         if pull["merged_at"] and pull["base"]["ref"] == "main":
-            merged[str(pull["number"])] = pull
+            merged[pull["merge_commit_sha"]] = user
 
+    counts = retained_lean_lines(repo, revision)
+    direct = counts.keys() - merged.keys()
+    delegated = direct & HOST_DELEGATED_COMMITS
+    direct_authors = dict(commit_authors(revision, direct - delegated))
+    if delegated:
+        host = json.loads(get(API))["owner"]
+        direct_authors.update(dict.fromkeys(delegated, host))
     totals = Counter()
     merged_prs = Counter()
-    counts = {}
-    direct_counts = {}
-    merged_shas = {pull["merge_commit_sha"] for pull in pulls if pull["merged_at"] and pull["base"]["ref"] == "main"}
-    direct_commits = list(main_direct_commits(merged_shas))
+    for sha, lines in counts.items():
+        user = merged.get(sha) or direct_authors.get(sha)
+        if user and user["type"] == "User":
+            authors.setdefault(user["id"], user)
+            totals[user["id"]] += lines
+            merged_prs[user["id"]] += int(sha in merged)
+
     with ThreadPoolExecutor(max_workers=6) as pool:
-        pending = {}
-        for number, pull in merged.items():
-            cached = previous_counts.get(number)
-            if cached and cached["mergeCommit"] == pull["merge_commit_sha"]:
-                counts[number] = cached
-            else:
-                pending[number] = pool.submit(lean_lines_added, number)
-        for number, future in pending.items():
-            counts[number] = {"mergeCommit": merged[number]["merge_commit_sha"], "additions": future.result()}
-        for number, record in counts.items():
-            user_id = merged[number]["user"]["id"]
-            totals[user_id] += record["additions"]
-            merged_prs[user_id] += int(record["additions"] > 0)
-        pending_direct = {
-            commit["sha"]: pool.submit(direct_lean_lines_added, commit["sha"], repo)
-            for commit in direct_commits if commit["sha"] not in previous_direct_counts
-        }
-        for commit in direct_commits:
-            sha = commit["sha"]
-            user = commit["author"]
-            added = previous_direct_counts[sha] if sha in previous_direct_counts else pending_direct[sha].result()
-            direct_counts[sha] = added
-            if added and user["type"] == "User":
-                authors.setdefault(user["id"], user)
-                totals[user["id"]] += added
         avatar_urls = pool.map(lambda user: cached_avatar(user, output), authors.values())
         contributors = [
             {
                 "login": user["login"],
                 "profileUrl": user["html_url"],
                 "avatarUrl": avatar,
-                "leanAdded": totals[user_id],
+                "leanLines": totals[user_id],
                 "mergedLeanPRs": merged_prs[user_id],
                 "isHost": user["login"].casefold() == HOST_LOGIN.casefold(),
             }
             for (user_id, user), avatar in zip(authors.items(), avatar_urls)
         ]
-    contributors.sort(key=lambda contributor: (-contributor["leanAdded"], contributor["login"].casefold()))
-    return datetime.now(timezone.utc).isoformat(timespec="seconds"), contributors, counts, direct_counts
+    contributors.sort(key=lambda contributor: (-contributor["leanLines"], contributor["login"].casefold()))
+    return datetime.now(timezone.utc).isoformat(timespec="seconds"), contributors
 
 
 def saved_snapshot(output):
@@ -474,13 +431,12 @@ def saved_snapshot(output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--repo", type=Path, help="Read task status from the HEAD of a local Git checkout.")
+    parser.add_argument("--repo", type=Path, default=Path(__file__).resolve().parents[1],
+                        help="Git checkout for the task snapshot and retained Lean lines (default: this project).")
     parser.add_argument("--offline", action="store_true", help="Use --repo and retain saved pull-request activity.")
     parser.add_argument("--require-fresh", action="store_true", help="Fail the export if the snapshot cannot be refreshed.")
     parser.add_argument("--output", type=Path, default=OUTPUT)
     args = parser.parse_args()
-    if args.offline and args.repo is None:
-        parser.error("--offline requires --repo")
     if args.offline and args.require_fresh:
         parser.error("--require-fresh requires online access")
 
@@ -501,8 +457,9 @@ def main():
     activity_as_of = saved_source.get("activityAsOf")
     contributors_as_of = saved_source.get("contributorsAsOf")
     pull_requests, recent = saved.get("pullRequests", []), saved.get("recent", [])
-    contributors, counts = saved.get("contributors", []), saved.get("mergedLeanLineCounts", {})
-    direct_counts = saved.get("directLeanLineCounts", {})
+    contributors = saved.get("contributors", [])
+    if any("leanLines" not in contributor for contributor in contributors):
+        contributors_as_of, contributors = None, []
     if not args.offline:
         try:
             pulls = all_pull_requests()
@@ -513,10 +470,8 @@ def main():
             print(f"GitHub PR 快照暂时无法更新，沿用已有记录。{error}", file=sys.stderr)
         else:
             try:
-                contributors_as_of, contributors, counts, direct_counts = read_contributors(
-                    pulls, counts, direct_counts, args.output, args.repo
-                )
-            except (OSError, ValueError, KeyError) as error:
+                contributors_as_of, contributors = read_contributors(pulls, args.output, args.repo, revision)
+            except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as error:
                 if args.require_fresh:
                     raise
                 print(f"贡献统计暂时无法更新，沿用已有记录。{error}", file=sys.stderr)
@@ -533,8 +488,6 @@ def main():
         "pullRequests": pull_requests,
         "recent": recent,
         "contributors": contributors,
-        "mergedLeanLineCounts": counts,
-        "directLeanLineCounts": direct_counts,
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(f"{PREFIX}{json.dumps(payload, ensure_ascii=False, indent=2)};\n", encoding="utf-8")

@@ -242,11 +242,12 @@
 [data-theme="schwartz"] .task-table th { background: #e9d6aa; color: #312941; }
 [data-theme="schwartz"] .task-table td { border-color: #dbcdad; }
 [data-theme="schwartz"] .task-table td:first-child { color: #463541; font-family: var(--retro-body); }
+[data-theme="schwartz"] .leaderboard { --rank-column-digits: calc(3 * var(--rank-size)); }
 [data-theme="schwartz"] .leaderboard thead { background: #e9d6aa; color: #312941; }
 [data-theme="schwartz"] .leaderboard thead th { border-radius: 0; }
 [data-theme="schwartz"] .leaderboard tbody tr { border-top: 1px dashed #b4a487; }
 [data-theme="schwartz"] .leaderboard tbody tr:hover { background: #ffebb6; }
-[data-theme="schwartz"] :is(.rank-number, .lean-line-count) { font-family: var(--retro-pixel); }
+[data-theme="schwartz"] :is(.rank-badge, .lean-line-count) { font-family: var(--retro-pixel); }
 [data-theme="schwartz"] .rank-monster {
   border: 2px solid var(--retro-frame);
   border-radius: 0;

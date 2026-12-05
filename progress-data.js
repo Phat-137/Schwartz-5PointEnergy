@@ -2,8 +2,8 @@ window.PROJECT_PROGRESS = {
   "source": {
     "revision": "cbbb09b4a8e10ed7c99c4f42de79d8b9e6c15c2f",
     "asOf": "2026-12-05T22:36:42+08:00",
-    "activityAsOf": "2026-12-05T14:37:06+00:00",
-    "contributorsAsOf": "2026-12-05T14:37:26+00:00",
+    "activityAsOf": "2026-12-05T14:43:40+00:00",
+    "contributorsAsOf": "2026-12-05T14:44:05+00:00",
     "repoUrl": "https://github.com/Phat-137/Schwartz-5PointEnergy"
   },
   "tasks": [
@@ -832,29 +832,7 @@ window.PROJECT_PROGRESS = {
       "dependencyNote": "Mathlib 的连续性与多项式 Descartes 法则"
     }
   ],
-  "pullRequests": [
-    {
-      "number": 166,
-      "title": "G6-6：核验 B− 的 128 叶闭子树 1012333",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/166",
-      "taskId": "G6-6",
-      "isDraft": false
-    },
-    {
-      "number": 144,
-      "title": "G6-N：批量核验 500 个固定叶盒（g3-root0 第 2 批）",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/144",
-      "taskId": "G6-N",
-      "isDraft": false
-    },
-    {
-      "number": 100,
-      "title": "G6-10：核验固定叶盒 g10SharpSharp-root0-0000001",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/100",
-      "taskId": "G6-10",
-      "isDraft": false
-    }
-  ],
+  "pullRequests": [],
   "recent": [
     {
       "number": 170,

@@ -19,6 +19,8 @@ from g6.shard_manifest import LEAF_DIRECTORY, MANIFEST, retained_paths
 
 REPO = "Phat-137/Schwartz-5PointEnergy"
 HOST_LOGIN = REPO.split("/", 1)[0]
+# Repository maintenance committed with the delegated Codex identity.
+HOST_DELEGATED_COMMITS = {"53fb007c6a6f30250cceecea0147acf076811929"}
 REPO_URL = f"https://github.com/{REPO}"
 API = f"https://api.github.com/repos/{REPO}"
 RAW = f"https://raw.githubusercontent.com/{REPO}"
@@ -51,7 +53,7 @@ BLAME_SPAN = re.compile(rb"(?m)^([0-9a-f]{40}) [0-9]+ [0-9]+ ([0-9]+)$")
 
 def get_bytes(url):
     request = Request(url, headers={"User-Agent": "Schwartz-5PointEnergy-progress"})
-    if url.startswith(f"{API}/"):
+    if url == API or url.startswith(f"{API}/"):
         token = os.environ.get("GH_TOKEN")
         if token:
             request.add_unredirected_header("Authorization", f"Bearer {token}")
@@ -153,7 +155,7 @@ def leaf_slice_progress(repo, revision):
         path = BATCH_DIRECTORY + file
         source = git(repo, "show", f"{revision}:{path}") if repo else get(f"{RAW}/{revision}/{quote(path)}")
         key = BATCH_PREFIX + file.removesuffix(".json").replace("_", "-")
-        potential, root, _, paths = parse_batch(manifest, key, source)
+        potential, root, _, paths, _ = parse_batch(manifest, key, source)
         accepted.setdefault(potential, set()).update((root, path) for path in paths)
 
     counts = {}
@@ -389,7 +391,12 @@ def read_contributors(pulls, output, repo, revision):
             merged[pull["merge_commit_sha"]] = user
 
     counts = retained_lean_lines(repo, revision)
-    direct_authors = dict(commit_authors(revision, counts.keys() - merged.keys()))
+    direct = counts.keys() - merged.keys()
+    delegated = direct & HOST_DELEGATED_COMMITS
+    direct_authors = dict(commit_authors(revision, direct - delegated))
+    if delegated:
+        host = json.loads(get(API))["owner"]
+        direct_authors.update(dict.fromkeys(delegated, host))
     totals = Counter()
     merged_prs = Counter()
     for sha, lines in counts.items():

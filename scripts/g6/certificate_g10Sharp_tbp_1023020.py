@@ -328,7 +328,8 @@ def tree_for(pot: str, root: str):
                         c_ += value(u_) - s_ * u_
                 return min(D * (c_ + 2 * sp_ * x + 2 * sq_ * y) + 2 * sa_ * (x * y + horiz) for x in pz_iv for y in qz_iv) // D
             opp_lo = sum(value(bases[core.PAIR_INDEX[pair]][0]) for pair in OPPOSITE)
-            best_ts = [max(0, 2 * D + midp), max(0, 2 * D + midq), max(0, 2 * D + (midp * midq + horiz) // (2 * D))]
+            u512 = D >> 9
+            best_ts = [((max(0, t) + u512 // 2) // u512) * u512 for t in (2 * D + midp, 2 * D + midq, 2 * D + (midp * midq + horiz) // (2 * D))]
             m2 = _eval_grp(*best_ts)
             if m2 > 0:
                 return ("grouped", *(Fraction(t, D) for t in best_ts)), m2
@@ -427,7 +428,7 @@ def wrap_lean_module(imports: list[str], gen_comment: str, ns: str, body: str, p
     )
 
 
-def partition_tree(pot: str, tree, threshold: int = 41):
+def partition_tree(pot: str, tree, threshold: int = 101):
     chunks = []
 
     def visit(node, path):
@@ -435,12 +436,12 @@ def partition_tree(pot: str, tree, threshold: int = 41):
             name = f"part{len(chunks)}"
             text = f"theorem {name} : StrictOnBlock .{pot} (boxAt {path_text(path)}) :=\n"
             body = f"sound _ ({certificate_text(node)})"
-            text += textwrap.fill(body, width=110, initial_indent="  ", subsequent_indent="    ")
+            text += textwrap.fill(body, width=160, initial_indent="  ", subsequent_indent="    ")
             chunks.append((node.size, text + "\n    (by decide +kernel)\n"))
             return name
         l = visit(node.lower, path + ((node.axis, False),))
         r = visit(node.upper, path + ((node.axis, True),))
-        return f"(PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt {path_text(path)}) {node.axis} {l} {r})"
+        return f"(strictOnBlock_of_split (b := boxAt {path_text(path)}) {node.axis} {l} {r})"
 
     return chunks, visit(tree, ())
 
@@ -452,8 +453,8 @@ def write_tbp_delivery(
     target: Path,
     lean_template: str,
     script_rel: str,
-    threshold: int = 41,
-    per_module: int = 350,
+    threshold: int = 101,
+    per_module: int = 1200,
     lanes: int = 3,
 ) -> tuple[int, int]:
     mod = f"{pot}_root0_{root}"
@@ -532,11 +533,11 @@ def write_tbp_delivery(
             [f"public import {ns}.Base", *(f"import {ns}.{name}" for name in replay_modules[-lanes:])],
             gen_comment,
             ns,
-            "set_option maxRecDepth 30000 in\nset_option maxHeartbeats 15000000 in\n"
+            "open PairBatches.BinaryMomentReplay (strictOnBlock_of_split) in\nset_option maxRecDepth 30000 in\nset_option maxHeartbeats 25000000 in\n"
             f"private theorem checkedComparison : StrictOnBlock .{pot} checkedRoot :=\n"
             + textwrap.fill(
                 expression,
-                width=112,
+                width=160,
                 initial_indent="  ",
                 subsequent_indent="    ",
                 break_long_words=False,

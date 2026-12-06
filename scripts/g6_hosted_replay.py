@@ -56,8 +56,10 @@ def replay(root, start):
         for p in selected:
             compiled = LIB / p.with_suffix('.olean')
             assert compiled.is_file(), compiled
-            for blob in compiled.parent.glob(compiled.name + '*'):
-                archive.add(blob, arcname=blob.as_posix())
+            for suffix in ('', '.private', '.server'):
+                blob = compiled.with_name(compiled.name + suffix)
+                if blob.is_file():
+                    archive.add(blob, arcname=blob.as_posix())
 
 
 def certify(root):

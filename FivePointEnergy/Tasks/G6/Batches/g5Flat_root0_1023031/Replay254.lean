@@ -17,446 +17,309 @@ set_option Elab.async false
 set_option maxRecDepth 12000
 set_option maxHeartbeats 0
 
-theorem part5585 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, false), (4, false), (3, true)]) :=
-  sound _ (.split 0 (.split 6 (.split 2 (.split 5 (.leaf false (.grouped (139051398325/68719476736)
-    (40666558093/34359738368) (136644811737/68719476736))) (.split 0 (.leaf false (.grouped
-    (138920062875/68719476736) (10161978333/8589934592) (136719836905/68719476736))) (.leaf false (.grouped
-    (139183257479/68719476736) (10161978333/8589934592) (68306252891/34359738368))))) (.split 5 (.split 0
-    (.leaf false (.grouped (138920062875/68719476736) (80659911111/68719476736) (136706304127/68719476736)))
-    (.leaf false (.grouped (139183257479/68719476736) (80659911111/68719476736) (68298910943/34359738368))))
-    (.split 1 (.split 3 (.leaf false (.grouped (139185353911/68719476736) (20157533261/17179869184)
-    (8537939185/4294967296))) (.split 0 (.leaf false (.grouped (69393380499/34359738368)
-    (20157533261/17179869184) (34195021179/17179869184))) (.leaf false (.grouped (69524977801/34359738368)
-    (20157533261/17179869184) (136671479657/68719476736))))) (.split 3 (.leaf false (.grouped
-    (139185353911/68719476736) (80600431107/68719476736) (136615069255/68719476736))) (.split 0 (.leaf false
-    (.grouped (69393380499/34359738368) (80600431107/68719476736) (136785448437/68719476736))) (.leaf false
-    (.grouped (69524977801/34359738368) (80600431107/68719476736) (68338363875/34359738368)))))))) (.split 2
-    (.split 0 (.leaf false (.grouped (138920062875/68719476736) (82020459069/68719476736)
-    (136723817989/68719476736))) (.leaf false (.grouped (139183257479/68719476736) (82020459069/68719476736)
-    (68308969717/34359738368)))) (.split 5 (.split 0 (.leaf false (.grouped (138920062875/68719476736)
-    (40678274827/34359738368) (68360064395/34359738368))) (.leaf false (.grouped (139183257479/68719476736)
-    (40678274827/34359738368) (34153244929/17179869184)))) (.split 3 (.leaf false (.grouped
-    (139185353911/68719476736) (20329941395/17179869184) (68310927037/34359738368))) (.split 0 (.leaf false
-    (.grouped (69393380499/34359738368) (20329941395/17179869184) (136792914289/68719476736))) (.leaf false
-    (.grouped (69524977801/34359738368) (20329941395/17179869184) (136685629425/68719476736)))))))) (.split 6
-    (.split 5 (.split 0 (.leaf false (.grouped (139445404925/68719476736) (80995661963/68719476736)
-    (136491125763/68719476736))) (.leaf false (.grouped (139706505757/68719476736) (80995661963/68719476736)
-    (8524014565/4294967296)))) (.split 2 (.leaf false (.grouped (139575693761/68719476736)
-    (10161978333/8589934592) (17055487769/8589934592))) (.split 0 (.leaf false (.grouped
-    (139445404925/68719476736) (80622621589/68719476736) (68249636813/34359738368))) (.leaf false (.grouped
-    (139706505757/68719476736) (80622621589/68719476736) (136391583537/68719476736)))))) (.split 2 (.leaf
-    false (.grouped (139575693761/68719476736) (82020459069/68719476736) (34112113947/17179869184))) (.split 0
-    (.leaf false (.grouped (139445404925/68719476736) (40673626997/34359738368) (136506165681/68719476736)))
-    (.leaf false (.grouped (139706505757/68719476736) (40673626997/34359738368)
-    (136399939697/68719476736)))))))
+theorem part6147 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, false), (4, false), (3, true), (5, true), (1, true)]) :=
+  sound _ (.split 6 (.split 2 (.split 6 (.split 4 (.leaf false (.determinant (84138056673/68719476736) (1/512))) (.split 0 (.leaf false (.determinant
+    (10526148775/8589934592) (1/512))) (.leaf false (.determinant (10503525537/8589934592) (1/512))))) (.leaf false (.determinant (41922955207/34359738368)
+    (3/1024)))) (.split 3 (.split 0 (.split 5 (.split 4 (.split 2 (.leaf false (.determinant (84334027105/68719476736) (1/512))) (.leaf false (.determinant
+    (42016543535/34359738368) (1/512)))) (.split 5 (.split 0 (.leaf false (.secondMoment (487/256))) (.leaf false (.secondMoment (487/256)))) (.leaf false
+    (.determinant (83965023957/68719476736) (1/512))))) (.leaf false (.determinant (83996478399/68719476736) (1/512)))) (.split 4 (.split 5 (.split 6 (.split 0
+    (.leaf false (.secondMoment (247/128))) (.leaf false (.secondMoment (493/256)))) (.leaf false (.determinant (84171015853/68719476736) (1/512)))) (.leaf
+    false (.determinant (84215553191/68719476736) (1/512)))) (.split 5 (.split 2 (.leaf false (.secondMoment (487/256))) (.leaf false (.secondMoment
+    (487/256)))) (.leaf false (.determinant (21052074421/17179869184) (1/512)))))) (.split 0 (.split 4 (.split 5 (.split 6 (.split 1 (.leaf false (.determinant
+    (41997722363/34359738368) (1/512))) (.leaf false (.determinant (42305058085/34359738368) (1/512)))) (.leaf false (.determinant (84165294911/68719476736)
+    (1/512)))) (.leaf false (.determinant (84211727061/68719476736) (1/512)))) (.split 5 (.split 2 (.leaf false (.determinant (21006330095/17179869184)
+    (1/512))) (.split 0 (.leaf false (.secondMoment (489/256))) (.leaf false (.secondMoment (489/256))))) (.leaf false (.determinant (21050856287/17179869184)
+    (1/512))))) (.split 4 (.split 5 (.split 2 (.leaf false (.determinant (2624799555/2147483648) (1/512))) (.split 3 (.leaf false (.secondMoment (247/128)))
+    (.leaf false (.secondMoment (247/128))))) (.leaf false (.determinant (84057374821/68719476736) (1/512)))) (.split 5 (.split 3 (.leaf false (.secondMoment
+    (243/128))) (.leaf false (.secondMoment (243/128)))) (.leaf false (.determinant (84048679799/68719476736) (1/512)))))))) (.split 2 (.leaf false
+    (.determinant (41815397679/34359738368) (3/1024))) (.split 2 (.leaf false (.determinant (83837640705/68719476736) (3/1024))) (.split 4 (.leaf false
+    (.determinant (42066746533/34359738368) (1/512))) (.split 0 (.leaf false (.determinant (84196749683/68719476736) (1/512))) (.leaf false (.determinant
+    (42007899485/34359738368) (1/512))))))))
     (by decide +kernel)
 
-theorem part5586 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, false), (4, true), (3, false)]) :=
-  sound _ (.split 0 (.split 6 (.split 5 (.leaf false (.grouped (69824497415/34359738368)
-    (80995661963/68719476736) (136304595569/68719476736))) (.split 4 (.split 2 (.leaf false (.grouped
-    (69810311641/34359738368) (10161978333/8589934592) (34095279973/17179869184))) (.split 0 (.leaf false
-    (.grouped (17436160979/8589934592) (80622621589/68719476736) (34109628241/17179869184))) (.leaf false
-    (.grouped (34938120609/17179869184) (80622621589/68719476736) (136329893521/68719476736))))) (.split 2
-    (.leaf false (.grouped (8729350547/4294967296) (10161978333/8589934592) (68158044271/34359738368))) (.leaf
-    false (.grouped (8729350547/4294967296) (80622621589/68719476736) (136312097383/68719476736)))))) (.split
-    5 (.leaf false (.grouped (69824497415/34359738368) (40846150253/34359738368) (136328245487/68719476736)))
-    (.split 2 (.leaf false (.grouped (69824497415/34359738368) (81992970655/68719476736)
-    (136348073171/68719476736))) (.split 0 (.leaf false (.grouped (34879414845/17179869184)
-    (20329941395/17179869184) (34101601535/17179869184))) (.leaf false (.grouped (4368151687/2147483648)
-    (20329941395/17179869184) (136299121277/68719476736))))))) (.split 6 (.split 5 (.leaf false (.grouped
-    (70086645133/34359738368) (80995661963/68719476736) (136089911575/68719476736))) (.split 4 (.split 0
-    (.leaf false (.grouped (70007314941/34359738368) (80958372441/68719476736) (136222688839/68719476736)))
-    (.leaf false (.grouped (70137865357/34359738368) (80958372441/68719476736) (136115636595/68719476736))))
-    (.leaf false (.grouped (140193904187/68719476736) (80958372441/68719476736) (68047718079/34359738368)))))
-    (.split 5 (.leaf false (.grouped (70086645133/34359738368) (40846150253/34359738368)
-    (136116216733/68719476736))) (.split 0 (.leaf false (.grouped (70021500715/34359738368)
-    (5103469777/4294967296) (136191540333/68719476736))) (.leaf false (.grouped (70152051131/34359738368)
-    (5103469777/4294967296) (68042905947/34359738368)))))))
+theorem part6148 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, false), (4, true), (3, false), (5, false)]) :=
+  sound _ (.split 4 (.split 0 (.split 5 (.leaf false (.secondMoment (471/256))) (.split 6 (.leaf false (.secondMoment (475/256))) (.split 0 (.leaf false
+    (.secondMoment (475/256))) (.leaf false (.secondMoment (475/256)))))) (.split 5 (.leaf false (.secondMoment (471/256))) (.split 3 (.split 0 (.leaf false
+    (.secondMoment (471/256))) (.leaf false (.secondMoment (235/128)))) (.split 1 (.leaf false (.secondMoment (467/256))) (.leaf false (.secondMoment
+    (473/256))))))) (.leaf true (.secondMoment (467/256))))
     (by decide +kernel)
 
-theorem part5587 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, false), (4, true), (3, true)]) :=
-  sound _ (.split 0 (.split 6 (.split 5 (.split 0 (.leaf false (.grouped (138986263449/68719476736)
-    (80995661963/68719476736) (136587155053/68719476736))) (.leaf false (.grouped (139249458053/68719476736)
-    (80995661963/68719476736) (34119828943/17179869184)))) (.split 4 (.split 2 (.split 0 (.leaf false
-    (.grouped (2171210091/1073741824) (10161978333/8589934592) (34164907593/17179869184))) (.leaf false
-    (.grouped (34805160107/17179869184) (10161978333/8589934592) (136552299249/68719476736)))) (.split 3
-    (.leaf false (.grouped (139222606395/68719476736) (80622621589/68719476736) (136548375671/68719476736)))
-    (.split 0 (.leaf false (.grouped (138824305493/68719476736) (80622621589/68719476736)
-    (68360582983/34359738368))) (.leaf false (.grouped (139087500097/68719476736) (80622621589/68719476736)
-    (68306273261/34359738368)))))) (.split 2 (.leaf false (.grouped (139138537181/68719476736)
-    (10161978333/8589934592) (136531706243/68719476736))) (.split 0 (.leaf false (.grouped
-    (139007201731/68719476736) (80622621589/68719476736) (17074160317/8589934592))) (.leaf false (.grouped
-    (139270396335/68719476736) (80622621589/68719476736) (136484663093/68719476736))))))) (.split 5 (.leaf
-    false (.grouped (139117598899/68719476736) (40846150253/34359738368) (136542562551/68719476736))) (.split
-    4 (.split 2 (.leaf false (.grouped (69544390637/34359738368) (81992970655/68719476736)
-    (68307568277/34359738368))) (.split 0 (.leaf false (.grouped (2171210091/1073741824)
-    (20329941395/17179869184) (136674489649/68719476736))) (.leaf false (.grouped (34805160107/17179869184)
-    (20329941395/17179869184) (136567204785/68719476736))))) (.split 2 (.leaf false (.grouped
-    (139138537181/68719476736) (81992970655/68719476736) (1066818569/536870912))) (.split 0 (.leaf false
-    (.grouped (139007201731/68719476736) (20329941395/17179869184) (34153416499/17179869184))) (.leaf false
-    (.grouped (139270396335/68719476736) (20329941395/17179869184) (34126595283/17179869184)))))))) (.split 6
-    (.split 5 (.leaf false (.grouped (139641894335/68719476736) (80995661963/68719476736)
-    (68153413163/34359738368))) (.split 2 (.leaf false (.grouped (139641894335/68719476736)
-    (10161978333/8589934592) (68163275575/34359738368))) (.split 0 (.leaf false (.grouped
-    (139511605499/68719476736) (80622621589/68719476736) (68192582187/34359738368))) (.leaf false (.grouped
-    (139772706331/68719476736) (80622621589/68719476736) (136277474285/68719476736)))))) (.split 5 (.leaf
-    false (.grouped (139641894335/68719476736) (40846150253/34359738368) (68165266899/34359738368))) (.split 4
-    (.split 0 (.leaf false (.grouped (69741393937/34359738368) (5103469777/4294967296)
-    (136459988197/68719476736))) (.leaf false (.grouped (69871944353/34359738368) (5103469777/4294967296)
-    (68177129879/34359738368)))) (.leaf false (.grouped (139662832617/68719476736) (5103469777/4294967296)
-    (136336086841/68719476736)))))))
+theorem part6149 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, false), (4, true), (3, false), (5, true), (0, false)]) :=
+  sound _ (.split 3 (.leaf false (.exclude 6)) (.split 4 (.split 6 (.split 2 (.split 1 (.split 1 (.split 0 (.leaf false (.secondMoment (249/128))) (.leaf false
+    (.secondMoment (499/256)))) (.split 5 (.leaf false (.secondMoment (243/128))) (.split 2 (.leaf false (.determinant (85189904391/68719476736) (1/512)))
+    (.leaf false (.determinant (84895077161/68719476736) (1/512)))))) (.split 5 (.leaf false (.secondMoment (241/128))) (.leaf false (.determinant
+    (42361998531/34359738368) (1/512))))) (.split 1 (.split 5 (.leaf false (.secondMoment (485/256))) (.split 1 (.leaf false (.secondMoment (499/256))) (.split
+    0 (.leaf false (.secondMoment (493/256))) (.leaf false (.secondMoment (123/64)))))) (.split 5 (.leaf false (.secondMoment (481/256))) (.split 2 (.leaf false
+    (.determinant (84913716609/68719476736) (1/512))) (.leaf false (.determinant (84607708769/68719476736) (1/512))))))) (.split 2 (.split 1 (.split 1 (.split 5
+    (.leaf false (.secondMoment (249/128))) (.split 0 (.leaf false (.secondMoment (125/64))) (.leaf false (.secondMoment (125/64))))) (.leaf false (.determinant
+    (5238620685/4294967296) (3/1024)))) (.leaf false (.determinant (84174379847/68719476736) (1/512)))) (.split 1 (.split 1 (.split 0 (.leaf false
+    (.secondMoment (499/256))) (.leaf false (.secondMoment (499/256)))) (.split 5 (.leaf false (.secondMoment (243/128))) (.split 1 (.leaf false (.determinant
+    (42261179833/34359738368) (1/512))) (.leaf false (.determinant (84815634397/68719476736) (1/512)))))) (.split 5 (.leaf false (.secondMoment (241/128)))
+    (.leaf false (.determinant (84721815723/68719476736) (1/512))))))) (.split 5 (.leaf true (.secondMoment (473/256))) (.split 6 (.split 2 (.leaf true
+    (.secondMoment (479/256))) (.leaf true (.secondMoment (479/256)))) (.split 2 (.leaf true (.secondMoment (479/256))) (.leaf true (.secondMoment
+    (479/256))))))))
     (by decide +kernel)
 
-theorem part5588 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, true), (4, false), (3, false), (0, false), (6, false)]) :=
-  sound _ (.split 2 (.split 5 (.split 0 (.leaf false (.grouped (34863121029/17179869184)
-    (39992113687/34359738368) (136480598999/68719476736))) (.leaf false (.grouped (272882185/134217728)
-    (39992113687/34359738368) (136370823693/68719476736)))) (.split 1 (.split 3 (.leaf false (.grouped
-    (139716726703/68719476736) (39977280173/34359738368) (68190137107/34359738368))) (.split 0 (.leaf false
-    (.grouped (139320228485/68719476736) (39977280173/34359738368) (136554539765/68719476736))) (.leaf false
-    (.grouped (139583423089/68719476736) (39977280173/34359738368) (68222320927/34359738368))))) (.split 3
-    (.leaf false (.grouped (139716726703/68719476736) (39962209101/34359738368) (136388298651/68719476736)))
-    (.split 0 (.leaf false (.grouped (139320228485/68719476736) (39962209101/34359738368)
-    (136559844605/68719476736))) (.leaf false (.grouped (139583423089/68719476736) (39962209101/34359738368)
-    (68224914895/34359738368))))))) (.split 5 (.split 4 (.split 3 (.leaf false (.grouped
-    (34926134559/17179869184) (79306177083/68719476736) (136407033003/68719476736))) (.split 0 (.leaf false
-    (.grouped (139307944461/68719476736) (79306177083/68719476736) (136586534815/68719476736))) (.leaf false
-    (.grouped (17446392383/8589934592) (79306177083/68719476736) (34118865479/17179869184))))) (.split 0
-    (.leaf false (.grouped (69728306447/34359738368) (79306177083/68719476736) (136472627661/68719476736)))
-    (.leaf false (.grouped (69859903749/34359738368) (79306177083/68719476736) (136361554763/68719476736)))))
-    (.split 6 (.leaf false (.determinant (87455641345/68719476736) (1/1024))) (.split 1 (.split 2 (.leaf false
-    (.determinant (2748705557/2147483648) (1/1024))) (.leaf false (.determinant (44109430621/34359738368)
-    (1/1024)))) (.leaf false (.determinant (44025263493/34359738368) (1/1024)))))))
+theorem part6150 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, false), (4, true), (3, false), (5, true), (0, true)]) :=
+  sound _ (.split 4 (.split 6 (.split 2 (.split 3 (.split 5 (.leaf false (.secondMoment (479/256))) (.split 1 (.split 0 (.leaf false (.secondMoment (245/128)))
+    (.leaf false (.secondMoment (245/128)))) (.leaf false (.determinant (10592198997/8589934592) (1/512))))) (.split 1 (.split 5 (.leaf false (.secondMoment
+    (121/64))) (.split 1 (.leaf false (.secondMoment (499/256))) (.split 0 (.leaf false (.secondMoment (123/64))) (.leaf false (.secondMoment (491/256))))))
+    (.split 5 (.leaf false (.secondMoment (15/8))) (.leaf false (.determinant (10587040309/8589934592) (1/512)))))) (.split 3 (.split 5 (.leaf false
+    (.secondMoment (239/128))) (.split 0 (.leaf false (.secondMoment (483/256))) (.split 1 (.leaf false (.secondMoment (245/128))) (.leaf false (.secondMoment
+    (483/256)))))) (.split 5 (.leaf false (.secondMoment (479/256))) (.split 1 (.split 2 (.leaf false (.secondMoment (123/64))) (.leaf false (.secondMoment
+    (123/64)))) (.split 0 (.leaf false (.secondMoment (485/256))) (.leaf false (.secondMoment (121/64)))))))) (.split 2 (.split 1 (.split 3 (.split 1 (.split 0
+    (.leaf false (.secondMoment (497/256))) (.leaf false (.secondMoment (497/256)))) (.leaf false (.determinant (83823683767/68719476736) (3/1024)))) (.split 5
+    (.leaf false (.secondMoment (485/256))) (.split 1 (.leaf false (.secondMoment (499/256))) (.leaf false (.determinant (84866868675/68719476736) (1/512))))))
+    (.leaf false (.determinant (42006564225/34359738368) (3/1024)))) (.split 3 (.split 5 (.leaf false (.secondMoment (239/128))) (.split 1 (.split 0 (.leaf
+    false (.secondMoment (245/128))) (.leaf false (.secondMoment (245/128)))) (.leaf false (.determinant (42367722591/34359738368) (1/512))))) (.split 1 (.split
+    1 (.leaf false (.secondMoment (249/128))) (.split 6 (.leaf false (.secondMoment (123/64))) (.leaf false (.secondMoment (123/64))))) (.split 5 (.leaf false
+    (.secondMoment (15/8))) (.leaf false (.determinant (661683585/536870912) (1/512)))))))) (.split 6 (.split 5 (.leaf true (.secondMoment (473/256))) (.split 3
+    (.leaf true (.secondMoment (475/256))) (.split 2 (.split 0 (.leaf false (.secondMoment (479/256))) (.leaf false (.secondMoment (239/128)))) (.leaf false
+    (.secondMoment (479/256)))))) (.split 2 (.split 5 (.leaf false (.secondMoment (475/256))) (.split 1 (.split 0 (.leaf true (.secondMoment (485/256))) (.leaf
+    true (.secondMoment (485/256)))) (.leaf false (.determinant (42221151601/34359738368) (1/512))))) (.split 5 (.leaf false (.secondMoment (475/256))) (.split
+    0 (.leaf true (.secondMoment (479/256))) (.leaf true (.secondMoment (239/128))))))))
     (by decide +kernel)
 
-theorem part5589 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, true), (4, false), (3, false), (0, false), (6, true)]) :=
-  sound _ (.split 2 (.split 5 (.split 0 (.leaf false (.grouped (34863121029/17179869184)
-    (80680865917/68719476736) (68248537255/34359738368))) (.leaf false (.grouped (272882185/134217728)
-    (80680865917/68719476736) (34097158093/17179869184)))) (.split 3 (.leaf false (.grouped
-    (139716726703/68719476736) (20161020461/17179869184) (136397718823/68719476736))) (.split 0 (.leaf false
-    (.grouped (139320228485/68719476736) (20161020461/17179869184) (136569997315/68719476736))) (.leaf false
-    (.grouped (139583423089/68719476736) (20161020461/17179869184) (136461419387/68719476736)))))) (.split 5
-    (.split 3 (.leaf false (.grouped (139716726703/68719476736) (40001407813/34359738368)
-    (136380688683/68719476736))) (.split 0 (.leaf false (.grouped (139320228485/68719476736)
-    (40001407813/34359738368) (34139492391/17179869184))) (.leaf false (.grouped (139583423089/68719476736)
-    (40001407813/34359738368) (17056028729/8589934592))))) (.split 1 (.split 4 (.split 3 (.leaf false
-    (.grouped (34926134559/17179869184) (39986883141/34359738368) (136430862691/68719476736))) (.leaf false
-    (.grouped (139439279911/68719476736) (39986883141/34359738368) (34135429733/17179869184)))) (.split 3
-    (.leaf false (.grouped (69860411677/34359738368) (39986883141/34359738368) (136388754179/68719476736)))
-    (.split 0 (.leaf false (.grouped (139324357263/68719476736) (39986883141/34359738368)
-    (136563009783/68719476736))) (.leaf false (.grouped (139587551867/68719476736) (39986883141/34359738368)
-    (68226574537/34359738368)))))) (.split 6 (.leaf false (.determinant (21983594149/17179869184) (1/1024)))
-    (.split 0 (.leaf false (.grouped (34863121029/17179869184) (80117489525/68719476736)
-    (17064301865/8589934592))) (.leaf false (.grouped (272882185/134217728) (80117489525/68719476736)
-    (136404769601/68719476736))))))))
+theorem part6151 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, false), (4, true), (3, true), (5, false)]) :=
+  sound _ (.split 4 (.split 3 (.split 5 (.leaf false (.secondMoment (471/256))) (.split 1 (.split 0 (.split 2 (.leaf false (.secondMoment (59/32))) (.leaf false
+    (.secondMoment (471/256)))) (.leaf false (.secondMoment (467/256)))) (.split 6 (.leaf false (.secondMoment (477/256))) (.leaf false (.secondMoment
+    (477/256)))))) (.split 5 (.leaf false (.secondMoment (59/32))) (.split 1 (.split 6 (.leaf false (.secondMoment (235/128))) (.split 0 (.leaf false
+    (.secondMoment (59/32))) (.leaf false (.secondMoment (469/256))))) (.split 2 (.leaf false (.secondMoment (239/128))) (.leaf false (.secondMoment
+    (477/256))))))) (.split 3 (.leaf false (.secondMoment (117/64))) (.leaf false (.secondMoment (117/64)))))
     (by decide +kernel)
 
-theorem part5590 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, true), (4, false), (3, false), (0, true)]) :=
-  sound _ (.split 6 (.split 2 (.split 5 (.leaf false (.grouped (70054057501/34359738368)
-    (39992113687/34359738368) (68097703467/34359738368))) (.split 0 (.leaf false (.grouped
-    (69988913083/34359738368) (19986734463/17179869184) (34067715001/17179869184))) (.leaf false (.grouped
-    (70119463499/34359738368) (19986734463/17179869184) (136161887445/68719476736))))) (.split 5 (.split 0
-    (.leaf false (.grouped (69988913083/34359738368) (79306177083/68719476736) (68126357523/34359738368)))
-    (.leaf false (.grouped (70119463499/34359738368) (79306177083/68719476736) (136142615045/68719476736))))
-    (.split 1 (.split 3 (.leaf false (.grouped (70120511069/34359738368) (39638311145/34359738368)
-    (136151328621/68719476736))) (.split 0 (.leaf false (.grouped (139845570535/68719476736)
-    (39638311145/34359738368) (136327095475/68719476736))) (.leaf false (.grouped (140106671367/68719476736)
-    (39638311145/34359738368) (136216850649/68719476736))))) (.split 2 (.leaf false (.determinant
-    (87697575849/68719476736) (1/1024))) (.leaf false (.determinant (10994465503/8589934592) (1/1024)))))))
-    (.split 2 (.split 0 (.leaf false (.grouped (69988913083/34359738368) (80671570257/68719476736)
-    (68140247281/34359738368))) (.leaf false (.grouped (70119463499/34359738368) (80671570257/68719476736)
-    (136172986107/68719476736)))) (.split 5 (.split 0 (.leaf false (.grouped (69988913083/34359738368)
-    (40001407813/34359738368) (34067962857/17179869184))) (.leaf false (.grouped (70119463499/34359738368)
-    (40001407813/34359738368) (136163073671/68719476736)))) (.split 3 (.leaf false (.grouped
-    (70120511069/34359738368) (1249469243/1073741824) (68085699795/34359738368))) (.split 0 (.leaf false
-    (.grouped (139845570535/68719476736) (1249469243/1073741824) (4260787035/2147483648))) (.leaf false
-    (.grouped (140106671367/68719476736) (1249469243/1073741824) (34059062351/17179869184))))))))
+theorem part6152 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, false), (4, true), (3, true), (5, true), (4, false), (6, false), (2, false)]) :=
+  sound _ (.split 3 (.split 1 (.split 0 (.split 1 (.split 5 (.leaf false (.secondMoment (125/64))) (.split 0 (.leaf false (.secondMoment (251/128))) (.leaf
+    false (.secondMoment (251/128))))) (.split 5 (.leaf false (.secondMoment (61/32))) (.split 2 (.leaf false (.determinant (85090284465/68719476736) (1/512)))
+    (.leaf false (.determinant (84796802709/68719476736) (1/512)))))) (.split 5 (.leaf false (.secondMoment (243/128))) (.split 1 (.leaf false (.secondMoment
+    (501/256))) (.split 2 (.leaf false (.secondMoment (493/256))) (.leaf false (.secondMoment (493/256))))))) (.split 5 (.split 0 (.leaf false (.secondMoment
+    (241/128))) (.leaf false (.secondMoment (481/256)))) (.leaf false (.determinant (21134630327/17179869184) (1/512))))) (.split 1 (.split 0 (.split 1 (.split
+    5 (.leaf false (.secondMoment (251/128))) (.split 0 (.leaf false (.secondMoment (63/32))) (.leaf false (.secondMoment (63/32))))) (.split 5 (.leaf false
+    (.secondMoment (245/128))) (.split 2 (.leaf false (.determinant (84952319055/68719476736) (1/512))) (.leaf false (.determinant (21165166461/17179869184)
+    (1/512)))))) (.split 5 (.leaf false (.secondMoment (61/32))) (.split 1 (.leaf false (.secondMoment (503/256))) (.split 2 (.leaf false (.determinant
+    (10598285291/8589934592) (1/512))) (.leaf false (.secondMoment (247/128))))))) (.split 5 (.split 0 (.leaf false (.secondMoment (483/256))) (.leaf false
+    (.secondMoment (481/256)))) (.leaf false (.determinant (42227228535/34359738368) (1/512))))))
     (by decide +kernel)
 
-theorem part5591 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, true), (4, false), (3, true), (0, false), (6, false)]) :=
-  sound _ (.split 2 (.split 5 (.split 0 (.split 0 (.leaf false (.grouped (138854198775/68719476736)
-    (39992113687/34359738368) (136736031829/68719476736))) (.leaf false (.grouped (138986057929/68719476736)
-    (39992113687/34359738368) (136681017749/68719476736)))) (.leaf false (.grouped (139183257479/68719476736)
-    (39992113687/34359738368) (68296424241/34359738368)))) (.split 1 (.split 4 (.split 3 (.leaf false
-    (.grouped (139172973575/68719476736) (39977280173/34359738368) (136647787947/68719476736))) (.split 0
-    (.leaf false (.grouped (69387141797/34359738368) (39977280173/34359738368) (34205764873/17179869184)))
-    (.leaf false (.grouped (139037478197/68719476736) (39977280173/34359738368) (68356580791/34359738368)))))
-    (.split 3 (.split 0 (.leaf false (.grouped (139058179619/68719476736) (39977280173/34359738368)
-    (136663879077/68719476736))) (.leaf false (.grouped (69660687111/34359738368) (39977280173/34359738368)
-    (136553981167/68719476736)))) (.split 0 (.leaf false (.grouped (69395477395/34359738368)
-    (39977280173/34359738368) (136775348351/68719476736))) (.leaf false (.grouped (69527074697/34359738368)
-    (39977280173/34359738368) (17083181305/8589934592)))))) (.split 4 (.split 3 (.split 0 (.leaf false
-    (.grouped (139041638125/68719476736) (39962209101/34359738368) (136716548305/68719476736))) (.leaf false
-    (.grouped (139304832729/68719476736) (39962209101/34359738368) (68303266745/34359738368)))) (.split 0
-    (.leaf false (.grouped (69387141797/34359738368) (39962209101/34359738368) (136828283747/68719476736)))
-    (.leaf false (.grouped (139037478197/68719476736) (39962209101/34359738368) (136718268933/68719476736)))))
-    (.split 3 (.split 0 (.leaf false (.grouped (139058179619/68719476736) (39962209101/34359738368)
-    (136669225865/68719476736))) (.leaf false (.grouped (69660687111/34359738368) (39962209101/34359738368)
-    (136559211051/68719476736)))) (.split 0 (.leaf false (.grouped (69395477395/34359738368)
-    (39962209101/34359738368) (136780749039/68719476736))) (.leaf false (.grouped (69527074697/34359738368)
-    (39962209101/34359738368) (8541920889/4294967296)))))))) (.split 5 (.split 4 (.split 5 (.leaf false
-    (.grouped (69519508995/34359738368) (4957371921/4294967296) (136676519233/68719476736))) (.split 0 (.split
-    0 (.leaf false (.grouped (17355227305/8589934592) (79289925187/68719476736) (68390678759/34359738368)))
-    (.leaf false (.grouped (138973677593/68719476736) (79289925187/68719476736) (534084623/268435456))))
-    (.leaf false (.grouped (139170877143/68719476736) (79289925187/68719476736) (68318615933/34359738368)))))
-    (.split 3 (.leaf false (.grouped (139189515069/68719476736) (79306177083/68719476736)
-    (136585470709/68719476736))) (.leaf false (.grouped (2170660785/1073741824) (79306177083/68719476736)
-    (136698217657/68719476736))))) (.split 1 (.split 4 (.split 2 (.split 1 (.leaf false (.grouped
-    (69519508995/34359738368) (9932026789/8589934592) (8543193057/4294967296))) (.leaf false (.determinant
-    (87662484845/68719476736) (1/1024)))) (.leaf false (.determinant (21882280235/17179869184) (1/1024))))
-    (.split 2 (.split 6 (.leaf false (.determinant (88195791859/68719476736) (1/1024))) (.leaf false
-    (.determinant (2752679441/2147483648) (1/1024)))) (.leaf false (.determinant (87556424637/68719476736)
-    (1/1024))))) (.split 2 (.leaf false (.determinant (87692964579/68719476736) (1/1024))) (.leaf false
-    (.determinant (87951021675/68719476736) (1/1024)))))))
+theorem part6153 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, false), (4, true), (3, true), (5, true), (4, false), (6, false), (2, true)]) :=
+  sound _ (.split 3 (.split 1 (.split 0 (.split 5 (.leaf false (.secondMoment (243/128))) (.split 1 (.leaf false (.secondMoment (501/256))) (.split 6 (.leaf
+    false (.secondMoment (247/128))) (.split 0 (.leaf false (.secondMoment (495/256))) (.leaf false (.secondMoment (247/128))))))) (.split 1 (.leaf false
+    (.secondMoment (499/256))) (.split 2 (.leaf false (.secondMoment (493/256))) (.leaf false (.secondMoment (493/256)))))) (.split 0 (.split 5 (.leaf false
+    (.secondMoment (241/128))) (.split 2 (.leaf false (.determinant (84872288771/68719476736) (1/512))) (.leaf false (.determinant (84567658331/68719476736)
+    (1/512))))) (.split 5 (.leaf false (.secondMoment (15/8))) (.split 2 (.leaf false (.secondMoment (243/128))) (.leaf false (.secondMoment (243/128)))))))
+    (.split 1 (.split 0 (.split 5 (.leaf false (.secondMoment (61/32))) (.split 1 (.leaf false (.secondMoment (503/256))) (.split 2 (.split 0 (.leaf false
+    (.secondMoment (31/16))) (.leaf false (.secondMoment (495/256)))) (.leaf false (.secondMoment (495/256)))))) (.split 1 (.leaf false (.secondMoment
+    (501/256))) (.split 6 (.leaf false (.secondMoment (247/128))) (.leaf false (.secondMoment (247/128)))))) (.split 0 (.split 5 (.leaf false (.secondMoment
+    (483/256))) (.split 2 (.leaf false (.determinant (21199184095/17179869184) (1/512))) (.leaf false (.determinant (660106863/536870912) (1/512))))) (.split 5
+    (.leaf false (.secondMoment (481/256))) (.split 2 (.leaf false (.determinant (42349339521/34359738368) (1/512))) (.leaf false (.secondMoment
+    (243/128))))))))
     (by decide +kernel)
 
-theorem part5592 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, true), (4, false), (3, true), (0, false), (6, true)]) :=
-  sound _ (.split 2 (.split 5 (.split 3 (.leaf false (.grouped (139185353911/68719476736)
-    (80680865917/68719476736) (136607267215/68719476736))) (.leaf false (.grouped (2170595257/1073741824)
-    (80680865917/68719476736) (34179340933/17179869184)))) (.split 1 (.split 4 (.split 0 (.leaf false
-    (.grouped (34726920635/17179869184) (80651704337/68719476736) (68384566127/34359738368))) (.leaf false
-    (.grouped (139170877143/68719476736) (80651704337/68719476736) (34165142231/17179869184)))) (.split 3
-    (.leaf false (.grouped (139189515069/68719476736) (80651704337/68719476736) (136615397137/68719476736)))
-    (.split 0 (.leaf false (.grouped (69395477395/34359738368) (80651704337/68719476736)
-    (68394218609/34359738368))) (.leaf false (.grouped (69527074697/34359738368) (80651704337/68719476736)
-    (4271246059/2147483648)))))) (.split 4 (.split 3 (.leaf false (.grouped (139172973575/68719476736)
-    (40310781097/34359738368) (68333825897/34359738368))) (.split 0 (.leaf false (.grouped
-    (69387141797/34359738368) (40310781097/34359738368) (1069048389/536870912))) (.leaf false (.grouped
-    (139037478197/68719476736) (40310781097/34359738368) (68364756779/34359738368))))) (.split 3 (.leaf false
-    (.grouped (139189515069/68719476736) (40310781097/34359738368) (136623495465/68719476736))) (.split 0
-    (.leaf false (.grouped (69395477395/34359738368) (40310781097/34359738368) (68396918953/34359738368)))
-    (.leaf false (.grouped (69527074697/34359738368) (40310781097/34359738368) (17085644709/8589934592))))))))
-    (.split 5 (.split 4 (.split 3 (.leaf false (.grouped (139172973575/68719476736) (40001407813/34359738368)
-    (136643750705/68719476736))) (.split 0 (.leaf false (.grouped (69387141797/34359738368)
-    (40001407813/34359738368) (136821996071/68719476736))) (.leaf false (.grouped (139037478197/68719476736)
-    (40001407813/34359738368) (34178064085/17179869184))))) (.split 0 (.leaf false (.grouped
-    (138924256667/68719476736) (40001407813/34359738368) (136711127899/68719476736))) (.leaf false (.grouped
-    (139187451271/68719476736) (40001407813/34359738368) (136601388167/68719476736))))) (.split 1 (.split 4
-    (.split 3 (.split 0 (.leaf false (.grouped (139041638125/68719476736) (39986883141/34359738368)
-    (136716570275/68719476736))) (.leaf false (.grouped (139304832729/68719476736) (39986883141/34359738368)
-    (68303354783/34359738368)))) (.split 0 (.leaf false (.grouped (69387141797/34359738368)
-    (39986883141/34359738368) (136828234771/68719476736))) (.leaf false (.grouped (139037478197/68719476736)
-    (39986883141/34359738368) (68359187031/34359738368))))) (.split 3 (.split 0 (.leaf false (.grouped
-    (139058179619/68719476736) (39986883141/34359738368) (68337038953/34359738368))) (.leaf false (.grouped
-    (69660687111/34359738368) (39986883141/34359738368) (136564217197/68719476736)))) (.split 0 (.leaf false
-    (.grouped (69395477395/34359738368) (39986883141/34359738368) (68392774521/34359738368))) (.leaf false
-    (.grouped (69527074697/34359738368) (39986883141/34359738368) (136675688333/68719476736)))))) (.split 4
-    (.split 2 (.split 3 (.leaf false (.grouped (139172973575/68719476736) (20028308223/17179869184)
-    (136663133885/68719476736))) (.leaf false (.grouped (34726404761/17179869184) (20028308223/17179869184)
-    (68387260807/34359738368)))) (.leaf false (.determinant (87948719487/68719476736) (1/1024)))) (.split 6
-    (.leaf false (.determinant (43991150741/34359738368) (1/1024))) (.split 2 (.leaf false (.determinant
-    (22105151185/17179869184) (1/1024))) (.leaf false (.determinant (88694719985/68719476736) (1/1024)))))))))
+theorem part6154 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, false), (4, true), (3, true), (5, true), (4, false), (6, true)]) :=
+  sound _ (.split 2 (.split 1 (.split 3 (.split 0 (.split 1 (.split 5 (.leaf false (.secondMoment (125/64))) (.split 0 (.leaf false (.secondMoment (251/128)))
+    (.leaf false (.secondMoment (251/128))))) (.leaf false (.determinant (83704647081/68719476736) (3/1024)))) (.split 5 (.leaf false (.secondMoment (487/256)))
+    (.split 1 (.leaf false (.secondMoment (501/256))) (.leaf false (.determinant (42365729245/34359738368) (1/512)))))) (.split 0 (.split 1 (.split 5 (.leaf
+    false (.secondMoment (251/128))) (.split 0 (.leaf false (.secondMoment (63/32))) (.leaf false (.secondMoment (63/32))))) (.split 1 (.leaf false
+    (.determinant (83675445663/68719476736) (3/1024))) (.leaf false (.determinant (83996114549/68719476736) (3/1024))))) (.split 5 (.leaf false (.secondMoment
+    (489/256))) (.split 1 (.leaf false (.secondMoment (503/256))) (.leaf false (.determinant (42280660915/34359738368) (1/512))))))) (.leaf false (.determinant
+    (20929901907/17179869184) (3/1024)))) (.split 3 (.split 1 (.split 0 (.split 1 (.split 2 (.leaf false (.secondMoment (251/128))) (.leaf false (.secondMoment
+    (251/128)))) (.split 5 (.leaf false (.secondMoment (61/32))) (.split 1 (.leaf false (.determinant (42212771773/34359738368) (1/512))) (.leaf false
+    (.determinant (42362828269/34359738368) (1/512)))))) (.split 1 (.leaf false (.secondMoment (125/64))) (.split 5 (.leaf false (.secondMoment (61/32)))
+    (.split 0 (.leaf false (.secondMoment (493/256))) (.leaf false (.secondMoment (123/64))))))) (.split 5 (.split 0 (.leaf false (.secondMoment (241/128)))
+    (.leaf false (.secondMoment (481/256)))) (.leaf false (.determinant (21134613843/17179869184) (1/512))))) (.split 1 (.split 0 (.split 1 (.split 2 (.leaf
+    false (.secondMoment (63/32))) (.leaf false (.secondMoment (63/32)))) (.split 5 (.leaf false (.secondMoment (245/128))) (.split 2 (.leaf false (.determinant
+    (21234684549/17179869184) (1/512))) (.leaf false (.determinant (84639512085/68719476736) (1/512)))))) (.split 5 (.leaf false (.secondMoment (61/32)))
+    (.split 1 (.leaf false (.secondMoment (503/256))) (.split 1 (.leaf false (.secondMoment (497/256))) (.leaf false (.determinant (84452721045/68719476736)
+    (1/512))))))) (.split 5 (.split 0 (.leaf false (.secondMoment (483/256))) (.leaf false (.secondMoment (481/256)))) (.leaf false (.determinant
+    (21113829879/17179869184) (1/512)))))))
     (by decide +kernel)
 
-theorem part5593 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, true), (4, false), (3, true), (0, true)]) :=
-  sound _ (.split 6 (.split 2 (.split 5 (.split 0 (.leaf false (.grouped (139445404925/68719476736)
-    (39992113687/34359738368) (136483554685/68719476736))) (.leaf false (.grouped (139706505757/68719476736)
-    (39992113687/34359738368) (136374741645/68719476736)))) (.split 0 (.split 2 (.leaf false (.grouped
-    (139445404925/68719476736) (20029105093/17179869184) (136495549175/68719476736))) (.leaf false (.grouped
-    (139445404925/68719476736) (79777973173/68719476736) (136492461437/68719476736)))) (.leaf false (.grouped
-    (139706505757/68719476736) (19986734463/17179869184) (68192019949/34359738368))))) (.split 5 (.split 3
-    (.leaf false (.grouped (69854824673/34359738368) (79306177083/68719476736) (68183053103/34359738368)))
-    (.leaf false (.grouped (34860597971/17179869184) (79306177083/68719476736) (68239433479/34359738368))))
-    (.split 1 (.split 4 (.split 3 (.leaf false (.grouped (139697269011/68719476736) (39638311145/34359738368)
-    (136419633739/68719476736))) (.leaf false (.grouped (139429914479/68719476736) (39638311145/34359738368)
-    (136532642337/68719476736)))) (.split 3 (.leaf false (.grouped (17464226313/8589934592)
-    (39638311145/34359738368) (68186987629/34359738368))) (.split 0 (.leaf false (.grouped
-    (17414537105/8589934592) (39638311145/34359738368) (136550545137/68719476736))) (.leaf false (.grouped
-    (17447174709/8589934592) (39638311145/34359738368) (68220150155/34359738368)))))) (.split 2 (.leaf false
-    (.determinant (87566730805/68719476736) (1/1024))) (.leaf false (.determinant (87822144567/68719476736)
-    (1/1024))))))) (.split 2 (.split 5 (.leaf false (.grouped (139575693761/68719476736)
-    (80680865917/68719476736) (136434619171/68719476736))) (.split 3 (.leaf false (.grouped
-    (69854824673/34359738368) (20161020461/17179869184) (68200332003/34359738368))) (.leaf false (.grouped
-    (34860597971/17179869184) (20161020461/17179869184) (136510829553/68719476736))))) (.split 5 (.split 0
-    (.leaf false (.grouped (139445404925/68719476736) (40001407813/34359738368) (34123470599/17179869184)))
-    (.leaf false (.grouped (139706505757/68719476736) (40001407813/34359738368) (136385104639/68719476736))))
-    (.split 1 (.split 3 (.leaf false (.grouped (69854824673/34359738368) (39986883141/34359738368)
-    (8524592549/4294967296))) (.split 0 (.leaf false (.grouped (17414012881/8589934592)
-    (39986883141/34359738368) (136568051259/68719476736))) (.leaf false (.grouped (17446650485/8589934592)
-    (39986883141/34359738368) (136459130237/68719476736))))) (.split 4 (.split 3 (.leaf false (.grouped
-    (139697269011/68719476736) (19985794779/17179869184) (136441943285/68719476736))) (.leaf false (.grouped
-    (139429914479/68719476736) (19985794779/17179869184) (136553661833/68719476736)))) (.split 3 (.leaf false
-    (.grouped (17464226313/8589934592) (19985794779/17179869184) (17049953531/8589934592))) (.split 0 (.leaf
-    false (.grouped (17414537105/8589934592) (19985794779/17179869184) (136571489883/68719476736))) (.leaf
-    false (.grouped (17447174709/8589934592) (19985794779/17179869184) (2132225475/1073741824))))))))))
+theorem part6155 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, false), (4, true), (3, true), (5, true), (4, true)]) :=
+  sound _ (.split 3 (.split 6 (.split 2 (.split 5 (.leaf false (.secondMoment (119/64))) (.split 0 (.split 4 (.split 2 (.leaf false (.secondMoment (241/128)))
+    (.leaf false (.secondMoment (241/128)))) (.leaf false (.secondMoment (239/128)))) (.split 0 (.leaf false (.secondMoment (15/8))) (.leaf false (.secondMoment
+    (479/256)))))) (.split 5 (.leaf false (.secondMoment (119/64))) (.split 0 (.split 0 (.leaf false (.secondMoment (481/256))) (.leaf false (.secondMoment
+    (15/8)))) (.leaf false (.secondMoment (15/8)))))) (.split 2 (.split 5 (.leaf false (.secondMoment (119/64))) (.split 1 (.split 1 (.split 0 (.leaf false
+    (.secondMoment (493/256))) (.leaf false (.secondMoment (123/64)))) (.leaf false (.determinant (21140987519/17179869184) (1/512)))) (.leaf false
+    (.determinant (84379642691/68719476736) (1/512))))) (.split 5 (.leaf false (.secondMoment (119/64))) (.split 0 (.split 3 (.leaf false (.secondMoment
+    (15/8))) (.leaf false (.secondMoment (481/256)))) (.split 0 (.leaf false (.secondMoment (15/8))) (.leaf false (.secondMoment (479/256)))))))) (.split 6
+    (.split 2 (.split 5 (.leaf false (.secondMoment (477/256))) (.split 1 (.split 0 (.split 2 (.leaf false (.secondMoment (61/32))) (.leaf false (.secondMoment
+    (61/32)))) (.leaf false (.secondMoment (243/128)))) (.split 0 (.split 0 (.leaf false (.secondMoment (483/256))) (.leaf false (.secondMoment (241/128))))
+    (.leaf false (.secondMoment (241/128)))))) (.split 5 (.leaf false (.secondMoment (119/64))) (.split 0 (.split 2 (.leaf false (.secondMoment (483/256)))
+    (.leaf false (.secondMoment (483/256)))) (.leaf false (.secondMoment (15/8)))))) (.split 2 (.split 5 (.leaf false (.secondMoment (477/256))) (.split 1
+    (.split 1 (.split 0 (.leaf false (.secondMoment (247/128))) (.leaf false (.secondMoment (493/256)))) (.leaf false (.determinant (21109153167/17179869184)
+    (1/512)))) (.leaf false (.determinant (84300874483/68719476736) (1/512))))) (.split 5 (.leaf false (.secondMoment (477/256))) (.split 1 (.split 0 (.split 0
+    (.leaf false (.secondMoment (61/32))) (.leaf false (.secondMoment (487/256)))) (.leaf false (.secondMoment (243/128)))) (.split 0 (.leaf false
+    (.secondMoment (483/256))) (.leaf false (.secondMoment (241/128)))))))))
     (by decide +kernel)
 
-theorem part5594 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, true), (4, true), (3, false), (0, false)]) :=
-  sound _ (.split 6 (.split 5 (.split 4 (.split 2 (.leaf false (.grouped (69810311641/34359738368)
-    (39992113687/34359738368) (34089214001/17179869184))) (.leaf false (.grouped (69810311641/34359738368)
-    (79306177083/68719476736) (136351668991/68719476736)))) (.leaf false (.grouped (8729350547/4294967296)
-    (79644401769/68719476736) (8518021049/4294967296)))) (.split 2 (.split 4 (.split 3 (.leaf false (.grouped
-    (139753401981/68719476736) (19986734463/17179869184) (136323817487/68719476736))) (.split 0 (.leaf false
-    (.grouped (69678595617/34359738368) (19986734463/17179869184) (4265557021/2147483648))) (.leaf false
-    (.grouped (69810192919/34359738368) (19986734463/17179869184) (136387912165/68719476736))))) (.split 0
-    (.leaf false (.grouped (69769136651/34359738368) (19986734463/17179869184) (136371931837/68719476736)))
-    (.leaf false (.grouped (139801467905/68719476736) (19986734463/17179869184) (68131009665/34359738368)))))
-    (.split 4 (.split 2 (.split 6 (.leaf false (.determinant (88242215843/68719476736) (1/1024))) (.leaf false
-    (.determinant (88130511603/68719476736) (1/1024)))) (.leaf false (.determinant (87599595023/68719476736)
-    (1/1024)))) (.split 1 (.split 3 (.leaf false (.grouped (34950556791/17179869184) (39638311145/34359738368)
-    (68129203601/34359738368))) (.split 0 (.leaf false (.grouped (34851599717/17179869184)
-    (39638311145/34359738368) (136434096221/68719476736))) (.leaf false (.grouped (139669593471/68719476736)
-    (39638311145/34359738368) (34080725233/17179869184))))) (.split 0 (.leaf false (.grouped
-    (69769136651/34359738368) (19811508781/17179869184) (68189266651/34359738368))) (.leaf false (.grouped
-    (139801467905/68719476736) (19811508781/17179869184) (8516701239/4294967296)))))))) (.split 5 (.split 2
-    (.leaf false (.grouped (69824497415/34359738368) (80680865917/68719476736) (136326302867/68719476736)))
-    (.leaf false (.grouped (69824497415/34359738368) (40001407813/34359738368) (136322877467/68719476736))))
-    (.split 2 (.split 4 (.split 0 (.leaf false (.grouped (17436160979/8589934592) (20161020461/17179869184)
-    (68226757975/34359738368))) (.leaf false (.grouped (34938120609/17179869184) (20161020461/17179869184)
-    (68172469011/34359738368)))) (.split 0 (.leaf false (.grouped (69769136651/34359738368)
-    (20161020461/17179869184) (68197456607/34359738368))) (.leaf false (.grouped (139801467905/68719476736)
-    (20161020461/17179869184) (136286335287/68719476736))))) (.split 4 (.split 1 (.split 3 (.leaf false
-    (.grouped (139753401981/68719476736) (39986883141/34359738368) (136339344425/68719476736))) (.split 0
-    (.leaf false (.grouped (69678595617/34359738368) (39986883141/34359738368) (68256676735/34359738368)))
-    (.leaf false (.grouped (69810192919/34359738368) (39986883141/34359738368) (136403492761/68719476736)))))
-    (.split 3 (.leaf false (.grouped (139753401981/68719476736) (19985794779/17179869184)
-    (68173884971/34359738368))) (.split 0 (.leaf false (.grouped (69678595617/34359738368)
-    (19985794779/17179869184) (136519041445/68719476736))) (.leaf false (.grouped (69810192919/34359738368)
-    (19985794779/17179869184) (68204531273/34359738368)))))) (.split 3 (.leaf false (.grouped
-    (34950556791/17179869184) (1249469243/1073741824) (68141110017/34359738368))) (.leaf false (.grouped
-    (69768867159/34359738368) (1249469243/1073741824) (68196175323/34359738368))))))))
+theorem part6156 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, true), (4, false), (3, false), (5, false), (1, false)]) :=
+  sound _ (.split 4 (.split 3 (.split 4 (.split 5 (.leaf false (.secondMoment (229/128))) (.split 1 (.leaf false (.secondMoment (459/256))) (.split 6 (.split 0
+    (.leaf false (.secondMoment (469/256))) (.leaf false (.secondMoment (467/256)))) (.split 2 (.split 0 (.leaf false (.secondMoment (59/32))) (.leaf false
+    (.secondMoment (469/256)))) (.leaf false (.secondMoment (235/128))))))) (.split 5 (.leaf false (.secondMoment (229/128))) (.split 1 (.leaf false
+    (.secondMoment (459/256))) (.split 6 (.split 0 (.leaf false (.secondMoment (469/256))) (.leaf false (.secondMoment (467/256)))) (.split 0 (.leaf false
+    (.secondMoment (469/256))) (.leaf false (.secondMoment (467/256)))))))) (.split 4 (.split 5 (.leaf false (.secondMoment (229/128))) (.split 1 (.leaf false
+    (.secondMoment (459/256))) (.split 6 (.split 0 (.leaf false (.secondMoment (469/256))) (.leaf false (.secondMoment (467/256)))) (.split 0 (.leaf false
+    (.secondMoment (469/256))) (.leaf false (.secondMoment (467/256))))))) (.split 5 (.leaf false (.secondMoment (229/128))) (.split 1 (.leaf false
+    (.secondMoment (459/256))) (.split 0 (.split 2 (.leaf false (.secondMoment (469/256))) (.leaf false (.secondMoment (469/256)))) (.leaf false (.secondMoment
+    (465/256)))))))) (.split 3 (.split 5 (.leaf false (.secondMoment (231/128))) (.split 4 (.split 1 (.leaf false (.secondMoment (459/256))) (.split 0 (.split 2
+    (.leaf false (.secondMoment (469/256))) (.leaf false (.secondMoment (469/256)))) (.leaf false (.secondMoment (465/256))))) (.split 6 (.leaf false
+    (.secondMoment (467/256))) (.split 0 (.leaf false (.secondMoment (117/64))) (.leaf false (.secondMoment (233/128))))))) (.split 5 (.leaf false
+    (.secondMoment (231/128))) (.split 4 (.split 0 (.split 2 (.leaf false (.secondMoment (117/64))) (.leaf false (.secondMoment (117/64)))) (.leaf false
+    (.secondMoment (29/16)))) (.split 2 (.leaf false (.secondMoment (467/256))) (.leaf false (.secondMoment (467/256))))))))
     (by decide +kernel)
 
-theorem part5595 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, true), (4, true), (3, false), (0, true)]) :=
-  sound _ (.split 6 (.split 5 (.split 0 (.leaf false (.grouped (70021500715/34359738368)
-    (79644401769/68719476736) (136143656425/68719476736))) (.leaf false (.grouped (70152051131/34359738368)
-    (79644401769/68719476736) (136034198969/68719476736)))) (.split 4 (.split 2 (.split 0 (.leaf false
-    (.grouped (70007314941/34359738368) (19986734463/17179869184) (68107244979/34359738368))) (.leaf false
-    (.grouped (70137865357/34359738368) (19986734463/17179869184) (136105517399/68719476736)))) (.split 3
-    (.leaf false (.grouped (17534712177/8589934592) (79268887561/68719476736) (34024139953/17179869184)))
-    (.split 0 (.leaf false (.grouped (34970633321/17179869184) (79268887561/68719476736)
-    (136272074567/68719476736))) (.leaf false (.grouped (35035908529/17179869184) (79268887561/68719476736)
-    (68080907523/34359738368)))))) (.split 2 (.leaf false (.grouped (140193904187/68719476736)
-    (19986734463/17179869184) (136089485663/68719476736))) (.split 0 (.leaf false (.grouped
-    (17507951919/8589934592) (79268887561/68719476736) (34036787215/17179869184))) (.leaf false (.grouped
-    (17540589523/8589934592) (79268887561/68719476736) (34009222335/17179869184))))))) (.split 5 (.leaf false
-    (.grouped (70086645133/34359738368) (10042630039/8589934592) (68051738003/34359738368))) (.split 4 (.split
-    2 (.leaf false (.grouped (70072459359/34359738368) (20161020461/17179869184) (136174415203/68719476736)))
-    (.split 0 (.leaf false (.grouped (70007314941/34359738368) (1249469243/1073741824)
-    (136229736829/68719476736))) (.leaf false (.grouped (70137865357/34359738368) (1249469243/1073741824)
-    (17015100139/8589934592))))) (.split 2 (.leaf false (.grouped (140193904187/68719476736)
-    (20161020461/17179869184) (34028953117/17179869184))) (.leaf false (.grouped (140193904187/68719476736)
-    (1249469243/1073741824) (68054850491/34359738368)))))))
+theorem part6157 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, true), (4, false), (3, false), (5, false), (1, true), (6, false)]) :=
+  sound _ (.split 2 (.split 3 (.split 0 (.split 5 (.leaf false (.secondMoment (495/256))) (.split 4 (.split 5 (.leaf false (.secondMoment (495/256))) (.split 6
+    (.leaf false (.secondMoment (497/256))) (.leaf false (.determinant (84180058523/68719476736) (3/1024))))) (.leaf false (.secondMoment (61/32))))) (.split 4
+    (.split 5 (.leaf false (.secondMoment (493/256))) (.split 0 (.leaf false (.secondMoment (495/256))) (.leaf false (.secondMoment (247/128))))) (.leaf false
+    (.secondMoment (487/256))))) (.split 5 (.leaf false (.secondMoment (495/256))) (.split 0 (.split 4 (.split 6 (.leaf false (.secondMoment (497/256))) (.split
+    0 (.leaf false (.secondMoment (249/128))) (.leaf false (.secondMoment (249/128))))) (.leaf false (.secondMoment (245/128)))) (.split 2 (.leaf false
+    (.secondMoment (31/16))) (.leaf false (.secondMoment (31/16))))))) (.split 3 (.split 5 (.leaf false (.secondMoment (493/256))) (.split 0 (.split 4 (.split 2
+    (.leaf false (.secondMoment (31/16))) (.leaf false (.secondMoment (31/16)))) (.leaf false (.secondMoment (61/32)))) (.split 0 (.leaf false (.secondMoment
+    (247/128))) (.leaf false (.secondMoment (247/128)))))) (.split 5 (.leaf false (.secondMoment (247/128))) (.split 0 (.split 4 (.split 0 (.leaf false
+    (.secondMoment (497/256))) (.leaf false (.secondMoment (31/16)))) (.leaf false (.secondMoment (489/256)))) (.split 0 (.leaf false (.secondMoment (495/256)))
+    (.leaf false (.secondMoment (495/256))))))))
     (by decide +kernel)
 
-theorem part5596 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, true), (4, true), (3, true), (0, false), (6, false)]) :=
-  sound _ (.split 5 (.split 4 (.split 2 (.leaf false (.grouped (69544390637/34359738368)
-    (39992113687/34359738368) (68289156123/34359738368))) (.split 0 (.leaf false (.grouped
-    (2171210091/1073741824) (79306177083/68719476736) (68321567479/34359738368))) (.leaf false (.grouped
-    (34805160107/17179869184) (79306177083/68719476736) (136532062059/68719476736))))) (.leaf false (.grouped
-    (139138537181/68719476736) (79644401769/68719476736) (68255226757/34359738368)))) (.split 2 (.split 4
-    (.split 1 (.split 0 (.split 2 (.leaf false (.grouped (2171210091/1073741824) (20030996799/17179869184)
-    (136657704187/68719476736))) (.leaf false (.grouped (2171210091/1073741824) (39892797833/34359738368)
-    (34164192771/17179869184)))) (.leaf false (.grouped (34805160107/17179869184) (39977280173/34359738368)
-    (17068233473/8589934592)))) (.split 3 (.split 0 (.leaf false (.grouped (139091270945/68719476736)
-    (39962209101/34359738368) (68307334095/34359738368))) (.leaf false (.grouped (34838616387/17179869184)
-    (39962209101/34359738368) (2132885209/1073741824)))) (.split 0 (.leaf false (.grouped
-    (138824305493/68719476736) (39962209101/34359738368) (17090740481/8589934592))) (.leaf false (.grouped
-    (139087500097/68719476736) (39962209101/34359738368) (68307954517/34359738368)))))) (.split 3 (.leaf false
-    (.grouped (139272199487/68719476736) (19986734463/17179869184) (17060337181/8589934592))) (.split 0 (.leaf
-    false (.grouped (4339821471/2147483648) (19986734463/17179869184) (136657183725/68719476736))) (.leaf
-    false (.grouped (34784370419/17179869184) (19986734463/17179869184) (136547271217/68719476736))))))
-    (.split 4 (.split 6 (.leaf false (.determinant (87554827105/68719476736) (1/1024))) (.split 2 (.leaf false
-    (.determinant (43998702159/34359738368) (1/1024))) (.leaf false (.determinant (88257176965/68719476736)
-    (1/1024))))) (.split 1 (.split 2 (.split 0 (.leaf false (.grouped (139007201731/68719476736)
-    (9930827475/8589934592) (136595147211/68719476736))) (.leaf false (.grouped (139270396335/68719476736)
-    (9930827475/8589934592) (17060534629/8589934592)))) (.leaf false (.determinant (43747169621/34359738368)
-    (1/1024)))) (.split 6 (.leaf false (.determinant (43876581943/34359738368) (1/1024))) (.split 0 (.leaf
-    false (.grouped (139007201731/68719476736) (79420385663/68719476736) (136610480819/68719476736))) (.leaf
-    false (.grouped (139270396335/68719476736) (79420385663/68719476736) (136499500997/68719476736)))))))))
+theorem part6158 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, true), (4, false), (3, false), (5, false), (1, true), (6, true)]) :=
+  sound _ (.split 2 (.split 3 (.split 0 (.split 5 (.leaf false (.secondMoment (495/256))) (.split 5 (.split 0 (.leaf false (.secondMoment (31/16))) (.leaf false
+    (.secondMoment (495/256)))) (.leaf false (.determinant (20831072659/17179869184) (3/1024))))) (.split 4 (.split 5 (.leaf false (.secondMoment (247/128)))
+    (.split 2 (.leaf false (.determinant (41925785565/34359738368) (3/1024))) (.leaf false (.secondMoment (495/256))))) (.leaf false (.secondMoment
+    (487/256))))) (.split 0 (.split 5 (.leaf false (.secondMoment (31/16))) (.split 4 (.split 5 (.leaf false (.secondMoment (497/256))) (.leaf false
+    (.determinant (83778225675/68719476736) (3/1024)))) (.leaf false (.secondMoment (245/128))))) (.split 4 (.split 5 (.leaf false (.secondMoment (495/256)))
+    (.split 1 (.leaf false (.secondMoment (127/64))) (.leaf false (.determinant (83782233573/68719476736) (3/1024))))) (.leaf false (.secondMoment (61/32))))))
+    (.split 3 (.split 0 (.split 5 (.leaf false (.secondMoment (247/128))) (.split 4 (.split 5 (.leaf false (.secondMoment (495/256))) (.split 2 (.leaf false
+    (.determinant (42087443283/34359738368) (3/1024))) (.leaf false (.secondMoment (31/16))))) (.leaf false (.secondMoment (61/32))))) (.split 4 (.split 5
+    (.leaf false (.secondMoment (493/256))) (.split 0 (.leaf false (.secondMoment (247/128))) (.leaf false (.secondMoment (247/128))))) (.leaf false
+    (.secondMoment (243/128))))) (.split 5 (.leaf false (.secondMoment (247/128))) (.split 0 (.split 4 (.split 5 (.leaf false (.secondMoment (31/16))) (.split 2
+    (.leaf false (.secondMoment (249/128))) (.leaf false (.secondMoment (497/256))))) (.leaf false (.secondMoment (489/256)))) (.split 2 (.leaf false
+    (.secondMoment (31/16))) (.leaf false (.secondMoment (31/16))))))))
     (by decide +kernel)
 
-theorem part5597 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, true), (4, true), (3, true), (0, false), (6, true)]) :=
-  sound _ (.split 5 (.split 4 (.split 0 (.leaf false (.grouped (2171210091/1073741824)
-    (10042630039/8589934592) (136658184555/68719476736))) (.leaf false (.grouped (34805160107/17179869184)
-    (10042630039/8589934592) (136549092521/68719476736)))) (.leaf false (.grouped (139138537181/68719476736)
-    (10042630039/8589934592) (34132902969/17179869184)))) (.split 2 (.split 4 (.split 1 (.split 3 (.leaf false
-    (.grouped (139222606395/68719476736) (80651704337/68719476736) (136563740171/68719476736))) (.leaf false
-    (.grouped (138955640943/68719476736) (80651704337/68719476736) (68336811275/34359738368)))) (.split 3
-    (.leaf false (.grouped (139222606395/68719476736) (40310781097/34359738368) (136572184669/68719476736)))
-    (.split 0 (.leaf false (.grouped (138824305493/68719476736) (40310781097/34359738368)
-    (136742272933/68719476736))) (.leaf false (.grouped (139087500097/68719476736) (40310781097/34359738368)
-    (68316796349/34359738368)))))) (.split 0 (.leaf false (.grouped (139007201731/68719476736)
-    (20161020461/17179869184) (34153314755/17179869184))) (.leaf false (.grouped (139270396335/68719476736)
-    (20161020461/17179869184) (136504681093/68719476736))))) (.split 4 (.split 1 (.split 3 (.split 0 (.leaf
-    false (.grouped (139091270945/68719476736) (39986883141/34359738368) (4269505427/2147483648))) (.leaf
-    false (.grouped (34838616387/17179869184) (39986883141/34359738368) (136514312955/68719476736)))) (.split
-    0 (.leaf false (.grouped (138824305493/68719476736) (39986883141/34359738368) (68367697749/34359738368)))
-    (.leaf false (.grouped (139087500097/68719476736) (39986883141/34359738368) (136625534789/68719476736)))))
-    (.split 3 (.split 0 (.leaf false (.grouped (139091270945/68719476736) (19985794779/17179869184)
-    (136629906583/68719476736))) (.leaf false (.grouped (34838616387/17179869184) (19985794779/17179869184)
-    (34129981921/17179869184)))) (.split 0 (.leaf false (.grouped (138824305493/68719476736)
-    (19985794779/17179869184) (17092648061/8589934592))) (.leaf false (.grouped (139087500097/68719476736)
-    (19985794779/17179869184) (136631205589/68719476736)))))) (.split 5 (.leaf false (.grouped
-    (139138537181/68719476736) (9996044473/8589934592) (136549531329/68719476736))) (.split 3 (.leaf false
-    (.grouped (139272199487/68719476736) (79959154797/68719476736) (17063549861/8589934592))) (.split 0 (.leaf
-    false (.grouped (4339821471/2147483648) (79959154797/68719476736) (68340706141/34359738368))) (.leaf false
-    (.grouped (34784370419/17179869184) (79959154797/68719476736) (136571490887/68719476736)))))))))
+theorem part6159 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, true), (4, false), (3, false), (5, true), (1, false), (2, false), (6, false)]) :=
+  sound _ (.split 0 (.split 3 (.split 1 (.split 5 (.leaf false (.secondMoment (261/128))) (.split 0 (.leaf false (.secondMoment (517/256))) (.leaf false
+    (.secondMoment (517/256))))) (.split 4 (.split 5 (.split 2 (.leaf false (.secondMoment (259/128))) (.leaf false (.secondMoment (259/128)))) (.split 1
+    (.split 0 (.leaf false (.secondMoment (507/256))) (.leaf false (.secondMoment (507/256)))) (.leaf false (.determinant (84433062607/68719476736) (1/512)))))
+    (.split 5 (.split 2 (.leaf false (.secondMoment (127/64))) (.leaf false (.secondMoment (507/256)))) (.split 1 (.split 2 (.leaf false (.determinant
+    (84890130767/68719476736) (1/512))) (.leaf false (.secondMoment (257/128)))) (.leaf false (.determinant (84501752663/68719476736) (1/512))))))) (.split 1
+    (.split 2 (.leaf false (.secondMoment (519/256))) (.leaf false (.secondMoment (519/256)))) (.split 4 (.split 5 (.split 0 (.leaf false (.secondMoment
+    (519/256))) (.leaf false (.secondMoment (519/256)))) (.split 1 (.split 0 (.leaf false (.secondMoment (255/128))) (.leaf false (.secondMoment (255/128))))
+    (.leaf false (.determinant (21067920849/17179869184) (1/512))))) (.split 5 (.split 0 (.leaf false (.secondMoment (509/256))) (.leaf false (.secondMoment
+    (509/256)))) (.split 1 (.split 2 (.leaf false (.secondMoment (517/256))) (.leaf false (.secondMoment (517/256)))) (.leaf false (.determinant
+    (42169377963/34359738368) (1/512)))))))) (.split 3 (.split 1 (.split 0 (.leaf false (.secondMoment (129/64))) (.leaf false (.secondMoment (129/64))))
+    (.split 4 (.split 5 (.split 0 (.leaf false (.secondMoment (517/256))) (.leaf false (.secondMoment (517/256)))) (.split 6 (.split 0 (.leaf false
+    (.secondMoment (509/256))) (.leaf false (.secondMoment (509/256)))) (.leaf false (.determinant (84444697995/68719476736) (3/1024))))) (.split 5 (.split 0
+    (.leaf false (.secondMoment (253/128))) (.leaf false (.secondMoment (253/128)))) (.split 1 (.split 0 (.leaf false (.secondMoment (257/128))) (.leaf false
+    (.secondMoment (257/128)))) (.leaf false (.determinant (84346085633/68719476736) (1/512))))))) (.split 1 (.split 0 (.leaf false (.secondMoment (259/128)))
+    (.leaf false (.secondMoment (259/128)))) (.split 4 (.split 5 (.leaf false (.secondMoment (519/256))) (.split 6 (.leaf false (.secondMoment (511/256)))
+    (.leaf false (.determinant (42129668945/34359738368) (3/1024))))) (.split 5 (.leaf false (.secondMoment (507/256))) (.split 6 (.split 0 (.leaf false
+    (.secondMoment (511/256))) (.leaf false (.secondMoment (511/256)))) (.leaf false (.determinant (84393009781/68719476736) (3/1024)))))))))
     (by decide +kernel)
 
-theorem part5598 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, false), (2, true), (5, true), (6, true), (3, true), (3, true), (1, true), (2, true), (4, true), (3, true), (0, true)]) :=
-  sound _ (.split 6 (.split 5 (.split 0 (.leaf false (.grouped (139511605499/68719476736)
-    (79644401769/68719476736) (136365909551/68719476736))) (.leaf false (.grouped (139772706331/68719476736)
-    (79644401769/68719476736) (136256452095/68719476736)))) (.split 4 (.split 2 (.split 0 (.leaf false
-    (.grouped (69741393937/34359738368) (19986734463/17179869184) (136436079445/68719476736))) (.leaf false
-    (.grouped (69871944353/34359738368) (19986734463/17179869184) (68163553443/34359738368)))) (.split 1
-    (.split 3 (.leaf false (.grouped (69873450915/34359738368) (39638311145/34359738368)
-    (68160412069/34359738368))) (.leaf false (.grouped (139479936379/68719476736) (39638311145/34359738368)
-    (136433364023/68719476736)))) (.split 6 (.leaf false (.determinant (87933832735/68719476736) (1/1024)))
-    (.leaf false (.determinant (87826356103/68719476736) (1/1024)))))) (.split 2 (.split 0 (.leaf false
-    (.grouped (139532543781/68719476736) (19986734463/17179869184) (68186760413/34359738368))) (.leaf false
-    (.grouped (139793644613/68719476736) (19986734463/17179869184) (136264548267/68719476736)))) (.split 3
-    (.leaf false (.grouped (139796494923/68719476736) (79268887561/68719476736) (68129884055/34359738368)))
-    (.leaf false (.grouped (69764958979/34359738368) (79268887561/68719476736)
-    (136372002967/68719476736))))))) (.split 5 (.split 0 (.leaf false (.grouped (139511605499/68719476736)
-    (10042630039/8589934592) (34097228777/17179869184))) (.leaf false (.grouped (139772706331/68719476736)
-    (10042630039/8589934592) (136280779897/68719476736)))) (.split 4 (.split 2 (.split 0 (.leaf false
-    (.grouped (69741393937/34359738368) (20161020461/17179869184) (136455788743/68719476736))) (.leaf false
-    (.grouped (69871944353/34359738368) (20161020461/17179869184) (136348139989/68719476736)))) (.split 3
-    (.leaf false (.grouped (69873450915/34359738368) (1249469243/1073741824) (68170729809/34359738368)))
-    (.split 0 (.leaf false (.grouped (139349647543/68719476736) (1249469243/1073741824)
-    (136515788535/68719476736))) (.leaf false (.grouped (139610748375/68719476736) (1249469243/1073741824)
-    (136406852819/68719476736)))))) (.split 2 (.leaf false (.grouped (139662832617/68719476736)
-    (20161020461/17179869184) (136334158273/68719476736))) (.split 0 (.leaf false (.grouped
-    (139532543781/68719476736) (1249469243/1073741824) (136393819961/68719476736))) (.leaf false (.grouped
-    (139793644613/68719476736) (1249469243/1073741824) (136284884245/68719476736))))))))
+theorem part6160 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, true), (4, false), (3, false), (5, true), (1, false), (2, false), (6, true)]) :=
+  sound _ (.split 0 (.split 3 (.split 1 (.split 5 (.leaf false (.secondMoment (261/128))) (.split 0 (.leaf false (.secondMoment (517/256))) (.leaf false
+    (.secondMoment (517/256))))) (.split 5 (.split 4 (.leaf false (.determinant (83629826017/68719476736) (3/1024))) (.leaf false (.determinant
+    (41813498309/34359738368) (3/1024)))) (.leaf false (.determinant (10495539641/8589934592) (3/1024))))) (.split 1 (.split 5 (.leaf false (.secondMoment
+    (523/256))) (.split 0 (.leaf false (.secondMoment (519/256))) (.leaf false (.secondMoment (519/256))))) (.split 5 (.split 1 (.split 0 (.leaf false
+    (.secondMoment (261/128))) (.leaf false (.secondMoment (261/128)))) (.leaf false (.determinant (83448481499/68719476736) (3/1024)))) (.leaf false
+    (.determinant (83763493847/68719476736) (3/1024)))))) (.split 3 (.split 1 (.split 0 (.leaf false (.secondMoment (129/64))) (.leaf false (.secondMoment
+    (129/64)))) (.split 5 (.split 1 (.leaf false (.secondMoment (65/32))) (.leaf false (.determinant (83462284419/68719476736) (3/1024)))) (.leaf false
+    (.determinant (83775289395/68719476736) (3/1024))))) (.split 1 (.split 0 (.leaf false (.secondMoment (519/256))) (.leaf false (.secondMoment (519/256))))
+    (.split 4 (.split 5 (.split 0 (.leaf false (.secondMoment (65/32))) (.leaf false (.secondMoment (65/32)))) (.leaf false (.determinant
+    (84046232731/68719476736) (3/1024)))) (.split 5 (.split 0 (.leaf false (.secondMoment (509/256))) (.leaf false (.secondMoment (509/256)))) (.leaf false
+    (.determinant (84173349553/68719476736) (3/1024))))))))
     (by decide +kernel)
 
-theorem part5599 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, true), (2, false), (3, false)]) :=
-  sound _ (.leaf true (.grouped (141666843663/68719476736) (85610039083/68719476736)
-    (135844595007/68719476736)))
+theorem part6161 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, true), (4, false), (3, false), (5, true), (1, false), (2, true), (6, false)]) :=
+  sound _ (.split 0 (.split 3 (.split 1 (.split 0 (.leaf false (.secondMoment (129/64))) (.leaf false (.secondMoment (129/64)))) (.split 4 (.split 5 (.split 0
+    (.leaf false (.secondMoment (517/256))) (.leaf false (.secondMoment (517/256)))) (.split 2 (.split 0 (.leaf false (.secondMoment (509/256))) (.leaf false
+    (.secondMoment (509/256)))) (.split 0 (.leaf false (.secondMoment (509/256))) (.leaf false (.secondMoment (509/256)))))) (.split 5 (.split 0 (.leaf false
+    (.secondMoment (253/128))) (.leaf false (.secondMoment (253/128)))) (.split 6 (.split 0 (.leaf false (.secondMoment (509/256))) (.leaf false (.secondMoment
+    (509/256)))) (.split 0 (.leaf false (.secondMoment (509/256))) (.leaf false (.secondMoment (509/256)))))))) (.split 1 (.split 0 (.leaf false (.secondMoment
+    (259/128))) (.leaf false (.secondMoment (259/128)))) (.split 4 (.split 5 (.split 0 (.leaf false (.secondMoment (519/256))) (.leaf false (.secondMoment
+    (519/256)))) (.split 2 (.split 0 (.leaf false (.secondMoment (511/256))) (.leaf false (.secondMoment (511/256)))) (.leaf false (.secondMoment (255/128)))))
+    (.split 5 (.split 0 (.leaf false (.secondMoment (127/64))) (.leaf false (.secondMoment (127/64)))) (.split 6 (.split 0 (.leaf false (.secondMoment
+    (511/256))) (.leaf false (.secondMoment (511/256)))) (.split 0 (.leaf false (.secondMoment (511/256))) (.leaf false (.secondMoment (511/256))))))))) (.split
+    3 (.split 1 (.leaf false (.secondMoment (515/256))) (.split 4 (.split 5 (.leaf false (.secondMoment (517/256))) (.split 0 (.leaf false (.secondMoment
+    (507/256))) (.leaf false (.secondMoment (507/256))))) (.split 5 (.leaf false (.secondMoment (505/256))) (.split 6 (.leaf false (.secondMoment (127/64)))
+    (.split 0 (.leaf false (.secondMoment (509/256))) (.leaf false (.secondMoment (509/256)))))))) (.split 1 (.leaf false (.secondMoment (259/128))) (.split 5
+    (.leaf false (.secondMoment (519/256))) (.split 2 (.split 0 (.leaf false (.secondMoment (257/128))) (.leaf false (.secondMoment (257/128)))) (.leaf false
+    (.secondMoment (257/128))))))))
     (by decide +kernel)
 
-theorem part5600 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (6, true), (4, false), (1, true), (2, false), (0, false), (3, true), (5, true), (4, false), (1, true), (5, true), (0, false), (1, true), (2, true), (6, false), (3, true), (2, false), (6, false), (2, false), (6, true), (5, true), (1, true), (0, true), (4, false), (6, true), (2, false), (3, true), (3, false)]) :=
-  sound _ (.split 5 (.split 0 (.split 4 (.split 6 (.leaf false (.grouped (140112052495/68719476736)
-    (84955600035/68719476736) (68116665207/34359738368))) (.leaf false (.grouped (140112052495/68719476736)
-    (86342191433/68719476736) (68136176905/34359738368)))) (.leaf false (.grouped (140176218425/68719476736)
-    (85646696917/68719476736) (136125029577/68719476736)))) (.split 5 (.leaf false (.grouped
-    (140944371847/68719476736) (85692444889/68719476736) (135791910533/68719476736))) (.split 2 (.leaf false
-    (.grouped (140944371847/68719476736) (43127293391/34359738368) (135829200047/68719476736))) (.split 3
-    (.leaf false (.grouped (70603783225/34359738368) (21231721877/17179869184) (16968331417/8589934592)))
-    (.leaf false (.grouped (70342130309/34359738368) (21231721877/17179869184)
-    (135946001657/68719476736))))))) (.split 0 (.split 3 (.leaf true (.grouped (140622440335/68719476736)
-    (85506296279/68719476736) (68118020861/34359738368))) (.split 6 (.split 1 (.split 2 (.leaf false (.grouped
-    (140159965183/68719476736) (42754461919/34359738368) (136161836823/68719476736))) (.split 0 (.leaf false
-    (.grouped (139897794973/68719476736) (84182078123/68719476736) (136282787605/68719476736))) (.leaf false
-    (.grouped (8768239021/4294967296) (84182078123/68719476736) (68056702329/34359738368))))) (.split 2 (.leaf
-    false (.grouped (140159965183/68719476736) (21349603269/17179869184) (68091247821/34359738368))) (.split 0
-    (.leaf false (.grouped (139897794973/68719476736) (84068221845/68719476736) (34073268279/17179869184)))
-    (.leaf false (.grouped (8768239021/4294967296) (84068221845/68719476736) (136128699767/68719476736))))))
-    (.split 2 (.leaf false (.grouped (140159965183/68719476736) (86871142055/68719476736)
-    (17026326119/8589934592))) (.split 0 (.leaf false (.grouped (139897794973/68719476736)
-    (85543442781/68719476736) (136328767099/68719476736))) (.leaf false (.grouped (8768239021/4294967296)
-    (85543442781/68719476736) (136163369377/68719476736))))))) (.split 6 (.split 1 (.split 2 (.leaf false
-    (.grouped (140944371847/68719476736) (42754461919/34359738368) (135832768053/68719476736))) (.split 0
-    (.leaf false (.grouped (140684287023/68719476736) (84182078123/68719476736) (4248273741/2147483648)))
-    (.leaf false (.grouped (141075183843/68719476736) (84182078123/68719476736) (8486053229/4294967296)))))
-    (.split 2 (.leaf false (.grouped (140944371847/68719476736) (21349603269/17179869184)
-    (135863186045/68719476736))) (.split 3 (.leaf false (.grouped (70603783225/34359738368)
-    (84068221845/68719476736) (67881398767/34359738368))) (.leaf false (.grouped (70342130309/34359738368)
-    (84068221845/68719476736) (67982571343/34359738368)))))) (.split 2 (.leaf false (.grouped
-    (140944371847/68719476736) (86871142055/68719476736) (67944738683/34359738368))) (.split 3 (.leaf false
-    (.grouped (70603783225/34359738368) (85543442781/68719476736) (135801776487/68719476736))) (.leaf false
-    (.grouped (70342130309/34359738368) (85543442781/68719476736) (33999715551/17179869184))))))))
+theorem part6162 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, true), (4, false), (3, false), (5, true), (1, false), (2, true), (6, true)]) :=
+  sound _ (.split 0 (.split 3 (.split 1 (.split 2 (.leaf false (.secondMoment (517/256))) (.leaf false (.secondMoment (517/256)))) (.split 4 (.split 5 (.split 2
+    (.leaf false (.secondMoment (259/128))) (.leaf false (.secondMoment (259/128)))) (.split 1 (.split 0 (.leaf false (.secondMoment (507/256))) (.leaf false
+    (.secondMoment (507/256)))) (.leaf false (.determinant (84424183287/68719476736) (1/512))))) (.split 5 (.split 2 (.leaf false (.secondMoment (127/64)))
+    (.leaf false (.secondMoment (507/256)))) (.split 1 (.split 2 (.leaf false (.secondMoment (515/256))) (.leaf false (.secondMoment (515/256)))) (.leaf false
+    (.determinant (84488654119/68719476736) (1/512))))))) (.split 1 (.split 0 (.leaf false (.secondMoment (259/128))) (.leaf false (.secondMoment (259/128))))
+    (.split 4 (.split 5 (.split 0 (.leaf false (.secondMoment (65/32))) (.leaf false (.secondMoment (65/32)))) (.split 1 (.split 0 (.leaf false (.secondMoment
+    (255/128))) (.leaf false (.secondMoment (255/128)))) (.leaf false (.determinant (21065646775/17179869184) (1/512))))) (.split 5 (.split 0 (.leaf false
+    (.secondMoment (509/256))) (.leaf false (.secondMoment (509/256)))) (.split 1 (.split 2 (.leaf false (.secondMoment (517/256))) (.leaf false (.secondMoment
+    (517/256)))) (.leaf false (.determinant (10540679433/8589934592) (1/512)))))))) (.split 3 (.split 1 (.split 0 (.leaf false (.secondMoment (129/64))) (.leaf
+    false (.secondMoment (129/64)))) (.split 4 (.split 5 (.split 0 (.leaf false (.secondMoment (517/256))) (.leaf false (.secondMoment (517/256)))) (.split 1
+    (.leaf false (.secondMoment (253/128))) (.leaf false (.determinant (42134753343/34359738368) (1/512))))) (.split 5 (.split 0 (.leaf false (.secondMoment
+    (253/128))) (.leaf false (.secondMoment (253/128)))) (.split 1 (.split 0 (.leaf false (.secondMoment (257/128))) (.leaf false (.secondMoment (257/128))))
+    (.leaf false (.determinant (42166413225/34359738368) (1/512))))))) (.split 1 (.leaf false (.secondMoment (259/128))) (.split 4 (.split 5 (.leaf false
+    (.secondMoment (519/256))) (.split 2 (.leaf false (.determinant (84250661779/68719476736) (3/1024))) (.leaf false (.secondMoment (511/256))))) (.split 5
+    (.leaf false (.secondMoment (127/64))) (.split 2 (.leaf false (.determinant (84379254109/68719476736) (3/1024))) (.split 0 (.leaf false (.secondMoment
+    (511/256))) (.leaf false (.secondMoment (511/256))))))))))
+    (by decide +kernel)
+
+theorem part6163 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, true), (4, false), (3, false), (5, true), (1, true), (6, false), (2, false)]) :=
+  sound _ (.split 3 (.split 5 (.split 6 (.split 4 (.leaf false (.determinant (10506288627/8589934592) (1/512))) (.split 1 (.leaf false (.determinant
+    (84070525681/68719476736) (3/1024))) (.leaf false (.determinant (84584741597/68719476736) (1/512))))) (.leaf false (.determinant (1308442041/1073741824)
+    (3/1024)))) (.leaf false (.determinant (5250270517/4294967296) (1/512)))) (.split 0 (.split 5 (.split 1 (.split 5 (.split 4 (.leaf false (.determinant
+    (20972412909/17179869184) (1/512))) (.split 0 (.leaf false (.secondMoment (31/16))) (.leaf false (.secondMoment (31/16))))) (.leaf false (.determinant
+    (1309070169/1073741824) (1/512)))) (.leaf false (.determinant (41923539975/34359738368) (1/512)))) (.leaf false (.determinant (21005716857/17179869184)
+    (1/512)))) (.split 4 (.split 5 (.split 1 (.split 2 (.leaf false (.determinant (42170835843/34359738368) (3/1024))) (.leaf false (.determinant
+    (10507739001/8589934592) (3/1024)))) (.leaf false (.determinant (84266827289/68719476736) (1/512)))) (.leaf false (.determinant (84297020317/68719476736)
+    (1/512)))) (.split 5 (.split 2 (.leaf false (.determinant (84035939465/68719476736) (3/1024))) (.split 0 (.leaf false (.secondMoment (491/256))) (.leaf
+    false (.secondMoment (245/128))))) (.leaf false (.determinant (21071503773/17179869184) (1/512)))))))
+    (by decide +kernel)
+
+theorem part6164 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, true), (4, false), (3, false), (5, true), (1, true), (6, false), (2, true)]) :=
+  sound _ (.split 3 (.split 0 (.split 4 (.split 5 (.split 6 (.split 2 (.leaf false (.determinant (84445465413/68719476736) (1/512))) (.leaf false (.determinant
+    (21033501525/17179869184) (1/512)))) (.leaf false (.determinant (83986597765/68719476736) (1/512)))) (.leaf false (.determinant (42026016901/34359738368)
+    (1/512)))) (.split 5 (.split 6 (.split 0 (.leaf false (.secondMoment (245/128))) (.leaf false (.secondMoment (245/128)))) (.split 0 (.leaf false
+    (.secondMoment (245/128))) (.leaf false (.secondMoment (245/128))))) (.leaf false (.determinant (84042273481/68719476736) (1/512))))) (.split 4 (.split 6
+    (.split 5 (.split 2 (.leaf false (.secondMoment (497/256))) (.leaf false (.secondMoment (497/256)))) (.leaf false (.determinant (84344564527/68719476736)
+    (1/512)))) (.split 2 (.leaf false (.determinant (42234945649/34359738368) (1/512))) (.leaf false (.determinant (84165709201/68719476736) (1/512))))) (.split
+    5 (.split 3 (.leaf false (.secondMoment (487/256))) (.leaf false (.secondMoment (61/32)))) (.split 1 (.leaf false (.determinant (83997873293/68719476736)
+    (1/512))) (.leaf false (.determinant (42254372683/34359738368) (1/1024))))))) (.split 0 (.split 4 (.split 5 (.split 6 (.split 2 (.leaf false (.determinant
+    (42127195097/34359738368) (1/512))) (.leaf false (.determinant (83945621959/68719476736) (1/512)))) (.split 1 (.leaf false (.determinant
+    (41975127705/34359738368) (1/512))) (.leaf false (.determinant (42304445459/34359738368) (1/512))))) (.leaf false (.determinant (83884236041/68719476736)
+    (1/512)))) (.split 5 (.split 5 (.leaf false (.secondMoment (245/128))) (.split 2 (.leaf false (.determinant (84230602359/68719476736) (1/512))) (.leaf false
+    (.determinant (83928095031/68719476736) (1/512))))) (.leaf false (.determinant (41936501877/34359738368) (1/512))))) (.split 4 (.split 6 (.split 5 (.split 1
+    (.leaf false (.secondMoment (255/128))) (.leaf false (.determinant (42072545001/34359738368) (1/512)))) (.leaf false (.determinant (84166292655/68719476736)
+    (1/512)))) (.split 5 (.split 2 (.leaf false (.determinant (84368264731/68719476736) (3/1024))) (.leaf false (.secondMoment (499/256)))) (.leaf false
+    (.determinant (84467669045/68719476736) (1/512))))) (.split 5 (.split 2 (.leaf false (.secondMoment (245/128))) (.leaf false (.secondMoment (245/128))))
+    (.split 2 (.leaf false (.determinant (42230285483/34359738368) (1/512))) (.leaf false (.determinant (84153342391/68719476736) (1/512))))))))
+    (by decide +kernel)
+
+theorem part6165 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, true), (4, false), (3, false), (5, true), (1, true), (6, true)]) :=
+  sound _ (.split 2 (.leaf false (.determinant (20792908713/17179869184) (3/1024))) (.split 3 (.split 5 (.split 2 (.leaf false (.determinant
+    (83731089961/68719476736) (3/1024))) (.split 4 (.leaf false (.determinant (42021915929/34359738368) (1/512))) (.split 1 (.leaf false (.determinant
+    (84058015165/68719476736) (3/1024))) (.leaf false (.determinant (42289906861/34359738368) (1/512)))))) (.leaf false (.determinant (20997660845/17179869184)
+    (1/512)))) (.split 0 (.split 5 (.split 1 (.split 6 (.split 2 (.leaf false (.determinant (84408352997/68719476736) (3/1024))) (.leaf false (.determinant
+    (42056776509/34359738368) (3/1024)))) (.leaf false (.determinant (83926832573/68719476736) (3/1024)))) (.leaf false (.determinant (41924291163/34359738368)
+    (1/512)))) (.leaf false (.determinant (84009242735/68719476736) (1/512)))) (.split 4 (.split 5 (.split 1 (.split 2 (.leaf false (.determinant
+    (84350002659/68719476736) (3/1024))) (.leaf false (.determinant (21015672803/17179869184) (3/1024)))) (.leaf false (.determinant (21067999661/17179869184)
+    (1/512)))) (.leaf false (.determinant (42142996537/34359738368) (1/512)))) (.split 5 (.split 2 (.leaf false (.determinant (84037279149/68719476736)
+    (3/1024))) (.split 0 (.leaf false (.secondMoment (245/128))) (.leaf false (.secondMoment (245/128))))) (.leaf false (.determinant (84271203935/68719476736)
+    (1/512))))))))
+    (by decide +kernel)
+
+theorem part6166 : StrictOnBlock .g5Flat (boxAt [(3, true), (3, true), (4, false), (0, false), (0, false), (5, true), (0, false), (6, true), (1, true), (2, false), (3, true), (4, false), (5, true), (1, true), (5, true), (2, true), (1, true), (6, false), (2, true), (6, false), (2, true), (4, false), (0, true), (6, false), (5, true), (1, true), (2, true), (6, false), (2, true), (6, false), (0, true), (3, true), (3, true), (4, false), (3, true), (5, false), (1, false)]) :=
+  sound _ (.split 4 (.split 3 (.split 4 (.split 5 (.leaf false (.secondMoment (229/128))) (.split 1 (.leaf false (.secondMoment (459/256))) (.split 6 (.leaf
+    false (.secondMoment (117/64))) (.split 0 (.leaf false (.secondMoment (469/256))) (.leaf false (.secondMoment (467/256))))))) (.split 5 (.leaf false
+    (.secondMoment (229/128))) (.split 0 (.split 2 (.leaf false (.secondMoment (117/64))) (.leaf false (.secondMoment (117/64)))) (.leaf false (.secondMoment
+    (29/16)))))) (.split 5 (.leaf false (.secondMoment (231/128))) (.split 1 (.leaf false (.secondMoment (465/256))) (.split 4 (.split 0 (.leaf false
+    (.secondMoment (467/256))) (.leaf false (.secondMoment (465/256)))) (.split 0 (.leaf false (.secondMoment (467/256))) (.leaf false (.secondMoment
+    (465/256)))))))) (.split 3 (.split 5 (.leaf false (.secondMoment (231/128))) (.split 4 (.split 6 (.leaf false (.secondMoment (467/256))) (.split 0 (.leaf
+    false (.secondMoment (117/64))) (.leaf false (.secondMoment (233/128))))) (.split 0 (.leaf false (.secondMoment (233/128))) (.leaf false (.secondMoment
+    (29/16)))))) (.split 5 (.leaf false (.secondMoment (231/128))) (.split 4 (.split 0 (.leaf false (.secondMoment (233/128))) (.leaf false (.secondMoment
+    (29/16)))) (.leaf false (.secondMoment (465/256)))))))
     (by decide +kernel)
 
 end FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1023031

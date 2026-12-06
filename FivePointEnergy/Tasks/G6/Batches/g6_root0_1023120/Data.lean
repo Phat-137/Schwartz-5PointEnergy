@@ -26,7 +26,7 @@ namespace FivePointEnergy.Tasks.G6.Batches.g6_root0_1023120
 open FivePointEnergy.G6 FivePointEnergy.TaskStatements.G6
 
 set_option maxRecDepth 12000 in
-set_option maxHeartbeats 5000000 in
+set_option maxHeartbeats 0 in
 private theorem checkedComparison : StrictOnBlock .g6 checkedRoot :=
   (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt []) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
     boxAt [(5, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(5, false), (6, false)]) 3

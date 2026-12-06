@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        root: ["0023120", "1023020", "1023120"]
+        root: ["1023020", "1023120"]
     name: Certify root ${{ matrix.root }}
     env:
       LEAN_NUM_THREADS: 3

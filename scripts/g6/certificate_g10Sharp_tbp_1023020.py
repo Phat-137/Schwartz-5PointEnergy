@@ -319,17 +319,36 @@ def tree_for(pot: str, root: str):
             horiz = sum(core.product(a, b)[0] for a, b in zip(p_op[:2], q_op[:2]))
             pz_iv, qz_iv = p_op[2], q_op[2]
             midp, midq = sum(pz_iv) // 2, sum(qz_iv) // 2
-            ts = tuple(max(0, t) for t in (2 * D + midp, 2 * D + midq, 2 * D + (midp * midq + horiz) // (2 * D)))
-            slopes = tuple(slope(t) for t in ts)
-            sp, sq, sa = slopes
-            const = 4 * D * (sp + sq + 2 * sa) - target + sum(value(bases[core.PAIR_INDEX[pair]][0]) for pair in OPPOSITE)
-            for t, s, grp in zip(ts, slopes, GROUPS):
-                for pair in grp:
-                    u = core.clamp(t, bases[core.PAIR_INDEX[pair]])
-                    const += value(u) - s * u
-            m2 = min(D * (const + 2 * sp * x + 2 * sq * y) + 2 * sa * (x * y + horiz) for x in pz_iv for y in qz_iv) // D
+            def _eval_grp(tp_, tq_, ta_):
+                sp_, sq_, sa_ = slope(tp_), slope(tq_), slope(ta_)
+                c_ = 4 * D * (sp_ + sq_ + 2 * sa_) - target + opp_lo
+                for t_, s_, grp_ in zip((tp_, tq_, ta_), (sp_, sq_, sa_), GROUPS):
+                    for pair_ in grp_:
+                        u_ = core.clamp(t_, bases[core.PAIR_INDEX[pair_]])
+                        c_ += value(u_) - s_ * u_
+                return min(D * (c_ + 2 * sp_ * x + 2 * sq_ * y) + 2 * sa_ * (x * y + horiz) for x in pz_iv for y in qz_iv) // D
+            opp_lo = sum(value(bases[core.PAIR_INDEX[pair]][0]) for pair in OPPOSITE)
+            best_ts = [max(0, 2 * D + midp), max(0, 2 * D + midq), max(0, 2 * D + (midp * midq + horiz) // (2 * D))]
+            m2 = _eval_grp(*best_ts)
             if m2 > 0:
-                return ("grouped", *(Fraction(t, D) for t in ts)), m2
+                return ("grouped", *(Fraction(t, D) for t in best_ts)), m2
+            # Coordinate ascent on (tp, tq, ta) to maximize the grouped tangent lower bound
+            for step_ in (D // 4, D // 8, D // 16, D // 32, D // 64):
+                for idx_ in range(3):
+                    old_t = best_ts[idx_]
+                    for delta_ in (-step_, step_):
+                        cand_t = max(0, old_t + delta_)
+                        if cand_t == old_t:
+                            continue
+                        best_ts[idx_] = cand_t
+                        v_ = _eval_grp(*best_ts)
+                        if v_ > m2:
+                            m2 = v_
+                            old_t = cand_t
+                            if m2 > 0:
+                                return ("grouped", *(Fraction(t, D) for t in best_ts)), m2
+                        else:
+                            best_ts[idx_] = old_t
             best_m = max(m1, m2)
 
         if sw := shape_weights_general(pot, box, xyz, bases):

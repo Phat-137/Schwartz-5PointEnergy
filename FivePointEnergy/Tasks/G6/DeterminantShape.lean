@@ -139,11 +139,15 @@ theorem sound (p : PotentialId) {b : Block} {f η : ℚ} (h : check p b f η = t
       (axialUpper b) (ringCentroidUpper b) η := hD' ▸ Rat.cast_pos.mpr hD
   have hlAC : (2 * PairTangent.slope p 2) ^ 2 < shapeA p (crossLower b) f *
       shapeC p (ringLower b) f (ringCentroidUpper b) η := by
-    rw [← hA', ← hC', ← slopeQ_cast p 2]
-    have hAC' : (4 * (slopeQ p 2) ^ 2 : ℝ) < ((coefficients p b f η).1 * (coefficients p b f η).2.1 : ℝ) := by
-      exact_mod_cast hAC
-    have heq : (2 * (slopeQ p 2 : ℝ)) ^ 2 = (4 * (slopeQ p 2) ^ 2 : ℝ) := by ring
-    simpa only [Rat.cast_mul, Rat.cast_pow, Rat.cast_ofNat, heq] using hAC'
+    rw [← hA', ← hC']
+    have hs2 : PairTangent.slope p (2 : ℝ) = (slopeQ p 2 : ℝ) := by
+      simpa only [Rat.cast_ofNat] using (slopeQ_cast p 2).symm
+    rw [hs2]
+    have hAC' : ((4 * (slopeQ p 2) ^ 2 : ℚ) : ℝ) <
+        (((coefficients p b f η).1 * (coefficients p b f η).2.1 : ℚ) : ℝ) :=
+      Rat.cast_lt.mpr hAC
+    push_cast at hAC'
+    nlinarith only [hAC']
   have hlt := groupedEnergy_gt p hsh hlA hlD hlAC (no_zero_shape_any p hx hd h₀ h₁ h₃ hcen.1)
   change energy p.potential tbp < energy p.potential (avatar (parametersOf x))
   rw [energy_eq_groupedEnergy p (avatar (parametersOf x))]

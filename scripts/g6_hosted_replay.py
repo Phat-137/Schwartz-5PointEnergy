@@ -65,7 +65,13 @@ def replay(root, start):
 def certify(root):
     directory, modules = paths(root)
     name = namespace(directory)
-    lake('build', '+' + name + '.Base', *PREBUILD)
+    extra = set()
+    for file in modules:
+        for module in re.findall(r"^(?:(?:public|private) )?import (?:all )?([A-Za-z0-9_.]+)",
+                                 file.read_text(encoding='utf-8'), re.M):
+            if not module.startswith(name + '.Replay'):
+                extra.add('+' + module)
+    lake('build', *PREBUILD, *sorted(extra))
     for archive in sorted(Path('cloud-artifacts').glob('*/cloud-replay.tar.gz')):
         with tarfile.open(archive) as proofs:
             for member in proofs.getmembers():

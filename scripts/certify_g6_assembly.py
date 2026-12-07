@@ -10,6 +10,7 @@ import re
 import subprocess
 import sys
 import tarfile
+import time
 import urllib.error
 import urllib.request
 import zipfile
@@ -90,11 +91,28 @@ def download_artifact(repository, artifact):
     return package
 
 
+def download_with_retry(repository, artifact):
+    deadline = time.monotonic() + 1800
+    delay = 15
+    while True:
+        try:
+            package = download_artifact(repository, artifact)
+            print(f"Restored {artifact[2]} ({len(package)} bytes)", flush=True)
+            return package
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 503) or time.monotonic() + delay > deadline:
+                raise
+            print(f"{artifact[2]}: HTTP {error.code}, retrying in {delay}s", flush=True)
+            time.sleep(delay)
+            delay = min(delay * 2, 90)
+
+
 def restore(plan, dependencies_to_restore):
     restored = {}
     repository = plan["repository"]
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        packages = pool.map(lambda artifact: download_artifact(repository, artifact), plan["artifacts"])
+    download = download_with_retry if plan.get("retry_artifact_egress") else download_artifact
+    with ThreadPoolExecutor(max_workers=plan.get("download_workers", 6)) as pool:
+        packages = pool.map(lambda artifact: download(repository, artifact), plan["artifacts"])
         for package in packages:
             with zipfile.ZipFile(io.BytesIO(package)) as archive:
                 if archive.namelist() != ["shard-oleans.tar.gz"]:

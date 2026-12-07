@@ -46,7 +46,8 @@ def numerical(plan, pr):
 
 
 def prepare(plan):
-    if assembly.git("rev-parse", "HEAD^") != plan["base"]:
+    if assembly.git("diff", "--name-only", plan["base"], "HEAD", "--", "*.lean",
+                    "lean-toolchain", "lakefile.toml", "lake-manifest.json"):
         raise ValueError("Unexpected base for the reviewed replay plan")
     for pr, record in plan["deliveries"].items():
         merged, head = record["merge"], record["head"]
@@ -143,7 +144,7 @@ example : {signature} := {decl}
 
 
 def run_artifacts(plan, pr):
-    run = os.environ["GITHUB_RUN_ID"]
+    run = plan["archive_run"]
     names = {f"flat-complete-{group}-part-{part}" for group, entry in plan["groups"].items()
              if entry["pr"] == pr for part in CHECKPOINTS}
     request = urllib.request.Request(
@@ -162,7 +163,8 @@ def certify(plan, pr):
     expected = {module(source(plan, pr, name)) for name in numerical(plan, pr)}
     local = {module(source(plan, pr, LOCAL))} if pr == "343" else set()
     artifacts = {"repository": plan["repository"],
-                 "artifacts": plan["previous_artifacts"] + run_artifacts(plan, pr)}
+                 "artifacts": plan["previous_artifacts"] + run_artifacts(plan, pr),
+                 "download_workers": 1, "retry_artifact_egress": True}
     restored = assembly.restore(artifacts, expected - local)
     if restored | local != expected:
         raise ValueError(f"PR #{pr}: missing numerical dependencies {sorted(expected - restored - local)}")

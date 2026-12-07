@@ -1,42 +1,35 @@
 module
 
-public import FivePointEnergy.Tasks.G1.Task_G1_7.Rows
 public import FivePointEnergy.Tasks.G1.Task_G1_7.Intervals
 
-/-! Coverage of a chain of adjacent closed exponent cells. -/
+/-! Each row has its own exponent mesh. All meshes index the same checked endpoints. -/
 
 @[expose] public section
 
 namespace FivePointEnergy.Tasks.G1.Task_G1_7.Certificate
 
-def lastEndpoint (a : Endpoint) : List Endpoint → Endpoint
-  | [] => a
-  | b :: bs => lastEndpoint b bs
+variable {ι : Type} (point : ι → Endpoint)
 
-def chainCheck (a : Endpoint) : List Endpoint → Bool
-  | [] => a.check
-  | b :: bs => a.check && ((rowTable.toList.all fun r => rowCheck r a b) && chainCheck b bs)
+def chainCheck (r : Row) (i : ι) : List ι → Bool
+  | [] => false
+  | [j] => rowCheck r (point i) (point j) && decide ((point j).n = 16 * 256)
+  | j :: k :: js => rowCheck r (point i) (point j) && chainCheck r j (k :: js)
 
-private theorem chainCheck_first {a : Endpoint} {bs : List Endpoint} (h : chainCheck a bs = true) :
-    a.check = true := by
-  cases bs with
-  | nil => exact h
-  | cons b rest => exact (Bool.and_eq_true_iff.mp h).1
-
-theorem chainCheck_sound {a : Endpoint} {bs : List Endpoint} (h : chainCheck a bs = true)
-    (hne : bs ≠ []) {r : Row} (hr : r ∈ rowTable.toList) {s : ℝ}
-    (hs : s ∈ Set.Icc a.s (lastEndpoint a bs).s) : 0 < r.eval s := by
-  induction bs generalizing a with
-  | nil => exact (hne rfl).elim
-  | cons b rest ih =>
-    have ha := chainCheck_first h
-    have ⟨hrows, hrest⟩ := (Bool.and_eq_true_iff.mp (Bool.and_eq_true_iff.mp h).2)
-    by_cases hab : s ≤ b.s
-    · exact rowCheck_sound ha (chainCheck_first hrest) (List.all_eq_true.mp hrows r hr) ⟨hs.1, hab⟩
-    · have hrest_ne : rest ≠ [] := by
-        intro he
-        subst rest
-        exact hab hs.2
-      exact ih hrest hrest_ne ⟨(lt_of_not_ge hab).le, hs.2⟩
+theorem chainCheck_sound (valid : ∀ i, (point i).check = true) {r : Row}
+    {s : ℝ} (hs : s ≤ 16) {i : ι} {js : List ι}
+    (h : chainCheck point r i js = true) (lo : (point i).s ≤ s) : 0 < r.eval s := by
+  match js with
+  | [] => simp [chainCheck] at h
+  | [j] =>
+    obtain ⟨hc, he⟩ := Bool.and_eq_true_iff.mp h
+    have hn : (point j).n = 16 * 256 := of_decide_eq_true he
+    apply rowCheck_sound (valid i) (valid j) hc
+    exact ⟨lo, by norm_num [Endpoint.s, hn]; exact hs⟩
+  | j :: k :: rest =>
+    obtain ⟨hc, hnext⟩ := Bool.and_eq_true_iff.mp h
+    by_cases hj : s ≤ (point j).s
+    · exact rowCheck_sound (valid i) (valid j) hc ⟨lo, hj⟩
+    · exact chainCheck_sound valid hs hnext (le_of_not_ge hj)
+termination_by js.length
 
 end FivePointEnergy.Tasks.G1.Task_G1_7.Certificate

@@ -47,12 +47,11 @@ def rows_sum(rows):
 def rows():
     gamma = [add(times((i + 2) * (i + 1), (BETA + (ZERO,))[i + 2]),
                  times(-(i + 1), BETA[i + 1])) for i in range(8)]
-    for k in range(16):
-        prefix = ZERO
-        for j in range(8):
-            prefix = add(prefix, rows_sum(
-                times(comb(i, j) * k ** (i - j) * 4 ** (7 - i), gamma[i]) for i in range(j, 8)))
-            yield prefix
+    for left, width in ((0, 2), (2, 2), (4, 4), (8, 8)):
+        power = [rows_sum(times(comb(i, j) * left**(i-j) * width**j * 4**(7-i), gamma[i])
+                          for i in range(j, 8)) for j in range(8)]
+        for m in range(8):
+            yield rows_sum(times(comb(m, j) * (105 // comb(7, j)), power[j]) for j in range(m+1))
     yield times(-1, BETA[1])
     yield rows_sum(times((i + 1) * 4**i, BETA[i + 1]) for i in range(8))
 
@@ -105,64 +104,58 @@ def lit(values):
 
 
 def write_rows(path, data):
-    lines = ["module", "", f"public import {MODULE}.Algebra", "import Mathlib.Tactic.FinCases", "", HEADER, "",
-             "@[expose] public section", "", "set_option maxRecDepth 4096", "", f"namespace {NAMESPACE}", "", "def rowTable : Array Row := #["]
-    lines += ['  ' + lit(map(lit, row)) + ',' for row in data]
-    lines += [']', '',
-              'private theorem prefix_index (k : Fin 16) (j : Fin 8) : k.val * 8 + j.val < rowTable.size := by',
-              '  change k.val * 8 + j.val < 130', '  omega', '']
-    for k in range(16):
-        lines += ['set_option maxRecDepth 2048 in', 'set_option maxHeartbeats 1500000 in',
-                  f'private theorem prefix_eq_{k} (j : Fin 8) :',
-                  f'    rowTable[{k} * 8 + j.val]\'(prefix_index {k} j) = prefixRow {k} j := by',
-                  '  fin_cases j <;> decide +kernel', '']
-    lines += ['private theorem prefix_eq (k : Fin 16) (j : Fin 8) :',
-              "    rowTable[k.val * 8 + j.val]'(prefix_index k j) = prefixRow k j := by", '  fin_cases k']
-    lines += [f'  · exact prefix_eq_{k} j' for k in range(16)]
-    lines += ['', 'theorem prefix_mem (k : Fin 16) (j : Fin 8) : prefixRow k j ∈ rowTable.toList :=',
-              '  prefix_eq k j ▸ Array.getElem_mem_toList (prefix_index k j)', '',
-              'theorem left_mem : leftRow ∈ rowTable.toList := by',
-              '  have h : rowTable[128] = leftRow := by decide +kernel',
-              '  rw [← h]', '  exact Array.getElem_mem_toList (by decide : 128 < rowTable.size)', '',
-              'theorem right_mem : rightRow ∈ rowTable.toList := by',
-              '  have h : rowTable[129] = rightRow := by decide +kernel',
-              '  rw [← h]', '  exact Array.getElem_mem_toList (by decide : 129 < rowTable.size)', '',
+    lines = ['module', '', f'public import {MODULE}.Algebra', 'import Mathlib.Tactic.FinCases', '',
+             HEADER, '', '@[expose] public section', '', f'namespace {NAMESPACE}', '',
+             'def rowAt : Fin 34 → Row := ![']
+    lines += ['  ' + lit(map(lit, row)) + (',' if i < len(data)-1 else ']')
+              for i, row in enumerate(data)]
+    lines += ['', 'def controlIndex (k : Fin 4) (j : Fin 8) : Fin 34 :=',
+              '  ⟨k.val * 8 + j.val, by omega⟩', '',
+              'set_option maxRecDepth 8192 in', 'set_option maxHeartbeats 3000000 in',
+              'theorem control_eq (k : Fin 4) (j : Fin 8) :',
+              '    rowAt (controlIndex k j) = controlRow k j := by',
+              '  fin_cases k <;> fin_cases j <;> decide +kernel', '',
+              'theorem left_eq_row : rowAt 32 = leftRow := by decide +kernel',
+              'theorem right_eq_row : rowAt 33 = rightRow := by decide +kernel', '',
               f'end {NAMESPACE}', '']
     path.write_text('\n'.join(lines), encoding='utf-8')
 
 
-def write_data(path, points):
-    # Each block is independently checked to bound elaboration time and memory.
-    blocks = [points[i:i + 5] for i in range(0, len(points) - 1, 4)]
-    lines = ['module', '', f'public import {MODULE}.Replay', 'import Mathlib.Tactic.Linarith', '', HEADER, '',
-             '@[expose] public section', '', f'namespace {NAMESPACE}', '']
-    for i, block in enumerate(blocks):
-        lines += [f'private def start{i} : Endpoint := {lit(endpoint(block[0]))}',
-                  f'private def rest{i} : List Endpoint := [']
-        lines += ['  ' + lit(endpoint(n)) + ',' for n in block[1:]]
-        lines += [']', '', 'set_option maxRecDepth 8192 in', 'set_option maxHeartbeats 3000000 in',
-                  f'private theorem block{i} : chainCheck start{i} rest{i} = true := by decide +kernel', '']
-    lines += ['theorem rows_positive {s : ℝ} (hs : s ∈ Set.Icc (6 : ℝ) 16) {r : Row}',
-              '    (hr : r ∈ rowTable.toList) : 0 < r.eval s := by']
-    for i, block in enumerate(blocks):
-        last = block[-1]
-        if i < len(blocks) - 1:
-            lines += [f'  by_cases h{i} : s ≤ ({last} : ℝ) / 256',
-                      f'  · apply chainCheck_sound block{i} (by decide) hr',
-                      f'    change (({block[0]} : ℝ) / 256 ≤ s) ∧ s ≤ ({last} : ℝ) / 256',
-                      f'    exact ⟨by linarith [hs.1], h{i}⟩']
-        else:
-            lines += [f'  apply chainCheck_sound block{i} (by decide) hr',
-                      f'  change (({block[0]} : ℝ) / 256 ≤ s) ∧ s ≤ ({last} : ℝ) / 256',
-                      '  exact ⟨by linarith, by linarith [hs.2]⟩']
-    lines += ['', f'end {NAMESPACE}', '']
+def write_data(path, meshes):
+    points = sorted(set().union(*meshes))
+    index = {n: i for i, n in enumerate(points)}
+    lines = ['module', '', f'public import {MODULE}.Replay', f'public import {MODULE}.Rows', 'import Mathlib.Tactic.FinCases', '',
+             HEADER, '', '@[expose] public section', '', f'namespace {NAMESPACE}', '',
+             f'private abbrev Knot := Fin {len(points)}', '',
+             'private def points : Array Endpoint := #[']
+    lines += ['  ' + lit(endpoint(n)) + (',' if i < len(points)-1 else ']')
+              for i, n in enumerate(points)]
+    lines += ['', 'private def point (i : Knot) : Endpoint := points[i.val]\'i.isLt', '',
+              'private def mesh : Fin 34 → List Knot := ![']
+    lines += ['  [' + ', '.join(str(index[n]) for n in knots[1:]) + ']' +
+              (',' if i < len(meshes)-1 else ']') for i, knots in enumerate(meshes)]
+    lines += ['', 'set_option maxRecDepth 8192 in', 'set_option maxHeartbeats 5000000 in',
+              'private theorem valid : ∀ i, (point i).check = true := by decide +kernel', '',
+              'set_option maxRecDepth 8192 in', 'set_option maxHeartbeats 5000000 in',
+              'private theorem checked : ∀ i, chainCheck point (rowAt i) 0 (mesh i) = true := by',
+              '  intro i; fin_cases i <;> decide +kernel', '',
+              'private theorem positive (i : Fin 34) {s : ℝ} (hs : s ∈ Set.Icc (6 : ℝ) 16) :',
+              '    0 < (rowAt i).eval s := by',
+              '  apply chainCheck_sound point valid hs.2 (checked i)',
+              '  change (1536 : ℝ) / 256 ≤ s; norm_num; exact hs.1', '',
+              'theorem controls_positive {s : ℝ} (hs : s ∈ Set.Icc (6 : ℝ) 16) (k : Fin 4) (j : Fin 8) :',
+              '    0 < (controlRow k j).eval s := control_eq k j ▸ positive (controlIndex k j) hs', '',
+              'theorem left_positive {s : ℝ} (hs : s ∈ Set.Icc (6 : ℝ) 16) :',
+              '    0 < leftRow.eval s := left_eq_row ▸ positive 32 hs', '',
+              'theorem right_positive {s : ℝ} (hs : s ∈ Set.Icc (6 : ℝ) 16) :',
+              '    0 < rightRow.eval s := right_eq_row ▸ positive 33 hs', '', f'end {NAMESPACE}', '']
     path.write_text('\n'.join(lines), encoding='utf-8')
 
 
 if __name__ == '__main__':
     data = list(rows())
-    points = mesh(data, 6 * 256, 16 * 256)
+    meshes = [mesh([row], 6 * 256, 16 * 256) for row in data]
     out = Path(__file__).resolve().parents[2] / 'FivePointEnergy/Tasks/G1/Task_G1_7'
     write_rows(out / 'Rows.lean', data)
-    write_data(out / 'Data.lean', points)
-    print(f'{len(data)} rows, {len(points) - 1} closed intervals')
+    write_data(out / 'Data.lean', meshes)
+    print(f'{len(data)} rows, {sum(len(points)-1 for points in meshes)} row-cell checks')

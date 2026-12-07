@@ -157,22 +157,4 @@ theorem part15795 : StrictOnBlock .g5Flat (boxAt [(0, true), (1, false), (4, fal
     (.bipyramid))))
     (by decide +kernel)
 
-theorem part15796 : StrictOnBlock .g5Flat (boxAt [(0, true), (1, false), (4, false), (2, false), (1, false), (3, false), (0, true), (5, true), (6, true), (4, false), (5, true), (2, true), (0, true), (2, false), (6, false), (3, false), (3, false), (5, true), (4, false), (6, true), (1, false), (2, true), (0, true), (6, false), (5, true), (4, false), (3, false), (1, false), (2, false), (6, true), (2, false), (6, false), (3, false), (5, false)]) :=
-  sound _ (.split 4 (.split 1 (.split 3 (.leaf true (.grouped (34093398277/17179869184)
-    (42839385641/34359738368) (34454461787/17179869184))) (.split 5 (.leaf false (.grouped
-    (133610226373/68719476736) (85719664541/68719476736) (34713980863/17179869184))) (.split 4 (.split 1
-    (.split 6 (.leaf true (.grouped (67360597251/34359738368) (85258176463/68719476736)
-    (69229790051/34359738368))) (.leaf true (.grouped (67360597251/34359738368) (85943436241/68719476736)
-    (138448410019/68719476736)))) (.leaf true (.bipyramid))) (.leaf true (.grouped (134738632983/68719476736)
-    (85623256341/68719476736) (138435149239/68719476736)))))) (.leaf true (.grouped (135274701323/68719476736)
-    (42901565707/34359738368) (138230407593/68719476736)))) (.leaf true (.grouped (67671380209/34359738368)
-    (2680353015/2147483648) (69088964537/34359738368))))
-    (by decide +kernel)
-
-theorem part15797 : StrictOnBlock .g5Flat (boxAt [(0, true), (1, false), (4, false), (2, false), (1, false), (3, false), (0, true), (5, true), (6, true), (4, false), (5, true), (2, true), (0, true), (2, false), (6, false), (3, false), (3, false), (5, true), (4, false), (6, true), (1, false), (2, true), (0, true), (6, false), (5, true), (4, false), (3, false), (1, false), (2, false), (6, true), (2, false), (6, false), (3, false), (5, true), (1, false), (4, false), (3, false)]) :=
-  sound _ (.split 4 (.split 5 (.leaf true (.bipyramid)) (.split 1 (.split 2 (.leaf true (.bipyramid)) (.leaf
-    true (.bipyramid))) (.leaf true (.bipyramid)))) (.split 5 (.leaf true (.bipyramid)) (.split 1 (.split 2
-    (.leaf true (.bipyramid)) (.leaf true (.bipyramid))) (.leaf true (.bipyramid)))))
-    (by decide +kernel)
-
 end FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_0133131

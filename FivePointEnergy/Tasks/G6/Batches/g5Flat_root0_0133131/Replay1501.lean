@@ -126,34 +126,4 @@ theorem part23787 : StrictOnBlock .g5Flat (boxAt [(0, true), (1, false), (4, fal
     (83723201329/68719476736) (141203304135/68719476736))))))
     (by decide +kernel)
 
-theorem part23788 : StrictOnBlock .g5Flat (boxAt [(0, true), (1, false), (4, false), (2, false), (1, false), (3, false), (0, true), (5, true), (6, true), (4, false), (5, true), (2, true), (0, true), (2, true), (3, false), (3, false), (6, false), (5, true), (6, true), (4, false), (1, false), (0, true), (3, true), (2, false), (5, true), (6, false), (4, false), (1, false), (6, false), (3, false), (0, false), (5, false)]) :=
-  sound _ (.split 4 (.split 2 (.split 3 (.split 0 (.leaf false (.bipyramid)) (.leaf false (.bipyramid)))
-    (.leaf false (.bipyramid))) (.split 1 (.split 3 (.leaf false (.bipyramid)) (.leaf false (.bipyramid)))
-    (.leaf false (.bipyramid)))) (.leaf false (.bipyramid)))
-    (by decide +kernel)
-
-theorem part23789 : StrictOnBlock .g5Flat (boxAt [(0, true), (1, false), (4, false), (2, false), (1, false), (3, false), (0, true), (5, true), (6, true), (4, false), (5, true), (2, true), (0, true), (2, true), (3, false), (3, false), (6, false), (5, true), (6, true), (4, false), (1, false), (0, true), (3, true), (2, false), (5, true), (6, false), (4, false), (1, false), (6, false), (3, false), (0, false), (5, true), (1, false), (2, false), (4, false), (3, false), (0, false), (6, false)]) :=
-  sound _ (.split 2 (.split 5 (.leaf false (.bipyramid)) (.split 1 (.split 3 (.split 4 (.split 0 (.leaf false
-    (.bipyramid)) (.split 6 (.leaf false (.bipyramid)) (.leaf false (.bipyramid)))) (.leaf false
-    (.bipyramid))) (.split 4 (.leaf false (.bipyramid)) (.leaf false (.bipyramid)))) (.leaf false
-    (.bipyramid)))) (.split 5 (.leaf false (.bipyramid)) (.split 1 (.split 3 (.leaf false (.bipyramid)) (.leaf
-    false (.bipyramid))) (.leaf false (.bipyramid)))))
-    (by decide +kernel)
-
-theorem part23790 : StrictOnBlock .g5Flat (boxAt [(0, true), (1, false), (4, false), (2, false), (1, false), (3, false), (0, true), (5, true), (6, true), (4, false), (5, true), (2, true), (0, true), (2, true), (3, false), (3, false), (6, false), (5, true), (6, true), (4, false), (1, false), (0, true), (3, true), (2, false), (5, true), (6, false), (4, false), (1, false), (6, false), (3, false), (0, false), (5, true), (1, false), (2, false), (4, false), (3, false), (0, false), (6, true), (2, false)]) :=
-  sound _ (.split 3 (.split 0 (.split 5 (.leaf false (.bipyramid)) (.split 1 (.split 4 (.split 6 (.leaf false
-    (.bipyramid)) (.leaf false (.bipyramid))) (.leaf false (.bipyramid))) (.leaf false (.bipyramid)))) (.split
-    5 (.leaf false (.bipyramid)) (.split 1 (.split 4 (.split 6 (.leaf false (.bipyramid)) (.split 2 (.leaf
-    false (.bipyramid)) (.leaf false (.bipyramid)))) (.leaf false (.bipyramid))) (.leaf false (.bipyramid)))))
-    (.split 5 (.leaf false (.bipyramid)) (.split 1 (.split 0 (.leaf false (.bipyramid)) (.split 4 (.split 6
-    (.leaf false (.bipyramid)) (.leaf false (.bipyramid))) (.leaf false (.bipyramid)))) (.leaf false
-    (.bipyramid)))))
-    (by decide +kernel)
-
-theorem part23791 : StrictOnBlock .g5Flat (boxAt [(0, true), (1, false), (4, false), (2, false), (1, false), (3, false), (0, true), (5, true), (6, true), (4, false), (5, true), (2, true), (0, true), (2, true), (3, false), (3, false), (6, false), (5, true), (6, true), (4, false), (1, false), (0, true), (3, true), (2, false), (5, true), (6, false), (4, false), (1, false), (6, false), (3, false), (0, false), (5, true), (1, false), (2, false), (4, false), (3, false), (0, false), (6, true), (2, true)]) :=
-  sound _ (.split 3 (.split 5 (.leaf false (.bipyramid)) (.split 1 (.split 0 (.leaf false (.bipyramid)) (.leaf
-    false (.bipyramid))) (.leaf false (.bipyramid)))) (.split 5 (.leaf false (.bipyramid)) (.split 1 (.leaf
-    false (.bipyramid)) (.leaf false (.bipyramid)))))
-    (by decide +kernel)
-
 end FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_0133131

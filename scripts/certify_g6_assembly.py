@@ -170,14 +170,16 @@ def certify(plan, head, check_only=False):
     sliced = {BATCH + match[1] for _, _, name in plan["artifacts"]
               if (match := re.fullmatch(r"shard-\w+-slice-(\w+)-[0-9]+", name))}
     reassemble = sliced | {stem + ".Data" for stem in sliced}
-    support = [m for m in modules if not m.startswith(BATCH) and m != top]
+    numerical = {m for m in modules if re.search(r"\.(?:Replay|Leaf)\d+$", m)}
+    replay_dependent = set()
+    for module in modules:
+        if module in numerical or any(dep in replay_dependent for dep in dependencies(module)):
+            replay_dependent.add(module)
+    support = [m for m in modules if not m.startswith(BATCH) and m != top and m not in replay_dependent]
     support_dependencies = set(dependency_order(support))
-    if any(re.search(r"\.(?:Replay|Leaf)\d+$", m) for m in support_dependencies):
-        raise ValueError("Shared support depends on a numerical replay module")
-    reusable = {m for m in modules if m.startswith(BATCH)} - reassemble - support_dependencies
-    restored = restore(plan, reusable)
-    absent = [m for m in modules if m.startswith(BATCH) and re.search(r"\.Replay\d+$", m)
-              and m not in restored]
+    reusable = {m for m in modules if m.startswith(BATCH) or m in replay_dependent}
+    restored = restore(plan, reusable - reassemble - support_dependencies - {top})
+    absent = sorted(numerical - restored)
     if absent:
         raise ValueError(f"Approved shards are missing {len(absent)} modules, starting with {absent[:5]}")
     if not restored:

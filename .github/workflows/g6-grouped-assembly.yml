@@ -1,5 +1,5 @@
 name: G6 grouped assembly
-run-name: G6 grouped assembly for PR #${{ inputs.pr }}
+run-name: "G6 grouped assembly for PR #${{ inputs.pr }}"
 
 on:
   workflow_dispatch:
@@ -44,8 +44,15 @@ jobs:
           git fetch --no-tags --depth=2 origin "refs/pull/$PR_NUMBER/merge"
           merge=$(git rev-parse FETCH_HEAD)
           [[ "$(git rev-parse "$merge^2")" == "$PR_HEAD" ]]
-          [[ "$(git diff --name-only "$merge^1" "$merge")" =~ ^FivePointEnergy/Tasks/G6/Task_G6_(6|7|8|9|N)\.lean$ ]]
+          target=$(git diff --name-only "$merge^1" "$merge")
+          [[ "$target" =~ ^FivePointEnergy/Tasks/G6/Task_G6_(6|7|8|9|N)\.lean$ ]]
+          [[ "$(git diff --name-only --diff-filter=A "$merge^1" "$merge")" == "$target" ]]
+          [[ "$(git rev-parse "$merge:$target")" == "$(git rev-parse "$PR_HEAD:$target")" ]]
           git fetch --no-tags --depth=1 "https://github.com/$repository.git" "$source"
+          base=$(git rev-parse HEAD)
+          [[ ! -e "$target" ]]
+          git checkout "$merge" -- "$target"
+          merge=$(printf 'Validate G6 assembly on the dispatch base\n' | git -c user.name=Actions -c user.email=actions@users.noreply.github.com commit-tree "$(git write-tree)" -p "$base" -p "$PR_HEAD")
           git switch --detach "$merge"
           python3 -B scripts/certify_g6_assembly.py "$plan" "$PR_HEAD" --check-only
           printf 'Accepted source plan for PR head %s and merge %s\n' "$PR_HEAD" "$merge"

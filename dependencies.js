@@ -119,14 +119,24 @@ function setupDependencies(tasks) {
     rootButton.disabled = route.dataset.root === id;
   }
 
+  function hasFullRootCoverage(task) {
+    const progress = task?.sliceProgress;
+    return progress?.kind === "leaf" && progress.total > 0 && progress.done === progress.total;
+  }
+
   function progressForMembers(members) {
     if (members.length === 1 && members[0].id === "G6-5") {
       const potentials = (members[0].dependencyIds ?? []).map((id) => taskById.get(id));
-      return potentials.length > 1 ? [{
-        label: "整势定理已验收",
+      if (potentials.length < 2) return [];
+      return [{
+        label: "根盒已齐的势",
+        done: potentials.filter(hasFullRootCoverage).length,
+        total: potentials.length,
+      }, {
+        label: "全域比较定理已验收",
         done: potentials.filter((task) => task?.status === "complete").length,
         total: potentials.length,
-      }] : [];
+      }];
     }
 
     const totals = new Map();
@@ -180,7 +190,10 @@ function setupDependencies(tasks) {
     button.setAttribute("aria-pressed", "false");
     button.append(element("span", "roadmap-code", module.code), element("span", "roadmap-module-title", module.title));
     if (members.length === 1) {
-      button.append(element("span", "roadmap-status " + task.status, STATES[task.status]));
+      const label = task.status === "partial" && hasFullRootCoverage(task)
+        ? "根盒已齐，整势待验收"
+        : STATES[task.status];
+      button.append(element("span", "roadmap-status " + task.status, label));
     }
     for (const progress of progressForMembers(members)) button.append(progressBox(progress));
     button.title = module.id + " · " + task.title;

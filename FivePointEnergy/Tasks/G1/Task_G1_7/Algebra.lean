@@ -1,13 +1,12 @@
 module
 
 public import FivePointEnergy.Tasks.G1.Task_G1_1
-public import FivePointEnergy.Shared.PositiveDominance
 import Mathlib.Algebra.Polynomial.Derivative
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
 
-/-! The exact polynomial factor and the positive-dominance rows for G1-7. -/
+/-! The exact polynomial factor and the Bernstein coefficients for G1-7. -/
 
 @[expose] public section
 
@@ -123,15 +122,23 @@ def sumRows (f : Fin 8 → Row) : Row := (List.ofFn f).foldr Row.add default
     (sumRows f).eval s = ∑ i : Fin 8, (f i).eval s := by
   simp [sumRows, List.ofFn_succ, Fin.sum_univ_succ]
 
-/-- Coefficient of `w^j` after substituting `t = (k+w)/4`, multiplied by `4^7`. -/
-def affineRow (k : Fin 16) (j : Fin 8) : Row := sumRows fun i =>
+/-- The endpoints of the four t intervals in units of 1/4. -/
+def cellStart : Fin 4 → ℕ := ![0, 2, 4, 8]
+def cellWidth : Fin 4 → ℕ := ![2, 2, 4, 8]
+
+/-- Power coefficients after substituting `t = (l + d*w)/4` and multiplying by `4^7`. -/
+def affineRow (l d : ℕ) (j : Fin 8) : Row := sumRows fun i =>
   if j.val ≤ i.val then
-    (gammaRow i).mul ((Nat.choose i.val j.val : ℤ) * (k.val : ℤ) ^ (i.val - j.val) *
-      4 ^ (7 - i.val))
+    (gammaRow i).mul ((Nat.choose i.val j.val : ℤ) * (l : ℤ) ^ (i.val - j.val) *
+      (d : ℤ) ^ j.val * 4 ^ (7 - i.val))
   else default
 
-def prefixRow (k : Fin 16) (j : Fin 8) : Row :=
-  sumRows fun i => if i ≤ j then affineRow k i else default
+/-- 105 is a common multiple of the binomial coefficients of degree seven. -/
+def controlRow (k : Fin 4) (j : Fin 8) : Row := sumRows fun i =>
+  if i ≤ j then
+    (affineRow (cellStart k) (cellWidth k) i).mul
+      ((Nat.choose j.val i.val : ℤ) * (105 / (Nat.choose 7 i.val : ℤ)))
+  else default
 
 def leftRow : Row := (betaRows 1).mul (-1)
 
@@ -153,40 +160,44 @@ theorem right_eq (s : ℝ) : (beta s).derivative.eval 4 = scale s * rightRow.eva
   ring
 
 set_option maxHeartbeats 3000000 in
-theorem affine_eq (s w : ℝ) (k : Fin 16) :
-    (4 : ℝ) ^ 7 * (∑ i : Fin 8, (gammaRow i).eval s * (((k : ℝ) + w) / 4) ^ i.val) =
-      ∑ j : Fin 8, (affineRow k j).eval s * w ^ j.val := by
+private theorem affine_eq (s w : ℝ) (l d : ℕ) :
+    (4 : ℝ) ^ 7 * (∑ i : Fin 8, (gammaRow i).eval s * (((l : ℝ) + d * w) / 4) ^ i.val) =
+      ∑ j : Fin 8, (affineRow l d j).eval s * w ^ j.val := by
   unfold affineRow
   norm_num [Fin.sum_univ_succ, Nat.choose]
   ring
 
-/-- The prefix checks imply positivity on the entire closed affine cell. -/
-theorem gamma_cell_positive {s w : ℝ} (k : Fin 16) (hw : w ∈ Set.Icc (0 : ℝ) 1)
-    (h : ∀ j : Fin 8, 0 < (prefixRow k j).eval s) :
-    0 < ((beta s).derivative.derivative - (beta s).derivative).eval (((k : ℝ) + w) / 4) := by
-  classical
-  let e : (Fin 1 → Fin 8) ≃ Fin 8 :=
-    ⟨fun a => a 0, fun j _ => j, fun a => funext fun i => by
-      rw [Subsingleton.elim i (0 : Fin 1)], fun _ => rfl⟩
-  have sum_eval (f : Fin 8 → ℝ) : (∑ a : Fin 1 → Fin 8, f (a 0)) = ∑ j : Fin 8, f j :=
-    Fintype.sum_equiv e _ _ (fun _ => rfl)
-  open FivePointEnergy.PositiveDominance in
-  have hpos : 0 < evaluate (n := 1) (d := 7) Finset.univ
-      (fun a => (affineRow k (a 0)).eval s) (fun _ => w) := by
-    apply pos_of_prefix
-    · intro i; exact hw
-    · intro b
-      have hb := h (b 0)
-      simp only [prefixRow, sumRows_eval, prefixSum, Fin.forall_fin_one] at hb ⊢
-      rw [sum_eval (fun j => if j ≤ b 0 then (affineRow k j).eval s else 0)]
-      convert hb using 2
-      split <;> simp_all
-  have hs : 0 < (∑ j : Fin 8, (affineRow k j).eval s * w ^ j.val) := by
-    have hraw : 0 < ∑ a : Fin 1 → Fin 8, (affineRow k (a 0)).eval s * w ^ (a 0).val := by
-      simpa [FivePointEnergy.PositiveDominance.evaluate] using hpos
-    exact sum_eval (fun j => (affineRow k j).eval s * w ^ j.val) ▸ hraw
-  rw [← affine_eq] at hs
+private def weight (j : Fin 8) (w : ℝ) : ℝ :=
+  (Nat.choose 7 j.val : ℝ) * w ^ j.val * (1 - w) ^ (7 - j.val)
+
+private theorem weight_sum (w : ℝ) : ∑ j : Fin 8, weight j w = 1 := by
+  norm_num [weight, Fin.sum_univ_succ, Nat.choose]
+  ring
+
+set_option maxHeartbeats 3000000 in
+private theorem bernstein_eq (s w : ℝ) (k : Fin 4) :
+    105 * (∑ i : Fin 8, (affineRow (cellStart k) (cellWidth k) i).eval s * w ^ i.val) =
+      ∑ j : Fin 8, (controlRow k j).eval s * weight j w := by
+  unfold controlRow
+  norm_num [weight, Fin.sum_univ_succ, Nat.choose]
+  ring
+
+theorem gamma_cell_positive {s w : ℝ} (k : Fin 4) (hw : w ∈ Set.Icc (0 : ℝ) 1)
+    (h : ∀ j : Fin 8, 0 < (controlRow k j).eval s) :
+    0 < ((beta s).derivative.derivative - (beta s).derivative).eval
+      (((cellStart k : ℝ) + cellWidth k * w) / 4) := by
+  have hn (j : Fin 8) : 0 ≤ weight j w :=
+    mul_nonneg (mul_nonneg (Nat.cast_nonneg _) (pow_nonneg hw.1 _))
+      (pow_nonneg (sub_nonneg.mpr hw.2) _)
+  obtain ⟨j, _, hj⟩ : ∃ j ∈ Finset.univ, 0 < weight j w := by
+    by_contra! hall
+    have := Finset.sum_nonpos hall
+    rw [weight_sum] at this
+    norm_num at this
+  have hp := Finset.sum_pos' (s := Finset.univ)
+    (fun i _ => mul_nonneg (h i).le (hn i)) ⟨j, Finset.mem_univ _, mul_pos (h j) hj⟩
+  rw [← bernstein_eq, ← affine_eq] at hp
   rw [gamma_eq]
-  exact mul_pos (scale_pos s) (pos_of_mul_pos_right hs (by norm_num))
+  exact mul_pos (scale_pos s) (by linarith)
 
 end FivePointEnergy.Tasks.G1.Task_G1_7.Certificate

@@ -170,7 +170,12 @@ def certify(plan, head, check_only=False):
     sliced = {BATCH + match[1] for _, _, name in plan["artifacts"]
               if (match := re.fullmatch(r"shard-\w+-slice-(\w+)-[0-9]+", name))}
     reassemble = sliced | {stem + ".Data" for stem in sliced}
-    restored = restore(plan, {m for m in modules if m.startswith(BATCH)} - reassemble)
+    support = [m for m in modules if not m.startswith(BATCH) and m != top]
+    support_dependencies = set(dependency_order(support))
+    if any(re.search(r"\.(?:Replay|Leaf)\d+$", m) for m in support_dependencies):
+        raise ValueError("Shared support depends on a numerical replay module")
+    reusable = {m for m in modules if m.startswith(BATCH)} - reassemble - support_dependencies
+    restored = restore(plan, reusable)
     absent = [m for m in modules if m.startswith(BATCH) and re.search(r"\.Replay\d+$", m)
               and m not in restored]
     if absent:
@@ -181,12 +186,8 @@ def certify(plan, head, check_only=False):
 
     # Shared support builds take the normal Lake route. Compile the assembly
     # layers directly so Lake does not rebuild the restored proof modules.
-    support = [m for m in modules if not m.startswith(BATCH) and m != top]
-    imported = set(dependency_order(support))
-    if restored & imported:
-        raise ValueError("Shared support depends on modules supplied by replay artifacts")
     lake("build", "+Verification.AxiomAudit", *(f"+{m}:olean" for m in support))
-    compiled = set(support) | restored
+    compiled = support_dependencies | restored
     for module in modules:
         if module in compiled:
             continue

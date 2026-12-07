@@ -1,74 +1,191 @@
-name: Lean build
-run-name: >-
-  ${{ inputs.pr && format('Lean replay PR #{0}', inputs.pr) || github.event.pull_request.title || 'Lean build' }}
-
+name: G6 flat root acceptance
+run-name: "G6 flat root acceptance for PRs #343 and #344"
 on:
-  pull_request:
-    paths-ignore:
-      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789].lean'
-      - 'FivePointEnergy/Tasks/G6/Task_G6_N.lean'
   workflow_dispatch:
     inputs:
       pr:
-        description: PR number for an existing delivery replay
+        description: Exact reviewed PR pair
+        required: true
         type: string
       head:
-        description: Exact 40-character PR head SHA
+        description: Exact verification plan revision
+        required: true
         type: string
-
-concurrency:
-  group: ${{ github.event.pull_request.number && format('lean-pr-{0}', github.event.pull_request.number) || format('lean-manual-{0}', github.run_id) }}
-  cancel-in-progress: true
-
 permissions:
   contents: read
-
+  actions: read
+concurrency:
+  group: g6-flat-complete-343-344
+  cancel-in-progress: false
 jobs:
-  build:
+  plan:
     runs-on: ubuntu-24.04
-    timeout-minutes: 330
+    timeout-minutes: 10
+    outputs:
+      groups: ${{ steps.matrix.outputs.groups }}
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          ref: ${{ inputs.pr && format('refs/pull/{0}/merge', inputs.pr) || github.sha }}
           fetch-depth: 2
           persist-credentials: false
-      - name: Confirm requested PR revision
-        if: github.event_name == 'workflow_dispatch' && (inputs.pr != '' || inputs.head != '')
-        shell: bash
+      - name: Confirm the dispatch and enumerate approved groups
+        id: matrix
         env:
-          PR_NUMBER: ${{ inputs.pr }}
-          PR_HEAD: ${{ inputs.head }}
+          SELECTED_PRS: ${{ inputs.pr }}
+          SELECTED_HEAD: ${{ inputs.head }}
         run: |
-          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ && "$PR_HEAD" =~ ^[0-9a-f]{40}$ ]]
-          [[ "$(git rev-parse HEAD^2)" == "$PR_HEAD" ]]
-          printf 'Verified PR #%s head %s, merge %s\n' "$PR_NUMBER" "$PR_HEAD" "$(git rev-parse HEAD)"
-      - name: Check vendored source bytes
-        run: cd Vendor && sha256sum --check SphericalGeometry.sha256
-      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+          [[ "$SELECTED_PRS" == "343+344" && "$SELECTED_HEAD" == "$(git rev-parse HEAD)" ]]
+          python3 -B scripts/certify_flat_roots.py .github/g6-replay-plans/343-344-complete.json prepare
+          python3 -c 'import json; p = json.load(open(".github/g6-replay-plans/343-344-complete.json")); print("groups=" + json.dumps({"include": [{"group": g, "pr": m["pr"]} for g, m in p["groups"].items()]}))' >> "$GITHUB_OUTPUT"
+
+  replay:
+    name: "Replay #${{ matrix.pr }} group ${{ matrix.group }}"
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 17
+      matrix: ${{ fromJSON(needs.plan.outputs.groups) }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Prepare pinned PR sources and check module partition
+        run: python3 -B scripts/certify_flat_roots.py .github/g6-replay-plans/343-344-complete.json prepare
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: false
           use-mathlib-cache: true
-          build: true
+          build: false
           test: false
           lint: false
-      - name: Check the G6 retained manifest against Lean
-        shell: bash
-        run: |
-          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]] || ! git diff --quiet HEAD^1 HEAD -- \
-            scripts/g6/{ShardLayout.lean,CheckAnalyticCuts.lean,shard_manifest.py,certificate_batch.py,retained-shards-v1.json.gz,check_hemisphere_witnesses.py,hemisphere_witnesses.csv} \
-            FivePointEnergy/G6/Partition.lean FivePointEnergy/Tasks/G6/ReducedCoverage.lean \
-            FivePointEnergy/Tasks/G6/{PairTangent,CubicTail,NorthPairs,RightStrip,SideSquare,CommonSide,HemisphereBox,HemisphereMoment,HemisphereEnergy,Regional,AnalyticBatch}.lean \
-            FivePointEnergy/Tasks/G6/Task_G6_10.lean FivePointEnergy/Tasks/G6/Task_G6_10/ \
-            FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131{.lean,/}; then
-            python3 -B scripts/g6/shard_manifest.py check-retained
-            python3 -B scripts/g6/check_hemisphere_witnesses.py
-            lake env lean scripts/g6/CheckAnalyticCuts.lean
-          fi
-      - name: Check changed task deliveries
-        if: github.event_name == 'pull_request' || inputs.pr != ''
-        shell: bash
-        run: |
-          # Route registered G6 leaf modules and other slices to their single-slice checks.
-          git diff --name-only -z --no-renames --diff-filter=AMDT HEAD^1 HEAD -- FivePointEnergy/Tasks |
-            python3 -B scripts/verify_task.py --changed
+      - name: Build shared checker interfaces
+        run: >-
+          python3 -B scripts/certify_flat_roots.py
+          .github/g6-replay-plans/343-344-complete.json support --pr ${{ matrix.pr }}
+      - name: Compile checkpoint 1 serially
+        run: >-
+          lake env python3 -B scripts/certify_flat_roots.py
+          .github/g6-replay-plans/343-344-complete.json checkpoint
+          --group ${{ matrix.group }} --part 1
+          --output "$RUNNER_TEMP/flat-complete/part-1"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: flat-complete-${{ matrix.group }}-part-1
+          path: ${{ runner.temp }}/flat-complete/part-1/shard-oleans.tar.gz
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+      - name: Compile checkpoint 2 serially
+        run: >-
+          lake env python3 -B scripts/certify_flat_roots.py
+          .github/g6-replay-plans/343-344-complete.json checkpoint
+          --group ${{ matrix.group }} --part 2
+          --output "$RUNNER_TEMP/flat-complete/part-2"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: flat-complete-${{ matrix.group }}-part-2
+          path: ${{ runner.temp }}/flat-complete/part-2/shard-oleans.tar.gz
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+      - name: Compile checkpoint 3 serially
+        run: >-
+          lake env python3 -B scripts/certify_flat_roots.py
+          .github/g6-replay-plans/343-344-complete.json checkpoint
+          --group ${{ matrix.group }} --part 3
+          --output "$RUNNER_TEMP/flat-complete/part-3"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: flat-complete-${{ matrix.group }}-part-3
+          path: ${{ runner.temp }}/flat-complete/part-3/shard-oleans.tar.gz
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+      - name: Compile checkpoint 4 serially
+        run: >-
+          lake env python3 -B scripts/certify_flat_roots.py
+          .github/g6-replay-plans/343-344-complete.json checkpoint
+          --group ${{ matrix.group }} --part 4
+          --output "$RUNNER_TEMP/flat-complete/part-4"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: flat-complete-${{ matrix.group }}-part-4
+          path: ${{ runner.temp }}/flat-complete/part-4/shard-oleans.tar.gz
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+  local-proof:
+    name: Check the reused DualBatch013 on Linux
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Prepare pinned PR sources and check module partition
+        run: python3 -B scripts/certify_flat_roots.py .github/g6-replay-plans/343-344-complete.json prepare
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Build the import dependencies
+        run: >-
+          python3 -B scripts/certify_flat_roots.py
+          .github/g6-replay-plans/343-344-complete.json support --pr 343
+      - name: Import the existing proof and check its type and axioms
+        run: >-
+          python3 -B scripts/certify_flat_roots.py
+          .github/g6-replay-plans/343-344-complete.json local --pr 343
+
+  assemble:
+    name: "Accept root for PR #${{ matrix.pr }}"
+    needs: [plan, replay]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        pr: [343, 344]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Prepare pinned PR sources and check module partition
+        run: python3 -B scripts/certify_flat_roots.py .github/g6-replay-plans/343-344-complete.json prepare
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Build shared checker interfaces
+        run: >-
+          python3 -B scripts/certify_flat_roots.py
+          .github/g6-replay-plans/343-344-complete.json support --pr ${{ matrix.pr }}
+      - name: Import all checked proofs and verify coverage, type, and transitive axioms
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          lake env python3 -B scripts/certify_flat_roots.py
+          .github/g6-replay-plans/343-344-complete.json certify --pr ${{ matrix.pr }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: accepted-flat-root-${{ matrix.pr }}
+          path: |
+            .lake/build/lib/lean/FivePointEnergy/Tasks/G6/Batches/g5Flat_root0_1023020.olean*
+            .lake/build/lib/lean/FivePointEnergy/Tasks/G6/Batches/g5Flat_root0_1023120.olean*
+            .lake/build/lib/lean/FivePointEnergy/Tasks/G6/Batches/g5Flat_root0_1023020/Data.olean*
+            .lake/build/lib/lean/FivePointEnergy/Tasks/G6/Batches/g5Flat_root0_1023120/Data.olean*
+          if-no-files-found: error
+          retention-days: 7

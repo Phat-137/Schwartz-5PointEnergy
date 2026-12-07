@@ -143,41 +143,4 @@ theorem part530 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6
   sound _ (.leaf false (.exclude 5))
     (by decide +kernel)
 
-theorem part531 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, false), (1, true), (2, false), (0, false), (0, true), (5, true), (3, true), (4, false), (6, true), (1, true), (2, true), (3, true), (5, true), (4, false), (6, true), (1, true), (2, false), (6, true), (6, true), (0, false), (2, false)]) :=
-  sound _ (.split 3 (.split 5 (.split 0 (.split 3 (.leaf false (.grouped (155765400611/68719476736)
-    (74212187179/68719476736) (63705862105/34359738368))) (.leaf false (.grouped (76915395885/34359738368)
-    (74212187179/68719476736) (128300107491/68719476736)))) (.leaf false (.grouped (156951289885/68719476736)
-    (74212187179/68719476736) (63288006221/34359738368)))) (.split 6 (.leaf false (.exclude 5)) (.split 0
-    (.split 3 (.leaf false (.secondMoment (923/512))) (.leaf false (.grouped (76915395885/34359738368)
-    (37102242299/34359738368) (32152385001/17179869184)))) (.leaf false (.grouped (156951289885/68719476736)
-    (37102242299/34359738368) (126964310235/68719476736)))))) (.split 5 (.split 4 (.split 3 (.leaf false
-    (.grouped (152719090693/68719476736) (74212187179/68719476736) (128854360421/68719476736))) (.leaf false
-    (.grouped (150642397737/68719476736) (74212187179/68719476736) (4056288563/2147483648)))) (.split 3 (.leaf
-    false (.grouped (152958081379/68719476736) (74212187179/68719476736) (128264084925/68719476736))) (.leaf
-    false (.grouped (18862091307/8589934592) (74212187179/68719476736) (129188825551/68719476736))))) (.split
-    6 (.leaf false (.exclude 5)) (.split 6 (.leaf false (.exclude 5)) (.split 4 (.split 3 (.leaf false
-    (.grouped (152719090693/68719476736) (37273164479/34359738368) (129269436321/68719476736))) (.split 1
-    (.leaf false (.grouped (150642397737/68719476736) (74669777697/68719476736) (130228983369/68719476736)))
-    (.leaf false (.grouped (150642397737/68719476736) (37110277889/34359738368) (130435521873/68719476736)))))
-    (.split 0 (.split 3 (.leaf false (.grouped (37973503587/17179869184) (37273164479/34359738368)
-    (64778560701/34359738368))) (.split 1 (.leaf false (.grouped (74916331713/34359738368)
-    (74669777697/68719476736) (16312687909/8589934592))) (.leaf false (.grouped (74916331713/34359738368)
-    (37110277889/34359738368) (130625516977/68719476736))))) (.leaf false (.grouped (19127165191/8589934592)
-    (37273164479/34359738368) (128812442077/68719476736)))))))))
-    (by decide +kernel)
-
-theorem part532 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, false), (1, true), (2, false), (0, false), (0, true), (5, true), (3, true), (4, false), (6, true), (1, true), (2, true), (3, true), (5, true), (4, false), (6, true), (1, true), (2, false), (6, true), (6, true), (0, false), (2, true), (3, false), (5, false)]) :=
-  sound _ (.split 4 (.split 1 (.split 0 (.split 3 (.leaf false (.secondMoment (1611/1024))) (.leaf false
-    (.grouped (153665317053/68719476736) (68969276891/68719476736) (32065406675/17179869184)))) (.leaf false
-    (.secondMoment (401/256)))) (.split 0 (.split 2 (.leaf false (.grouped (9663720011/4294967296)
-    (69847378403/68719476736) (127775565337/68719476736))) (.split 3 (.leaf false (.secondMoment (917/512)))
-    (.leaf false (.grouped (153665317053/68719476736) (67102091947/68719476736) (128242106115/68719476736)))))
-    (.split 5 (.leaf false (.secondMoment (1773/1024))) (.leaf false (.grouped (156795746307/68719476736)
-    (68169535189/68719476736) (126672504171/68719476736)))))) (.split 1 (.split 0 (.split 3 (.leaf false
-    (.secondMoment (811/512))) (.split 2 (.leaf false (.secondMoment (1661/1024))) (.leaf false (.secondMoment
-    (827/512))))) (.leaf false (.secondMoment (809/512)))) (.split 0 (.split 3 (.leaf false (.secondMoment
-    (439/256))) (.split 2 (.leaf false (.secondMoment (1797/1024))) (.leaf false (.secondMoment (899/512)))))
-    (.leaf false (.secondMoment (441/256))))))
-    (by decide +kernel)
-
 end FivePointEnergy.Tasks.G6.Batches.g3_root0_1023031

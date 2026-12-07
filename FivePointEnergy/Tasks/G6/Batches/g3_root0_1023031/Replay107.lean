@@ -17,12 +17,6 @@ set_option Elab.async false
 set_option maxRecDepth 12000
 set_option maxHeartbeats 0
 
-theorem part1925 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, true), (1, true), (2, false), (0, false), (0, true), (4, false), (3, true), (5, true), (6, false), (1, true), (2, true), (3, true), (4, false), (5, true), (6, false), (2, true), (1, false), (3, true), (0, true)]) :=
-  sound _ (.split 1 (.leaf false (.secondMoment (1407/1024))) (.split 4 (.split 3 (.leaf false (.secondMoment
-    (705/512))) (.leaf false (.secondMoment (11/8)))) (.split 3 (.split 5 (.leaf false (.secondMoment
-    (671/512))) (.leaf false (.secondMoment (695/512)))) (.leaf false (.secondMoment (1423/1024))))))
-    (by decide +kernel)
-
 theorem part1926 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, true), (1, true), (2, false), (0, false), (0, true), (4, false), (3, true), (5, true), (6, false), (1, true), (2, true), (3, true), (4, false), (5, true), (6, false), (2, true), (1, true), (0, false), (3, false), (6, false), (2, false), (5, false), (1, false)]) :=
   sound _ (.split 4 (.split 3 (.split 0 (.split 5 (.leaf false (.secondMoment (1539/1024))) (.split 6 (.leaf
     false (.secondMoment (51/32))) (.leaf false (.grouped (155609857033/68719476736) (34337817333/34359738368)

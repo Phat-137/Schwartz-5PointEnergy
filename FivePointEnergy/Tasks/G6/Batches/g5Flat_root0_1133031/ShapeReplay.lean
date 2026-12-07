@@ -6,6 +6,7 @@ import all FivePointEnergy.Tasks.G6.LocalNormalForm
 import all FivePointEnergy.Tasks.G6.LocalNormalForm.Reference
 import all FivePointEnergy.Tasks.G6.LocalNormalForm.ShapeBox
 public import FivePointEnergy.Tasks.G6.GroupedOppositeBound
+import all FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval
 public import FivePointEnergy.Tasks.G6.TightFlatFrame
 public import FivePointEnergy.Tasks.G6.TightFrameReplay
 import all FivePointEnergy.Tasks.G6.TightFrameReplay
@@ -230,6 +231,266 @@ theorem checkDetAll_sound {p : PotentialId} {b : Block} {f η : ℚ}
   rw [energy_eq_groupedEnergy p (avatar (parametersOf x))]
   exact hlt
 
+
+section CoupledGrouped
+
+open FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval
+  (Interval mulBounds mulBounds_mem chord_base_eq_dot residualQ residual_le
+    slopeQ slope_cast value_cast tbpQ tbp_cast sumPairs sumPairs_eq)
+
+def coupledHorizSq (b : Block) (i j : Fin 4) : Interval :=
+  let sx := FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square (GroupedOppositeBound.opposite b i j 0).1 (GroupedOppositeBound.opposite b i j 0).2
+  let sy := FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square (GroupedOppositeBound.opposite b i j 1).1 (GroupedOppositeBound.opposite b i j 1).2
+  (sx.1 + sy.1, sx.2 + sy.2)
+
+def coupledTangent (tp tq ta t13 t02 : ℚ) (i j : Fin 5) : ℚ :=
+  if j = 4 then (if i = 0 ∨ i = 2 then tp else tq)
+  else if i = 0 ∧ j = 2 then t02
+  else if i = 1 ∧ j = 3 then t13
+  else ta
+
+def coupledModel {R : Type*} [CommRing R] (c lp lq sa d p q : R) : R :=
+  c + lp * p + lq * q + 2 * sa * (p * q + d)
+
+def checkCoupledGrouped (p : PotentialId) (b : Block) (tp tq ta t13 t02 : ℚ) : Bool :=
+  let sp := slopeQ p tp
+  let sq := slopeQ p tq
+  let sa := slopeQ p ta
+  let s13 := slopeQ p t13
+  let s02 := slopeQ p t02
+  let pv := GroupedOppositeBound.opposite b 0 2 2
+  let qv := GroupedOppositeBound.opposite b 1 3 2
+  let horiz := GroupedOppositeBound.horizontal b
+  let d := if 0 ≤ sa then horiz.1 else horiz.2
+  let pxy := coupledHorizSq b 0 2
+  let qxy := coupledHorizSq b 1 3
+  let res := sumPairs (fun i j =>
+    let t := coupledTangent tp tq ta t13 t02 i j
+    residualQ p t (slopeQ p t) (TightPairBounds.pairBounds b i j))
+  let pm := (pv.1 + pv.2) / 2
+  let qm := (qv.1 + qv.2) / 2
+  let cp := if 0 ≤ s02 then s02 * (pxy.1 - pm ^ 2) else s02 * (pxy.2 - pv.1 * pv.2)
+  let lp := if 0 ≤ s02 then 2 * sp + 2 * s02 * pm else 2 * sp + s02 * (pv.1 + pv.2)
+  let cq := if 0 ≤ s13 then s13 * (qxy.1 - qm ^ 2) else s13 * (qxy.2 - qv.1 * qv.2)
+  let lq := if 0 ≤ s13 then 2 * sq + 2 * s13 * qm else 2 * sq + s13 * (qv.1 + qv.2)
+  let c := res + 4 * (sp + sq + 2 * sa) + cp + cq
+  let f := coupledModel c lp lq sa d
+  decide (0 ≤ tp ∧ 0 ≤ tq ∧ 0 ≤ ta ∧ 0 ≤ t13 ∧ 0 ≤ t02 ∧
+    tbpQ p < f pv.1 qv.1 ∧ tbpQ p < f pv.1 qv.2 ∧
+    tbpQ p < f pv.2 qv.1 ∧ tbpQ p < f pv.2 qv.2)
+
+private theorem coupled_linear_bound {l u t c s k : ℝ} (hl : l ≤ t) (hu : t ≤ u)
+    (ha : k < c + s * l) (hb : k < c + s * u) : k < c + s * t := by
+  by_cases hs : 0 ≤ s
+  · linarith only [ha, mul_le_mul_of_nonneg_left hl hs]
+  · linarith only [hb, mul_le_mul_of_nonpos_left hu (le_of_not_ge hs)]
+
+private theorem coupled_corners {a b c d p q k r lp lq sa v : ℝ}
+    (ha : a ≤ p) (hb : p ≤ b) (hc : c ≤ q) (hd : q ≤ d)
+    (h₀ : k < coupledModel r lp lq sa v a c) (h₁ : k < coupledModel r lp lq sa v a d)
+    (h₂ : k < coupledModel r lp lq sa v b c) (h₃ : k < coupledModel r lp lq sa v b d) :
+    k < coupledModel r lp lq sa v p q := by
+  have hp (s t : ℝ) : coupledModel r lp lq sa v s t =
+      coupledModel r lp lq sa v 0 t + (lp + 2 * sa * t) * s := by simp only [coupledModel]; ring
+  have hq (s t : ℝ) : coupledModel r lp lq sa v s t =
+      coupledModel r lp lq sa v s 0 + (lq + 2 * sa * s) * t := by simp only [coupledModel]; ring
+  have h₄ : k < coupledModel r lp lq sa v p c := by
+    rw [hp a c] at h₀; rw [hp b c] at h₂; rw [hp p c]
+    exact coupled_linear_bound ha hb h₀ h₂
+  have h₅ : k < coupledModel r lp lq sa v p d := by
+    rw [hp a d] at h₁; rw [hp b d] at h₃; rw [hp p d]
+    exact coupled_linear_bound ha hb h₁ h₃
+  rw [hq p c] at h₄; rw [hq p d] at h₅; rw [hq p q]
+  exact coupled_linear_bound hc hd h₄ h₅
+
+private theorem coupled_opposite_mem {b : Block} {x : Configuration} (hx : Contains b x)
+    (i j : Fin 4) (k : Fin 3) :
+    let X := avatar (parametersOf x)
+    ((GroupedOppositeBound.opposite b i j k).1 : ℝ) ≤ (X i.castSucc : E3) k + (X j.castSucc : E3) k ∧
+    (X i.castSucc : E3) k + (X j.castSucc : E3) k ≤ ((GroupedOppositeBound.opposite b i j k).2 : ℝ) := by
+  have hi := TightPairBounds.stereo_mem (hx i) k
+  have hj := TightPairBounds.stereo_mem (hx j) k
+  simp only [GroupedOppositeBound.opposite, avatar_castSucc, parametersOf, Rat.cast_add]
+  exact ⟨add_le_add hi.1 hj.1, add_le_add hi.2 hj.2⟩
+
+private theorem unit_sum_sq_eq (a b : UnitSphere) :
+    4 - chordSq a b =
+      ((a : E3) 0 + (b : E3) 0) ^ 2 + ((a : E3) 1 + (b : E3) 1) ^ 2 + ((a : E3) 2 + (b : E3) 2) ^ 2 := by
+  rw [chord_base_eq_dot]
+  have ha := SphericalGeometry.sphere_norm a
+  have hb := SphericalGeometry.sphere_norm b
+  have ha2 : ((a : E3) 0) ^ 2 + ((a : E3) 1) ^ 2 + ((a : E3) 2) ^ 2 = 1 := by
+    have := congrArg (· ^ 2) ha
+    rw [EuclideanSpace.norm_sq_eq] at this
+    simpa [Fin.sum_univ_three, Real.norm_eq_abs, sq_abs] using this
+  have hb2 : ((b : E3) 0) ^ 2 + ((b : E3) 1) ^ 2 + ((b : E3) 2) ^ 2 = 1 := by
+    have := congrArg (· ^ 2) hb
+    rw [EuclideanSpace.norm_sq_eq] at this
+    simpa [Fin.sum_univ_three, Real.norm_eq_abs, sq_abs] using this
+  linarith [ha2, hb2]
+
+private theorem coupled_north_base (a : UnitSphere) :
+    4 - chordSq a northPole = 2 + 2 * (a : E3) 2 := by
+  rw [chord_base_eq_dot, northPole_val]
+  norm_num [SphericalGeometry.vec3]
+
+private theorem coupled_pair_bound (p : PotentialId) {b : Block}
+    {x : Configuration} (hx : Contains b x) (i j : Fin 5) {t : ℚ} (ht : 0 ≤ t) :
+    let X := avatar (parametersOf x)
+    let u := 4 - chordSq (X i) (X j)
+    (residualQ p t (slopeQ p t) (TightPairBounds.pairBounds b i j) : ℝ) ≤
+      p.potential (chordSq (X i) (X j)) - PairTangent.slope p (t : ℝ) * u := by
+  intro X u
+  have h := TightPairBounds.pairBounds_mem hx i j
+  have hu : 0 ≤ u := sub_nonneg.mpr (chordSq_le_four _ _)
+  have h' := residual_le p (Rat.cast_nonneg.mpr ht) hu h.1 h.2
+  simpa only [residualQ, Rat.cast_sub, Rat.cast_mul, Rat.cast_max, Rat.cast_min,
+    value_cast, slope_cast, u, sub_sub_cancel] using h'
+
+private theorem coupled_sq_lin {s a b z : ℝ} (ha : a ≤ z) (hb : z ≤ b) :
+    (if 0 ≤ s then s * (-((a + b) / 2) ^ 2) + (2 * s * ((a + b) / 2)) * z
+     else s * (-(a * b)) + (s * (a + b)) * z) ≤ s * z ^ 2 := by
+  split_ifs with hs
+  · have hsq : 0 ≤ (z - (a + b) / 2) ^ 2 := sq_nonneg _
+    nlinarith
+  · have hsec : 0 ≤ (z - a) * (b - z) := mul_nonneg (sub_nonneg.mpr ha) (sub_nonneg.mpr hb)
+    have hsn : s ≤ 0 := le_of_not_ge hs
+    nlinarith
+
+theorem checkCoupledGrouped_sound {p : PotentialId} {b : Block} {tp tq ta t13 t02 : ℚ}
+    (h : checkCoupledGrouped p b tp tq ta t13 t02 = true) : StrictOnBlock p b := by
+  let sp := slopeQ p tp
+  let sq := slopeQ p tq
+  let sa := slopeQ p ta
+  let s13 := slopeQ p t13
+  let s02 := slopeQ p t02
+  let pv := GroupedOppositeBound.opposite b 0 2 2
+  let qv := GroupedOppositeBound.opposite b 1 3 2
+  let horiz := GroupedOppositeBound.horizontal b
+  let d := if 0 ≤ sa then horiz.1 else horiz.2
+  let pxy := coupledHorizSq b 0 2
+  let qxy := coupledHorizSq b 1 3
+  let res := sumPairs (fun i j =>
+    let t := coupledTangent tp tq ta t13 t02 i j
+    residualQ p t (slopeQ p t) (TightPairBounds.pairBounds b i j))
+  let pm := (pv.1 + pv.2) / 2
+  let qm := (qv.1 + qv.2) / 2
+  let cp := if 0 ≤ s02 then s02 * (pxy.1 - pm ^ 2) else s02 * (pxy.2 - pv.1 * pv.2)
+  let lp := if 0 ≤ s02 then 2 * sp + 2 * s02 * pm else 2 * sp + s02 * (pv.1 + pv.2)
+  let cq := if 0 ≤ s13 then s13 * (qxy.1 - qm ^ 2) else s13 * (qxy.2 - qv.1 * qv.2)
+  let lq := if 0 ≤ s13 then 2 * sq + 2 * s13 * qm else 2 * sq + s13 * (qv.1 + qv.2)
+  let c := res + 4 * (sp + sq + 2 * sa) + cp + cq
+  let f := coupledModel c lp lq sa d
+  change decide (0 ≤ tp ∧ 0 ≤ tq ∧ 0 ≤ ta ∧ 0 ≤ t13 ∧ 0 ≤ t02 ∧
+    tbpQ p < f pv.1 qv.1 ∧ tbpQ p < f pv.1 qv.2 ∧
+    tbpQ p < f pv.2 qv.1 ∧ tbpQ p < f pv.2 qv.2) = true at h
+  obtain ⟨hp0, hq0, ha0, h13_0, h02_0, h₀, h₁, h₂, h₃⟩ := of_decide_eq_true h
+  intro x hx _
+  let X := avatar (parametersOf x)
+  let P (k : Fin 3) := (X 0 : E3) k + (X 2 : E3) k
+  let Q (k : Fin 3) := (X 1 : E3) k + (X 3 : E3) k
+  have hbP (k : Fin 3) : ((GroupedOppositeBound.opposite b 0 2 k).1 : ℝ) ≤ P k ∧ P k ≤ ((GroupedOppositeBound.opposite b 0 2 k).2 : ℝ) := coupled_opposite_mem hx 0 2 k
+  have hbQ (k : Fin 3) : ((GroupedOppositeBound.opposite b 1 3 k).1 : ℝ) ≤ Q k ∧ Q k ≤ ((GroupedOppositeBound.opposite b 1 3 k).2 : ℝ) := coupled_opposite_mem hx 1 3 k
+  have hh : ((horiz.1 : ℚ) : ℝ) ≤ P 0 * Q 0 + P 1 * Q 1 ∧
+      P 0 * Q 0 + P 1 * Q 1 ≤ ((horiz.2 : ℚ) : ℝ) := by
+    simp only [horiz, GroupedOppositeBound.horizontal, Rat.cast_add]
+    exact ⟨add_le_add (mulBounds_mem (hbP 0) (hbQ 0)).1 (mulBounds_mem (hbP 1) (hbQ 1)).1,
+      add_le_add (mulBounds_mem (hbP 0) (hbQ 0)).2 (mulBounds_mem (hbP 1) (hbQ 1)).2⟩
+  have hpxy : ((pxy.1 : ℚ) : ℝ) ≤ P 0 ^ 2 + P 1 ^ 2 ∧ P 0 ^ 2 + P 1 ^ 2 ≤ ((pxy.2 : ℚ) : ℝ) := by
+    simp only [pxy, coupledHorizSq, Rat.cast_add]
+    exact ⟨add_le_add (FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square_mem (hbP 0).1 (hbP 0).2).1 (FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square_mem (hbP 1).1 (hbP 1).2).1,
+      add_le_add (FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square_mem (hbP 0).1 (hbP 0).2).2 (FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square_mem (hbP 1).1 (hbP 1).2).2⟩
+  have hqxy : ((qxy.1 : ℚ) : ℝ) ≤ Q 0 ^ 2 + Q 1 ^ 2 ∧ Q 0 ^ 2 + Q 1 ^ 2 ≤ ((qxy.2 : ℚ) : ℝ) := by
+    simp only [qxy, coupledHorizSq, Rat.cast_add]
+    exact ⟨add_le_add (FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square_mem (hbQ 0).1 (hbQ 0).2).1 (FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square_mem (hbQ 1).1 (hbQ 1).2).1,
+      add_le_add (FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square_mem (hbQ 0).1 (hbQ 0).2).2 (FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square_mem (hbQ 1).1 (hbQ 1).2).2⟩
+  let g := coupledModel (c : ℝ) (lp : ℝ) (lq : ℝ) (sa : ℝ) (d : ℝ)
+  have hcast (s t : ℚ) : (f s t : ℝ) = g s t := by
+    simp only [f, g, coupledModel, Rat.cast_add, Rat.cast_mul, Rat.cast_ofNat]
+  have hstep (s t : ℚ) (ht : tbpQ p < f s t) : (tbpQ p : ℝ) < g s t := by
+    rw [← hcast]; exact_mod_cast ht
+  have hcor := coupled_corners (hbP 2).1 (hbP 2).2 (hbQ 2).1 (hbQ 2).2
+    (hstep _ _ h₀) (hstep _ _ h₁) (hstep _ _ h₂) (hstep _ _ h₃)
+  have hts (i j : Fin 5) : 0 ≤ coupledTangent tp tq ta t13 t02 i j := by
+    unfold coupledTangent; split_ifs <;> assumption
+  have hpb (i j : Fin 5) := coupled_pair_bound p hx i j (hts i j)
+  have hsum := add_le_add (add_le_add (add_le_add (add_le_add (add_le_add
+    (add_le_add (add_le_add (add_le_add (add_le_add (hpb 0 1) (hpb 0 2)) (hpb 0 3))
+    (hpb 0 4)) (hpb 1 2)) (hpb 1 3)) (hpb 1 4)) (hpb 2 3)) (hpb 2 4)) (hpb 3 4)
+  let u (i j : Fin 5) := 4 - chordSq (X i) (X j)
+  have hP : u 0 4 + u 2 4 = 4 + 2 * P 2 := by
+    change 4 - chordSq (X 0) northPole + (4 - chordSq (X 2) northPole) = _
+    rw [coupled_north_base, coupled_north_base]; dsimp [P]; ring
+  have hQ : u 1 4 + u 3 4 = 4 + 2 * Q 2 := by
+    change 4 - chordSq (X 1) northPole + (4 - chordSq (X 3) northPole) = _
+    rw [coupled_north_base, coupled_north_base]; dsimp [Q]; ring
+  have hA : u 0 1 + u 0 3 + u 1 2 + u 2 3 =
+      8 + 2 * (P 2 * Q 2 + (P 0 * Q 0 + P 1 * Q 1)) := by
+    dsimp only [u, P, Q]
+    rw [chord_base_eq_dot, chord_base_eq_dot, chord_base_eq_dot, chord_base_eq_dot]; ring
+  have h02 : u 0 2 = P 0 ^ 2 + P 1 ^ 2 + P 2 ^ 2 := unit_sum_sq_eq (X 0) (X 2)
+  have h13 : u 1 3 = Q 0 ^ 2 + Q 1 ^ 2 + Q 2 ^ 2 := unit_sum_sq_eq (X 1) (X 3)
+  have hE : energy p.potential X = sumPairs (fun i j => p.potential (chordSq (X i) (X j))) := by
+    rw [sumPairs_eq]; rfl
+  have hd_le : (sa : ℝ) * (d : ℝ) ≤ (sa : ℝ) * (P 0 * Q 0 + P 1 * Q 1) := by
+    by_cases hs : 0 ≤ sa
+    · simpa only [d, ite_eq_left hs] using mul_le_mul_of_nonneg_left hh.1 (Rat.cast_nonneg.mpr hs)
+    · simpa only [d, ite_eq_right hs] using mul_le_mul_of_nonpos_left hh.2 (Rat.cast_nonpos.mpr (le_of_not_ge hs))
+  have hp_le : (cp : ℝ) + ((lp : ℝ) - 2 * (sp : ℝ)) * P 2 ≤ (s02 : ℝ) * (P 0 ^ 2 + P 1 ^ 2 + P 2 ^ 2) := by
+    by_cases hs : 0 ≤ s02
+    · have hs' : (0 : ℝ) ≤ (s02 : ℝ) := Rat.cast_nonneg.mpr hs
+      have h1 := mul_le_mul_of_nonneg_left hpxy.1 hs'
+      have h2 := coupled_sq_lin (s := (s02 : ℝ)) (hbP 2).1 (hbP 2).2
+      rw [ite_eq_left hs'] at h2
+      simp only [cp, lp, pm, ite_eq_left hs, Rat.cast_add, Rat.cast_sub, Rat.cast_mul, Rat.cast_div,
+        Rat.cast_pow, Rat.cast_ofNat]
+      dsimp only [P, pv, X] at h1 h2 ⊢
+      linear_combination h1 + h2
+    · have hs' : (s02 : ℝ) ≤ 0 := Rat.cast_nonpos.mpr (le_of_not_ge hs)
+      have h1 := mul_le_mul_of_nonpos_left hpxy.2 hs'
+      have h2 := coupled_sq_lin (s := (s02 : ℝ)) (hbP 2).1 (hbP 2).2
+      rw [ite_eq_right (show ¬ (0 : ℝ) ≤ (s02 : ℝ) by exact_mod_cast hs)] at h2
+      simp only [cp, lp, ite_eq_right hs, Rat.cast_add, Rat.cast_sub, Rat.cast_mul, Rat.cast_ofNat]
+      dsimp only [P, pv, X] at h1 h2 ⊢
+      linear_combination h1 + h2
+  have hq_le : (cq : ℝ) + ((lq : ℝ) - 2 * (sq : ℝ)) * Q 2 ≤ (s13 : ℝ) * (Q 0 ^ 2 + Q 1 ^ 2 + Q 2 ^ 2) := by
+    by_cases hs : 0 ≤ s13
+    · have hs' : (0 : ℝ) ≤ (s13 : ℝ) := Rat.cast_nonneg.mpr hs
+      have h1 := mul_le_mul_of_nonneg_left hqxy.1 hs'
+      have h2 := coupled_sq_lin (s := (s13 : ℝ)) (hbQ 2).1 (hbQ 2).2
+      rw [ite_eq_left hs'] at h2
+      simp only [cq, lq, qm, ite_eq_left hs, Rat.cast_add, Rat.cast_sub, Rat.cast_mul, Rat.cast_div,
+        Rat.cast_pow, Rat.cast_ofNat]
+      dsimp only [Q, qv, X] at h1 h2 ⊢
+      linear_combination h1 + h2
+    · have hs' : (s13 : ℝ) ≤ 0 := Rat.cast_nonpos.mpr (le_of_not_ge hs)
+      have h1 := mul_le_mul_of_nonpos_left hqxy.2 hs'
+      have h2 := coupled_sq_lin (s := (s13 : ℝ)) (hbQ 2).1 (hbQ 2).2
+      rw [ite_eq_right (show ¬ (0 : ℝ) ≤ (s13 : ℝ) by exact_mod_cast hs)] at h2
+      simp only [cq, lq, ite_eq_right hs, Rat.cast_add, Rat.cast_sub, Rat.cast_mul, Rat.cast_ofNat]
+      dsimp only [Q, qv, X] at h1 h2 ⊢
+      linear_combination h1 + h2
+  have hge : g (P 2) (Q 2) ≤ energy p.potential X := by
+    rw [hE]
+    dsimp only [g, c, coupledModel]
+    simp only [res, sumPairs, Rat.cast_add, Rat.cast_mul, Rat.cast_ofNat]
+    have hE' := hsum
+    norm_num [coupledTangent] at hE' ⊢
+    have hsp : (sp : ℝ) = PairTangent.slope p (tp : ℝ) := slope_cast p tp
+    have hsq : (sq : ℝ) = PairTangent.slope p (tq : ℝ) := slope_cast p tq
+    have hsa : (sa : ℝ) = PairTangent.slope p (ta : ℝ) := slope_cast p ta
+    have hs13 : (s13 : ℝ) = PairTangent.slope p (t13 : ℝ) := slope_cast p t13
+    have hs02 : (s02 : ℝ) = PairTangent.slope p (t02 : ℝ) := slope_cast p t02
+    dsimp only [P, Q, u, X] at hP hQ hA h02 h13 hd_le hp_le hq_le ⊢
+    rw [← hsp, ← hsq, ← hsa, ← hs13, ← hs02] at hE'
+    linear_combination hE' + 2 * hd_le + hp_le + hq_le - (sp : ℝ) * hP - (sq : ℝ) * hQ -
+      (sa : ℝ) * hA - (s02 : ℝ) * h02 - (s13 : ℝ) * h13
+  change energy p.potential tbp < energy p.potential X
+  rw [← tbp_cast]
+  exact hcor.trans_le hge
+
+end CoupledGrouped
+
 inductive Bound
   | exclude (code : ℕ)
   | upsilon
@@ -241,6 +502,7 @@ inductive Bound
   | grouped (p q adjacent : ℚ)
   | shape (φ η : ℚ)
   | determinant (f η : ℚ)
+  | coupled (tp tq ta t13 t02 : ℚ)
 
 def Bound.check (p : PotentialId) (b : Block) : Bound → Bool
   | .exclude k => RectangularExclusion.check k b
@@ -257,6 +519,7 @@ def Bound.check (p : PotentialId) (b : Block) : Bound → Bool
   | .grouped n₁ n₂ adj => GroupedOppositeBound.check p b n₁ n₂ adj
   | .shape φ η => checkShapeAll p b φ η
   | .determinant f η => checkDetAll p b f η
+  | .coupled tp tq ta t13 t02 => checkCoupledGrouped p b tp tq ta t13 t02
 
 private theorem bound_sound {p : PotentialId} (b : Block) (c : Bound) (h : c.check p b = true) :
     StrictOnBlock p b := by
@@ -279,6 +542,7 @@ private theorem bound_sound {p : PotentialId} (b : Block) (c : Bound) (h : c.che
   | grouped => exact GroupedOppositeBound.sound p h
   | shape => exact checkShapeAll_sound h
   | determinant => exact checkDetAll_sound h
+  | coupled => exact checkCoupledGrouped_sound h
 
 inductive Certificate
   | split (axis : Fin 7) (lower upper : Certificate)

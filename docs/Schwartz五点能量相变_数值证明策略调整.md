@@ -9,7 +9,7 @@
 | 原论文的计算 | 已核对的替代与剩余交付 |
 | --- | --- |
 | §5.4 四个势的中心 Hessian（G2-2） | 对同一组十对弦求二阶导数，在变换后的有理坐标核验四个七阶矩阵分解。真实偏导对应、可逆合同和对任意非零向量的正定性属于同一交付。四势沿用 [#86](https://github.com/Phat-137/Schwartz-5PointEnergy/issues/86) 的整项交付，四势均已验收。 [逐步推导与复算](../执行说明/G2.md#g2-2-numerics) |
-| §7.2 Critical II（G4-4、G4-9） | G4-4 中段固定空间点，将归一化能量差写成两个凸指数和之差，用两段割线覆盖连续指数，再对空间方形使用 Lemma 7.6 的纯空间余项。下段、上段和 G4-9 两侧直接引用已有证书。 [中段数学推导、核验命令和重放记录](../执行说明/G4.md#g4-4-中段的双割线估计) |
+| §7.2 Critical II（G4-4、G4-9） | G4-4 三段和 G4-9 两侧均固定空间点，将归一化能量差写成两个凸指数和之差，用两段割线覆盖连续指数，再对空间方形使用 Lemma 7.6 的纯空间余项。对角子方格由交换坐标补全。 [中段数学推导、核验命令和重放记录](../执行说明/G4.md#g4-4-中段的双割线估计) |
 | §§3.6、3.7、10.3、10.5 整势分区（G6-6 至 G6-9、G6-N） | 对外角方块、右侧条带、同侧点对和闭半球调用 `Regional.sound`。同处闭半球的五点用一阶矩与二阶矩的能量下界，B+ 整块直接调用 `Regional.ordinaryUpper`。五势各解析覆盖 593/656 盒，几何上剩余 A 区 7 盒与 B− 区 56 盒。G6-6 至 G6-9 的 A 区根盒 `0022020` 已由同一份[点对区间证书](../执行说明/G6.md#四次势的点对区间证书)覆盖。[整盒判据与推导](../执行说明/G6.md#普通母根的整盒解析证明) 以一次势能量恒等式和凸多项式的两条切线，给出五个势的首坐标阈值。三次势整个扩展根由此闭合。普通母根中在阈值以上的闭子域直接调用下界，登记的整根严格比较仍包括阈值以下的部分。 [各势阈值与 Lean 调用](../执行说明/G6.md#五个势的首坐标截断) |
 | §2.5、§10.2、§10.5 双锐势的竞争域（G6-10） | txia36079-bot 在 [#174](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/174) 将双非正根归约到两个对顶点对的高度和，在 58 个闭矩形上验证严格界 14361。其后在 [#177](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/177) 中用同一棵树将模型下界提高至 14363。带绝对值的横向误差界对两个侧点的全部符号组合成立，将这个严格下界传到四个根盒及公共面上的实际能量。 [横向误差](../FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131/Horizontal.lean) · [模型及证书](../FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131/TwoVariables.lean) · [整项声明](../FivePointEnergy/Tasks/G6/Task_G6_10.lean) |
 
@@ -49,7 +49,7 @@ G0 的工作是归一化和主定理组装。G1 已核验插值符号和消元�
 | --- | --- |
 | v4 §7.1 C1、C21、C22 的固定指数计算，G4-7 及 G4-2 | G4-7 的固定指数及距离次序已经由 [#124](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/124) 验收。以均值与平方偏差处理对径弦、交叉弦次序和 $H_2$。对 $H_{14},H_{16}$，先提取平方偏差的因子，再分别对 32、4 个中点闭区间核证有理余量。闭区间的数值已精确复算。G4-2 继续使用指数和的变号论证保留严格性。 [原文](https://arxiv.org/html/2301.05090v4#S7.SS1) · [G4-7](../执行说明/G4.md#g4-7-单变量有理证书) |
 | v4 §7.3 C31 和 C3 的纯空间界，G4-3 | 整项已验收。C31 提供三个严格正性结论，纯空间二阶导数的绝对值界以 $s=14$ 分段估计后接入。归约至 $s=12$ 的 $96057/25000<4$ 可供复核。 [PR #80](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/80) · [原文](https://arxiv.org/html/2301.05090v4#S7.SS3) · [G4-3](../任务发布/G4-3.md) |
-| v4 §7.2 Lemma 7.6、式 (96)–(98)，G4-8、G4-4、G4-9 | G4-8 的二阶界与 G4-3 的空间界给出闭盒余项。G4-4 中段把每个顶点上对连续指数的检验化为三条整数不等式，得到 435 个二维闭叶、516 个共享顶点和完整中段定理。下段沿用 #171 的端面证明与闭盒，上段沿用 #89 及后续精简的 2376 叶证书。G4-9 下、上两侧分别沿用 #150 的 945 叶和 #149 的 1159 叶证书。整项用 G4-4 的第一段比较与两侧证明组装。 [原文](https://arxiv.org/html/2301.05090v4#S7.SS2) · [下段 #171](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/171) · [上段 #89](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/89) · [上段精简基准](../Schwartz五点能量相变_Lean数值验证实现指南.md#g4-4-上段证书的对称覆盖与共享幂表) · [下侧 #150](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/150) · [上侧 #149](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/149) · [G4-4](../FivePointEnergy/Tasks/G4/Task_G4_4.lean) · [G4-9](../FivePointEnergy/Tasks/G4/Task_G4_9.lean) |
+| v4 §7.2 Lemma 7.6、式 (96)–(98)，G4-8、G4-4、G4-9 | G4-8 的二阶界与 G4-3 的空间界给出闭盒余项。每个共享顶点在该片的两个端点和中点取界。G4-4 三段共 1342 个二维闭叶，G4-9 两侧共 1534 个。整项用 G4-4 的第一段比较与两侧证明组装。 [原文](https://arxiv.org/html/2301.05090v4#S7.SS2) · [下段 #171](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/171) · [上段 #89](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/89) · [上段精简基准](../Schwartz五点能量相变_Lean数值验证实现指南.md#g4-4-上段证书的对称覆盖与共享幂表) · [下侧 #150](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/150) · [上侧 #149](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/149) · [G4-4](../FivePointEnergy/Tasks/G4/Task_G4_4.lean) · [G4-9](../FivePointEnergy/Tasks/G4/Task_G4_9.lean) |
 | v4 §7.3 C4、临界右端见证和临界 III，G4-5、G4-10、G4-6 | 参数导数严格负性和固定右端见证已验收。G4-6 已用对角弦长公式直接证明严格凸性，以已验收的 $s=15$ 面接入条件组装。 [原文](https://arxiv.org/html/2301.05090v4#S7.SS3) · [G4-6](../任务发布/G4-6.md) |
 
 ## 闭盒能量下界与大计算
@@ -92,3 +92,29 @@ Schwartz v4 §10 的递归分裂仍提供子盒覆盖。在目标归一化域内
 对应 v4 §8 的能量下界和 §10 的终端盒判定，本轮先用矩估计、圆盘裁剪和区域排除判定子盒，再在必要时使用四棱锥分组切线。平五次势调用 `FlatGroupedReplay`，保留带符号线性项。三次势和六次势调用 `GroupedMomentReplay`，由各势自己的实数严格不等式闭合。两种重放器的结果均经 `BatchComparison` 提升到固定母树的保留根盒。路径 `1133123`、`1133132` 的平五次势分别使用 1144 和 1112 个终端盒，三次势分别使用 204 和 484 个终端盒。这四份认证让两条路径的五势覆盖齐备。 [Schwartz v4 §8](https://arxiv.org/html/2301.05090v4#S8) · [§10](https://arxiv.org/html/2301.05090v4#S10)
 
 平五次势 `1022032` 和 `1022030` 的生成记录中，采用的分组证书分别有 1593 和 2448 个终端盒，各自的二分试算为 3199 和 4517 个。Lean 验收了两份采用的证书和全根盒的严格比较。这个对照衡量终端盒数量。 [#258](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/258) · [#259](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/259)
+
+### 六次势沿四次势分区补算
+
+Schwartz v4 §§8–10 的闭盒严格比较在六次势上沿用相同几何路径的四次势分裂坐标。四次势分区保留轴上界 3/2，六次势的解析尾界从 43/32 起有效，因此完全落在尾区的祖先盒可直接闭合。其余祖先盒依次检查北极弦长下界、三角双锥邻域、矩估计、四棱锥分组切线和局部行列式下界。旧叶经六次势比较仍有缺口时，在该叶内按单个坐标继续二分。
+
+五个源分区来自主分支已验收的四次势证书。路径 `1023031` 读取 #281 的固定提交中的分裂坐标，该 PR 的 Lean 检查曾被取消。六个六次势根盒均由 `SexticReuseReplay.sound` 与闭盒覆盖定理独立重放，交付各自的 `BatchComparison`。 [Schwartz v4 §§8–10](https://arxiv.org/html/2301.05090v4#S8) · [#281 的源分区](https://github.com/Phat-137/Schwartz-5PointEnergy/tree/8df05a0df9c86cef8eb18075865e7482f096b075/FivePointEnergy/Tasks/G6/Batches/g4_root0_1023031)
+
+| 路径 | 四次势源叶 | 六次势需要再分割的源叶 | 六次势终端盒 |
+| --- | ---: | ---: | ---: |
+| `0023120` | 17416 | 2029 | 48163 |
+| `1023020` | 29214 | 1762 | 63088 |
+| `1023031` | 15192 | 811 | 17483 |
+| `1023120` | 54257 | 3687 | 102117 |
+| `1133020` | 19515 | 904 | 26763 |
+| `1133120` | 28211 | 1518 | 36215 |
+| 合计 | 163805 | 10711 | 293829 |
+
+祖先盒提前闭合压去 99816 个旧叶。再分割集中在 10711 个源叶，占四次势源叶的 6.5%。六次势的局部分割产生 240551 个终端盒，整批仍须独立核验 293829 个终端盒。
+
+对分组切线界，若点对底数 $u$ 取非负值，则六次势在支撑点 $t$ 的切线给出 $u^6 - 6t^5u \ge -5t^6$。证书标出仍使用具体点对区间的边，其余边直接使用这个下界。生成脚本只在有向舍入后的整盒比较仍成立时采用该写法，Lean 独立检查选定的证书。两段固定分片的单次本地重放分别从约 146 秒降为 133 秒、从约 154 秒降为 128 秒。 [切线余项](../FivePointEnergy/Tasks/G6/SexticGroupedBound.lean) · [分片选择脚本](../scripts/g6/sextic_residual_mask.py)
+
+用 `python -B scripts/g6/certificate_g6_reuse.py <路径>` 生成证书，`--source` 指定四次势源批次目录，`--replay-chains` 只调整重放模块的导入顺序。用 `python -B scripts/verify_task.py G6-8 --slice batch-g6-root0-<路径>` 重放并验收闭盒严格比较、路径解码和传递公理。 [生成脚本](../scripts/g6/certificate_g6_reuse.py) · [六次势重放器](../FivePointEnergy/Tasks/G6/SexticReuseReplay.lean)
+
+`1023031`、`1133020`、`1133120` 在本地完成单片验收。其余三根使用同一份提交中的证书，由 GitHub 托管 runner 并行重放分片，再在汇总作业核对整根交付类型、路径和传递公理。 [分片重放](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/47625330742) · [两根 B− 区汇总](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/47631430558) · [A 区汇总](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/47631649279)
+
+大根盒覆盖定理的汇总声明以显式的 Lean 项连接已验收的分片比较。三根的汇总声明使用 `set_option maxHeartbeats 0 in`，GitHub 作业的壁钟上限继续约束实际运行。

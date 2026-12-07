@@ -4,7 +4,6 @@ public import FivePointEnergy.Tasks.G6.GeometryDual.Sharp
 public import FivePointEnergy.Tasks.G6.GeometryDual.Flat
 public import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1023120.Base
 import all FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval
-import FivePointEnergy.Tasks.G6.FrameMoment
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 
@@ -723,8 +722,8 @@ private theorem r40_valid (x : Configuration) (_hx : Contains box x) :
   rw [dot_sparse]
   simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
   change ((15 / 1 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (chordBase x 0 1) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 0 2) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 0 3) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 0 4) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 1 2) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 1 3) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 1 4) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 2 3) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 2 4) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 3 4) + (0))))))))))
-  have h := FivePointEnergy.Tasks.G6.FrameMoment.firstLower_sound _hx
-  have hl : (15 / 1 : ℚ) ≤ FivePointEnergy.Tasks.G6.FrameMoment.firstLower box := by decide +kernel
+  have h := FivePointEnergy.Tasks.G6.TightPairBounds.firstMoment_le _hx
+  have hl : (15 / 1 : ℚ) ≤ FivePointEnergy.Tasks.G6.TightPairBounds.firstMoment box := by decide +kernel
   have hb := (Rat.cast_le.mpr hl).trans h
   simp [FivePointEnergy.energy, G, chordBase, Fin.sum_univ_succ] at hb ⊢
   linarith only [hb]

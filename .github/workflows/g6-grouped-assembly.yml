@@ -70,3 +70,22 @@ jobs:
           PR_HEAD: ${{ inputs.head }}
           GH_TOKEN: ${{ github.token }}
         run: python3 -B scripts/certify_g6_assembly.py ".github/g6-replay-plans/$PR_NUMBER.json" "$PR_HEAD"
+
+  record-verdict:
+    needs: grouped-assembly
+    runs-on: ubuntu-24.04
+    permissions:
+      statuses: write
+    steps:
+      - name: Record the passing verification on the exact PR commit
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_HEAD: ${{ inputs.head }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [[ "$PR_HEAD" =~ ^[0-9a-f]{40}$ ]]
+          gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$PR_HEAD" \
+            -f state=success -f 'context=G6 / grouped assembly' \
+            -f 'description=Full-domain theorem and transitive axioms verified with accepted shards' \
+            -f "target_url=$RUN_URL"

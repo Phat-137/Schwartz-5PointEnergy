@@ -491,6 +491,409 @@ theorem checkCoupledGrouped_sound {p : PotentialId} {b : Block} {tp tq ta t13 t0
 
 end CoupledGrouped
 
+
+
+section FastCoupledG10
+
+open FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval
+  (Interval mulBounds mulBounds_mem chord_base_eq_dot residualQ residual_le
+    slopeQ slope_cast value_cast tbpQ tbp_cast sumPairs sumPairs_eq)
+
+def floor65536 (q : ℚ) : ℚ :=
+  mkRat ((65536 * q.num) / (q.den : ℤ)) 65536
+
+def ceil65536 (q : ℚ) : ℚ :=
+  -floor65536 (-q)
+
+private theorem floor65536_le (q : ℚ) : (floor65536 q : ℝ) ≤ (q : ℝ) := by
+  have hq : floor65536 q ≤ q := by
+    unfold floor65536
+    rw [Rat.mkRat_eq_div]
+    have hd : (0 : ℤ) < (q.den : ℤ) := by exact_mod_cast q.den_pos
+    have hdiv : ((65536 * q.num) / (q.den : ℤ)) * (q.den : ℤ) ≤ 65536 * q.num :=
+      Int.ediv_mul_le _ (ne_of_gt hd)
+    have hdivQ : (((65536 * q.num) / (q.den : ℤ) : ℤ) : ℚ) * (q.den : ℚ) ≤ 65536 * (q.num : ℚ) := by
+      exact_mod_cast hdiv
+    have hqeq : q = (q.num : ℚ) / (q.den : ℚ) := (Rat.num_div_den q).symm
+    conv_rhs => rw [hqeq]
+    have hdQ : (0 : ℚ) < (q.den : ℚ) := by exact_mod_cast q.den_pos
+    rw [Nat.cast_ofNat, div_le_div_iff₀ (by norm_num : (0 : ℚ) < 65536) hdQ]
+    linarith
+  exact_mod_cast hq
+
+private theorem le_ceil65536 (q : ℚ) : (q : ℝ) ≤ (ceil65536 q : ℝ) := by
+  have h := floor65536_le (-q)
+  simp only [ceil65536, Rat.cast_neg] at h ⊢
+  linarith
+
+def roundPair65536 (d : Interval) : Interval :=
+  (max 0 (floor65536 d.1), min 4 (ceil65536 d.2))
+
+def fastValG10 (u : ℚ) : ℚ :=
+  let u2 := u * u
+  let u5 := u2 * u2 * u
+  u5 * u5 + 13 * u5 + 68 * u2
+
+def fastSlopeG10 (u : ℚ) : ℚ :=
+  let u2 := u * u
+  let u4 := u2 * u2
+  let u9 := u4 * u4 * u
+  10 * u9 + 65 * u4 + 136 * u
+
+def fastResG10 (t s : ℚ) (d : Interval) : ℚ :=
+  let r := max d.1 (min d.2 t)
+  fastValG10 r - s * r
+
+def fastDotPair (sx1 sy1 sz1 sx2 sy2 sz2 : Interval) : Interval :=
+  let dx := mulBounds sx1 sx2
+  let dy := mulBounds sy1 sy2
+  let dz := mulBounds sz1 sz2
+  roundPair65536 (2 + 2 * (dx.1 + dy.1 + dz.1), 2 + 2 * (dx.2 + dy.2 + dz.2))
+
+def fastNorthPair (sz : Interval) : Interval :=
+  roundPair65536 (2 + 2 * sz.1, 2 + 2 * sz.2)
+
+private theorem fastSlopeG10_eq (u : ℚ) :
+    (fastSlopeG10 u : ℝ) = PairTangent.slope .g10Sharp (u : ℝ) := by
+  have h := slope_cast .g10Sharp u
+  rw [← h]
+  have hq : fastSlopeG10 u = slopeQ .g10Sharp u := by
+    simp only [fastSlopeG10, slopeQ]
+    ring
+  rw [hq]
+
+private theorem fastResG10_le {t : ℚ} (ht : 0 ≤ t) {u : ℝ} (hu : 0 ≤ u)
+    {d : Interval} (hd1 : (d.1 : ℝ) ≤ u) (hd2 : u ≤ (d.2 : ℝ)) :
+    (fastResG10 t (fastSlopeG10 t) d : ℝ) ≤
+      (PotentialId.g10Sharp).potential (4 - u) - (fastSlopeG10 t : ℝ) * u := by
+  have h := residual_le .g10Sharp (Rat.cast_nonneg.mpr ht) hu hd1 hd2
+  have hres : (fastResG10 t (fastSlopeG10 t) d : ℝ) =
+      (residualQ .g10Sharp t (slopeQ .g10Sharp t) d : ℝ) := by
+    have hq : fastResG10 t (fastSlopeG10 t) d = residualQ .g10Sharp t (slopeQ .g10Sharp t) d := by
+      simp only [fastResG10, residualQ, fastValG10,
+        FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.valueQ,
+        fastSlopeG10, slopeQ]
+      ring
+    rw [hq]
+  rw [hres, fastSlopeG10_eq]
+  simpa only [residualQ, Rat.cast_sub, Rat.cast_mul, Rat.cast_max, Rat.cast_min,
+    value_cast, slope_cast] using h
+
+private theorem roundPair65536_mem {d : Interval} {u : ℝ} (hu0 : 0 ≤ u) (hu4 : u ≤ 4)
+    (h1 : (d.1 : ℝ) ≤ u) (h2 : u ≤ (d.2 : ℝ)) :
+    ((roundPair65536 d).1 : ℝ) ≤ u ∧ u ≤ ((roundPair65536 d).2 : ℝ) := by
+  simp only [roundPair65536, Rat.cast_max, Rat.cast_min, Rat.cast_zero, Rat.cast_ofNat]
+  exact ⟨max_le hu0 ((floor65536_le d.1).trans h1), le_min hu4 (h2.trans (le_ceil65536 d.2))⟩
+
+private theorem fastDotPair_mem {b : Block} {x : Configuration} (hx : Contains b x)
+    (i j : Fin 4) :
+    let X := avatar (parametersOf x)
+    let u := 4 - chordSq (X i.castSucc) (X j.castSucc)
+    let d := fastDotPair
+      (TightPairBounds.stereo (b i) 0) (TightPairBounds.stereo (b i) 1) (TightPairBounds.stereo (b i) 2)
+      (TightPairBounds.stereo (b j) 0) (TightPairBounds.stereo (b j) 1) (TightPairBounds.stereo (b j) 2)
+    (d.1 : ℝ) ≤ u ∧ u ≤ (d.2 : ℝ) := by
+  intro X u d
+  have hi0 := TightPairBounds.stereo_mem (hx i) 0
+  have hi1 := TightPairBounds.stereo_mem (hx i) 1
+  have hi2 := TightPairBounds.stereo_mem (hx i) 2
+  have hj0 := TightPairBounds.stereo_mem (hx j) 0
+  have hj1 := TightPairBounds.stereo_mem (hx j) 1
+  have hj2 := TightPairBounds.stereo_mem (hx j) 2
+  have h0 := mulBounds_mem hi0 hj0
+  have h1 := mulBounds_mem hi1 hj1
+  have h2 := mulBounds_mem hi2 hj2
+  have hu : u = 2 + 2 * (((X i.castSucc : E3) 0) * ((X j.castSucc : E3) 0) +
+      ((X i.castSucc : E3) 1) * ((X j.castSucc : E3) 1) +
+      ((X i.castSucc : E3) 2) * ((X j.castSucc : E3) 2)) := by
+    dsimp only [u]; rw [chord_base_eq_dot]
+  have hu' : u = 2 + 2 * (((inverseStereo (plane (x i).1 (x i).2) : E3) 0) * ((inverseStereo (plane (x j).1 (x j).2) : E3) 0) +
+      ((inverseStereo (plane (x i).1 (x i).2) : E3) 1) * ((inverseStereo (plane (x j).1 (x j).2) : E3) 1) +
+      ((inverseStereo (plane (x i).1 (x i).2) : E3) 2) * ((inverseStereo (plane (x j).1 (x j).2) : E3) 2)) := by
+    simpa only [X, avatar_castSucc, parametersOf] using hu
+  have hu0 : 0 ≤ u := sub_nonneg.mpr (chordSq_le_four _ _)
+  have hu4 : u ≤ 4 := by dsimp only [u]; linarith [chordSq_nonneg (X i.castSucc) (X j.castSucc)]
+  apply roundPair65536_mem hu0 hu4
+  · simp only [Rat.cast_add, Rat.cast_mul, Rat.cast_ofNat]; linarith [h0.1, h1.1, h2.1]
+  · simp only [Rat.cast_add, Rat.cast_mul, Rat.cast_ofNat]; linarith [h0.2, h1.2, h2.2]
+
+private theorem fastNorthPair_mem {b : Block} {x : Configuration} (hx : Contains b x)
+    (i : Fin 4) :
+    let X := avatar (parametersOf x)
+    let u := 4 - chordSq (X i.castSucc) northPole
+    let d := fastNorthPair (TightPairBounds.stereo (b i) 2)
+    (d.1 : ℝ) ≤ u ∧ u ≤ (d.2 : ℝ) := by
+  intro X u d
+  have hi2 := TightPairBounds.stereo_mem (hx i) 2
+  have hu : u = 2 + 2 * (X i.castSucc : E3) 2 := coupled_north_base (X i.castSucc)
+  have hu' : u = 2 + 2 * (inverseStereo (plane (x i).1 (x i).2) : E3) 2 := by
+    simpa only [X, avatar_castSucc, parametersOf] using hu
+  have hu0 : 0 ≤ u := sub_nonneg.mpr (chordSq_le_four _ _)
+  have hu4 : u ≤ 4 := by dsimp only [u]; linarith [chordSq_nonneg (X i.castSucc) northPole]
+  apply roundPair65536_mem hu0 hu4
+  · simp only [Rat.cast_add, Rat.cast_mul, Rat.cast_ofNat]; linarith [hi2.1]
+  · simp only [Rat.cast_add, Rat.cast_mul, Rat.cast_ofNat]; linarith [hi2.2]
+
+private theorem lin_min_le {k l u z : ℝ} (hl : l ≤ z) (hu : z ≤ u) :
+    (if 0 ≤ k then k * l else k * u) ≤ k * z := by
+  split_ifs with hk
+  · exact mul_le_mul_of_nonneg_left hl hk
+  · exact mul_le_mul_of_nonpos_left hu (le_of_not_ge hk)
+
+private theorem cast_if_le_mul (k a b : ℚ) :
+    ((if 0 ≤ k then k * a else k * b : ℚ) : ℝ) =
+      if 0 ≤ (k : ℝ) then (k : ℝ) * (a : ℝ) else (k : ℝ) * (b : ℝ) := by
+  by_cases h : 0 ≤ k
+  · have hR : (0 : ℝ) ≤ (k : ℝ) := by exact_mod_cast h
+    simp only [ite_eq_left h, ite_eq_left hR, Rat.cast_mul]
+  · have hR : ¬ ((0 : ℝ) ≤ (k : ℝ)) := by exact_mod_cast h
+    simp only [ite_eq_right h, ite_eq_right hR, Rat.cast_mul]
+
+def fastCheckSplitG10 (b : Block) (t04 t24 t14 t34 ta t13 t02 : ℚ) : Bool :=
+  let s04 := fastSlopeG10 t04
+  let s24 := fastSlopeG10 t24
+  let s14 := fastSlopeG10 t14
+  let s34 := fastSlopeG10 t34
+  let sa  := fastSlopeG10 ta
+  let s13 := fastSlopeG10 t13
+  let s02 := fastSlopeG10 t02
+  let x0 := TightPairBounds.stereo (b 0) 0
+  let y0 := TightPairBounds.stereo (b 0) 1
+  let z0 := TightPairBounds.stereo (b 0) 2
+  let x1 := TightPairBounds.stereo (b 1) 0
+  let y1 := TightPairBounds.stereo (b 1) 1
+  let z1 := TightPairBounds.stereo (b 1) 2
+  let x2 := TightPairBounds.stereo (b 2) 0
+  let y2 := TightPairBounds.stereo (b 2) 1
+  let z2 := TightPairBounds.stereo (b 2) 2
+  let x3 := TightPairBounds.stereo (b 3) 0
+  let y3 := TightPairBounds.stereo (b 3) 1
+  let z3 := TightPairBounds.stereo (b 3) 2
+  let px : Interval := (x0.1 + x2.1, x0.2 + x2.2)
+  let py : Interval := (y0.1 + y2.1, y0.2 + y2.2)
+  let pv : Interval := (z0.1 + z2.1, z0.2 + z2.2)
+  let qx : Interval := (x1.1 + x3.1, x1.2 + x3.2)
+  let qy : Interval := (y1.1 + y3.1, y1.2 + y3.2)
+  let qv : Interval := (z1.1 + z3.1, z1.2 + z3.2)
+  let hx := mulBounds px qx
+  let hy := mulBounds py qy
+  let dh := hx.1 + hy.1
+  let px2 := FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square px.1 px.2
+  let py2 := FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square py.1 py.2
+  let qx2 := FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square qx.1 qx.2
+  let qy2 := FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square qy.1 qy.2
+  let pxy := px2.1 + py2.1
+  let qxy := qx2.1 + qy2.1
+  let res :=
+    fastResG10 t04 s04 (fastNorthPair z0) +
+    fastResG10 t24 s24 (fastNorthPair z2) +
+    fastResG10 t14 s14 (fastNorthPair z1) +
+    fastResG10 t34 s34 (fastNorthPair z3) +
+    fastResG10 ta  sa  (fastDotPair x0 y0 z0 x1 y1 z1) +
+    fastResG10 ta  sa  (fastDotPair x0 y0 z0 x3 y3 z3) +
+    fastResG10 ta  sa  (fastDotPair x1 y1 z1 x2 y2 z2) +
+    fastResG10 ta  sa  (fastDotPair x2 y2 z2 x3 y3 z3) +
+    fastResG10 t02 s02 (fastDotPair x0 y0 z0 x2 y2 z2) +
+    fastResG10 t13 s13 (fastDotPair x1 y1 z1 x3 y3 z3)
+  let pm := (pv.1 + pv.2) / 2
+  let qm := (qv.1 + qv.2) / 2
+  let c := res + 2 * (s04 + s24 + s14 + s34 + 4 * sa) +
+    s02 * (pxy - pm * pm) + s13 * (qxy - qm * qm) + 2 * sa * dh
+  let c0 := 2 * (s04 + s02 * pm)
+  let c2 := 2 * (s24 + s02 * pm)
+  let c1 := 2 * (s14 + s13 * qm)
+  let c3 := 2 * (s34 + s13 * qm)
+  let corner (a0 a2 : ℚ) : ℚ :=
+    let pz := a0 + a2
+    let k1 := c1 + 2 * sa * pz
+    let k3 := c3 + 2 * sa * pz
+    c + c0 * a0 + c2 * a2 +
+      (if 0 ≤ k1 then k1 * z1.1 else k1 * z1.2) +
+      (if 0 ≤ k3 then k3 * z3.1 else k3 * z3.2)
+  decide (0 ≤ t04 ∧ 0 ≤ t24 ∧ 0 ≤ t14 ∧ 0 ≤ t34 ∧ 0 ≤ ta ∧ 0 ≤ t13 ∧ 0 ≤ t02 ∧
+    (10518 : ℚ) < corner z0.1 z2.1 ∧ (10518 : ℚ) < corner z0.1 z2.2 ∧
+    (10518 : ℚ) < corner z0.2 z2.1 ∧ (10518 : ℚ) < corner z0.2 z2.2)
+
+theorem fastCheckSplitG10_sound {b : Block} {t04 t24 t14 t34 ta t13 t02 : ℚ}
+    (h : fastCheckSplitG10 b t04 t24 t14 t34 ta t13 t02 = true) :
+    StrictOnBlock .g10Sharp b := by
+  let s04 := fastSlopeG10 t04; let s24 := fastSlopeG10 t24
+  let s14 := fastSlopeG10 t14; let s34 := fastSlopeG10 t34
+  let sa  := fastSlopeG10 ta;  let s13 := fastSlopeG10 t13; let s02 := fastSlopeG10 t02
+  let x0 := TightPairBounds.stereo (b 0) 0; let y0 := TightPairBounds.stereo (b 0) 1; let z0 := TightPairBounds.stereo (b 0) 2
+  let x1 := TightPairBounds.stereo (b 1) 0; let y1 := TightPairBounds.stereo (b 1) 1; let z1 := TightPairBounds.stereo (b 1) 2
+  let x2 := TightPairBounds.stereo (b 2) 0; let y2 := TightPairBounds.stereo (b 2) 1; let z2 := TightPairBounds.stereo (b 2) 2
+  let x3 := TightPairBounds.stereo (b 3) 0; let y3 := TightPairBounds.stereo (b 3) 1; let z3 := TightPairBounds.stereo (b 3) 2
+  let px : Interval := (x0.1 + x2.1, x0.2 + x2.2)
+  let py : Interval := (y0.1 + y2.1, y0.2 + y2.2)
+  let pv : Interval := (z0.1 + z2.1, z0.2 + z2.2)
+  let qx : Interval := (x1.1 + x3.1, x1.2 + x3.2)
+  let qy : Interval := (y1.1 + y3.1, y1.2 + y3.2)
+  let qv : Interval := (z1.1 + z3.1, z1.2 + z3.2)
+  let hmx := mulBounds px qx; let hmy := mulBounds py qy; let dh := hmx.1 + hmy.1
+  let px2 := FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square px.1 px.2
+  let py2 := FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square py.1 py.2
+  let qx2 := FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square qx.1 qx.2
+  let qy2 := FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square qy.1 qy.2
+  let pxy := px2.1 + py2.1; let qxy := qx2.1 + qy2.1
+  let res :=
+    fastResG10 t04 s04 (fastNorthPair z0) +
+    fastResG10 t24 s24 (fastNorthPair z2) +
+    fastResG10 t14 s14 (fastNorthPair z1) +
+    fastResG10 t34 s34 (fastNorthPair z3) +
+    fastResG10 ta  sa  (fastDotPair x0 y0 z0 x1 y1 z1) +
+    fastResG10 ta  sa  (fastDotPair x0 y0 z0 x3 y3 z3) +
+    fastResG10 ta  sa  (fastDotPair x1 y1 z1 x2 y2 z2) +
+    fastResG10 ta  sa  (fastDotPair x2 y2 z2 x3 y3 z3) +
+    fastResG10 t02 s02 (fastDotPair x0 y0 z0 x2 y2 z2) +
+    fastResG10 t13 s13 (fastDotPair x1 y1 z1 x3 y3 z3)
+  let pm := (pv.1 + pv.2) / 2; let qm := (qv.1 + qv.2) / 2
+  let c := res + 2 * (s04 + s24 + s14 + s34 + 4 * sa) +
+    s02 * (pxy - pm * pm) + s13 * (qxy - qm * qm) + 2 * sa * dh
+  let c0 := 2 * (s04 + s02 * pm); let c2 := 2 * (s24 + s02 * pm)
+  let c1 := 2 * (s14 + s13 * qm); let c3 := 2 * (s34 + s13 * qm)
+  let corner (a0 a2 : ℚ) : ℚ :=
+    let pz := a0 + a2
+    let k1 := c1 + 2 * sa * pz
+    let k3 := c3 + 2 * sa * pz
+    c + c0 * a0 + c2 * a2 +
+      (if 0 ≤ k1 then k1 * z1.1 else k1 * z1.2) +
+      (if 0 ≤ k3 then k3 * z3.1 else k3 * z3.2)
+  change decide (0 ≤ t04 ∧ 0 ≤ t24 ∧ 0 ≤ t14 ∧ 0 ≤ t34 ∧ 0 ≤ ta ∧ 0 ≤ t13 ∧ 0 ≤ t02 ∧
+    (10518 : ℚ) < corner z0.1 z2.1 ∧ (10518 : ℚ) < corner z0.1 z2.2 ∧
+    (10518 : ℚ) < corner z0.2 z2.1 ∧ (10518 : ℚ) < corner z0.2 z2.2) = true at h
+  obtain ⟨ht04, ht24, ht14, ht34, hta, ht13, ht02, h00, h01, h10, h11⟩ := of_decide_eq_true h
+  have hsa0 : (0 : ℝ) ≤ (sa : ℝ) := by
+    have : 0 ≤ sa := by dsimp only [sa, fastSlopeG10]; positivity
+    exact_mod_cast this
+  have hs02_0 : (0 : ℝ) ≤ (s02 : ℝ) := by
+    have : 0 ≤ s02 := by dsimp only [s02, fastSlopeG10]; positivity
+    exact_mod_cast this
+  have hs13_0 : (0 : ℝ) ≤ (s13 : ℝ) := by
+    have : 0 ≤ s13 := by dsimp only [s13, fastSlopeG10]; positivity
+    exact_mod_cast this
+  intro x hx _
+  let X := avatar (parametersOf x)
+  let P (k : Fin 3) := (X 0 : E3) k + (X 2 : E3) k
+  let Q (k : Fin 3) := (X 1 : E3) k + (X 3 : E3) k
+  have hz0 : (z0.1 : ℝ) ≤ (X 0 : E3) 2 ∧ (X 0 : E3) 2 ≤ (z0.2 : ℝ) := by
+    exact TightPairBounds.stereo_mem (hx 0) 2
+  have hz1 : (z1.1 : ℝ) ≤ (X 1 : E3) 2 ∧ (X 1 : E3) 2 ≤ (z1.2 : ℝ) := by
+    exact TightPairBounds.stereo_mem (hx 1) 2
+  have hz2 : (z2.1 : ℝ) ≤ (X 2 : E3) 2 ∧ (X 2 : E3) 2 ≤ (z2.2 : ℝ) := by
+    exact TightPairBounds.stereo_mem (hx 2) 2
+  have hz3 : (z3.1 : ℝ) ≤ (X 3 : E3) 2 ∧ (X 3 : E3) 2 ≤ (z3.2 : ℝ) := by
+    exact TightPairBounds.stereo_mem (hx 3) 2
+  have hpx : (px.1 : ℝ) ≤ P 0 ∧ P 0 ≤ (px.2 : ℝ) := by
+    have h0 := TightPairBounds.stereo_mem (hx 0) 0; have h2 := TightPairBounds.stereo_mem (hx 2) 0
+    simp only [px, P, Rat.cast_add]; exact ⟨add_le_add h0.1 h2.1, add_le_add h0.2 h2.2⟩
+  have hpy : (py.1 : ℝ) ≤ P 1 ∧ P 1 ≤ (py.2 : ℝ) := by
+    have h0 := TightPairBounds.stereo_mem (hx 0) 1; have h2 := TightPairBounds.stereo_mem (hx 2) 1
+    simp only [py, P, Rat.cast_add]; exact ⟨add_le_add h0.1 h2.1, add_le_add h0.2 h2.2⟩
+  have hqx : (qx.1 : ℝ) ≤ Q 0 ∧ Q 0 ≤ (qx.2 : ℝ) := by
+    have h1 := TightPairBounds.stereo_mem (hx 1) 0; have h3 := TightPairBounds.stereo_mem (hx 3) 0
+    simp only [qx, Q, Rat.cast_add]; exact ⟨add_le_add h1.1 h3.1, add_le_add h1.2 h3.2⟩
+  have hqy : (qy.1 : ℝ) ≤ Q 1 ∧ Q 1 ≤ (qy.2 : ℝ) := by
+    have h1 := TightPairBounds.stereo_mem (hx 1) 1; have h3 := TightPairBounds.stereo_mem (hx 3) 1
+    simp only [qy, Q, Rat.cast_add]; exact ⟨add_le_add h1.1 h3.1, add_le_add h1.2 h3.2⟩
+  have hdh : (dh : ℝ) ≤ P 0 * Q 0 + P 1 * Q 1 := by
+    simp only [dh, hmx, hmy, Rat.cast_add]
+    exact add_le_add (mulBounds_mem hpx hqx).1 (mulBounds_mem hpy hqy).1
+  have hpxy : (pxy : ℝ) ≤ P 0 ^ 2 + P 1 ^ 2 := by
+    simp only [pxy, px2, py2, Rat.cast_add]
+    exact add_le_add
+      (FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square_mem hpx.1 hpx.2).1
+      (FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square_mem hpy.1 hpy.2).1
+  have hqxy : (qxy : ℝ) ≤ Q 0 ^ 2 + Q 1 ^ 2 := by
+    simp only [qxy, qx2, qy2, Rat.cast_add]
+    exact add_le_add
+      (FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square_mem hqx.1 hqx.2).1
+      (FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval.square_mem hqy.1 hqy.2).1
+  let H (a0 a2 : ℝ) : ℝ :=
+    (c : ℝ) + (c0 : ℝ) * a0 + (c2 : ℝ) * a2 +
+      ((c1 : ℝ) + 2 * (sa : ℝ) * (a0 + a2)) * (X 1 : E3) 2 +
+      ((c3 : ℝ) + 2 * (sa : ℝ) * (a0 + a2)) * (X 3 : E3) 2
+  have hcorner_le (a0 a2 : ℚ) (hlt : (10518 : ℚ) < corner a0 a2) : (10518 : ℝ) < H (a0 : ℝ) (a2 : ℝ) := by
+    have hltR : (10518 : ℝ) < (corner a0 a2 : ℝ) := by exact_mod_cast hlt
+    have hk1 := lin_min_le (k := (c1 : ℝ) + 2 * (sa : ℝ) * ((a0 : ℝ) + (a2 : ℝ))) hz1.1 hz1.2
+    have hk3 := lin_min_le (k := (c3 : ℝ) + 2 * (sa : ℝ) * ((a0 : ℝ) + (a2 : ℝ))) hz3.1 hz3.2
+    have hcast : (corner a0 a2 : ℝ) = (c : ℝ) + (c0 : ℝ) * (a0 : ℝ) + (c2 : ℝ) * (a2 : ℝ) +
+        (if 0 ≤ (c1 : ℝ) + 2 * (sa : ℝ) * ((a0 : ℝ) + (a2 : ℝ))
+          then ((c1 : ℝ) + 2 * (sa : ℝ) * ((a0 : ℝ) + (a2 : ℝ))) * (z1.1 : ℝ)
+          else ((c1 : ℝ) + 2 * (sa : ℝ) * ((a0 : ℝ) + (a2 : ℝ))) * (z1.2 : ℝ)) +
+        (if 0 ≤ (c3 : ℝ) + 2 * (sa : ℝ) * ((a0 : ℝ) + (a2 : ℝ))
+          then ((c3 : ℝ) + 2 * (sa : ℝ) * ((a0 : ℝ) + (a2 : ℝ))) * (z3.1 : ℝ)
+          else ((c3 : ℝ) + 2 * (sa : ℝ) * ((a0 : ℝ) + (a2 : ℝ))) * (z3.2 : ℝ)) := by
+      dsimp only [corner]
+      rw [Rat.cast_add, Rat.cast_add, Rat.cast_add, Rat.cast_add, Rat.cast_mul, Rat.cast_mul,
+        cast_if_le_mul, cast_if_le_mul]
+      simp only [Rat.cast_add, Rat.cast_mul, Rat.cast_ofNat]
+    dsimp only [H] at hk1 hk3 ⊢
+    linarith
+  have hH00 := hcorner_le z0.1 z2.1 h00
+  have hH01 := hcorner_le z0.1 z2.2 h01
+  have hH10 := hcorner_le z0.2 z2.1 h10
+  have hH11 := hcorner_le z0.2 z2.2 h11
+  have hH_lin_a2 (a0 a2 : ℝ) : H a0 a2 = H a0 0 + ((c2 : ℝ) + 2 * (sa : ℝ) * ((X 1 : E3) 2 + (X 3 : E3) 2)) * a2 := by
+    dsimp only [H]; ring
+  have hH_lin_a0 (a0 a2 : ℝ) : H a0 a2 = H 0 a2 + ((c0 : ℝ) + 2 * (sa : ℝ) * ((X 1 : E3) 2 + (X 3 : E3) 2)) * a0 := by
+    dsimp only [H]; ring
+  have hHz2_lo : (10518 : ℝ) < H (z0.1 : ℝ) ((X 2 : E3) 2) := by
+    rw [hH_lin_a2] at hH00 hH01 ⊢
+    exact coupled_linear_bound hz2.1 hz2.2 hH00 hH01
+  have hHz2_hi : (10518 : ℝ) < H (z0.2 : ℝ) ((X 2 : E3) 2) := by
+    rw [hH_lin_a2] at hH10 hH11 ⊢
+    exact coupled_linear_bound hz2.1 hz2.2 hH10 hH11
+  have hH_pt : (10518 : ℝ) < H ((X 0 : E3) 2) ((X 2 : E3) 2) := by
+    rw [hH_lin_a0] at hHz2_lo hHz2_hi ⊢
+    exact coupled_linear_bound hz0.1 hz0.2 hHz2_lo hHz2_hi
+  let u (i j : Fin 5) := 4 - chordSq (X i) (X j)
+  have hu0 (i j : Fin 5) : 0 ≤ u i j := sub_nonneg.mpr (chordSq_le_four _ _)
+  have hr04 := fastResG10_le ht04 (hu0 0 4) (fastNorthPair_mem hx 0).1 (fastNorthPair_mem hx 0).2
+  have hr24 := fastResG10_le ht24 (hu0 2 4) (fastNorthPair_mem hx 2).1 (fastNorthPair_mem hx 2).2
+  have hr14 := fastResG10_le ht14 (hu0 1 4) (fastNorthPair_mem hx 1).1 (fastNorthPair_mem hx 1).2
+  have hr34 := fastResG10_le ht34 (hu0 3 4) (fastNorthPair_mem hx 3).1 (fastNorthPair_mem hx 3).2
+  have hr01 := fastResG10_le hta  (hu0 0 1) (fastDotPair_mem hx 0 1).1 (fastDotPair_mem hx 0 1).2
+  have hr03 := fastResG10_le hta  (hu0 0 3) (fastDotPair_mem hx 0 3).1 (fastDotPair_mem hx 0 3).2
+  have hr12 := fastResG10_le hta  (hu0 1 2) (fastDotPair_mem hx 1 2).1 (fastDotPair_mem hx 1 2).2
+  have hr23 := fastResG10_le hta  (hu0 2 3) (fastDotPair_mem hx 2 3).1 (fastDotPair_mem hx 2 3).2
+  have hr02 := fastResG10_le ht02 (hu0 0 2) (fastDotPair_mem hx 0 2).1 (fastDotPair_mem hx 0 2).2
+  have hr13 := fastResG10_le ht13 (hu0 1 3) (fastDotPair_mem hx 1 3).1 (fastDotPair_mem hx 1 3).2
+  have hE : energy (PotentialId.g10Sharp).potential X = sumPairs (fun i j => (PotentialId.g10Sharp).potential (chordSq (X i) (X j))) := by
+    rw [sumPairs_eq]; rfl
+  have hu04 : u 0 4 = 2 + 2 * (X 0 : E3) 2 := coupled_north_base (X 0)
+  have hu24 : u 2 4 = 2 + 2 * (X 2 : E3) 2 := coupled_north_base (X 2)
+  have hu14 : u 1 4 = 2 + 2 * (X 1 : E3) 2 := coupled_north_base (X 1)
+  have hu34 : u 3 4 = 2 + 2 * (X 3 : E3) 2 := coupled_north_base (X 3)
+  have hA : u 0 1 + u 0 3 + u 1 2 + u 2 3 = 8 + 2 * (P 2 * Q 2 + (P 0 * Q 0 + P 1 * Q 1)) := by
+    dsimp only [u, P, Q]; rw [chord_base_eq_dot, chord_base_eq_dot, chord_base_eq_dot, chord_base_eq_dot]; ring
+  have h02 : u 0 2 = P 0 ^ 2 + P 1 ^ 2 + P 2 ^ 2 := unit_sum_sq_eq (X 0) (X 2)
+  have h13 : u 1 3 = Q 0 ^ 2 + Q 1 ^ 2 + Q 2 ^ 2 := unit_sum_sq_eq (X 1) (X 3)
+  have hsqP : (0 : ℝ) ≤ (P 2 - (pm : ℝ)) ^ 2 := sq_nonneg _
+  have hsqQ : (0 : ℝ) ≤ (Q 2 - (qm : ℝ)) ^ 2 := sq_nonneg _
+  have hge : H ((X 0 : E3) 2) ((X 2 : E3) 2) ≤ energy (PotentialId.g10Sharp).potential X := by
+    rw [hE]
+    simp only [H, c, c0, c1, c2, c3, res, sumPairs, Rat.cast_add, Rat.cast_sub, Rat.cast_mul, Rat.cast_ofNat]
+    have hdh' := mul_le_mul_of_nonneg_left hdh hsa0
+    have hpxy' := mul_le_mul_of_nonneg_left hpxy hs02_0
+    have hqxy' := mul_le_mul_of_nonneg_left hqxy hs13_0
+    have hsqP' := mul_le_mul_of_nonneg_left hsqP hs02_0
+    have hsqQ' := mul_le_mul_of_nonneg_left hsqQ hs13_0
+    dsimp only [P, Q, u, X] at hu04 hu24 hu14 hu34 hA h02 h13 hdh' hpxy' hqxy' hsqP' hsqQ' hr04 hr24 hr14 hr34 hr01 hr03 hr12 hr23 hr02 hr13 ⊢
+    simp only [sub_sub_cancel] at hr04 hr24 hr14 hr34 hr01 hr03 hr12 hr23 hr02 hr13
+    linear_combination hr04 + hr24 + hr14 + hr34 + hr01 + hr03 + hr12 + hr23 + hr02 + hr13 +
+      2 * hdh' + hpxy' + hqxy' + hsqP' + hsqQ' -
+      (s04 : ℝ) * hu04 - (s24 : ℝ) * hu24 - (s14 : ℝ) * hu14 - (s34 : ℝ) * hu34 -
+      (sa : ℝ) * hA - (s02 : ℝ) * h02 - (s13 : ℝ) * h13
+  change energy (PotentialId.g10Sharp).potential tbp < energy (PotentialId.g10Sharp).potential X
+  have htbp : energy (PotentialId.g10Sharp).potential tbp = (10518 : ℝ) := by
+    have := tbp_cast .g10Sharp
+    simpa [tbpQ] using this.symm
+  rw [htbp]
+  exact hH_pt.trans_le hge
+
+end FastCoupledG10
+
 inductive Bound
   | exclude (code : ℕ)
   | upsilon
@@ -503,6 +906,7 @@ inductive Bound
   | shape (φ η : ℚ)
   | determinant (f η : ℚ)
   | coupled (tp tq ta t13 t02 : ℚ)
+  | fastSplit (t04 t24 t14 t34 ta t13 t02 : ℚ)
 
 def Bound.check (p : PotentialId) (b : Block) : Bound → Bool
   | .exclude k => RectangularExclusion.check k b
@@ -520,6 +924,9 @@ def Bound.check (p : PotentialId) (b : Block) : Bound → Bool
   | .shape φ η => checkShapeAll p b φ η
   | .determinant f η => checkDetAll p b f η
   | .coupled tp tq ta t13 t02 => checkCoupledGrouped p b tp tq ta t13 t02
+  | .fastSplit t04 t24 t14 t34 ta t13 t02 => match p with
+    | .g10Sharp => fastCheckSplitG10 b t04 t24 t14 t34 ta t13 t02
+    | _ => false
 
 private theorem bound_sound {p : PotentialId} (b : Block) (c : Bound) (h : c.check p b = true) :
     StrictOnBlock p b := by
@@ -543,6 +950,9 @@ private theorem bound_sound {p : PotentialId} (b : Block) (c : Bound) (h : c.che
   | shape => exact checkShapeAll_sound h
   | determinant => exact checkDetAll_sound h
   | coupled => exact checkCoupledGrouped_sound h
+  | fastSplit =>
+    cases p <;> simp only [Bound.check, Bool.false_eq_true] at h
+    exact fastCheckSplitG10_sound h
 
 inductive Certificate
   | split (axis : Fin 7) (lower upper : Certificate)

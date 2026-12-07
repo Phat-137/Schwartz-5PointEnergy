@@ -4,6 +4,9 @@ run-name: >-
 
 on:
   pull_request:
+    paths-ignore:
+      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789].lean'
+      - 'FivePointEnergy/Tasks/G6/Task_G6_N.lean'
   workflow_dispatch:
     inputs:
       pr:

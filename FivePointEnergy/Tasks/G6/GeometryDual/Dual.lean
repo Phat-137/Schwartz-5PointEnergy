@@ -3,6 +3,7 @@ import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
 
 namespace FivePointEnergy.G6.GeometryDual
 
@@ -157,5 +158,31 @@ theorem productRows {x y a b c d : ℝ}
   · nlinarith only [mul_nonneg (sub_nonneg.mpr hx.2) (sub_nonneg.mpr hy.2)]
   · nlinarith only [mul_nonneg (sub_nonneg.mpr hx.2) (sub_nonneg.mpr hy.1)]
   · nlinarith only [mul_nonneg (sub_nonneg.mpr hx.1) (sub_nonneg.mpr hy.2)]
+
+private theorem unit_sqDistance {n : ℕ} (u v : Fin n → ℝ)
+    (hu : dot u u = 1) (hv : dot v v = 1) :
+    dot (fun i => u i - v i) (fun i => u i - v i) = 2 - 2 * dot u v := by
+  calc
+    _ = dot u u + dot v v - 2 * dot u v := by
+      simp only [dot, Finset.mul_sum, ← Finset.sum_add_distrib, ← Finset.sum_sub_distrib]
+      apply Finset.sum_congr rfl
+      intro i _
+      ring
+    _ = _ := by rw [hu, hv]; ring
+
+/-- The shifted chord base equals two plus twice the sum of the products of coordinates. -/
+theorem pairRow {n : ℕ} (u v : Fin n → ℝ) (hu : dot u u = 1) (hv : dot v v = 1) :
+    4 - dot (fun i => u i - v i) (fun i => u i - v i) - 2 * dot u v = 2 := by
+  rw [unit_sqDistance u v hu hv]
+  ring
+
+/-- A squared distance bound from a unit center gives both radial supporting rows. -/
+theorem radialRows {n : ℕ} (u v : Fin n → ℝ) (hu : dot u u = 1) (hv : dot v v = 1)
+    (radiusSq : ℝ) (h : dot (fun i => u i - v i) (fun i => u i - v i) ≤ radiusSq) :
+    1 - radiusSq / 2 ≤ dot u v ∧ -1 ≤ -dot u v := by
+  have nonneg : 0 ≤ dot (fun i => u i - v i) (fun i => u i - v i) :=
+    Finset.sum_nonneg (fun i _ => mul_self_nonneg (u i - v i))
+  rw [unit_sqDistance u v hu hv] at h nonneg
+  constructor <;> linarith only [h, nonneg]
 
 end FivePointEnergy.G6.GeometryDual

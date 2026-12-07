@@ -62,5 +62,7 @@ example (z : Fin 1 → ℝ) (hz : ∀ i, 0 ≤ z i ∧ z i ≤ 10)
 #print axioms check_sound
 #print axioms roundedRow_sound
 #print axioms productRows
+#print axioms pairRow
+#print axioms radialRows
 
 end FivePointEnergy.G6.GeometryDual

@@ -17,30 +17,6 @@ set_option Elab.async false
 set_option maxRecDepth 12000
 set_option maxHeartbeats 0
 
-theorem part2455 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, true), (1, true), (2, true), (0, false), (0, true), (1, true), (3, true), (4, false), (2, false), (5, true), (6, false), (3, true), (4, true), (6, false), (5, true), (2, false), (1, true), (3, true), (0, false), (5, true), (6, true)]) :=
-  sound _ (.split 2 (.split 2 (.split 4 (.split 1 (.split 3 (.split 6 (.split 0 (.leaf false (.grouped
-    (76185287645/34359738368) (7694631279/8589934592) (64349986621/34359738368))) (.leaf false (.secondMoment
-    (889/512)))) (.leaf false (.grouped (153434642321/68719476736) (32167618007/34359738368)
-    (128197214095/68719476736)))) (.split 6 (.split 0 (.leaf false (.secondMoment (1829/1024))) (.leaf false
-    (.secondMoment (893/512)))) (.leaf false (.grouped (151403715035/68719476736) (32167618007/34359738368)
-    (64643304159/34359738368))))) (.split 2 (.split 0 (.split 6 (.leaf false (.determinant
-    (68380048209/68719476736) (1/16))) (.leaf false (.grouped (37832419545/17179869184)
-    (64327533433/68719476736) (129696493041/68719476736)))) (.leaf false (.secondMoment (893/512)))) (.leaf
-    false (.exclude 5)))) (.split 0 (.split 3 (.leaf false (.secondMoment (1723/1024))) (.leaf false
-    (.secondMoment (1731/1024)))) (.leaf false (.secondMoment (1713/1024))))) (.leaf false (.exclude 5)))
-    (.leaf false (.exclude 5)))
-    (by decide +kernel)
-
-theorem part2456 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, true), (1, true), (2, true), (0, false), (0, true), (1, true), (3, true), (4, false), (2, false), (5, true), (6, false), (3, true), (4, true), (6, false), (5, true), (2, false), (1, true), (3, true), (0, true)]) :=
-  sound _ (.split 4 (.split 5 (.leaf false (.secondMoment (1597/1024))) (.split 3 (.leaf false (.secondMoment
-    (825/512))) (.leaf false (.secondMoment (1651/1024))))) (.leaf false (.secondMoment (815/512))))
-    (by decide +kernel)
-
-theorem part2457 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, true), (1, true), (2, true), (0, false), (0, true), (1, true), (3, true), (4, false), (2, false), (5, true), (6, false), (3, true), (4, true), (6, false), (5, true), (2, true)]) :=
-  sound _ (.split 6 (.split 1 (.leaf false (.secondMoment (1885/1024))) (.leaf false (.secondMoment
-    (225/128)))) (.leaf false (.exclude 5)))
-    (by decide +kernel)
-
 theorem part2458 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, true), (1, true), (2, true), (0, false), (0, true), (1, true), (3, true), (4, false), (2, false), (5, true), (6, false), (3, true), (4, true), (6, true), (2, false), (5, false)]) :=
   sound _ (.split 0 (.split 3 (.leaf false (.secondMoment (745/512))) (.leaf false (.secondMoment (47/32))))
     (.leaf false (.secondMoment (185/128))))

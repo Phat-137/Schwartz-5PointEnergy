@@ -17,60 +17,6 @@ set_option Elab.async false
 set_option maxRecDepth 12000
 set_option maxHeartbeats 0
 
-theorem part389 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, false), (1, true), (2, false), (0, false), (0, false), (3, true), (5, true), (4, false), (6, true), (1, true), (2, true), (0, true), (5, true), (6, true), (4, true), (2, true), (1, true), (3, true), (3, true), (5, true), (6, true), (2, true), (4, false), (1, true), (3, false)]) :=
-  sound _ (.split 0 (.split 6 (.split 2 (.leaf false (.exclude 5)) (.split 5 (.split 4 (.leaf false
-    (.secondMoment (1797/1024))) (.leaf false (.secondMoment (1779/1024)))) (.leaf false (.determinant
-    (70671155561/68719476736) (1/16))))) (.split 2 (.leaf false (.determinant (70136030907/68719476736)
-    (1/16))) (.leaf false (.determinant (69107943515/68719476736) (1/16))))) (.split 6 (.split 2 (.leaf false
-    (.exclude 5)) (.split 5 (.leaf false (.secondMoment (221/128))) (.leaf false (.determinant
-    (69576956519/68719476736) (1/16))))) (.split 5 (.split 2 (.leaf false (.secondMoment (449/256))) (.leaf
-    false (.secondMoment (891/512)))) (.leaf false (.determinant (8585416003/8589934592) (1/16))))))
-    (by decide +kernel)
-
-theorem part390 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, false), (1, true), (2, false), (0, false), (0, false), (3, true), (5, true), (4, false), (6, true), (1, true), (2, true), (0, true), (5, true), (6, true), (4, true), (2, true), (1, true), (3, true), (3, true), (5, true), (6, true), (2, true), (4, false), (1, true), (3, true)]) :=
-  sound _ (.split 0 (.split 6 (.split 2 (.leaf false (.exclude 5)) (.split 5 (.leaf false (.secondMoment
-    (451/256))) (.leaf false (.determinant (8709848557/8589934592) (1/16))))) (.split 5 (.split 2 (.leaf false
-    (.determinant (17334918695/17179869184) (1/16))) (.split 4 (.leaf false (.determinant
-    (34528815699/34359738368) (1/16))) (.leaf false (.secondMoment (1795/1024))))) (.leaf false (.determinant
-    (68807237509/68719476736) (1/16))))) (.split 6 (.split 2 (.leaf false (.exclude 5)) (.split 4 (.leaf false
-    (.secondMoment (453/256))) (.leaf false (.secondMoment (1793/1024))))) (.split 2 (.split 5 (.leaf false
-    (.secondMoment (901/512))) (.leaf false (.determinant (35621086385/34359738368) (1/16)))) (.split 5 (.leaf
-    false (.secondMoment (447/256))) (.leaf false (.determinant (69996549121/68719476736) (1/16)))))))
-    (by decide +kernel)
-
-theorem part391 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, false), (1, true), (2, false), (0, false), (0, false), (3, true), (5, true), (4, false), (6, true), (1, true), (2, true), (0, true), (5, true), (6, true), (4, true), (2, true), (1, true), (3, true), (3, true), (5, true), (6, true), (2, true), (4, true), (3, false), (1, false)]) :=
-  sound _ (.split 6 (.leaf false (.exclude 5)) (.split 6 (.leaf false (.exclude 5)) (.split 6 (.leaf false
-    (.exclude 5)) (.split 0 (.split 2 (.split 1 (.split 0 (.leaf false (.determinant (4392996907/4294967296)
-    (1/16))) (.leaf false (.secondMoment (59/32)))) (.leaf false (.determinant (35683128805/34359738368)
-    (1/16)))) (.split 1 (.leaf false (.grouped (74213383781/34359738368) (57214592897/68719476736)
-    (64907616131/34359738368))) (.leaf false (.determinant (70146038247/68719476736) (1/16))))) (.split 2
-    (.leaf false (.secondMoment (57/32))) (.leaf false (.secondMoment (453/256))))))))
-    (by decide +kernel)
-
-theorem part392 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, false), (1, true), (2, false), (0, false), (0, false), (3, true), (5, true), (4, false), (6, true), (1, true), (2, true), (0, true), (5, true), (6, true), (4, true), (2, true), (1, true), (3, true), (3, true), (5, true), (6, true), (2, true), (4, true), (3, false), (1, true)]) :=
-  sound _ (.split 0 (.split 6 (.split 2 (.leaf false (.exclude 5)) (.split 3 (.leaf false (.secondMoment
-    (1791/1024))) (.leaf false (.secondMoment (1793/1024))))) (.split 2 (.split 5 (.leaf false (.secondMoment
-    (1787/1024))) (.leaf false (.determinant (17899059005/17179869184) (1/16)))) (.split 5 (.leaf false
-    (.secondMoment (1773/1024))) (.leaf false (.determinant (70568484733/68719476736) (1/16)))))) (.split 5
-    (.leaf false (.secondMoment (1703/1024))) (.split 6 (.split 2 (.leaf false (.exclude 5)) (.leaf false
-    (.secondMoment (111/64)))) (.split 2 (.leaf false (.determinant (71002913459/68719476736) (1/16))) (.leaf
-    false (.secondMoment (447/256)))))))
-    (by decide +kernel)
-
-theorem part393 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, false), (1, true), (2, false), (0, false), (0, false), (3, true), (5, true), (4, false), (6, true), (1, true), (2, true), (0, true), (5, true), (6, true), (4, true), (2, true), (1, true), (3, true), (3, true), (5, true), (6, true), (2, true), (4, true), (3, true)]) :=
-  sound _ (.split 1 (.split 6 (.leaf false (.exclude 5)) (.split 6 (.leaf false (.exclude 5)) (.split 6 (.leaf
-    false (.exclude 5)) (.split 0 (.split 5 (.leaf false (.secondMoment (1767/1024))) (.split 2 (.split 0
-    (.leaf false (.determinant (36089971831/34359738368) (1/16))) (.leaf false (.secondMoment (465/256))))
-    (.leaf false (.grouped (73220175967/34359738368) (56873660917/68719476736) (32772090093/17179869184)))))
-    (.split 2 (.leaf false (.secondMoment (1833/1024))) (.leaf false (.secondMoment (1821/1024)))))))) (.split
-    0 (.split 6 (.split 2 (.leaf false (.exclude 5)) (.split 4 (.leaf false (.secondMoment (451/256))) (.leaf
-    false (.secondMoment (893/512))))) (.split 5 (.leaf false (.secondMoment (1763/1024))) (.split 2 (.leaf
-    false (.determinant (70888052319/68719476736) (1/16))) (.leaf false (.determinant (8736920399/8589934592)
-    (1/16)))))) (.split 5 (.leaf false (.secondMoment (853/512))) (.split 6 (.split 4 (.leaf false
-    (.secondMoment (881/512))) (.leaf false (.secondMoment (871/512)))) (.split 2 (.leaf false (.secondMoment
-    (1807/1024))) (.leaf false (.secondMoment (1793/1024))))))))
-    (by decide +kernel)
-
 theorem part394 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, false), (1, true), (2, false), (0, false), (0, false), (3, true), (5, true), (4, true), (1, false), (6, false)]) :=
   sound _ (.leaf false (.exclude 5))
     (by decide +kernel)

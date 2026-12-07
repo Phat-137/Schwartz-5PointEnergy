@@ -190,23 +190,4 @@ theorem part387 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6
     (1/16))))))
     (by decide +kernel)
 
-theorem part388 : StrictOnBlock .g3 (boxAt [(3, true), (4, false), (5, true), (6, false), (1, true), (2, false), (0, false), (0, false), (3, true), (5, true), (4, false), (6, true), (1, true), (2, true), (0, true), (5, true), (6, true), (4, true), (2, true), (1, true), (3, true), (3, true), (5, true), (6, true), (2, true), (4, false), (1, false)]) :=
-  sound _ (.split 6 (.leaf false (.exclude 5)) (.split 6 (.leaf false (.exclude 5)) (.split 6 (.leaf false
-    (.exclude 5)) (.split 2 (.split 0 (.split 1 (.split 1 (.split 5 (.leaf false (.grouped
-    (73341017165/34359738368) (60109964571/68719476736) (130779395027/68719476736))) (.split 3 (.split 4
-    (.leaf false (.grouped (147564517231/68719476736) (14984541009/17179869184) (130815817955/68719476736)))
-    (.leaf false (.grouped (147862067259/68719476736) (14984541009/17179869184) (130553406901/68719476736))))
-    (.leaf false (.grouped (145692004155/68719476736) (14984541009/17179869184) (4117686707/2147483648)))))
-    (.leaf false (.determinant (69063382217/68719476736) (1/16)))) (.leaf false (.determinant
-    (69944980207/68719476736) (1/16)))) (.split 1 (.split 5 (.leaf false (.secondMoment (1985/1024))) (.split
-    3 (.leaf false (.secondMoment (1957/1024))) (.leaf false (.secondMoment (989/512))))) (.leaf false
-    (.determinant (34269761455/34359738368) (1/16))))) (.split 0 (.split 1 (.split 3 (.split 5 (.leaf false
-    (.secondMoment (1849/1024))) (.leaf false (.grouped (147722931441/68719476736) (14271561387/17179869184)
-    (65275865085/34359738368)))) (.leaf false (.grouped (145692004155/68719476736) (57214592897/68719476736)
-    (16448800997/8589934592)))) (.leaf false (.determinant (68746222191/68719476736) (1/16)))) (.split 5
-    (.leaf false (.grouped (37263975491/17179869184) (14261365363/17179869184) (64672827387/34359738368)))
-    (.split 1 (.leaf false (.grouped (37263975491/17179869184) (14271561387/17179869184)
-    (32390062787/17179869184))) (.leaf false (.determinant (17710202801/17179869184) (1/16))))))))))
-    (by decide +kernel)
-
 end FivePointEnergy.Tasks.G6.Batches.g3_root0_1023031

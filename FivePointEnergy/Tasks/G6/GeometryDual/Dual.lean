@@ -1,9 +1,13 @@
-import Mathlib.Basic.Real.Basic
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Rat.Cast.Order
+module
+
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 namespace FivePointEnergy.G6.GeometryDual
 
@@ -21,6 +25,22 @@ structure Term (K : Type*) (n : ℕ) where
 
 def dot {n : ℕ} (u v : Fin n → K) : K :=
   ∑ i, u i * v i
+
+def sparse {n : ℕ} (entries : List (Fin n × ℚ)) (i : Fin n) : ℚ :=
+  entries.foldr (fun entry total => (if i = entry.1 then entry.2 else 0) + total) 0
+
+theorem dot_sparse {n : ℕ} (entries : List (Fin n × ℚ)) (z : Fin n → ℝ) :
+    dot (fun i => (sparse entries i : ℝ)) z =
+      (entries.map fun entry => (entry.2 : ℝ) * z entry.1).sum := by
+  induction entries with
+  | nil => simp [dot, sparse]
+  | cons e es ih =>
+    rcases e with ⟨j, a⟩
+    simp only [sparse, List.foldr_cons, Rat.cast_add, add_mul, Finset.sum_add_distrib,
+      List.map_cons, List.sum_cons, dot] at ih ⊢
+    rw [ih]
+    congr 1
+    simp [apply_ite]
 
 def Term.valid {n : ℕ} (z : Fin n → K) (t : Term K n) : Prop :=
   0 ≤ t.multiplier ∧ t.row.rhs ≤ dot t.row.weights z

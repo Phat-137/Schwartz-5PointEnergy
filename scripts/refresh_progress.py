@@ -330,6 +330,14 @@ CUBIC_1133023_REUSE_COMMIT = "6af2568ea839b5647ba14b6d5ed501e2f79d3479"
 SAME_PATH_REUSE_COMMIT = "1e231cee56b8157a5acdfce4ff62f00bd1657ff2"
 DIRECT_ADOPTION_COMMITS = (CUBIC_REUSE_COMMIT, CUBIC_1133023_REUSE_COMMIT, SAME_PATH_REUSE_COMMIT)
 ADOPTED_PROOF_FILES = {
+    (338, 336): {
+        f"{G6_BATCHES}/g3_root0_1023031.lean",
+        f"{G6_BATCHES}/g3_root0_1023031/",
+    },
+    (339, 328): {
+        f"{G6_BATCHES}/g10Sharp_root0_1023120.lean",
+        f"{G6_BATCHES}/g10Sharp_root0_1023120/",
+    },
     (178, 174): {
         f"{HEIGHT_BATCH}.lean",
         f"{HEIGHT_BATCH}/Horizontal.lean",
@@ -470,7 +478,15 @@ def read_contributors(pulls, output, repo, revision):
         head_repo = pull["head"]["repo"]
         if head_repo and head_repo["full_name"].casefold() == REPO.casefold():
             by_reference[pull["head"]["ref"]] = pull["merge_commit_sha"]
+    source_authors = {}
+    pull_by_number = {pull["number"]: pull for pull in pulls}
     for (adaptation, original), paths in ADOPTED_PROOF_FILES.items():
+        if adaptation in by_reference and original not in by_reference and original in pull_by_number:
+            source = pull_by_number[original].get("user")
+            if source and source["type"] == "User":
+                reference = f"source-pr-{original}"
+                by_reference[original] = reference
+                source_authors[reference] = source
         if adaptation in by_reference and original in by_reference:
             for path in sorted(paths):
                 if path.endswith("/"):
@@ -481,7 +497,7 @@ def read_contributors(pulls, output, repo, revision):
                 for file in files:
                     adopted_changes.setdefault(file, {})[by_reference[adaptation]] = by_reference[original]
     counts = retained_lean_lines(repo, revision, adopted_changes)
-    direct = counts.keys() - merged.keys()
+    direct = counts.keys() - merged.keys() - source_authors.keys()
     delegated = direct & HOST_DELEGATED_COMMITS
     direct_authors = dict(commit_authors(revision, direct - delegated))
     if delegated:
@@ -490,7 +506,7 @@ def read_contributors(pulls, output, repo, revision):
     totals = Counter()
     merged_prs = Counter()
     for sha, lines in counts.items():
-        user = merged.get(sha) or direct_authors.get(sha)
+        user = merged.get(sha) or source_authors.get(sha) or direct_authors.get(sha)
         if user and user["type"] == "User":
             authors.setdefault(user["id"], user)
             totals[user["id"]] += lines

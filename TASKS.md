@@ -170,6 +170,8 @@ G4-4 的三个指数段和 G4-9 的两侧均已验收并合并。中段的双割
 
 平五次势的 962 个同型文件和锐十次势 `0133120` 的 48 份见证统一使用已验证的稀疏检查与端点等式。原见证参数和 `BatchComparison` 保持一致，整势验收使用新发布的整根归档。六次势 `1023020` 的闭盒证书已压缩到 29681 叶。 [平五次势三根验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/47996864589) · [锐十次势 0133120](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/47998402692) · [六次势 1023020](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48000955298)
 
+六次势 `0023120` 已压缩到 22985 叶。`1133120` 的四次、六次和三次势证书分别压缩到 16104、20263 和 46511 叶。四个整根比较均已通过，整势汇总使用对应的新归档。 [六次势 0023120](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48001068117) · [六次势 1133120](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48001479549) · [四次势 1133120](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48001509789) · [三次势 1133120](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48001517749)
+
 在 A 和 B− 分别调用 `Regional.retained_of_remaining` 与 `strictOnBlock_of_retained`，将两块的结论传给 `Regional.fullDomain_of_two_blocks`，即可得到该势的 `FullDomainComparison`。剩余子树继续采用[整盒判据](执行说明/G6.md#普通母根的整盒解析证明)和[首坐标截断](执行说明/G6.md#五个势的首坐标截断)。双锐势直接调用[竞争区全域定理](FivePointEnergy/Tasks/G6/Task_G6_10.lean)。剩余节点使用适用的 C1、C2、C3 与数值能量叶。已验收的 `ReducedCoverage.Region.covers` 将每个实际目标点映入保留闭盒。`retained_on_both_roots` 核对三次势在 $x_0=2$ 的共有面。`strictOnBlock_of_retained` 汇合每块的 `RetainedComparisons`，`fullDomain_of_blocks` 或 `fullDomain_of_retained` 汇成整势比较，G6-5 用 `calculation_of_retained` 接入五势总结果。 [已证覆盖与汇总](FivePointEnergy/Tasks/G6/ReducedCoverage.lean)
 
 轻量叶盒成批交付，每批的 `BatchComparison` 给出所列路径的解码等式和 `StrictOnBlock`。独立重计算沿用单片的 `leaf_decoded`、`replayed` 和 `proof`。 [叶盒与整势题面](FivePointEnergy/TaskStatements/G6.lean) · [单片验收](#保留分片清单)

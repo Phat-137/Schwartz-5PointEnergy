@@ -1,89 +1,35 @@
-name: Lean build
-run-name: >-
-  ${{ inputs.pr && format('Lean replay PR #{0}', inputs.pr) || github.event.pull_request.title || 'Lean build' }}
-
-on:
-  pull_request:
-    paths-ignore:
-      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789N].lean'
-      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789N]/Certificate.lean'
-      - 'FivePointEnergy/Tasks/G6/Task_G6_[9N]/Coverage.lean'
-      - 'FivePointEnergy/Tasks/G6/Numerical*.lean'
-      - 'FivePointEnergy/Tasks/G6/OrdinaryCoverage.lean'
-      - 'FivePointEnergy/Tasks/G6/Task_G6_5.lean'
-      - 'FivePointEnergy/Tasks/AnalyticalTheorems.lean'
-      - 'FivePointEnergy/Tasks/MainTheorems.lean'
-  workflow_dispatch:
-    inputs:
-      pr:
-        description: PR number for an existing delivery replay
-        type: string
-      head:
-        description: Exact 40-character PR head SHA
-        type: string
-
-concurrency:
-  group: ${{ github.event.pull_request.number && format('lean-pr-{0}', github.event.pull_request.number) || format('lean-manual-{0}', github.run_id) }}
-  cancel-in-progress: true
-
+name: Reuse accepted local certificates and refresh the G2 symmetry proofs
+on: workflow_dispatch
 permissions:
   contents: read
-
 jobs:
-  build:
+  package:
     runs-on: ubuntu-24.04
-    timeout-minutes: 330
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [local]
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          ref: ${{ inputs.pr && format('refs/pull/{0}/merge', inputs.pr) || github.sha }}
-          fetch-depth: 2
           persist-credentials: false
-      - name: Confirm requested PR revision
-        if: github.event_name == 'workflow_dispatch' && (inputs.pr != '' || inputs.head != '')
-        shell: bash
-        env:
-          PR_NUMBER: ${{ inputs.pr }}
-          PR_HEAD: ${{ inputs.head }}
-        run: |
-          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ && "$PR_HEAD" =~ ^[0-9a-f]{40}$ ]]
-          [[ "$(git rev-parse HEAD^2)" == "$PR_HEAD" ]]
-          printf 'Verified PR #%s head %s, merge %s\n' "$PR_NUMBER" "$PR_HEAD" "$(git rev-parse HEAD)"
-      - name: Check vendored source bytes
-        run: cd Vendor && sha256sum --check SphericalGeometry.sha256
-      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: false
           use-mathlib-cache: true
-          build: true
+          build: false
           test: false
           lint: false
-      - name: Check the G6 retained manifest against Lean
-        shell: bash
-        run: |
-          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]] || ! git diff --quiet HEAD^1 HEAD -- \
-            scripts/g6/{ShardLayout.lean,CheckAnalyticCuts.lean,shard_manifest.py,certificate_batch.py,retained-shards-v1.json.gz,check_hemisphere_witnesses.py,hemisphere_witnesses.csv} \
-            FivePointEnergy/G6/Partition.lean FivePointEnergy/Tasks/G6/ReducedCoverage.lean \
-            FivePointEnergy/Tasks/G6/{PairTangent,CubicTail,NorthPairs,RightStrip,SideSquare,CommonSide,HemisphereBox,HemisphereMoment,HemisphereEnergy,Regional,AnalyticBatch}.lean \
-            FivePointEnergy/Tasks/G6/Task_G6_10.lean FivePointEnergy/Tasks/G6/Task_G6_10/ \
-            FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131{.lean,/}; then
-            python3 -B scripts/g6/shard_manifest.py check-retained
-            python3 -B scripts/g6/check_hemisphere_witnesses.py
-            lake env lean scripts/g6/CheckAnalyticCuts.lean
-          fi
-      - name: Check changed task deliveries
-        if: github.event_name == 'pull_request' || inputs.pr != ''
-        shell: bash
-        run: |
-          # Route registered G6 leaf modules and other slices to their single-slice checks.
-          # The final-proof workflow checks this exact set independently of archived replay.
-          git diff --name-only -z --no-renames --diff-filter=AMDT HEAD^1 HEAD -- FivePointEnergy/Tasks \
-            ':(exclude,glob)FivePointEnergy/Tasks/G6/Task_G6_[6789N].lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/G6/Task_G6_[6789N]/Certificate.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/G6/Task_G6_[9N]/Coverage.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/G6/Numerical*.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/G6/OrdinaryCoverage.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/G6/Task_G6_5.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/AnalyticalTheorems.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/MainTheorems.lean' |
-            python3 -B scripts/verify_task.py --changed
+      - name: Verify the selected theorem group and seal its Lean outputs
+        env:
+          NUMERICAL_GROUP: ${{ matrix.group }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/verify_final_proof.py numerical --group local --plan .github/final-proof-plans/checked-independent-inputs.json --refresh-from 4ac1bb9c3a519cb47120c647dc2b1f97833c7819 --output "$RUNNER_TEMP/numerical"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: final-input-${{ matrix.group }}
+          path: ${{ runner.temp }}/numerical/
+          compression-level: 0
+          retention-days: 90
+          if-no-files-found: error

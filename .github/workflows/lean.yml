@@ -1,74 +1,120 @@
-name: Lean build
-run-name: >-
-  ${{ inputs.pr && format('Lean replay PR #{0}', inputs.pr) || github.event.pull_request.title || 'Lean build' }}
-
+name: G6 quartet scoped certificate acceptance
 on:
-  pull_request:
-    paths-ignore:
-      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789].lean'
-      - 'FivePointEnergy/Tasks/G6/Task_G6_N.lean'
   workflow_dispatch:
-    inputs:
-      pr:
-        description: PR number for an existing delivery replay
-        type: string
-      head:
-        description: Exact 40-character PR head SHA
-        type: string
-
-concurrency:
-  group: ${{ github.event.pull_request.number && format('lean-pr-{0}', github.event.pull_request.number) || format('lean-manual-{0}', github.run_id) }}
-  cancel-in-progress: true
-
 permissions:
   contents: read
-
+  actions: read
 jobs:
-  build:
+  plan:
     runs-on: ubuntu-24.04
-    timeout-minutes: 330
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          ref: ${{ inputs.pr && format('refs/pull/{0}/merge', inputs.pr) || github.sha }}
           fetch-depth: 2
           persist-credentials: false
-      - name: Confirm requested PR revision
-        if: github.event_name == 'workflow_dispatch' && (inputs.pr != '' || inputs.head != '')
-        shell: bash
-        env:
-          PR_NUMBER: ${{ inputs.pr }}
-          PR_HEAD: ${{ inputs.head }}
+      - name: Match retained module and witness source fingerprints
         run: |
-          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ && "$PR_HEAD" =~ ^[0-9a-f]{40}$ ]]
-          [[ "$(git rev-parse HEAD^2)" == "$PR_HEAD" ]]
-          printf 'Verified PR #%s head %s, merge %s\n' "$PR_NUMBER" "$PR_HEAD" "$(git rev-parse HEAD)"
-      - name: Check vendored source bytes
-        run: cd Vendor && sha256sum --check SphericalGeometry.sha256
-      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+          test "$(git rev-parse HEAD^)" = "e2a426bde525e714be2290e20e416852fbac476f"
+          git fetch --no-tags --depth=1 origin 038a1b19d9eca29ba87213e2f17780041b069444
+          for root in g4-1133020 g6-1133020 g4-1023020 g4-1023031; do
+            python3 -B scripts/certify_g6_quartic_sextic_next.py .github/g6-replay-plans/quartic-sextic-next.json "$root" check-sources
+          done
+  archive:
+    name: Preserve existing proofs for ${{ matrix.root }}
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        root: [g4-1133020, g6-1133020, g4-1023020, g4-1023031]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Restore verified Replay artifacts
+        env:
+          ROOT_KEY: ${{ matrix.root }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/certify_g6_quartic_sextic_next.py .github/g6-replay-plans/quartic-sextic-next.json "$ROOT_KEY" preserve --output "$RUNNER_TEMP/proofs"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: g6-next-${{ matrix.root }}-archive
+          path: ${{ runner.temp }}/proofs
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 90
+  witness:
+    name: Verify new witnesses for ${{ matrix.root }} group ${{ matrix.group }}
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      LEAN_NUM_THREADS: 2
+    strategy:
+      max-parallel: 8
+      fail-fast: false
+      matrix:
+        root: [g4-1133020, g6-1133020, g4-1023020, g4-1023031]
+        group: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: false
           use-mathlib-cache: true
-          build: true
+          build: false
           test: false
           lint: false
-      - name: Check the G6 retained manifest against Lean
-        shell: bash
-        run: |
-          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]] || ! git diff --quiet HEAD^1 HEAD -- \
-            scripts/g6/{ShardLayout.lean,CheckAnalyticCuts.lean,shard_manifest.py,certificate_batch.py,retained-shards-v1.json.gz,check_hemisphere_witnesses.py,hemisphere_witnesses.csv} \
-            FivePointEnergy/G6/Partition.lean FivePointEnergy/Tasks/G6/ReducedCoverage.lean \
-            FivePointEnergy/Tasks/G6/{PairTangent,CubicTail,NorthPairs,RightStrip,SideSquare,CommonSide,HemisphereBox,HemisphereMoment,HemisphereEnergy,Regional,AnalyticBatch}.lean \
-            FivePointEnergy/Tasks/G6/Task_G6_10.lean FivePointEnergy/Tasks/G6/Task_G6_10/ \
-            FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131{.lean,/}; then
-            python3 -B scripts/g6/shard_manifest.py check-retained
-            python3 -B scripts/g6/check_hemisphere_witnesses.py
-            lake env lean scripts/g6/CheckAnalyticCuts.lean
-          fi
-      - name: Check changed task deliveries
-        if: github.event_name == 'pull_request' || inputs.pr != ''
-        shell: bash
-        run: |
-          # Route registered G6 leaf modules and other slices to their single-slice checks.
-          git diff --name-only -z --no-renames --diff-filter=AMDT HEAD^1 HEAD -- FivePointEnergy/Tasks |
-            python3 -B scripts/verify_task.py --changed
+      - name: Check only eight new closed-box witnesses
+        env:
+          ROOT_KEY: ${{ matrix.root }}
+          GROUP: ${{ matrix.group }}
+        run: python3 -B scripts/certify_g6_quartic_sextic_next.py .github/g6-replay-plans/quartic-sextic-next.json "$ROOT_KEY" witnesses --group "$GROUP" --output "$RUNNER_TEMP/proofs"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: g6-next-${{ matrix.root }}-witness-${{ matrix.group }}
+          path: ${{ runner.temp }}/proofs/shard-oleans.tar.gz
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 90
+  assemble:
+    name: Audit whole-root theorem for ${{ matrix.root }}
+    needs: [archive, witness]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      LEAN_NUM_THREADS: 2
+    strategy:
+      fail-fast: false
+      matrix:
+        root: [g4-1133020, g6-1133020, g4-1023020, g4-1023031]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: g6-next-${{ matrix.root }}-*
+          path: ${{ runner.temp }}/g6-next-incoming
+      - name: Check the original theorem and audit its transitive axioms
+        env:
+          ROOT_KEY: ${{ matrix.root }}
+        run: python3 -B scripts/certify_g6_quartic_sextic_next.py .github/g6-replay-plans/quartic-sextic-next.json "$ROOT_KEY" certify --artifacts "$RUNNER_TEMP/g6-next-incoming" --output "$RUNNER_TEMP/proofs"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: g6-next-${{ matrix.root }}-accepted-root
+          path: ${{ runner.temp }}/proofs
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 90

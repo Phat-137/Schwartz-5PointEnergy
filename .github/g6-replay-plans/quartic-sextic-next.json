@@ -1,0 +1,9559 @@
+{
+  "g4-1133020": {
+    "root": "1133020",
+    "old": 19515,
+    "leafCounts": [
+      10222
+    ],
+    "search": {
+      "denseMoments": 133
+    },
+    "normalizedReplaySource": {
+      "Replay00": "555e1f66aee38fd19011e85cd80127bfbbcced45eb3c98bd5966af44a932bd50",
+      "Replay01": "8ece42b302e4e17ff4d69e0499bddf2d36155aefd47b1f86ea773b72e4d09811",
+      "Replay02": "73af675b534684a4733af1a89d3aa35d55cb7e44c72e92c57cf22e57ca203f80",
+      "Replay03": "f276013c9f0792f1363b0e2553faff0008fbbe17104b641c2a7631a763eb3d5c",
+      "Replay04": "ca6ee880fac39501283b956550178ad2e36468e84ab3580f2d1671940e9e771e",
+      "Replay05": "dd4714c120f53b652b066d42803f9dda7e0bc248cfe237259bd85d2d4d9956fb",
+      "Replay06": "b94aee85b4e579a24a34fe7d4978e4247017eb3fb945ed126fe6c55d59956c4b",
+      "Replay07": "a8bc622e437f8f2c71703a48dde975f9af57b544f97147f9b5ff15498f6cbf98",
+      "Replay08": "a7befb530ee40c2911073d12c7121b71d0f3f48de2f55aca0a994c9579271ec9",
+      "Replay09": "97a7cc4a57c2b73cb5d4076e93d87f279827df9da42fba3db57a87c26b5a9977",
+      "Replay10": "0f7ebf9f285c484e011ef23e74b74067bc365dcd0bc6cbb0e343a1389a484a68",
+      "Replay100": "b632c1a13fdb98ddd4336b243f22b3a6c0a67a966a535c93097214de8ce72dd6",
+      "Replay101": "226925fe8d4d2ed20e7050fc8d9fa60e5463ccc7fa5e59b8387bf57b2bf36b15",
+      "Replay102": "287299ec7874e48ab66b154f0bf6aae90edf4267558241388be17db316424a24",
+      "Replay12": "0239ab62a5918077b715e9915066dd61567a0c4c74a9dd0bda8976c738fd396f",
+      "Replay13": "a0100f0cb54932882b83de862a70b0af4b1e23a683faa198575854728dba5a9e",
+      "Replay17": "b8f3c7b2f873b356a3210b192623cd9f7d8c35a9e9643843237118b9cde6f6ad",
+      "Replay18": "8044dd9da3b154e7559f300cfaa6ab4bf73bff9c648c5323590406580b8a59ff",
+      "Replay19": "9dff63da7d635d23dbbff047e0af18c61ab3d0b8756d75abe62b01e0810f0ed3",
+      "Replay20": "14eddff029d590150701443593e3dd5e6982ecbe85391ab6dd52f3d4a995a346",
+      "Replay21": "c67e07b6ab90317e35089b0fefa79d28c90f1f796b1573664ebedc14803245fe",
+      "Replay22": "ec234a328f11e19b60afb5e1415d4671816e8831443b703483824a735ba4a766",
+      "Replay23": "4f76bc12889b7b8875fe1f7c829f1ff403b81ede8174efe924031bf76fec1a77",
+      "Replay24": "850281f3408906780ec7918fe57451d413c3d3fc063bf9f8342b2b9f97dfae43",
+      "Replay25": "488460288037b5bd3a17adbe63a3c20965fe3fd061bf10422ce6586e1e99292b",
+      "Replay27": "38e546510bd50f221d1c3f52fa283416cfe7cef7e8f229bf50c46294f046ad02",
+      "Replay28": "c1517edac1f6d09a831a31d0e5cf8378ab2332e2cb5f30dcc2c9ede7de44d40b",
+      "Replay30": "55b1fc33c66997470ef020d21da222ac5737eb68dd26c933fec36c5964635fbd",
+      "Replay31": "146cd6e53e8da962db503b91acb86685277e663cfcfe79058d0efd38aafd9f34",
+      "Replay32": "fc15e91bf6df69a3e65de11a9d5f3a0774ca6ad0a48a8871c9e55dd4bf107e72",
+      "Replay33": "ea0c10acb46eee33b49c71769fdf03b704fd28fe98c3c3cea9da21a6c6f3d76a",
+      "Replay34": "f0626d0e574d19d7b93fb72357a24f53f40793956bcaa0937d8fbfe636ea75ce",
+      "Replay35": "29d58f6f302f1de458e24d421c7138d325bf93bcdb46f50c0b95f10f5775e7df",
+      "Replay36": "4be381413dec95d39935bfdf67c67e24e5717df375bb94526a5ffc32b80b0ff7",
+      "Replay39": "79fdd4ce38508fb8f3a61a747d541338c161e51d83f586487237b62488d7f332",
+      "Replay40": "ac6b3fad7fae933263464bea1d327be0958e9fee490263e99801b160a3a73daf",
+      "Replay41": "8a6b782fc45cfe1060e68d8406080ec7b51a650da7a8888bf3f552ea818e50eb",
+      "Replay42": "06301189e986c9f4b60aec020c01c83f388366d2ce72b81cb778364a5415bd7b",
+      "Replay43": "835d7c4b189bc2bd76e41c6d02d024ade526d6f789d8e0588d6406b15a55f310",
+      "Replay44": "354115ceceaddce62f57c8e9ec2da9ab1c65336b8da00ab1948e4757e5688ce2",
+      "Replay55": "5c02d1f7f44bbaa57bb1ff2d83a99fb5b2cd85e755381964fefed2cb11c319f0",
+      "Replay56": "69e5453804ecd87b7beba0446b8969976bb4226c0761d985a3248f30538a0cc7",
+      "Replay57": "516424323f940ea2a48339df0583f2e3b7516fb6035cb3083d9b815a3931531c",
+      "Replay58": "91ca8288cdb6af48341d2e82c382d3f2121d220ef04a04540f5ac13590a4dfff",
+      "Replay59": "e1d1f1709952ff587fe959bc66709df4c6b5709cee7e1e88e652c07d385c8965",
+      "Replay60": "297c28c0604b62b9b484e48ec8fc532da1d0df1d215d7a2ac12da4b9aa9e6434",
+      "Replay62": "5c8e17e427482269cf8c6de8a38aea1453f59437c21ed76f997605dbcee54838",
+      "Replay63": "0f7a3d50a25b1c8cee7e2a863911f7a95efe34153e4ff7e5ea94f0e543d0168c",
+      "Replay64": "3feb4a3321537f9e2872b27808313368ceda100bd0853d76f0edb2657f38cdee",
+      "Replay65": "b144eee1fd7579ffeb3e0fa2313c00c679a5113a72fca389ab0260dbe634c059",
+      "Replay66": "2c7f7eb698a73a9ffe890c1936ad603598200e9d1dec6651b4d4dffa7e246f8b",
+      "Replay67": "b38a685a7eeffa28bacd08794302191cac8285f99fd682274f24dc4522ee3980",
+      "Replay68": "a82c977a32bcac8e6188152e01793cffe32fdab4c7e714ad3cf15540f1d7796b",
+      "Replay74": "7da68d54fae7cd62e0730aa39d4c317c36d42ea0d9db65f7887b07aa58289e3c",
+      "Replay75": "ffce8b4957fe59d982b7c5911acc73b5fffb73100e70290b7ce827e83dbe116d",
+      "Replay76": "097683eece0f5f6a1fd2359d4b40eff706e8a1b48f3878c38bb27a570f995706",
+      "Replay77": "f919a092282ba739c0a49e6d84be25748f8a577b44f8c26142f452a99137c0db",
+      "Replay78": "631e5be0816c00c0a52ed10ae1bc24c6ddedd3e37218bcf12cb3ed330157a38f",
+      "Replay89": "78cc04c2cc818319f912b4380b84ab188172d08147ef3612981837d07cb91662",
+      "Replay92": "f88f8a4c5aa7c54dfeb7bf3d8625d135356e485994078b27c39accca1426a028",
+      "Replay93": "0c803e200561707a889f373e99f8376d820ff995525791ea41cc38dbebe1ae92",
+      "Replay98": "ae2a28b0b85523015318e1014cdc498bb3e3e14e3ee31a9218af69afee7cb764",
+      "Replay99": "729df2c086ffafd3c3d08d041890efa85872fc5ef57b42a0736af2628cdcea29"
+    },
+    "witnesses": [
+      {
+        "id": 0,
+        "module": "DualBatch000",
+        "sourceDigest": "93dad89dcdef528a6ce11529caf7e041202a3b0723df1866faf66d24870bd27a",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "oldLeaves": 1700,
+        "activeRows": 40
+      },
+      {
+        "id": 1,
+        "module": "DualBatch001",
+        "sourceDigest": "11d2718adaa46daa7d0a69ccc1b2b6b05840ef2461dda7027038b34ba1f06001",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "oldLeaves": 890,
+        "activeRows": 40
+      },
+      {
+        "id": 2,
+        "module": "DualBatch002",
+        "sourceDigest": "c54ad29fd4d4833a79c74c289d663a4f130c9ee3a97141d63956c63eec19657c",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "oldLeaves": 785,
+        "activeRows": 40
+      },
+      {
+        "id": 3,
+        "module": "DualBatch003",
+        "sourceDigest": "514ca8c825740ad1c6eb34a1d6e919b4d1cb758603111d1ffe525dab95ad9d94",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "oldLeaves": 608,
+        "activeRows": 38
+      },
+      {
+        "id": 4,
+        "module": "DualBatch004",
+        "sourceDigest": "9a1c70d1bab87f92602f1c6c680623bdb3196e04435e53fb7bafcd318831046c",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 513,
+        "activeRows": 43
+      },
+      {
+        "id": 5,
+        "module": "DualBatch005",
+        "sourceDigest": "d07f829d12cc99b6264bf3d738a3c8e7c9c5e804f57af6cddbf5a6bb024dc298",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "oldLeaves": 493,
+        "activeRows": 44
+      },
+      {
+        "id": 6,
+        "module": "DualBatch006",
+        "sourceDigest": "c0e8f89dda949407f17614937e7c5af8a2418984386eb1b4b92c78feb32e5de4",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "oldLeaves": 458,
+        "activeRows": 43
+      },
+      {
+        "id": 7,
+        "module": "DualBatch007",
+        "sourceDigest": "986bef85e817b7bed46bb331a206eae647b600848fa502313f38ed898992d396",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "oldLeaves": 399,
+        "activeRows": 44
+      },
+      {
+        "id": 8,
+        "module": "DualBatch008",
+        "sourceDigest": "8202a0267228a5577c604adfc76ceb6817fdd2f9c6fa9e199ea0dde4b6089704",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 373,
+        "activeRows": 41
+      },
+      {
+        "id": 9,
+        "module": "DualBatch009",
+        "sourceDigest": "adc420a7d68cc650932eb684c8c6d02babe0cfe40d8f8a4f5912aa6d961995b9",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "oldLeaves": 346,
+        "activeRows": 37
+      },
+      {
+        "id": 10,
+        "module": "DualBatch010",
+        "sourceDigest": "29a140c09f48ae68634ca838d0744faf74ef6231d0438453d89f81db0190093d",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "oldLeaves": 340,
+        "activeRows": 42
+      },
+      {
+        "id": 11,
+        "module": "DualBatch011",
+        "sourceDigest": "173bd6e3d9305cd8933786ee0d4752e98d84185eeef8cb367e719ea65bf0bcc3",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "oldLeaves": 313,
+        "activeRows": 37
+      },
+      {
+        "id": 12,
+        "module": "DualBatch012",
+        "sourceDigest": "c54f156c9b6916b476d66698814f9998ffb35a5c9a93b3c1e9d930811fafea52",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "oldLeaves": 311,
+        "activeRows": 42
+      },
+      {
+        "id": 13,
+        "module": "DualBatch013",
+        "sourceDigest": "8e605b021a3b3d698d6e8e356cbfd0683a4ca7ae665a4ec257e0037ed5c9ef34",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "oldLeaves": 305,
+        "activeRows": 40
+      },
+      {
+        "id": 14,
+        "module": "DualBatch014",
+        "sourceDigest": "ec591e1976690c4e8883ed79b65565f0ece4f66cf2479d8bbf49843d3d66da8e",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "oldLeaves": 264,
+        "activeRows": 40
+      },
+      {
+        "id": 15,
+        "module": "DualBatch015",
+        "sourceDigest": "5ab020b74cb888af8273d903f25d4b5f25604bc3fbe22670329cda8eb57f3fea",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 238,
+        "activeRows": 39
+      },
+      {
+        "id": 16,
+        "module": "DualBatch016",
+        "sourceDigest": "e3995478f71d8170cba0802fdb6dc1771fa3e8cf98c7b20413ab04cbcceaec39",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "oldLeaves": 215,
+        "activeRows": 42
+      },
+      {
+        "id": 17,
+        "module": "DualBatch017",
+        "sourceDigest": "1ab7a9a28a375a564de84a9c663bc9c0f3fa5179ddfbcd7403e63db785e84d47",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "oldLeaves": 181,
+        "activeRows": 39
+      },
+      {
+        "id": 18,
+        "module": "DualBatch018",
+        "sourceDigest": "eb6042dc089cea5e48d15d01ef72c5f776775d0a47f50fd5a74f9484f361c390",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "oldLeaves": 141,
+        "activeRows": 38
+      },
+      {
+        "id": 19,
+        "module": "DualBatch019",
+        "sourceDigest": "fd5c7ccde94a4542a00fa0920a7055d12850058883fa80e487d22cb4b4b2d9e6",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "oldLeaves": 124,
+        "activeRows": 38
+      },
+      {
+        "id": 20,
+        "module": "DualBatch020",
+        "sourceDigest": "404d4e8239f828326099364d091f687f38956a8639533caddbcc84165d91ef6a",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "oldLeaves": 110,
+        "activeRows": 38
+      },
+      {
+        "id": 21,
+        "module": "DualBatch021",
+        "sourceDigest": "8a202626421973392f3a4ba45639f35745441cfef7ca7c541d208f2cee4b5c66",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "oldLeaves": 82,
+        "activeRows": 38
+      },
+      {
+        "id": 22,
+        "module": "DualBatch022",
+        "sourceDigest": "98035b3f7876c41227e953302be3dafa74a88da4a22b0dc8fc9a6030f8b4ec61",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "oldLeaves": 76,
+        "activeRows": 44
+      },
+      {
+        "id": 23,
+        "module": "DualBatch023",
+        "sourceDigest": "2ca6714d5a5aacc767526dc9f3457d8b03db4521dd870bbde4f9ae66e1d57a2e",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "oldLeaves": 52,
+        "activeRows": 37
+      }
+    ],
+    "originalReplayModules": 103,
+    "retainedReplayModules": 63,
+    "potential": "g4",
+    "proofHead": "e2a426bde525e714be2290e20e416852fbac476f",
+    "groups": [
+      [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21
+      ],
+      [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22
+      ],
+      [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17,
+        20,
+        23
+      ]
+    ],
+    "sourceHead": "038a1b19d9eca29ba87213e2f17780041b069444",
+    "approvedSupportChanges": {
+      "FivePointEnergy/Tasks/G6/LocalNormalForm/ShapeBox.lean": [
+        "cc22c9105df7d66bceb412232353e43f8cadff1c",
+        "151e1d301a783056b274654e86ca291756a2acf4"
+      ]
+    },
+    "archives": [
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15988856863,
+        "name": "shard-g4-slice-g4_root0_1133020-000",
+        "digest": "sha256:a5197454b25eff96c3ce02436d19f283e666375bfa6dbc1d65fdab04b45d0552",
+        "modules": [
+          "Replay00",
+          "Replay01",
+          "Replay02",
+          "Replay03",
+          "Replay04",
+          "Replay05",
+          "Replay06",
+          "Replay07",
+          "Replay08",
+          "Replay09",
+          "Replay10",
+          "Replay100",
+          "Replay101",
+          "Replay102",
+          "Replay12",
+          "Replay13",
+          "Replay17",
+          "Replay18",
+          "Replay19",
+          "Replay20",
+          "Replay21",
+          "Replay22",
+          "Replay23",
+          "Replay24",
+          "Replay25",
+          "Replay27",
+          "Replay28",
+          "Replay30",
+          "Replay31",
+          "Replay32",
+          "Replay33",
+          "Replay34",
+          "Replay35",
+          "Replay36"
+        ]
+      },
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15989015203,
+        "name": "shard-g4-slice-g4_root0_1133020-040",
+        "digest": "sha256:e7e28ee6324d028771c24dd22cd209989afc5dc4262928c5308436a249f7e482",
+        "modules": [
+          "Replay39",
+          "Replay40",
+          "Replay41",
+          "Replay42",
+          "Replay43",
+          "Replay44",
+          "Replay55",
+          "Replay56",
+          "Replay57",
+          "Replay58",
+          "Replay59",
+          "Replay60",
+          "Replay62",
+          "Replay63",
+          "Replay64",
+          "Replay65",
+          "Replay66",
+          "Replay67",
+          "Replay68",
+          "Replay74",
+          "Replay75",
+          "Replay76"
+        ]
+      },
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15988672515,
+        "name": "shard-g4-slice-g4_root0_1133020-080",
+        "digest": "sha256:d264363cb317345781c3c21f8bfe10f31c106ec277fe25ebda8037c1cd55c754",
+        "modules": [
+          "Replay77",
+          "Replay78",
+          "Replay89",
+          "Replay92",
+          "Replay93",
+          "Replay98",
+          "Replay99"
+        ]
+      }
+    ]
+  },
+  "g6-1133020": {
+    "root": "1133020",
+    "old": 26763,
+    "leafCounts": [
+      15900
+    ],
+    "search": {
+      "denseMoments": 60
+    },
+    "normalizedReplaySource": {
+      "Replay00": "895500fbc67968f2716422d345938732c2b840d867a81d51d1b4b5cb7ec7dac2",
+      "Replay01": "4b97a7e2d90e17f6a7d11ca01c51c5d26b562429c0eb1c1993950d4a1b6d139f",
+      "Replay02": "61b39da847531d29e509525332d9bc2846ef6e44e2fb0359a94a2cc4de0018a3",
+      "Replay03": "4e2a1402bb2902f62afbb4931b0842792ca894886ecfcf5842ed144573e0cab5",
+      "Replay04": "8e1092d78b7417e25468cb934a9e3d0bffd071f39645ada1bf1f57fe639f0e01",
+      "Replay05": "1e58f7eb0e07e381ca156b4c01b3c716a6b3e611acb875549c324c99e6cde1fc",
+      "Replay06": "4da4894493650dfcfe29babdac6a4ff84defd48a9501454e0ae7cd76bcc77105",
+      "Replay08": "be709b81a0229dfa4cb623f4aa133be9d2b5d785c8b12085eba586c3cc5f3172",
+      "Replay09": "ad26d4ecf745f3ecd042f17bd5d598151f90b4dbffec11d9c9c21c748ca9ddf9",
+      "Replay10": "ae856f849eb9fda4c33f15d5cfc4869b5aa823f4d0e9b5e5850401d0bdce0084",
+      "Replay100": "94510ca3613d5db3bfad69110c0aa5620fc59f6f9730ec40353e9a904d4eb6a6",
+      "Replay101": "4d17d384f37035b683952bdf79c2ac03663bbd7019eb2714e20c320e7708ebac",
+      "Replay103": "949c43df2f57f8c92adf46fc3cc90cff5a523734bbaabfb5961772973acfd6d4",
+      "Replay104": "c5297ca3638da2240b9b6f7968e7903a60b6fefdc51d95a63987a13813f3780c",
+      "Replay105": "8e50fbacb1e3cf2c50486b4ec35b2e8666aac0102dd107f9f4ded0f67082a736",
+      "Replay106": "4d740c77b254779dba1766b6f91332fc4bafd9f9c0b0f7fbe43d55bd1a1a8fdc",
+      "Replay107": "db3d0d5671790caf4b5594b2418054d03c1bde95a3fb34ccf8d5ba655999c7c6",
+      "Replay108": "9c92bdfe6163fb7fb7dc1d0a129e432924e2c1e25467ffeaf1a12dc9c282443f",
+      "Replay109": "b28ffb5654e56d493ca538f12bac8b2e9f778ab7b0afa0c1d9657938912bbe65",
+      "Replay11": "a3e7ec4e37ca51862dd7bccc34a1919ce76033bab261d8be8c0756699fa8b028",
+      "Replay110": "68bd1dfd14c962fe1eb13c5c6b9f1a966490ac0536ec91aa521195043487b833",
+      "Replay111": "1435d720e66dfc35a95204b5d98b5e4242aef78f2f629a7588e35eac71a2ac8c",
+      "Replay112": "741fdb66c672aa3e32642b369633e97f86d5283b3c270920ab71feb09494d5f5",
+      "Replay113": "8108759ca6ff55d248509c6828a895de4decf4cc280615104ad6dc96486be7f5",
+      "Replay114": "cdbc671dba5cb4071552457b21e9d56ff8ac3e37c985b902e3727e749b609025",
+      "Replay121": "6ee48ea30f0f373e04c21b69b18f47b2aea48568081bebd726b7f8f0528349bb",
+      "Replay122": "2a10a3bc2ade8e05c870822bda17e7415e22a8bb82688146085bb493d63fe540",
+      "Replay123": "d2783b0c1eeb26e9a32b0d8e211cfa5ef1793d5e120c0bd0924dd9584931b34a",
+      "Replay124": "cffb07ff51d837ac122c92a3a9182f6a36a1226767a2f7d914c5acca6bc068e1",
+      "Replay126": "2bfcfa73df29b4b2273bec1293b08ac023d2e1959c1982ef3cb708cac465b6c7",
+      "Replay127": "e5d59978d2bd23ad1245b2be861bc5f361de6c3ae2c76f712c569ce1357ce154",
+      "Replay128": "ddfa2de96db395b9de8671cededd80262bc2bfef143c2ea9a5d86779d5eaed52",
+      "Replay129": "bff324e0222ecc4188da856845478616db4b0b773578fa6e3721af4a727e1aac",
+      "Replay13": "b9045f339f07c47516bcc2f1f35a3aee8726b1b77cb3b7176c79d403a077d2cd",
+      "Replay130": "47e1a93a3d4cdabbd5cd02fb2802d5c5c7be4e082cb5492ed5f533e9eb6ae99c",
+      "Replay131": "f76b819ee5ee0ea8565b770ac837326a2700d075b35be119c2204f7d443daf21",
+      "Replay132": "5322523de2336e132e369db981928308ad55a4e88263667ae8e52408fdff17bd",
+      "Replay134": "54ea148b5c11aeb0a0ae60121176a55af771788735fe0e7e6bd95ff11c8f4850",
+      "Replay135": "34d4ce9f83577c9bc89369f8070c7519b04fd67d3c5fd523484a8ff6b5f1e1bd",
+      "Replay137": "e46c0be478ed9e189d6c50323aab63025a02512f141efd2d3f12382f8e8eabf0",
+      "Replay138": "dee0d08849ad85f88714b9d94b740725270a97a700569e795dd7cf8a7ad143c8",
+      "Replay14": "f67a6222448ea842b58e5b39965bf23a06d90301cd235823814a147335056f9d",
+      "Replay140": "b186d0f802e8cc402476d171b2b831075e455851609c8a1d928b7b339a83cc01",
+      "Replay18": "1d97ec050e656bf5f6e8adb4427443b19c9ce4b80f00aded5154ab95c45b0d74",
+      "Replay19": "b649b0a7ab2e82147aed6365a120cbdd925c1f06727cebd0f71fe467fb8e2dfe",
+      "Replay20": "1b6ae56f78b0f4d4e6027b6345a1054a51771d321f18cd79949e6738513805b0",
+      "Replay21": "c27566af1ca5ee4fa7b2adfd7a35ac022fb46bff76723138b93d0308f70a6dc8",
+      "Replay22": "49d7d86e380bad3a10bfb923fb931d7664337610cdfa0a1e27d67ff930b120b0",
+      "Replay23": "528daf5e9c202d14687fdd687fbd673ac28a314c9f47e60e658fe294c6ff2743",
+      "Replay24": "827ac21f87c6f031374721f9b5fc83f4bc2a3fc8442eb587549c4d01e11ed8d5",
+      "Replay25": "022e79382325640c195966bd1ef3786dc5e3764c65f992cd77a1e412fbc89d42",
+      "Replay26": "4ea2e44ec2df3c37e32d2bc78122381b7aa353d7d77b1b484cd4fc1ea7a823b8",
+      "Replay27": "136f9dbe05a290f47f21b953e39f6beb26b7205f5d0f6f40adb6da30983617c3",
+      "Replay28": "a428806571003cf2db054b84b3ea8f95acb4bac17e71ec238104167ea23835a2",
+      "Replay29": "012d74b2899a324ab6e64a1254953c95284a4140023bb3ca0d842345fb2f5e1a",
+      "Replay30": "550cb7f7d0cd06276b80b685264037e216635444953d92502f095675b33b7e24",
+      "Replay31": "3027ab8b6f7e88ced77e50ec585e8090419b3b17c88a4123b532deeea51bdd28",
+      "Replay32": "de92ed8de8467f648da9a9e403b1d6c0f9a208b92483684dd1943b5e11a1f273",
+      "Replay33": "c82b8327038f0494951db16ed5b73e773b155adf541f5a5b81038ae00a822893",
+      "Replay34": "5f95b2922bc6667310589afbbccfb5530e4b4f6b1422ded97d9b529a93e97700",
+      "Replay37": "cba9eb598fcbad718a143e1445b72def1dc7227c1c16a5a9519d73993ff83104",
+      "Replay39": "299c42fcafec7bdcf125cd90118c0046fd74b7fa2637fc8ab8f40fb0074ee6f6",
+      "Replay41": "9842f135ec44fda8240df8f1b1df4cd029a8ec94b4ab73d265d612811a750601",
+      "Replay42": "58d4d93184df0fda87421c1f1dfac38e3058a1beb1b83d1f2a516bc902254efa",
+      "Replay43": "db87d6d1241f47c4890b3c72fd7c0fd4637e1a7cc2cad91504dbe3773a025ff2",
+      "Replay45": "ae641f0edcc2db3681e5ccdc2005dff2059de3b847f95515abc83719dafd2fe9",
+      "Replay46": "9a46f119f442a3f1f4e21ecc6792c890376cf59253c490a697da82895e552db1",
+      "Replay47": "c47c1e7cec534b59d88fbebcadadf9f0515107391cfb0197b0c57dbb3cf23801",
+      "Replay48": "308c271150629a86ec306a0653bbd9c9994d3b100922b8f33fb204d24c978d49",
+      "Replay49": "f0236d7800b50c12c536c72fc906d860a9f5e92191de131bff26e68f2cfe830f",
+      "Replay50": "a72a36fafc50e66ad8ae1f8708f93c231b9b0c0a42f1d0a5ca3bb542bb9a112a",
+      "Replay54": "5c3cf9ab6c8ceba385dc22f74725751369d4c3e5ede90b684d4893e64e5c5001",
+      "Replay55": "e128d9481f8648fa1bf56bf2c28c5745a65864b0cbe429ffa76e071aa191572d",
+      "Replay56": "5985dd98d6c4831be22348fee7bf3859f723a64dc43f01f7899782cf30103f91",
+      "Replay57": "52882d513294ef399d42f3b5db2338e45fa60bfee354d75e3846ee2d8c5629ba",
+      "Replay58": "4d042863415970caf2c04f90baec79073bc51f14bb886492169607239dffba0f",
+      "Replay59": "e3cabad2610f9bdb9c7bd2b616d6b1dfc7123030c22ad17fbf292647b1c39264",
+      "Replay60": "b9600e3b83fca2d626332071d997faf9c367df4343e8c275c1bfaa53d0aa22b8",
+      "Replay61": "45d765023532c1a22f183c0c03157e2c866f780da96e2e8f868005db28b1deed",
+      "Replay62": "82783878cd6a57239b797ae5d3043482d06e9057b868600c808ca7e17c109596",
+      "Replay63": "d8f319dd55a94f79dd2636f489a9587a4258f93af05322416868e847647ad603",
+      "Replay64": "33c42b52d7e75f6c6cf68505a17ab22af3a40782eb154839b3d1fa2619d2b0bf",
+      "Replay65": "41f98270558280d3a17a1469f56be32c65fdb6ab8290a1b031de750c23e6862d",
+      "Replay66": "cb98f1fac69151df981a6f471e5c19a44c384103eb0632861e03bca769ea4314",
+      "Replay69": "85f0a24fe68cb02f5c7b7b5a7d536fcf07732de7930306105ced40b6cbe24252",
+      "Replay70": "32735524a01f77d14822b8ced86300b23ecf0a531f642335ea1914f4bbdbf8b4",
+      "Replay71": "31d2de11d10875ba97e232d913aba1e696605d9ebaedaa75c9819ecc7fdc6f9b",
+      "Replay77": "65a0f4a56a1b307a4674ad3d148c78712a74dea169e1b9e0818cba060858d6b7",
+      "Replay84": "baa4f6f8a7257af708d2eb3aad8f5879a2a0c9df6633cc7b509646255eb3c9c2",
+      "Replay86": "2f6bcee2474e40efc9ce92f916b14182a7d2d6bc33276b403913ca4fb213b7ce",
+      "Replay87": "e49d56abf50242a84960a00d10049824e56fa5c74c104443d1e161a0ac87d86f",
+      "Replay88": "85e58b60a8e1cc7b1aff07141075ef8ee262c2dfa09c8fcf33b79c6d53d0fb9b",
+      "Replay89": "d86ca5b5f09df34ef93ec2f994ac7ec8decacd430d4d098c29303602377eb1e8",
+      "Replay92": "bcef82c39617024d1f290d9210bbc7c91016bd7f50e5779fd1767eeb02e41dae",
+      "Replay93": "ad3841384ec0ed29fc3c4c337d79d1bfcf89d54782ce685866a97845ee725cb3",
+      "Replay98": "ff8daa237135c4ce2dd8659cfe01d1cd8aa219c001c8a2947041e190d046302a",
+      "Replay99": "5d880658a8d07a983bd89ff57cedaeced5496ba1b71275724d897197d09448a9"
+    },
+    "witnesses": [
+      {
+        "id": 0,
+        "module": "DualBatch000",
+        "sourceDigest": "0d1ede14ce45c1b1d4a2b829cb76f846c24d812b05540b856445517c1cea2572",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 1210,
+        "activeRows": 43
+      },
+      {
+        "id": 1,
+        "module": "DualBatch001",
+        "sourceDigest": "f7db04efd0aa838de1b3a682077cc75141a24bd113e82a1705f39c4f0871b38b",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "oldLeaves": 962,
+        "activeRows": 39
+      },
+      {
+        "id": 2,
+        "module": "DualBatch002",
+        "sourceDigest": "126d6274b459fead3d83aa95109848765eec5db939f795c4bc2f3375c0a6c5c0",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 775,
+        "activeRows": 37
+      },
+      {
+        "id": 3,
+        "module": "DualBatch003",
+        "sourceDigest": "153e21e7b80fe02fd3adabfb4d478728e9b37b8f641634bf7d4f1538ba29af91",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "oldLeaves": 768,
+        "activeRows": 43
+      },
+      {
+        "id": 4,
+        "module": "DualBatch004",
+        "sourceDigest": "f7a61ec72f7672d25a610c4dbb85944c53fbf3ef49fbd07a0a9b8a136b11adea",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 747,
+        "activeRows": 36
+      },
+      {
+        "id": 5,
+        "module": "DualBatch005",
+        "sourceDigest": "9e289f32762082c45b125275719aa07b3613cb0ac3b1432fd80f5d4a24cf2812",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "oldLeaves": 700,
+        "activeRows": 44
+      },
+      {
+        "id": 6,
+        "module": "DualBatch006",
+        "sourceDigest": "0245334bb0a02c6d87ad094a15ed15a51fdb70dd5a7fb430f5975d117a66c15d",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 656,
+        "activeRows": 36
+      },
+      {
+        "id": 7,
+        "module": "DualBatch007",
+        "sourceDigest": "64c7b9a8d314097f2ffaf2a1250e43c5ed4df2da3ce892e7ae8e21d4fc12665d",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 463,
+        "activeRows": 40
+      },
+      {
+        "id": 8,
+        "module": "DualBatch008",
+        "sourceDigest": "1914a409e84e9a74dd5737be1757bcdf99a88508ec7e18f7ebf62bec8a544087",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "oldLeaves": 439,
+        "activeRows": 39
+      },
+      {
+        "id": 9,
+        "module": "DualBatch009",
+        "sourceDigest": "e4477e5c20d1490766fb8a5cbf66a2bd1f6aba110a53a1680223a70f09aa9207",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 421,
+        "activeRows": 41
+      },
+      {
+        "id": 10,
+        "module": "DualBatch010",
+        "sourceDigest": "8b4501a613c4a76dce1a4cb2b7b3ef4a28203bcc6c870a9729939a39cb77ac78",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "oldLeaves": 418,
+        "activeRows": 35
+      },
+      {
+        "id": 11,
+        "module": "DualBatch011",
+        "sourceDigest": "b302173919a98aad5359c88cfa2790ef3d98d9aca8a8675ae94612901fce33fa",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "oldLeaves": 393,
+        "activeRows": 37
+      },
+      {
+        "id": 12,
+        "module": "DualBatch012",
+        "sourceDigest": "ef306ed47a331315493caf6d251b38707f3fe6046936b55fc8a78bb17f78da4e",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 383,
+        "activeRows": 43
+      },
+      {
+        "id": 13,
+        "module": "DualBatch013",
+        "sourceDigest": "759984764883cd08b39e2b0f9c2cf004276b93b8ca83473598290b21b04b4d47",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "oldLeaves": 325,
+        "activeRows": 40
+      },
+      {
+        "id": 14,
+        "module": "DualBatch014",
+        "sourceDigest": "e95e7211281feb6b839af01bd7667a76387104fd1bd6ca7d6f0ac43a09820803",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "oldLeaves": 304,
+        "activeRows": 34
+      },
+      {
+        "id": 15,
+        "module": "DualBatch015",
+        "sourceDigest": "b8b63c8faf1a10cfcfd6fe094f269412322af2332800b69f845bb558b9fc3665",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "oldLeaves": 299,
+        "activeRows": 41
+      },
+      {
+        "id": 16,
+        "module": "DualBatch016",
+        "sourceDigest": "8dea80a64c640a5bd58a81aad451e36fca038480dba8200118ed3705fee4f4ce",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "oldLeaves": 240,
+        "activeRows": 37
+      },
+      {
+        "id": 17,
+        "module": "DualBatch017",
+        "sourceDigest": "c5584a18edea86f5395f9cfd639eebf1a63da9e9e89a58b74c7e55f0e07be2be",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "oldLeaves": 232,
+        "activeRows": 41
+      },
+      {
+        "id": 18,
+        "module": "DualBatch018",
+        "sourceDigest": "08af8298cbfc6fab7e926a40f9c7bbd111067269283353d4d2ffcfb3d7973e9d",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "oldLeaves": 213,
+        "activeRows": 38
+      },
+      {
+        "id": 19,
+        "module": "DualBatch019",
+        "sourceDigest": "173663baf6c988e9e2bfb2ff8831d4f3cbb311c9ee48ddb1fcba9287102a09ed",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 210,
+        "activeRows": 38
+      },
+      {
+        "id": 20,
+        "module": "DualBatch020",
+        "sourceDigest": "6911b342dbe2c9f9a59f40517d43f338553b2a77c42fe76e6e18cf1d133f0adc",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 205,
+        "activeRows": 33
+      },
+      {
+        "id": 21,
+        "module": "DualBatch021",
+        "sourceDigest": "995bf5896cef8774394f3820a682ec8ef7c26a0680a39a0e93bbc265fec53de3",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "oldLeaves": 202,
+        "activeRows": 39
+      },
+      {
+        "id": 22,
+        "module": "DualBatch022",
+        "sourceDigest": "f7a30213658412938c8bafa5c3f36904f7be2c3bf5ca5c56e2ce9f599aa87c83",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "oldLeaves": 186,
+        "activeRows": 36
+      },
+      {
+        "id": 23,
+        "module": "DualBatch023",
+        "sourceDigest": "70ef05523adf34f17a99141536cc6a9bfa5b76ba7cc3c4e8a3d16ce47cc57245",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "oldLeaves": 136,
+        "activeRows": 42
+      }
+    ],
+    "originalReplayModules": 141,
+    "retainedReplayModules": 97,
+    "potential": "g6",
+    "proofHead": "e2a426bde525e714be2290e20e416852fbac476f",
+    "groups": [
+      [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21
+      ],
+      [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22
+      ],
+      [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17,
+        20,
+        23
+      ]
+    ],
+    "sourceHead": "038a1b19d9eca29ba87213e2f17780041b069444",
+    "approvedSupportChanges": {
+      "FivePointEnergy/Tasks/G6/LocalNormalForm/ShapeBox.lean": [
+        "cc22c9105df7d66bceb412232353e43f8cadff1c",
+        "151e1d301a783056b274654e86ca291756a2acf4"
+      ]
+    },
+    "archives": [
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15990560275,
+        "name": "shard-g6-slice-g6_root0_1133020-000",
+        "digest": "sha256:c014f35fadbfe70f387928ff78ae1f2d8cccacd3ecc84ff277d9e60ac5fad6cd",
+        "modules": [
+          "Replay00",
+          "Replay01",
+          "Replay02",
+          "Replay03",
+          "Replay04",
+          "Replay05",
+          "Replay06",
+          "Replay08",
+          "Replay09",
+          "Replay10",
+          "Replay100",
+          "Replay101",
+          "Replay103",
+          "Replay104",
+          "Replay105",
+          "Replay106",
+          "Replay107",
+          "Replay108",
+          "Replay109",
+          "Replay11",
+          "Replay110",
+          "Replay111",
+          "Replay112",
+          "Replay113",
+          "Replay114",
+          "Replay121",
+          "Replay122",
+          "Replay123",
+          "Replay124",
+          "Replay126"
+        ]
+      },
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15990895491,
+        "name": "shard-g6-slice-g6_root0_1133020-040",
+        "digest": "sha256:fe1f5e8bc658a28e2c2c96d049a46c193cb2d52a4d27a2dacef6d4b028df8653",
+        "modules": [
+          "Replay127",
+          "Replay128",
+          "Replay129",
+          "Replay13",
+          "Replay130",
+          "Replay131",
+          "Replay132",
+          "Replay134",
+          "Replay135",
+          "Replay137",
+          "Replay138",
+          "Replay14",
+          "Replay140",
+          "Replay18",
+          "Replay19",
+          "Replay20",
+          "Replay21",
+          "Replay22",
+          "Replay23",
+          "Replay24",
+          "Replay25",
+          "Replay26",
+          "Replay27",
+          "Replay28",
+          "Replay29",
+          "Replay30",
+          "Replay31",
+          "Replay32",
+          "Replay33",
+          "Replay34",
+          "Replay37"
+        ]
+      },
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15990750892,
+        "name": "shard-g6-slice-g6_root0_1133020-080",
+        "digest": "sha256:3f75b79c035ea014f285115ac7ff2fda01d41d4eb504377ea649bcf323670103",
+        "modules": [
+          "Replay39",
+          "Replay41",
+          "Replay42",
+          "Replay43",
+          "Replay45",
+          "Replay46",
+          "Replay47",
+          "Replay48",
+          "Replay49",
+          "Replay50",
+          "Replay54",
+          "Replay55",
+          "Replay56",
+          "Replay57",
+          "Replay58",
+          "Replay59",
+          "Replay60",
+          "Replay61",
+          "Replay62",
+          "Replay63",
+          "Replay64",
+          "Replay65",
+          "Replay66",
+          "Replay69",
+          "Replay70",
+          "Replay71",
+          "Replay77"
+        ]
+      },
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15989829286,
+        "name": "shard-g6-slice-g6_root0_1133020-120",
+        "digest": "sha256:3a61dc2728802444935841115500a8cc55e6358a37a2f0108222dbef3c15b80f",
+        "modules": [
+          "Replay84",
+          "Replay86",
+          "Replay87",
+          "Replay88",
+          "Replay89",
+          "Replay92",
+          "Replay93",
+          "Replay98",
+          "Replay99"
+        ]
+      }
+    ]
+  },
+  "g4-1023020": {
+    "root": "1023020",
+    "old": 29214,
+    "leafCounts": [
+      18271
+    ],
+    "search": {
+      "denseMoments": 68
+    },
+    "normalizedReplaySource": {
+      "Replay00": "b310db1face1d64f06cda6831b7a32012e3f25ef068b42774f6a332d712c75a7",
+      "Replay01": "533c55c4f41a71ba4ed2ec61949a6dcf325a715d6cf7ef46e7ed63c858752e3c",
+      "Replay02": "424a774d41620c1d4e23ab514869fa3c517c2dadf8c4bc79b6b6cd709555e61b",
+      "Replay03": "5736dd4a6ce583cf11181516440e0b0f521fc05fea6336815514d8e099a6d45e",
+      "Replay04": "aa928ccba4d950e7988322368aa689c669677a2e7efe6c7229270149d5175b80",
+      "Replay05": "b31d7e7c903764b0e6de227deb10e9035ddc409f870b47f4faa42450139f822f",
+      "Replay06": "12c6e4355704fff7c80651f0088d7e7dc5533620bab102977b72ddad1d839d29",
+      "Replay08": "30c4a45d82f57cf5ad54eb2541d3a53b0ccb679ce5a76d1929e35d1ef0cad38c",
+      "Replay09": "2fa41a0a0aeb430b787537f5a33b550394769d38703e218f6261e5803bf0457c",
+      "Replay10": "34de50778c910d1921586ae390ba2a01f8de3e8ecb3d3bd2994dabf1f3fc40c2",
+      "Replay100": "af9322110b2290f3e268ea5abeb69f26b9845dc1e08fd95a00437d6f0528ebcd",
+      "Replay101": "eaf1b2df45c829e27525f008c16eb6c2300678d24f2d688608be5794500ef451",
+      "Replay102": "10764bbc05e0608c14a69ff17f3e86f7c204c9b01bb39654ad983866e83fc1eb",
+      "Replay104": "53a63b333bcb050c267cc9b8c41246d55c7f5c81b3144a62644f8bfc13a0fc04",
+      "Replay105": "fa6387e9bc96f88fdff48acd11526a0c2fabc0016cd43e0d8f8794d410a95e08",
+      "Replay107": "6150224c523eaea10b063424641867d319a2e57e8ae3b2229e52b6a73a0709bb",
+      "Replay108": "f346142c3bf855b8f72bbd9169eb42af8dcb1e3f892b7bb5b205c7d94099190b",
+      "Replay109": "2ae1ad7355c5cbae36170aba542df22d466cb10de960813fd318637a7f07076b",
+      "Replay11": "3751c9841a20ffa763fb15e6567d30c6775b0f29fd9af3cd2a472b937af426f9",
+      "Replay110": "e891128515d51fabffcbb6cf977b6a5657ff7eadbd35b413975d731d6ee6631b",
+      "Replay111": "1b7ef46c1fe64b930aff533d0da71448f634267046e657f49f81fffb80cbe72b",
+      "Replay114": "4910098e6dfa34c933e4c5d5534d23eed2ecf8a637c17c36c655b69349510ce2",
+      "Replay115": "77f1edbf99133862607b9176261114b1402398e5f85e53fa3ae6d2d7705bc320",
+      "Replay118": "a868702b80822132d9225964974217a296973d8d33301b1c0df853f3cd4c4f5f",
+      "Replay119": "665f15c9faec984929e67d7dc66d69f179e8d7ffd1a0f9247135514560541ec2",
+      "Replay12": "b3d9a6a4d7c9c7b2f1fdd04f6ce447569ff32c0c5f5f6ac795b201c9fdaef748",
+      "Replay120": "2e41f4479babb12ca18545d814d58a959e3cdade4c4875b05a9bc99f89c134f5",
+      "Replay121": "3154897813e0e295a95d662d0864acccfd21d138c9ae39d54b3584788cfb5d7f",
+      "Replay122": "0dca6d12cd9121c8405cc4500a28b6225251d8761735b34960464c923d333125",
+      "Replay123": "ea58dac547353591ff11d88b3a09cf9c9f9445b06e957785b1e619b8c97e40f3",
+      "Replay125": "0652262658479b83e8c27e0d357455e9a3c37f7b0ba14d2be937bd3887828d0e",
+      "Replay126": "899d6e91d521292b5a1b2077366322b11a42e272a065e403db29b4436844d9b0",
+      "Replay127": "a5bae4eace7b135edb999fc9e6aeabcfc531443cd33a2ba84d6bcfea239550d9",
+      "Replay129": "7ed17781c1af4f736c3fd36f32ca64bffbf58698ea525149bab59383d21b91c1",
+      "Replay13": "744d9e3435d00074cbce3bc5df46c0270b2ab36dc093fa78a540f155275df4ef",
+      "Replay131": "447b47092c6aeafe59eb3e5258cdd927686586e488c105b6152778c973539cf1",
+      "Replay132": "298cb81699eb78a1049246baac95fd7aac47c6400e6d3529042cc6079d2d130b",
+      "Replay133": "e42e4a2cefd9094c59e7c8788992ce1b923be4aa23e21bc66852170028c7cc21",
+      "Replay134": "e7d2f8acb5359a30d24d41f4adfee285ef122e86451ba3fcb3f9f57a927412e7",
+      "Replay135": "f269f17af3945fea17d950ab00a93c988d5754f879241831d92ddf14ca90605a",
+      "Replay14": "901c631537eaa7c5c0f978a82c214d824d4abf3d6c18055df37f1e6780308bff",
+      "Replay142": "4999180ecff09b996b71fef1b66472e3ed95cd92f07466b3049413e49015fa97",
+      "Replay143": "d377e8f28697a3287b739f457fcb48b34746e48662ec2a06ee5e02e031501c49",
+      "Replay146": "41cd0767b8ea1c3a008155586aa1b433f18a10311f024feaacb1bfcaedd7c3b2",
+      "Replay148": "0b03d962504063efda722e7bcadf65349f7c9e7f027ed5fb6bb76932490ce00b",
+      "Replay149": "44c08d3dd1800605bc102e1be52e66f66ecd8ec1f48e75e240cb9135adff3b9a",
+      "Replay15": "ad3549de7c1d06358d443ce31c78079614a552ea8703f1cfd9bd0e31c685bd6e",
+      "Replay150": "661bbceb1946fb30b994fb146eb03b0bfe85f9d376bc13eecafc7908cd4c1fc4",
+      "Replay151": "2c62df9faaf08b0b251ab329ebeddf200cdb14e5a583386835eef81bb534d9a9",
+      "Replay152": "f76f44af30b0066cd753925114211e0aa2a074c362b30255a762349fd07931c1",
+      "Replay153": "735932a555a8f355b074bb95c848fa564a25b107aeb2c1a47757813ba9e456e0",
+      "Replay16": "df6680bb2399616ce662ddc5730ccf188d3cdfa7509abe8e4a4e624dbd664921",
+      "Replay17": "516e9cec8e5ca0e1d55f16533dd4a2767d0a2bfe332a3fac5775c4442a8eee70",
+      "Replay18": "a99c8b24a22a4921aa4cd3c0d7c18cf5ce5de9bb11a09693f973253f7a9dc1cd",
+      "Replay19": "05b87bf1ad6201d5467e7e5c19df431fd1a3f48f540cea377108dd93f5dc81a6",
+      "Replay20": "d24d7563d0e7cd0dcba410d9e7d0209786f78c62c67e5ca3a9a8146e36b1353c",
+      "Replay21": "d8dbac1c2f96eaf5e4396aef574ed2ec39ea8577d8ed292c2055e3319b1a5c6d",
+      "Replay28": "b10973c4e2b4e6dd7a7d95c5bcf6197a841f3a365f96c722ae0f823c6c5d627b",
+      "Replay29": "9cbe61e648f10cd20ef1f155247fef2b09e662d4e7fdf615ff90463b02a43399",
+      "Replay30": "03fced7f2a59f99a942d3238e524174cdef44469a20041fb4a8dcc450e32f04b",
+      "Replay31": "28577d6075f6ef99f5c6117bda0eb5efcc344b06c6c3f713a9a7277e2fc54cd0",
+      "Replay32": "dc05ca10ea3d8516ec87d96b8c7135feda47720021826ca33021a4aa6719cca3",
+      "Replay33": "a124e4bf31d4514c65b387adbeed30994dc07025ce093015e748b83a7ee7fd67",
+      "Replay34": "6338ad889ba7e9ada7841cc138fe74002fc46f57e54930e578cbae54687236b3",
+      "Replay35": "73bb53403a164fed7453cc238313cf360835374b99eaa858ec4be542972bd7ae",
+      "Replay36": "383203c733c829eac28292e2f630a4cec1f6c774ca5ae94386e2af1dc11f2f02",
+      "Replay37": "46a3532468e5a1643e03fe61f65277e83c51bf495b0fc5f0b831d5cf4dfaba63",
+      "Replay38": "23c4e527278113f5aa8031876b88325172b87350621e2ac9309f1f522de4f0ce",
+      "Replay40": "205bed119fbfcc59b7e3e00b25249a80236b3740b31ae8664edcb8e7b27adfdf",
+      "Replay41": "a63c274644ad32d3034e2c787d720d02f0fe1fc5ade4a30636f1425f46c8634f",
+      "Replay42": "c3e03f5eca109df1ac4048ac4cd9e13e89e003b4d7bab6cf453fe9d06e2b0018",
+      "Replay43": "502907bb038a435395af0f864863a6c8b445eb1afbbd4f04a8b03f563ef57b57",
+      "Replay44": "99bf7a702fc63b35ad1ebc324092ce4925d9872ec3f6bd55849c27e423389ab9",
+      "Replay45": "c49fff9f6d920b972c12e1c7145083dcd3558e0406dcc911f4107d8870d1f08d",
+      "Replay46": "62ec7954173bd1fd5f8bf8594121bf81b3846cf8226aa9c671ba032f3f361841",
+      "Replay47": "ecfad69b7cb9344ee0d4e9345afabe0f80b5e761162166118711a5acc8e54066",
+      "Replay48": "aa1f63b18aa10277cfe5844cf27a8d626b859cea327561aeda4da2df70cf20d0",
+      "Replay49": "a1d52fc322b9c37c301417206e4940f4ff9960108c82ca90c58db821070b0679",
+      "Replay50": "4492ab9d5244e5b2cc518519af30913538c42d55992abab38c7aebbb8b762c31",
+      "Replay55": "98f76d204ca8e2594d1fcd52228dc09d3ebd8cd8a69ecb0dc9355497b0308a98",
+      "Replay56": "9ec913ad1d3d6688c9087a7e6e4a94557b6191b339f4fe66d3ab3fb212936792",
+      "Replay57": "ede02a5bee189cecb8b55b692687b797b35896bf2da42b7e1ea034fe764e6ea2",
+      "Replay58": "6715b30e1ac3214dd32ba684e41c12fcaa474be192958762e1c496c3d3be8f72",
+      "Replay59": "67440c4522f124c86cab6b000e06c7788860a48f1d39f417dcc0ad8061d1f8fd",
+      "Replay62": "828c478cbed8c547a1348f6a6d7d1329d9137be063ffff873738255f76c20616",
+      "Replay63": "d9b13b6c0077fe9a2b510b07e4e43f689e60c02cb6d4a91e1275593db5287ee4",
+      "Replay65": "c8e6f6c3d07042ec324404dbb0e0600834d8166cc4bfb58ae07aa52ea4eb3030",
+      "Replay66": "727d431f025345cc15dda93189cb025accff27b2e52d15fa3be2869756a74f6b",
+      "Replay67": "1b5e0e29386319c099630bbd431f533db7d0fd2ef21c47ef6437e2cbd27c70de",
+      "Replay68": "f2afb60fe15e2299998537ecd969b571bce56671b9fd11ec3889c5a979d61f9f",
+      "Replay69": "f2397d3ff464ec4f2f5bbd32541b8edb115f1e10212596a208dfaec019e4f860",
+      "Replay70": "94094db40ffbc7bd1cde5698863f8003b0a919ca35ab01a76880d29505be5466",
+      "Replay71": "43d5be1eb17040a22eb608a6b61b22f398379b68492ce99887540dd9ec39a434",
+      "Replay72": "69ffc01d4af811e10db8eb1ba2a381d79a3b14121734e40ec3486e303f898b47",
+      "Replay73": "3b57dc0ec3f4bf77ac963164a8e93f7554aae97d2fe71c401d868247708ebcfd",
+      "Replay74": "68c4af8e8ab71a7187124fef97479cdf8a5f3d57cf36c92fb6fbb0ffe9c99358",
+      "Replay75": "8599f2a060f106a1b260e3dbe5a9ab1ac5e974af18475609ec5fc38b1fa732c0",
+      "Replay76": "11c9e75c480c4717dde3d1efb014906fc4dfe9178c4aefdb714e9659b5784b6e",
+      "Replay77": "694a6aa2387ff2b841cd56738bfc1ad7f863761db25e5445a083ebfed41806c4",
+      "Replay78": "871f7fcace2e249881ff0bf479b0ed81d63f11ce74374ce1d73e812c8929be2b",
+      "Replay79": "17cab5c6b21ac9f2bb355465698da95b962fbb16c4956a6158a6757d7af99012",
+      "Replay80": "6be2a99580a6134e2fe9ef8694732a9793172c33902796564b34338896bc6dea",
+      "Replay92": "f6be5f6fe4d7f3995fab116cc9b285c991d795b5cc48019d8b46390d2828cc0c",
+      "Replay93": "9f0fae01d8a48fbd09ba9ec23cf1a7aa3da3e36757804b488570a1940907812e",
+      "Replay94": "096f54eb2bbf8ee769c512a0a16648178b41b4920861bdda86d82b151901da4a",
+      "Replay95": "23f3a0c640e8a9702d3f12fb2e628b41efe4e7869caf7f469e368be2b87e0da5",
+      "Replay96": "7536821c5a5a9111060f260f9da25be519b5b88cebbf57f7e4c2b8523abc1c61",
+      "Replay97": "9c8e9ebbd15ca6b983fe2fa8d6efa1dc4273dd0819c3ce677ae487d5e12462ce",
+      "Replay98": "0e05cc2643c89daa4666b141207a26e90b963a7a11032441e2a460d15f9cbafa"
+    },
+    "witnesses": [
+      {
+        "id": 0,
+        "module": "DualBatch000",
+        "sourceDigest": "f350c55b8a17d96fd52cec866f339db3abc0308a01565b0c54bb86d4153da387",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "oldLeaves": 1998,
+        "activeRows": 43
+      },
+      {
+        "id": 1,
+        "module": "DualBatch001",
+        "sourceDigest": "f02d2d8c6d0869f29c18eccbaa850e12fe8f71d037fae6bb54933ac4b983d0ea",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "oldLeaves": 1385,
+        "activeRows": 42
+      },
+      {
+        "id": 2,
+        "module": "DualBatch002",
+        "sourceDigest": "6bdd45bfdcdd0cf293ee5ab01ad3d64e7d706742414e7c9fc11c937681581876",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "oldLeaves": 621,
+        "activeRows": 41
+      },
+      {
+        "id": 3,
+        "module": "DualBatch003",
+        "sourceDigest": "c51af7359d0edb6a2b4c92f531e310eb9ac62bc928e39cc1b17032a085982e19",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "oldLeaves": 591,
+        "activeRows": 40
+      },
+      {
+        "id": 4,
+        "module": "DualBatch004",
+        "sourceDigest": "d8d6b048ed4573af9a49cf44ddda5f5e5b44d68866e301b653eb41b476be06ef",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "oldLeaves": 583,
+        "activeRows": 44
+      },
+      {
+        "id": 5,
+        "module": "DualBatch005",
+        "sourceDigest": "abc0c1841ea28684965942689f52c9653976850d3cfd0e7bb2e1f7f83539e390",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 561,
+        "activeRows": 42
+      },
+      {
+        "id": 6,
+        "module": "DualBatch006",
+        "sourceDigest": "a4a7a4aabd2b904d6ead9e8146015a8680e7619472be3e42c0c935c1c7866a66",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "oldLeaves": 533,
+        "activeRows": 43
+      },
+      {
+        "id": 7,
+        "module": "DualBatch007",
+        "sourceDigest": "2618907949b989010f185aa8e6e70d271ecb0a431b0848b46e35d1d7b610a043",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "oldLeaves": 465,
+        "activeRows": 43
+      },
+      {
+        "id": 8,
+        "module": "DualBatch008",
+        "sourceDigest": "b7ca6258f62d8d62ab9a3535b42e3270108b52af9aa6a250c3090f3f64a19c68",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "oldLeaves": 398,
+        "activeRows": 44
+      },
+      {
+        "id": 9,
+        "module": "DualBatch009",
+        "sourceDigest": "b02b84aa1e6d561f97942050b36fefd87637440ce567a3d1143b116456b49798",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "oldLeaves": 352,
+        "activeRows": 41
+      },
+      {
+        "id": 10,
+        "module": "DualBatch010",
+        "sourceDigest": "65728f84bec75f6ecd238226d58e4b0ca6c358c47f48da95d6991ec02b2c3baa",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 347,
+        "activeRows": 43
+      },
+      {
+        "id": 11,
+        "module": "DualBatch011",
+        "sourceDigest": "1dc38f9007f5e225962ab760031c9e9dadb97e4cf85b95704ab329b70a51a44a",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "oldLeaves": 328,
+        "activeRows": 41
+      },
+      {
+        "id": 12,
+        "module": "DualBatch012",
+        "sourceDigest": "84064a516532edf20b473e637f2be6fce9c4a5f2c2c92f4fd2352324a542d4fe",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "oldLeaves": 315,
+        "activeRows": 40
+      },
+      {
+        "id": 13,
+        "module": "DualBatch013",
+        "sourceDigest": "ed9dc9c0edb549d2f359d77a402446fa7652a26785ef0b738fb0524bd313d6fc",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "oldLeaves": 313,
+        "activeRows": 44
+      },
+      {
+        "id": 14,
+        "module": "DualBatch014",
+        "sourceDigest": "aed0647c0b7f207b46bad074da9595cb22ead7597049258542d5b30a49777070",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 269,
+        "activeRows": 41
+      },
+      {
+        "id": 15,
+        "module": "DualBatch015",
+        "sourceDigest": "0fcbdd24f0b2ca1a9730cb401a1aa638021c3984cf74bb77e068c4c9d24b2da0",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 263,
+        "activeRows": 45
+      },
+      {
+        "id": 16,
+        "module": "DualBatch016",
+        "sourceDigest": "10e06906b92115f84ec1ebec53ccafcb63784a09444f4d287a53138c569cb7b3",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "oldLeaves": 263,
+        "activeRows": 40
+      },
+      {
+        "id": 17,
+        "module": "DualBatch017",
+        "sourceDigest": "30402cd7d507707b7a5a84b5a4bea4a7c0c2e74785c72b806bc2f18829e693a7",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "oldLeaves": 247,
+        "activeRows": 41
+      },
+      {
+        "id": 18,
+        "module": "DualBatch018",
+        "sourceDigest": "ca87313aab5e9246a1053c26a9cd97fc9fb7b0ce47c5dbe55790be5a1d3000ba",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "oldLeaves": 234,
+        "activeRows": 44
+      },
+      {
+        "id": 19,
+        "module": "DualBatch019",
+        "sourceDigest": "63d1ff6e58acfaff87f9e6d4b31c00a2321dfeec5e3b29382a2385ac760b4243",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "oldLeaves": 210,
+        "activeRows": 44
+      },
+      {
+        "id": 20,
+        "module": "DualBatch020",
+        "sourceDigest": "a6bda132f46d59c4e52838fd02d6103ae47a3b604af1d50f0949d6dd04546c8d",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "oldLeaves": 208,
+        "activeRows": 43
+      },
+      {
+        "id": 21,
+        "module": "DualBatch021",
+        "sourceDigest": "8f6851427ec3e123c1640831b12c0c1d6bbb86dc72aa547173f80714d04bc516",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "oldLeaves": 189,
+        "activeRows": 42
+      },
+      {
+        "id": 22,
+        "module": "DualBatch022",
+        "sourceDigest": "12b5bd02d170bf37fa765b1c6a3f1403a5c1fc6585d1519fdf006a5a73847743",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "oldLeaves": 149,
+        "activeRows": 40
+      },
+      {
+        "id": 23,
+        "module": "DualBatch023",
+        "sourceDigest": "2db5d09b778a1c3f8cce68bcf56685aaa96112165fdbd515698c0630a36fcdad",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "oldLeaves": 145,
+        "activeRows": 44
+      }
+    ],
+    "originalReplayModules": 154,
+    "retainedReplayModules": 109,
+    "potential": "g4",
+    "proofHead": "e2a426bde525e714be2290e20e416852fbac476f",
+    "groups": [
+      [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21
+      ],
+      [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22
+      ],
+      [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17,
+        20,
+        23
+      ]
+    ],
+    "sourceHead": "038a1b19d9eca29ba87213e2f17780041b069444",
+    "approvedSupportChanges": {
+      "FivePointEnergy/Tasks/G6/LocalNormalForm/ShapeBox.lean": [
+        "cc22c9105df7d66bceb412232353e43f8cadff1c",
+        "151e1d301a783056b274654e86ca291756a2acf4"
+      ]
+    },
+    "archives": [
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15986075576,
+        "name": "shard-g4-slice-g4_root0_1023020-000",
+        "digest": "sha256:8d4030393c177614493d8ccb79b8f50df46915b1c2534c556c4b2a2d8442defe",
+        "modules": [
+          "Replay00",
+          "Replay01",
+          "Replay02",
+          "Replay03",
+          "Replay04",
+          "Replay05",
+          "Replay06",
+          "Replay08",
+          "Replay09",
+          "Replay10",
+          "Replay100",
+          "Replay101",
+          "Replay102",
+          "Replay104",
+          "Replay105",
+          "Replay107",
+          "Replay108",
+          "Replay109",
+          "Replay11",
+          "Replay110",
+          "Replay111",
+          "Replay114",
+          "Replay115",
+          "Replay118",
+          "Replay119",
+          "Replay12",
+          "Replay120",
+          "Replay121",
+          "Replay122",
+          "Replay123",
+          "Replay125",
+          "Replay126"
+        ]
+      },
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15984817906,
+        "name": "shard-g4-slice-g4_root0_1023020-040",
+        "digest": "sha256:6cb6a168441305c912796c6e20cd7a3d245df6b42c44f1717efd634f8d9f2464",
+        "modules": [
+          "Replay127",
+          "Replay129",
+          "Replay13",
+          "Replay131",
+          "Replay132",
+          "Replay133",
+          "Replay134",
+          "Replay135",
+          "Replay14",
+          "Replay142",
+          "Replay143",
+          "Replay146",
+          "Replay148",
+          "Replay149",
+          "Replay15",
+          "Replay150",
+          "Replay151",
+          "Replay152",
+          "Replay153",
+          "Replay16",
+          "Replay17",
+          "Replay18",
+          "Replay19",
+          "Replay20",
+          "Replay21"
+        ]
+      },
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15984334544,
+        "name": "shard-g4-slice-g4_root0_1023020-080",
+        "digest": "sha256:cfbde4f10f5dad27ee8a34f241998b7445a755669e706f59754afb2a3541e817",
+        "modules": [
+          "Replay28",
+          "Replay29",
+          "Replay30",
+          "Replay31",
+          "Replay32",
+          "Replay33",
+          "Replay34",
+          "Replay35",
+          "Replay36",
+          "Replay37",
+          "Replay38",
+          "Replay40",
+          "Replay41",
+          "Replay42",
+          "Replay43",
+          "Replay44",
+          "Replay45",
+          "Replay46",
+          "Replay47",
+          "Replay48",
+          "Replay49",
+          "Replay50",
+          "Replay55",
+          "Replay56",
+          "Replay57",
+          "Replay58",
+          "Replay59",
+          "Replay62",
+          "Replay63",
+          "Replay65"
+        ]
+      },
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15986896903,
+        "name": "shard-g4-slice-g4_root0_1023020-120",
+        "digest": "sha256:a7b03f6968cbbd5189eb235198d249c2f3df576ae21e70855c19f2d8c9d8cf79",
+        "modules": [
+          "Replay66",
+          "Replay67",
+          "Replay68",
+          "Replay69",
+          "Replay70",
+          "Replay71",
+          "Replay72",
+          "Replay73",
+          "Replay74",
+          "Replay75",
+          "Replay76",
+          "Replay77",
+          "Replay78",
+          "Replay79",
+          "Replay80",
+          "Replay92",
+          "Replay93",
+          "Replay94",
+          "Replay95",
+          "Replay96",
+          "Replay97",
+          "Replay98"
+        ]
+      }
+    ]
+  },
+  "g4-1023031": {
+    "root": "1023031",
+    "old": 15192,
+    "leafCounts": [
+      7038
+    ],
+    "search": {
+      "denseMoments": 145,
+      "denseMomentsNotAligned": 8
+    },
+    "normalizedReplaySource": {
+      "Replay00": "1eed174a09a05004f906f31ff4117d7672c402372eb0edb7321cd39f1e264049",
+      "Replay01": "9497899537e29d8d4e6a5bf5bb1fc1217a8ec241803d79972591583b6f4b6761",
+      "Replay02": "57c2a262af7bd00088c8431dec987655f8c91144a4cf51555fa54d421a1f0528",
+      "Replay03": "df4d2784e9ebc2c860d85ed357690cd37c4136cdacdf737ec6ae0f25321834fe",
+      "Replay04": "8ebe70c2004f82efe78e0dda6bf015f664e40d192372acdd18322f7fe2603f31",
+      "Replay06": "25925d5cb477ee16613526c77e62b0720bb2b4efec35ad91fad19df729d68990",
+      "Replay09": "8e3457ddc7d339cc520ba630c61989587a709a11f43002768dd68db4288942af",
+      "Replay10": "e9151e132c276bff0327940198c43215d6f4140b262060ec5188ad34f775fdf1",
+      "Replay11": "b31a2211d0e4c56849706fc9c59a17dda6f85ea96a4b9eb3f6a5059943d8cbef",
+      "Replay13": "2d09b43df66591fc4656d709fc8b690e7695b01287c037ae1bf925ba48e245a8",
+      "Replay14": "b53a73aad1094be926aae31370c64ac5e12db65a64dcc5ad072843b1d395fb2f",
+      "Replay15": "cd8ba8eb8bbac6201ff9b73614188c37c86582a6aac167d9be66ed9d3b3fb7af",
+      "Replay16": "cb669e7bff01637fb00ede7cf671f861405a4f5b32cd393081a8147488585e29",
+      "Replay17": "78e40dd2c9fb56f427667938c4777382700e6b63e60805803eb2aad01de182c7",
+      "Replay18": "1fcc52aedda661fb865e1dfae1e9c25aa6700628459ec460fcfeecc5c7ed44bd",
+      "Replay19": "a5a4b56978c5d94260c35e4bc80a0770646d663f1989a4af0645606157a57fdf",
+      "Replay20": "1552bf4c0c5d77e9a8a38589343f98f73574dbbd139e9cfa94275c1a949bd330",
+      "Replay21": "0dd377fcb21f37e2c24c71d19e59a2c1f40c63487f720ef090ec8d6b438deb03",
+      "Replay22": "9fdb640678a6ca9220496995f0236487eda9d9cf8c2596aa8e789367e8e5c1ef",
+      "Replay23": "9cbd11b3f12b3aa0236f4972e555c43af215dd32084631893aed9d4e72384530",
+      "Replay27": "bd9b365703757599d75b47a664768c67ab537258ad8ad003dc6ac8adeeb70446",
+      "Replay28": "5d72872b455d95f3b60232219e3d96fe5582ecab7f922bd4c8dadf1e06a66db0",
+      "Replay29": "0c5566335c945323a77110d8849a803a74a368b62896161dca7c68284003b5fb",
+      "Replay30": "74e191940ecb5bcacf8b35ce0124b8a4d581742d7705fd168bcdad048ae01483",
+      "Replay31": "389862b30998cb39658c5b959f9781e9d98e5d228030ad9bf646b168e639b8aa",
+      "Replay32": "ca7cfd6a793fb2251830aecbfe8ee4928dc9501071d3dd44a8f1a6d75ff3137b",
+      "Replay33": "17bd58a083f939833ba788882ed18db20258ff78a1e05a6fc9063a59b5787efe",
+      "Replay38": "e4974d7b4a52e90f2529327edc515a90a01f3115fc0b69fe880525c47c7714a7",
+      "Replay48": "716432c8b4b9758142455871fbae19ca4377de03078f6a8f3b329c170008131b",
+      "Replay49": "a8f6027340608009d33390c558e05deb55c102f49bf7eeb8d2f25d4be9e278a6",
+      "Replay50": "767c2e839be5d8e15da7d51c50006d8ca2755807ba6c862c2bb7e0741e862334",
+      "Replay51": "cd69ef9504e03ae1e1347c31609475cef9b8c197c187e8d0042a78ad501e3a81",
+      "Replay52": "2b65725019047290f5269c1b49d3bcba1db035a9f69f47525786fdfbee7e3d46",
+      "Replay54": "9e25d5dff003c21c7e88a9263ac1c1c654e6e89865d99d8b9f5cfbadb57afd2e",
+      "Replay55": "852aeb4d2dfdd6f5e66bb74eefebe497785361e4723875a1212ddd40729bc34b",
+      "Replay57": "f47225e2acd4276052283591ec850df00260d81f4222e44337b373f189c79ab7",
+      "Replay58": "e76da625249a1e04e4089c28e7db9c12e0ae3b946feaf05a0402b66a3aec38cc",
+      "Replay59": "687cea6ca4be277e8594ef3d290af5b03ba8d3dee2679c30ec953d361cb7e76e",
+      "Replay64": "e83ac36f2e6be1df0c273fde884477eb84e58a2cf0b75cf2984c9a254722e40f",
+      "Replay65": "daee93e6411436fb6eaa2f3f33e580ccf488f0c18012f75d1f24effb5f878b38",
+      "Replay66": "89ef14c2268f2d960acc9a8329ec5f8e109268a33adacf8313d6f52664399c15",
+      "Replay67": "fe4e2e88e54c1d91b9c8d1038109e70e92d374db6d15eb23a96c872c00ae8e3b",
+      "Replay75": "96f0d563fcfcd119a3477839576982782d864820922c0f999492a9bdc63b45bd",
+      "Replay78": "24bd7aed0e16a032f88c255991f4b115f8e7138e59ea82a41be827383ece893d",
+      "Replay79": "303b15df8894fb37aa2c99ea93ad448c64c0c4ebadf8f5f7a625c1f8bbc2545b"
+    },
+    "witnesses": [
+      {
+        "id": 0,
+        "module": "DualBatch000",
+        "sourceDigest": "23ca971b88e181c4616a18adec4248bb0c1c1cbce2a02d076b5519af2880d79c",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "oldLeaves": 1052,
+        "activeRows": 39
+      },
+      {
+        "id": 1,
+        "module": "DualBatch001",
+        "sourceDigest": "7a949a8cfc020dd78f7f104607e3453746aa709b303aae2a1e7b6d2e63d6e16d",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "oldLeaves": 572,
+        "activeRows": 40
+      },
+      {
+        "id": 2,
+        "module": "DualBatch002",
+        "sourceDigest": "1b86be01c25112d4f1b4ceaa879decca63409666eb7300c00bd7ea946988a13a",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 559,
+        "activeRows": 39
+      },
+      {
+        "id": 3,
+        "module": "DualBatch003",
+        "sourceDigest": "2c36737b7d282dd2e899bf2b5eb1e06ef34e2a059025c3145a4d3a9dcee71b69",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 537,
+        "activeRows": 40
+      },
+      {
+        "id": 4,
+        "module": "DualBatch004",
+        "sourceDigest": "5d06bf74b5bab292078b3c207286cd77f5af4309efb203113f2e5d1e38523f0d",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "oldLeaves": 493,
+        "activeRows": 40
+      },
+      {
+        "id": 5,
+        "module": "DualBatch005",
+        "sourceDigest": "384b5b645d2941b00af1be15706d999ca233f7b216388a199502260175c57aa3",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "oldLeaves": 446,
+        "activeRows": 38
+      },
+      {
+        "id": 6,
+        "module": "DualBatch006",
+        "sourceDigest": "ba0bba46ab17e3d9b34b97ee43f9c25e564663b1cdfe3031438e19cdef53a819",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "oldLeaves": 445,
+        "activeRows": 38
+      },
+      {
+        "id": 7,
+        "module": "DualBatch007",
+        "sourceDigest": "8e2db56abf84e33b7ee9b02156142575319dddaccb75ef743d9f316310c934b4",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "oldLeaves": 432,
+        "activeRows": 40
+      },
+      {
+        "id": 8,
+        "module": "DualBatch008",
+        "sourceDigest": "602529ae7afee08eb342c7c8d4a8e226486bc251a912e798bb66119e823a9465",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "oldLeaves": 409,
+        "activeRows": 39
+      },
+      {
+        "id": 9,
+        "module": "DualBatch009",
+        "sourceDigest": "27e720fb5b788bb45e9212ca40320698032f8cd47fe3d99a7bf10f05e2ed1846",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "oldLeaves": 408,
+        "activeRows": 41
+      },
+      {
+        "id": 10,
+        "module": "DualBatch010",
+        "sourceDigest": "dc6a4b9d4d9c860de7b4de3e49740ed64281e9630102f5d75269dd7f48b2779e",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "oldLeaves": 405,
+        "activeRows": 40
+      },
+      {
+        "id": 11,
+        "module": "DualBatch011",
+        "sourceDigest": "85f27ef7143bbd08bd0b7887c399f7e27f5a48f44521a9de639af5622d957c72",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "oldLeaves": 372,
+        "activeRows": 40
+      },
+      {
+        "id": 12,
+        "module": "DualBatch012",
+        "sourceDigest": "0b290dff08c17e782c7ff6e8a5d694fe4f9161d9b91c1ab86cd44be2dd2cc0bb",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "oldLeaves": 307,
+        "activeRows": 43
+      },
+      {
+        "id": 13,
+        "module": "DualBatch013",
+        "sourceDigest": "ff516d929a3b28d4d42b91b64382482217f00421833fed2de227152d8c9f361b",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "oldLeaves": 269,
+        "activeRows": 44
+      },
+      {
+        "id": 14,
+        "module": "DualBatch014",
+        "sourceDigest": "b24dd3cfde92446fe0fb5b5c54cfb4fdb8cfce6af7daa4faae35b86506621a2f",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "oldLeaves": 247,
+        "activeRows": 41
+      },
+      {
+        "id": 15,
+        "module": "DualBatch015",
+        "sourceDigest": "70ad0e7b1033a42a9ff07a0b6ff66bc65188faea86d8e25ed4e77e6abf80cc8b",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "oldLeaves": 228,
+        "activeRows": 39
+      },
+      {
+        "id": 16,
+        "module": "DualBatch016",
+        "sourceDigest": "dbac1fd86ff091934fffb1f3d7c608274024d6c23e0f2ae775a5439ccb2ab6b7",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "oldLeaves": 222,
+        "activeRows": 43
+      },
+      {
+        "id": 17,
+        "module": "DualBatch017",
+        "sourceDigest": "403518d22d872c0d6339c830ec0e7503e6f415930f7675fb863c4efddbc04b97",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "oldLeaves": 178,
+        "activeRows": 40
+      },
+      {
+        "id": 18,
+        "module": "DualBatch018",
+        "sourceDigest": "e14f4a027c40785bc6e7190850f74bad9d683547b7cf94d243c96b6ab2a6fce0",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "oldLeaves": 156,
+        "activeRows": 37
+      },
+      {
+        "id": 19,
+        "module": "DualBatch019",
+        "sourceDigest": "5e6ab4115c112a083e81bf6df78e29407c254b7570788a931b924de2e66ab0a2",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "oldLeaves": 127,
+        "activeRows": 43
+      },
+      {
+        "id": 20,
+        "module": "DualBatch020",
+        "sourceDigest": "41889ddb5ffa4d444f87afc3ee9ac2f6b7aaa5fcde5aaa27c24b003d298402da",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "oldLeaves": 124,
+        "activeRows": 37
+      },
+      {
+        "id": 21,
+        "module": "DualBatch021",
+        "sourceDigest": "6e8aacccaaf8083a893dd02b12bfb446e732ab461d47cfa0d18eface1043598e",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "oldLeaves": 119,
+        "activeRows": 42
+      },
+      {
+        "id": 22,
+        "module": "DualBatch022",
+        "sourceDigest": "ab29b874a83097db1d1a6d1da935c16510610c9915d21b3de6e14c6d4503a08f",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "oldLeaves": 41,
+        "activeRows": 42
+      },
+      {
+        "id": 23,
+        "module": "DualBatch023",
+        "sourceDigest": "a69370ca7f9cd819c299e1c84b8354abd2bff5cd0b7c0f22e2557d96eba0514e",
+        "address": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "oldLeaves": 30,
+        "activeRows": 39
+      }
+    ],
+    "originalReplayModules": 80,
+    "retainedReplayModules": 45,
+    "potential": "g4",
+    "proofHead": "e2a426bde525e714be2290e20e416852fbac476f",
+    "groups": [
+      [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21
+      ],
+      [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22
+      ],
+      [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17,
+        20,
+        23
+      ]
+    ],
+    "sourceHead": "038a1b19d9eca29ba87213e2f17780041b069444",
+    "approvedSupportChanges": {
+      "FivePointEnergy/Tasks/G6/LocalNormalForm/ShapeBox.lean": [
+        "cc22c9105df7d66bceb412232353e43f8cadff1c",
+        "151e1d301a783056b274654e86ca291756a2acf4"
+      ]
+    },
+    "archives": [
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15986522786,
+        "name": "shard-g4-slice-g4_root0_1023031-000",
+        "digest": "sha256:e3e7b9cc0037271c1998684b012a8245874a2f63770b6b7626c71ae1da69f35c",
+        "modules": [
+          "Replay00",
+          "Replay01",
+          "Replay02",
+          "Replay03",
+          "Replay04",
+          "Replay06",
+          "Replay09",
+          "Replay10",
+          "Replay11",
+          "Replay13",
+          "Replay14",
+          "Replay15",
+          "Replay16",
+          "Replay17",
+          "Replay18",
+          "Replay19",
+          "Replay20",
+          "Replay21",
+          "Replay22",
+          "Replay23",
+          "Replay27",
+          "Replay28",
+          "Replay29",
+          "Replay30",
+          "Replay31",
+          "Replay32",
+          "Replay33",
+          "Replay38"
+        ]
+      },
+      {
+        "repository": "qq290637843/Schwartz-5PointEnergy",
+        "id": 15986953047,
+        "name": "shard-g4-slice-g4_root0_1023031-040",
+        "digest": "sha256:4446d0b0062827b523cf557497918262f0b2eb7a24c4b44cf48f70c4548bdbd0",
+        "modules": [
+          "Replay48",
+          "Replay49",
+          "Replay50",
+          "Replay51",
+          "Replay52",
+          "Replay54",
+          "Replay55",
+          "Replay57",
+          "Replay58",
+          "Replay59",
+          "Replay64",
+          "Replay65",
+          "Replay66",
+          "Replay67",
+          "Replay75",
+          "Replay78",
+          "Replay79"
+        ]
+      }
+    ]
+  }
+}

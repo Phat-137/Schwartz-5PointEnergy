@@ -49,6 +49,14 @@ def numerical_checks(group):
         expected = (comparison(POTENTIALS[task]) if task in POTENTIALS
                     else f"{STATEMENTS}.{group_name}.{task.replace('-', '_')}")
         yield check(module, declaration, expected, f"{STATEMENTS}.{group_name}")
+        if task == "G6-10":
+            yield check(module, "energy_gt_14363")
+        elif task in POTENTIALS:
+            cert = f"{TASKS}.G6.BatchComparison .{POTENTIALS[task]} FivePointEnergy.G6.initial"
+            condition = (f"∀ paths ∈ {module}.cubicBatches, {cert} paths" if task == "G6-N"
+                         else f"{cert} {module}.numericalPaths")
+            yield verify_task.Check(f"{module}.Certificate", f"{module}.numericalComparison", (),
+                                    (condition,), ())
 
 
 def main_checks():
@@ -56,6 +64,7 @@ def main_checks():
     return [
         check(FINAL, "positive", PHASE, spec),
         check(FINAL, "negativeAndAuxiliary", NEGATIVE, spec),
+        check(f"{TASKS}.G6.Task_G6_5", "proof", f"{CONTRACTS}.Calculation", f"{STATEMENTS}.G6"),
     ]
 
 
@@ -183,7 +192,7 @@ def main():
     parser.add_argument("mode", choices=("analytical", "numerical", "assemble", "inventory"))
     parser.add_argument("--group", choices=GROUPS)
     parser.add_argument("--source", action="store_true", help="Independently replay one numerical group from source")
-    parser.add_argument("--plan", type=Path, help="JSON list of checked proof archives")
+    parser.add_argument("--plan", type=Path, help="JSON plan of checked proof archives")
     parser.add_argument("--output", type=Path, help="Export an archive and its input hashes after acceptance")
     args = parser.parse_args()
     if args.mode == "numerical" and not args.group:

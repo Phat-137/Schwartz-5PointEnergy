@@ -65,6 +65,17 @@ jobs:
             python3 -B scripts/g6/check_hemisphere_witnesses.py
             lake env lean scripts/g6/CheckAnalyticCuts.lean
           fi
+      - name: Verify the conditional analytical theorems
+        if: github.event_name == 'pull_request' || inputs.pr != ''
+        shell: bash
+        run: |
+          if ! git diff --quiet HEAD^1 HEAD -- FivePointEnergy/Tasks/AnalyticalTheorems.lean \
+            FivePointEnergy/Tasks/G0 FivePointEnergy/Tasks/G4/Task_G4_10/ \
+            FivePointEnergy/Tasks/G1/Task_G1_10.lean FivePointEnergy/Tasks/G3/Task_G3_5.lean \
+            FivePointEnergy/Contracts* FivePointEnergy/TaskStatements/ \
+            scripts/verify_analytical_theorems.py scripts/verify_task.py scripts/g6/proof_imports.py Verification/; then
+            python3 -B scripts/verify_analytical_theorems.py
+          fi
       - name: Check changed task deliveries
         if: github.event_name == 'pull_request' || inputs.pr != ''
         shell: bash

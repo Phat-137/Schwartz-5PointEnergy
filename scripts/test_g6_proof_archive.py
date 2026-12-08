@@ -6,6 +6,7 @@ from unittest.mock import patch
 import zipfile
 
 import certify_g6_shards as shards
+import verify_final_proof as final
 from g6.proof_archive import verify_archive, write_manifest
 from g6.proof_imports import LIB, PAIR_INTERVAL_CHECKER, dependency_order, dependency_reader
 from g6.proof_imports import guarded_modules, ordinary_support, shared_checkers, source_for, write_archive
@@ -78,6 +79,23 @@ class G6ProofArchives(unittest.TestCase):
               patch.object(shards.assembly, "lake") as lean):
             with self.assertRaisesRegex(ValueError, "existing numerical proofs are unavailable"):
                 shards.build("one", task, HEAD, self.root, check_only=False)
+            lean.assert_not_called()
+
+    def test_final_assembly_restores_dependent_data_but_builds_runnable_support(self):
+        dependencies = {PAIR_INTERVAL_CHECKER: [], NUMERIC: [PAIR_INTERVAL_CHECKER], ROOT_PROOF: [NUMERIC]}
+        with (patch.dict(final.os.environ),
+              patch.object(final, "restore_inputs", return_value={NUMERIC, ROOT_PROOF}) as restore,
+              patch.object(final.assembly, "lake") as lean):
+            final.build_from_archives(list(dependencies), {NUMERIC}, {}, dependencies.__getitem__, set())
+            restore.assert_called_once_with({}, {NUMERIC, ROOT_PROOF})
+            lean.assert_called_once_with("build", f"+{PAIR_INTERVAL_CHECKER}:olean")
+
+    def test_final_assembly_refuses_missing_guarded_inputs_before_elaboration(self):
+        dependencies = {NUMERIC: [], ROOT_PROOF: [NUMERIC]}
+        with (patch.object(final, "restore_inputs", return_value={ROOT_PROOF}),
+              patch.object(final.assembly, "lake") as lean):
+            with self.assertRaisesRegex(ValueError, "Missing 1 archived numerical modules"):
+                final.build_from_archives(list(dependencies), {NUMERIC}, {}, dependencies.__getitem__, set())
             lean.assert_not_called()
 
     def test_reviewed_root_checkers_build_without_numbered_proofs(self):

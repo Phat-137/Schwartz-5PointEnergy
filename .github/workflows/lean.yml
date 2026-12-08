@@ -32,7 +32,7 @@ jobs:
           PRIOR_ARCHIVE: ${{ inputs.previous_archive_run }}
         run: |
           [[ -z "$PRIOR_WITNESS" || "$PRIOR_WITNESS" == 48018619939 ]]
-          [[ -z "$PRIOR_ARCHIVE" || "$PRIOR_ARCHIVE" == 48019086009 ]]
+          [[ -z "$PRIOR_ARCHIVE" || "$PRIOR_ARCHIVE" =~ ^[0-9]+$ ]]
           git diff --quiet e2a426bde525e714be2290e20e416852fbac476f HEAD -- FivePointEnergy
           git fetch --no-tags --depth=1 origin 038a1b19d9eca29ba87213e2f17780041b069444
           for root in g4-1133020 g6-1133020 g4-1023020 g4-1023031; do

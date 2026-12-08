@@ -129,9 +129,9 @@ def download(entry):
 
 
 def preserve(plan, output):
-    module=module_name(plan)
+    root_module=module_name(plan)
     for archive in plan["archives"]:
-        expected={f"{module}.{name}" for name in archive["modules"]}
+        expected={f"{root_module}.{name}" for name in archive["modules"]}
         contents=verify_archive(download(archive),ROOT,expected,allow_legacy=True)
         for module in expected:
             stem=LIB/Path(*module.split("."))
@@ -139,7 +139,7 @@ def preserve(plan, output):
                 raise ValueError(f"Accepted archive missing compiled files for {module}")
         for name, data in contents.items():
             install(name,data)
-    replay={f"{module}.{name}" for name in plan["normalizedReplaySource"]}
+    replay={f"{root_module}.{name}" for name in plan["normalizedReplaySource"]}
     write_archive(ROOT,replay,output)
     head=plan["proofHead"]
     write_manifest(ROOT,output,verified_head=head,source_revision=head,

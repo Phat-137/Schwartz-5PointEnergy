@@ -1,0 +1,47 @@
+{
+  "1132031": {
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      8,
+      11,
+      12,
+      13,
+      21,
+      23,
+      24,
+      30,
+      34,
+      36,
+      51,
+      56
+    ],
+    "keptFiles": 22,
+    "oldFiles": 35,
+    "newLeaves": 3553,
+    "refreshReplays": [
+      "Replay06",
+      "Replay08",
+      "Replay13",
+      "Replay14",
+      "Replay15",
+      "Replay16",
+      "Replay17",
+      "Replay18",
+      "Replay19",
+      "Replay22",
+      "Replay23",
+      "Replay24",
+      "Replay29",
+      "Replay30",
+      "Replay32",
+      "Replay33",
+      "Replay34"
+    ],
+    "oldArchive": "shard-g5Flat-batch-025"
+  }
+}

@@ -33,6 +33,10 @@ class SearchSmokeTest(unittest.TestCase):
                 "treeHash": tree_digest(folder, files),
             }
             verify_fingerprint(folder, files, entry, leaf_count)
+            replay.write_bytes(
+                replay.read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+            )
+            verify_fingerprint(folder, files, entry, leaf_count)
             base.write_text("different cutoff", encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "Base or roster"):
                 verify_fingerprint(folder, files, entry, leaf_count)

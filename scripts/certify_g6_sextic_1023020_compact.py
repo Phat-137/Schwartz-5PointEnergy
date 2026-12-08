@@ -12,7 +12,7 @@ from urllib.error import HTTPError, URLError
 
 import certify_g6_assembly as assembly
 from g6.proof_archive import tar_members, verify_archive, write_manifest
-from g6.proof_imports import write_archive
+from g6.proof_imports import dependency_order, write_archive
 import verify_task
 
 ROOT = assembly.ROOT
@@ -70,15 +70,25 @@ def check_sources(plan):
             if blobs!=plan["approvedSupportChanges"].get(path):
                 raise ValueError(f"Unapproved change to shared replay input: {path}")
             print(f"Reused the approved opaque theorem change to {path}",flush=True)
+    numerical={f"{MODULE}.{name}" for name in actual}
+    numerical.update(f"{MODULE}.{entry['module']}" for entry in plan["witnesses"])
+    prepared=set(dependency_order(ROOT,support_targets()))
+    missing=set(dependency_order(ROOT,sorted(numerical)))-prepared-numerical
+    if missing or prepared & numerical:
+        raise ValueError(f"Invalid shared support closure: missing {sorted(missing)}, "
+                         f"would rebuild archived modules {sorted(prepared & numerical)}")
     print("After source comparison: 187 archived Replay modules and 48 new witnesses",flush=True)
 
 
+def support_targets():
+    return [MODULE + ".Base", "FivePointEnergy.Tasks.G6.SexticMaskedReplay",
+            "FivePointEnergy.Tasks.G6.GeometryDual.PowerIntervals",
+            "FivePointEnergy.Tasks.G6.GeometryDual.SparseRows",
+            "FivePointEnergy.Tasks.G6.GeometryDual.BlockEquality", "Verification.AxiomAudit"]
+
+
 def support():
-    assembly.lake("build",f"+{MODULE}.Base:olean",
-        "+FivePointEnergy.Tasks.G6.GeometryDual.PowerIntervals:olean",
-        "+FivePointEnergy.Tasks.G6.GeometryDual.SparseRows:olean",
-        "+FivePointEnergy.Tasks.G6.GeometryDual.BlockEquality:olean",
-        "+Verification.AxiomAudit:olean")
+    assembly.lake("build", *(f"+{module}:olean" for module in support_targets()))
 
 
 def compile_one(module):

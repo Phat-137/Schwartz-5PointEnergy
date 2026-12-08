@@ -4,6 +4,8 @@
 
 每行对应一个编号、一份交付及一组直接依赖。贡献者可按输出声明的类型把上游结论列为显式参数，先推进数据、辅助引理及相应证明。合并时接入实际证明。G6-6 至 G6-10 各负责一项势的全域覆盖，G6-5 将五项结果汇成工程的统一声明。G6-10 已覆盖整个竞争区。其余四种普通势和三次势 G6-N 的剩余闭子树按原编号并行交付。
 
+正指数相变、闭右端点与负指数结论的解析推导，以插值、局部比较、临界区结论和全域比较的数学命题为显式前提。运行 `python -B scripts/verify_analytical_theorems.py` 独立检查这组条件定理的类型和传递公理。 [#373](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/373)
+
 工程固定 Lean 与 Mathlib 4.36.0。表中 `Contracts` 指命名空间 `FivePointEnergy.Contracts`。各组使用平方弦长势及同一套标号。`Valid` 表示互异，`Congruent` 表示正交等距与重编号。[SevenGroups.lean](FivePointEnergy/Contracts/SevenGroups.lean) · [Block.lean](FivePointEnergy/Contracts/Block.lean) · [Assembly.lean](FivePointEnergy/Contracts/Assembly.lean) · [EndgameBridge.lean](FivePointEnergy/Contracts/EndgameBridge.lean)
 
 **所有数值任务优先一次交付完整闭域，并按登记的 Lean 定理验收。** 认领先按已证对称性和指定化简确定完整范围。同类轻量结果确需分开投稿时，以每个常规部分交付 PR 256 个终端叶为组批标准。收尾一次交齐余额，重计算按实测重放开销划分。具名分片之内的同类轻量核验随该分片或登记批次一起交付。 [数值证书交付规范](CONTRIBUTING.md#数值证书)

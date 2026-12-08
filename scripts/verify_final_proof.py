@@ -62,14 +62,15 @@ def numerical_checks(group):
                                     (condition,), ())
 
 
-def main_checks():
+def main_checks(part):
     spec = f"{STATEMENTS}.G0"
-    return [
-        check(FINAL, "positive", PHASE, spec),
-        check(FINAL, "negativeAndAuxiliary", NEGATIVE, spec),
-        check(f"{TASKS}.G6.Task_G6_5", "proof", f"{CONTRACTS}.Calculation", f"{STATEMENTS}.G6"),
-        check(f"{TASKS}.G0.Task_G0_P", "proof", f"{STATEMENTS}.G0.G0_P", spec),
-    ]
+    positive = verify_task.Check(f"{FINAL}.Positive", f"{FINAL}.positive", (spec,), (PHASE,), ())
+    checks = [positive,
+              check(f"{TASKS}.G6.Task_G6_5", "proof", f"{CONTRACTS}.Calculation", f"{STATEMENTS}.G6"),
+              check(f"{TASKS}.G0.Task_G0_P", "proof", f"{STATEMENTS}.G0.G0_P", spec)]
+    if part == "full":
+        checks.append(verify_task.Check(FINAL, f"{FINAL}.negativeAndAuxiliary", (spec,), (NEGATIVE,), ()))
+    return checks
 
 
 def analytical_checks():
@@ -184,7 +185,7 @@ def run(args):
     elif args.group:
         checks = list(numerical_checks(args.group))
     else:
-        checks = main_checks()
+        checks = main_checks(args.part)
     targets = verify_task.required_modules(checks)
     modules = dependency_order(ROOT, targets, imports)
     missing_targets = set(targets) - set(modules)
@@ -214,6 +215,8 @@ def run(args):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("analytical", "numerical", "assemble", "inventory"))
+    parser.add_argument("--part", choices=("positive", "full"), default="full",
+                        help="Limit final assembly or its inventory to the positive phase theorem")
     parser.add_argument("--group", choices=GROUPS)
     parser.add_argument("--slice", help="Only check this registered G6 root or batch")
     parser.add_argument("--source", action="store_true", help="Independently replay one numerical group from source")
@@ -221,6 +224,8 @@ def main():
     parser.add_argument("--refresh-from", help="In a numerical group, rebuild only inputs affected since this SHA")
     parser.add_argument("--output", type=Path, help="Export an archive and its input hashes after acceptance")
     args = parser.parse_args()
+    if args.part != "full" and (args.mode not in ("assemble", "inventory") or args.group):
+        parser.error("--part is available only for final assembly and its inventory")
     if args.mode == "numerical" and not args.group:
         parser.error("--group is required in numerical mode")
     if args.group and args.mode not in ("numerical", "inventory"):

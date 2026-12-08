@@ -103,24 +103,6 @@ theorem part28 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5
     1 (.plain (.secondMoment (349/256))) (.disk (.secondMoment (1477/1024)))))))
     (by decide +kernel)
 
-theorem part29 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, false), (5, true), (4, false), (1, true), (0, true), (6, true), (2, true), (1, true), (5, false)]) :=
-  sound _ (.split 4 (.split 1 (.split 4 (.plain (.secondMoment (1563/1024))) (.plain (.secondMoment
-    (1573/1024)))) (.split 2 (.split 0 (.plain (.secondMoment (919/512))) (.split 5 (.plain (.squarePyramid))
-    (.split 2 (.plain (.squarePyramid)) (.plain (.secondMoment (1815/1024)))))) (.plain (.secondMoment
-    (1853/1024))))) (.split 0 (.plain (.secondMoment (1823/1024))) (.split 4 (.split 1 (.plain (.secondMoment
-    (1613/1024))) (.plain (.secondMoment (1675/1024)))) (.plain (.secondMoment (1707/1024))))))
-    (by decide +kernel)
-
-theorem part30 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, false), (5, true), (4, false), (1, true), (0, true), (6, true), (2, true), (1, true), (5, true)]) :=
-  sound _ (.split 2 (.split 2 (.split 0 (.plain (.squarePyramid)) (.split 1 (.split 1 (.split 3 (.plain
-    (.squarePyramid)) (.split 3 (.plain (.squarePyramid)) (.plain (.squarePyramid)))) (.split 3 (.plain
-    (.squarePyramid)) (.split 3 (.plain (.squarePyramid)) (.plain (.squarePyramid))))) (.split 4 (.plain
-    (.squarePyramid)) (.split 4 (.disk (.squarePyramid)) (.disk (.squarePyramid)))))) (.split 4 (.split 1
-    (.plain (.secondMoment (1789/1024))) (.plain (.squarePyramid))) (.split 0 (.plain (.secondMoment
-    (2031/1024))) (.split 4 (.plain (.secondMoment (1927/1024))) (.plain (.secondMoment (1903/1024)))))))
-    (.plain (.secondMoment (2/1))))
-    (by decide +kernel)
-
 theorem part31 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, false), (5, true), (4, true)]) :=
   sound _ (.split 6 (.split 4 (.split 5 (.plain (.secondMoment (791/512))) (.split 5 (.disk (.secondMoment
     (1567/1024))) (.split 0 (.plain (.secondMoment (381/256))) (.split 4 (.disk (.secondMoment (99/64)))
@@ -141,20 +123,5 @@ theorem part33 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5
     (.plain (.secondMoment (1821/1024)))) (.plain (.secondMoment (1801/1024)))))
     (by decide +kernel)
 
-theorem part34 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, false), (4, false), (6, false)]) :=
-  sound _ (.split 3 (.plain (.secondMoment (891/512))) (.plain (.secondMoment (433/256))))
-    (by decide +kernel)
-
-theorem part35 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, false), (4, false), (6, true)]) :=
-  sound _ (.split 3 (.split 1 (.plain (.secondMoment (1669/1024))) (.split 3 (.split 2 (.split 6 (.plain
-    (.exclude 5)) (.disk (.squarePyramid))) (.split 6 (.split 5 (.plain (.secondMoment (859/512))) (.disk
-    (.squarePyramid))) (.split 4 (.disk (.squarePyramid)) (.disk (.squarePyramid))))) (.split 2 (.split 6
-    (.plain (.exclude 5)) (.disk (.squarePyramid))) (.split 6 (.plain (.secondMoment (1771/1024))) (.split 4
-    (.disk (.squarePyramid)) (.disk (.squarePyramid))))))) (.split 1 (.plain (.secondMoment (1659/1024)))
-    (.split 5 (.plain (.secondMoment (837/512))) (.split 2 (.split 3 (.split 4 (.plain (.squarePyramid))
-    (.plain (.secondMoment (213/128)))) (.plain (.secondMoment (1713/1024)))) (.split 4 (.split 3 (.split 6
-    (.plain (.secondMoment (1709/1024))) (.disk (.squarePyramid))) (.plain (.secondMoment (1671/1024))))
-    (.plain (.secondMoment (1715/1024))))))))
-    (by decide +kernel)
 
 end FivePointEnergy.Tasks.G6.Batches.g4_root0_0023131

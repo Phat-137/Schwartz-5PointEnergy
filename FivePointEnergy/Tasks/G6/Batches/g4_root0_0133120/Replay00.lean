@@ -179,15 +179,5 @@ theorem part24 : StrictOnBlock .g4 (boxAt [(0, true), (1, false), (5, false), (0
     (103/64)))) (.plain (.secondMoment (1663/1024)))) (.plain (.secondMoment (823/512)))))
     (by decide +kernel)
 
-theorem part25 : StrictOnBlock .g4 (boxAt [(0, true), (1, false), (5, false), (0, true), (1, false), (5, false), (2, false), (6, false), (3, false), (0, false), (5, false), (4, false), (4, false), (6, true), (3, false), (5, false), (5, false), (4, false)]) :=
-  sound _ (.split 2 (.split 6 (.plain (.exclude 5)) (.split 6 (.plain (.exclude 5)) (.split 0 (.plain
-    (.squarePyramid)) (.split 1 (.split 4 (.plain (.squarePyramid)) (.split 4 (.plain (.squarePyramid))
-    (.plain (.squarePyramid)))) (.plain (.secondMoment (1705/1024))))))) (.split 6 (.split 2 (.plain (.exclude
-    5)) (.plain (.secondMoment (1793/1024)))) (.split 0 (.split 1 (.plain (.squarePyramid)) (.plain
-    (.secondMoment (1519/1024)))) (.split 2 (.split 6 (.plain (.exclude 5)) (.split 1 (.split 2 (.split 3
-    (.plain (.squarePyramid)) (.split 3 (.plain (.squarePyramid)) (.plain (.squarePyramid)))) (.plain
-    (.squarePyramid))) (.plain (.secondMoment (1635/1024))))) (.split 1 (.plain (.squarePyramid)) (.plain
-    (.secondMoment (815/512))))))))
-    (by decide +kernel)
 
 end FivePointEnergy.Tasks.G6.Batches.g4_root0_0133120

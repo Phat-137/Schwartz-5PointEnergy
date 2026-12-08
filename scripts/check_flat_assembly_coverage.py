@@ -16,8 +16,6 @@ def main():
     if imports != 52:
         raise ValueError(f"Expected 52 audited batches, got {imports}")
     text = text.replace("import FivePointEnergy.Tasks.G6.Regional", "import FivePointEnergy.Tasks.G6.Regional\nimport Verification.AxiomAudit")
-    text = text.replace("import FivePointEnergy.Tasks.G6.Batch\n", "public import FivePointEnergy.Tasks.G6.Batch\n")
-    text = text.replace("private def numericalPaths", "@[expose] public def numericalPaths")
     begin = text.index("private theorem numericalComparison")
     end = text.index("private def checkLeaves ",begin)
     text = text[:begin] + text[end:]
@@ -26,6 +24,7 @@ def main():
     text = text.replace("public theorem proof : FullDomainComparison .g5Flat :=",
         "public theorem proof (numericalComparison : BatchComparison .g5Flat initial numericalPaths) :\n    FullDomainComparison .g5Flat :=")
     text = text.replace("retained_of_covers rfl covers_", "retained_of_covers rfl numericalComparison covers_")
+    text = text.removeprefix("module\n\n").replace("public import ", "import ").replace("public theorem ", "theorem ")
     text += "\n#audit_axioms FivePointEnergy.Tasks.G6.Task_G6_7.proof\n"
     with tempfile.TemporaryDirectory() as directory:
         file = Path(directory) / "G6FlatAssemblyCoverage.lean"

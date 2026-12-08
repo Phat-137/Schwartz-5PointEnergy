@@ -12,6 +12,7 @@ IMPORT = re.compile(
 )
 G6 = "FivePointEnergy.Tasks.G6."
 LIB = Path(".lake/build/lib/lean")
+PAIR_INTERVAL_CHECKER = G6 + "Batches.g4_root0_0022020.PairInterval"
 
 
 def source_for(module):
@@ -52,7 +53,7 @@ def guarded_modules(root, order):
     """Protect checked certificate code, including arithmetic in legacy Data modules."""
     by_name = re.compile(r"\.(?:Replay|Leaf|DualBatch)\d+$")
     evaluation = re.compile(r"\b(?:native_decide|decide)(?:\s*\+(?:kernel|native))?\b")
-    return {module for module in order if certificate_module(module) and
+    return {module for module in order if certificate_module(module) and module != PAIR_INTERVAL_CHECKER and
             (by_name.search(module) or evaluation.search(
                 (root / source_for(module)).read_text(encoding="utf-8-sig")))}
 

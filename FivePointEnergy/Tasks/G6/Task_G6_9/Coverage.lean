@@ -1,7 +1,7 @@
 module
 
 public import FivePointEnergy.TaskStatements.G6
-import FivePointEnergy.Tasks.G6.Batch
+public import FivePointEnergy.Tasks.G6.Batch
 import FivePointEnergy.Tasks.G6.Regional
 namespace FivePointEnergy.Tasks.G6.Task_G6_9
 

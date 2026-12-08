@@ -140,7 +140,31 @@ def emit(lines, name, poly):
     lines.extend([f"def {name} : JetArray := {lean_jet(poly)}", ""])
 
 
-def generate():
+def reflected_jet(poly, x, y, swap):
+    reflected = {}
+    for (a, b, c, d), (u, v) in poly.items():
+        sign = (-1) ** (x * (a + c) + y * (b + d))
+        key = (c, d, a, b) if swap else (a, b, c, d)
+        reflected[key] = (sign * u, sign * v)
+    return reflected
+
+
+def check_reflections(north, pairs):
+    cases = (
+        ("North2", north[0], north[2], 1, 0, False),
+        ("North3", north[1], north[3], 0, 1, False),
+        ("Pair03", pairs[0, 1], pairs[0, 3], 0, 1, False),
+        ("Pair12", pairs[0, 1], pairs[1, 2], 1, 0, True),
+        ("Pair23", pairs[0, 1], pairs[2, 3], 1, 1, False),
+    )
+    for name, source, target, x, y, swap in cases:
+        for exponent in POWERS:
+            if reflected_jet(source[exponent], x, y, swap) != target[exponent]:
+                raise ArithmeticError(f"{name}: degree-six coefficients differ for power {exponent}")
+        print(f"{name}: all {len(POWERS)} powers agree exactly")
+
+
+def generate(verify_reflections=False):
     lines = header("Jets")
     base_lines = header("JetData")
     left = [shifted_point(i, 0) for i in range(4)]
@@ -150,13 +174,15 @@ def generate():
     left_inv = [inverse(plus(constant(ONE), sq)) for sq in left_squares]
     right_inv = [inverse(plus(constant(ONE), sq)) for sq in right_squares]
 
-    for i in range(4):
+    north_powers = [powers(scale(4, times(sq, inv))) for sq, inv in zip(left_squares, left_inv)]
+    for i, data in enumerate(north_powers):
         emit(lines, f"northInv{i}", left_inv[i])
         emit(lines, f"rightInv{i}", right_inv[i])
-        for k, poly in powers(scale(4, times(left_squares[i], left_inv[i]))).items():
+        for k, poly in data.items():
             emit(lines, f"northPower{i}_{k}", poly)
 
     pairs = tuple(combinations(range(4), 2))
+    pair_powers = {}
     for i, j in pairs:
         x, y = left[i]
         z, w = right[j]
@@ -166,8 +192,12 @@ def generate():
         emit(base_lines, f"pairNumerator{i}_{j}", numerator)
         emit(base_lines, f"pairRightBase{i}_{j}", right_base)
         base = times(left_inv[i], right_base)
-        for k, poly in powers(base).items():
+        pair_powers[i, j] = powers(base)
+        for k, poly in pair_powers[i, j].items():
             emit(lines, f"pairPower{i}_{j}_{k}", poly)
+
+    if verify_reflections:
+        check_reflections(north_powers, pair_powers)
 
     lines.extend([
         "def northInverseData (i : Fin 4) : JetArray := ![northInv0, northInv1, northInv2, northInv3] i",
@@ -196,8 +226,12 @@ def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=OUTPUT,
                         help="path for the jets, with JetBaseData.lean written alongside")
+    parser.add_argument("--check-reflections", action="store_true",
+                        help="verify the five coefficient transfers without writing the tables")
     args = parser.parse_args()
-    jets, bases = generate()
+    jets, bases = generate(verify_reflections=args.check_reflections)
+    if args.check_reflections:
+        return
     args.output.write_text(jets, encoding="utf-8")
     args.output.with_name("JetBaseData.lean").write_text(bases, encoding="utf-8")
 

@@ -25,7 +25,7 @@ jobs:
         env:
           NUMERICAL_GROUP: ${{ matrix.group }}
           GH_TOKEN: ${{ github.token }}
-        run: python3 -B scripts/verify_final_proof.py numerical --group local --plan .github/final-proof-plans/checked-independent-inputs.json --refresh-from 4ac1bb9c3a519cb47120c647dc2b1f97833c7819 --output "$RUNNER_TEMP/numerical"
+        run: git fetch --no-tags --depth=1 origin 4ac1bb9c3a519cb47120c647dc2b1f97833c7819 && python3 -B scripts/verify_final_proof.py numerical --group local --plan .github/final-proof-plans/checked-independent-inputs.json --refresh-from 4ac1bb9c3a519cb47120c647dc2b1f97833c7819 --output "$RUNNER_TEMP/numerical"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: final-input-${{ matrix.group }}

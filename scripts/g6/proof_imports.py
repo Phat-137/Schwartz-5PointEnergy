@@ -1,6 +1,7 @@
 """Source imports and compiled proof archives used by G6 acceptance."""
 
 from functools import lru_cache
+import hashlib
 from pathlib import Path
 import re
 import tarfile
@@ -13,6 +14,11 @@ IMPORT = re.compile(
 G6 = "FivePointEnergy.Tasks.G6."
 LIB = Path(".lake/build/lib/lean")
 PAIR_INTERVAL_CHECKER = G6 + "Batches.g4_root0_0022020.PairInterval"
+SHAPE_REPLAY_CHECKER = re.compile(
+    rf"{re.escape(G6)}Batches\.(?:g3|g4|g5Flat|g6|g10Sharp|g10SharpSharp)_root[01]_[0-3]+\.ShapeReplay"
+)
+PAIR_INTERVAL_SOURCE = "979021c2522595cda3219464563247fc847416dc1422fd79503e3806c8c2e7b6"
+SHAPE_REPLAY_SOURCE = "0c02a302f01be79aeb073f500f0bd263da3cdd25ef84c0301e105b39e049d093"
 
 
 def source_for(module):
@@ -49,13 +55,52 @@ def certificate_module(module):
     return module.startswith((G6 + "Batches.", G6 + "Leaves.", G6 + "PairBatches.root"))
 
 
-def guarded_modules(root, order):
+def checker_source(module):
+    if module == PAIR_INTERVAL_CHECKER:
+        return PAIR_INTERVAL_SOURCE
+    if SHAPE_REPLAY_CHECKER.fullmatch(module):
+        return SHAPE_REPLAY_SOURCE
+    return None
+
+
+def shared_checkers(root, modules):
+    """Recognize reviewed definitions and soundness proofs of the parametric checkers."""
+    safe = set()
+    for module in modules:
+        expected = checker_source(module)
+        if expected is None:
+            continue
+        source = (root / source_for(module)).read_text(encoding="utf-8-sig")
+        if SHAPE_REPLAY_CHECKER.fullmatch(module):
+            lines = (f"namespace {module}\n", f"end {module}\n")
+            if any(source.count(line) != 1 for line in lines):
+                continue
+            for line in lines:
+                source = source.replace(line, line.replace(module, f"{G6}Batches.__ROOT__.ShapeReplay"), 1)
+        if hashlib.sha256(source.encode("utf-8")).hexdigest() == expected:
+            safe.add(module)
+    return safe
+
+
+def guarded_modules(root, order, approved_checkers=None):
     """Protect checked certificate code, including arithmetic in legacy Data modules."""
+    if approved_checkers is None:
+        approved_checkers = shared_checkers(root, order)
     by_name = re.compile(r"\.(?:Replay|Leaf|DualBatch)\d+$")
     evaluation = re.compile(r"\b(?:native_decide|decide)(?:\s*\+(?:kernel|native))?\b")
-    return {module for module in order if certificate_module(module) and module != PAIR_INTERVAL_CHECKER and
-            (by_name.search(module) or evaluation.search(
+    return {module for module in order if certificate_module(module) and module not in approved_checkers
+            and (checker_source(module) is not None or by_name.search(module) or evaluation.search(
                 (root / source_for(module)).read_text(encoding="utf-8-sig")))}
+
+
+def ordinary_support(order, dependencies, approved_checkers):
+    """Keep the ordinary Lake build outside all certificate dependency chains."""
+    dependent = set()
+    for module in order:
+        if (certificate_module(module) and module not in approved_checkers
+                or any(dep in dependent for dep in dependencies(module))):
+            dependent.add(module)
+    return set(order) - dependent
 
 
 def write_archive(root, modules, output):

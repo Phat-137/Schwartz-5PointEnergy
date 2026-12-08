@@ -7,13 +7,18 @@ import zipfile
 
 import certify_g6_shards as shards
 from g6.proof_archive import verify_archive, write_manifest
-from g6.proof_imports import LIB, guarded_modules, source_for, write_archive
+from g6.proof_imports import LIB, PAIR_INTERVAL_CHECKER, dependency_order, dependency_reader
+from g6.proof_imports import guarded_modules, ordinary_support, shared_checkers, source_for, write_archive
 
 
 ROOT_PROOF = "FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_0123020"
 NUMERIC = "FivePointEnergy.Tasks.G6.PairBatches.root0_0123020.Data"
 HEAD = "a" * 40
-
+REPO = Path(__file__).resolve().parents[1]
+FLAT_ROOTS = [
+    "FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1023020",
+    "FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1023120",
+]
 
 class G6ProofArchives(unittest.TestCase):
     def setUp(self):
@@ -74,6 +79,38 @@ class G6ProofArchives(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "existing numerical proofs are unavailable"):
                 shards.build("one", task, HEAD, self.root, check_only=False)
             lean.assert_not_called()
+
+    def test_reviewed_root_checkers_build_without_numbered_proofs(self):
+        for stem in FLAT_ROOTS:
+            with self.subTest(root=stem):
+                shape = stem + ".ShapeReplay"
+                imports = dependency_reader(REPO)
+                ordered = dependency_order(REPO, [stem], imports)
+                approved = shared_checkers(REPO, ordered)
+                guarded = guarded_modules(REPO, ordered, approved)
+                support = ordinary_support(ordered, imports, approved)
+                self.assertEqual(approved, {shape, PAIR_INTERVAL_CHECKER})
+                self.assertTrue(approved <= support)
+                self.assertIn(stem + ".DualBatch013", guarded)
+                self.assertFalse(support & guarded)
+                self.assertNotIn(stem + ".Data", support)
+
+    def test_checker_name_does_not_allow_modified_proof_source(self):
+        for module in (FLAT_ROOTS[0] + ".ShapeReplay", PAIR_INTERVAL_CHECKER):
+            with self.subTest(module=module):
+                source = self.root / source_for(module)
+                source.parent.mkdir(parents=True, exist_ok=True)
+                approved = (REPO / source_for(module)).read_text(encoding="utf-8")
+                source.write_text(approved, encoding="utf-8")
+                self.assertEqual(shared_checkers(self.root, [module]), {module})
+                source.write_text(approved + "\nexample : (2 : ℚ) ^ 8 = 256 := by norm_num\n", encoding="utf-8")
+                self.assertEqual(shared_checkers(self.root, [module]), set())
+                self.assertEqual(guarded_modules(self.root, [module]), {module})
+
+    def test_even_an_approved_checker_cannot_pull_in_archived_proof(self):
+        module = FLAT_ROOTS[0] + ".ShapeReplay"
+        self.assertEqual(ordinary_support([NUMERIC, module], {NUMERIC: [], module: [NUMERIC]}.__getitem__,
+                                          {module}), set())
 
 
 if __name__ == "__main__":

@@ -10,7 +10,7 @@ import time
 import certify_g6_assembly as assembly
 from g6.proof_archive import REVISION, verify_archive, write_manifest
 from g6.proof_imports import LIB, certificate_module, dependency_order, dependency_reader, guarded_modules
-from g6.proof_imports import source_for, write_archive
+from g6.proof_imports import ordinary_support, shared_checkers, source_for, write_archive
 import verify_task
 
 ROOT = assembly.ROOT
@@ -91,7 +91,8 @@ def build(group_id, group, head, output, check_only):
     modules = dependency_order(ROOT, sorted(verify_task.required_modules(checks)), imports)
     if targets - set(modules) or any(not certificate_module(module) for module in targets):
         raise ValueError(f"{group_id}: expected concrete G6 proof modules for all registered slices")
-    guarded = guarded_modules(ROOT, modules)
+    approved_checkers = shared_checkers(ROOT, modules)
+    guarded = guarded_modules(ROOT, modules, approved_checkers)
     changed_paths = set(assembly.git("diff", "--name-only", "HEAD^1", "HEAD", "--", "*.lean").splitlines())
     fresh = set() if group.get("assemble_only", False) else {
         module for module in guarded if source_for(module).as_posix() in changed_paths
@@ -111,11 +112,7 @@ def build(group_id, group, head, output, check_only):
     # The remaining steps execute Lean proof code from the reviewed PR.
     os.environ.pop("GH_TOKEN", None)
     os.environ["LEAN_NUM_THREADS"] = "1"
-    depends_on_certificate = set()
-    for module in modules:
-        if certificate_module(module) or any(dep in depends_on_certificate for dep in imports(module)):
-            depends_on_certificate.add(module)
-    support = set(modules) - depends_on_certificate
+    support = ordinary_support(modules, imports, approved_checkers)
     support_ends = support - {dep for module in support for dep in imports(module)}
     if support_ends:
         assembly.lake("build", *(f"+{m}:olean" for m in sorted(support_ends)))

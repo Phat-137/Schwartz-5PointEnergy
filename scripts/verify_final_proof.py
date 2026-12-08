@@ -51,6 +51,9 @@ def numerical_checks(group):
         yield check(module, declaration, expected, f"{STATEMENTS}.{group_name}")
         if task == "G6-10":
             yield check(module, "energy_gt_14363")
+            box = f"{TASKS}.G6.Batches.g10SharpSharp_root0_0023131"
+            bound = f"∀ {{p q : ℝ}}, 0 ≤ p → p ≤ 5 / 12 → 0 ≤ q → q ≤ 3 / 4 → 14363 < {box}.heightModel p q"
+            yield verify_task.Check(f"{box}.TwoVariables", f"{box}.heightModel_gt_14363", (), (bound,), ())
         elif task in POTENTIALS:
             cert = f"{TASKS}.G6.BatchComparison .{POTENTIALS[task]} FivePointEnergy.G6.initial"
             condition = (f"∀ paths ∈ {module}.cubicBatches, {cert} paths" if task == "G6-N"

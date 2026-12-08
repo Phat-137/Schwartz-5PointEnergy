@@ -336,6 +336,10 @@ ADOPTED_PROOF_FILES = {
         "FivePointEnergy/Tasks/G4/Task_G4_10.lean",
         "FivePointEnergy/Tasks/G4/Task_G4_10/Geometry.lean",
     },
+    (377, 288): {f"{G6_BATCHES}/g5Flat_root0_1132031/"},
+    (376, 317): {f"{G6_BATCHES}/g10Sharp_root0_0133131/"},
+    (375, 282): {f"{G6_BATCHES}/g4_root0_1023131/"},
+    (374, 332): {f"{G6_BATCHES}/g5Flat_root0_0023120/"},
     (372, 312): {f"{G6_BATCHES}/g5Flat_root0_1022031/"},
     (372, 333): {f"{G6_BATCHES}/g5Flat_root0_1133120/"},
     (370, 121): {

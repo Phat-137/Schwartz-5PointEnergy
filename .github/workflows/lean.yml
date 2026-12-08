@@ -1,14 +1,14 @@
 name: Lean build
-run-name: Verify current G6-7 full-domain comparison
+run-name: Package accepted G6-7 root proofs
 on:
   workflow_dispatch:
     inputs:
       pr:
-        description: Accepted flat quorum PR
+        description: Accepted flat certificate PR
         type: string
         default: '354'
       head:
-        description: Exact main revision before this verification commit
+        description: Exact accepted PR head
         type: string
         required: true
 
@@ -17,35 +17,36 @@ permissions:
   actions: read
 
 jobs:
-  certify:
-    name: Restore checked shards and verify current G6-7
+  package:
+    name: Package accepted G6-7 root ${{ matrix.root }}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
-    env:
-      LEAN_NUM_THREADS: 4
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        root: ['0133131', '1023020', '1023120']
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          fetch-depth: 2
+          fetch-depth: 3
           persist-credentials: false
-      - name: Check pinned Lean source revisions and archive scopes
-        env:
-          REQUESTED_BASE: ${{ inputs.head }}
-          REQUESTED_PR: ${{ inputs.pr }}
-        run: |
-          test "$REQUESTED_PR" = "354"
-          [[ "$REQUESTED_BASE" =~ ^[0-9a-f]{40}$ ]]
-          test "$(git rev-parse HEAD^)" = "$REQUESTED_BASE"
-          git fetch --no-tags --depth=1 https://github.com/qq290637843/Schwartz-5PointEnergy.git 4bb4f5a47fa08a8c54801c66f0a7de48a7b94391
-          python3 -B scripts/verify_g6_flat_current.py .github/g6-replay-plans/flat-current.json --check-only
-      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
-        with:
-          auto-config: false
-          use-mathlib-cache: true
-          build: false
-          test: false
-          lint: false
-      - name: Reuse proof artifacts and certify FullDomainComparison
+      - name: Validate registered type and package checked proof artifacts
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 -B scripts/verify_g6_flat_current.py .github/g6-replay-plans/flat-current.json
+          ROOT_ID: ${{ matrix.root }}
+          PR_NUMBER: ${{ inputs.pr }}
+          PR_HEAD: ${{ inputs.head }}
+        run: |
+          test "$PR_NUMBER" = "354"
+          test "$PR_HEAD" = "1a80e7d54269702969ccd325a36a6daeee23cee2"
+          python3 -B scripts/package_g6_flat_current.py \
+            .github/g6-replay-plans/flat-current.json "$ROOT_ID" \
+            --output "$RUNNER_TEMP/g6-root-archive"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: g6-accepted-${{ inputs.head }}-root-${{ matrix.root }}
+          path: ${{ runner.temp }}/g6-root-archive/
+          retention-days: 90
+          compression-level: 0
+          if-no-files-found: error

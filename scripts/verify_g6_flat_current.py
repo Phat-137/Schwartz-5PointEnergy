@@ -97,7 +97,7 @@ def restore_legacy(zipped, wanted, restored):
             restored.add(item.name)
 
 
-def restore(plan, legacy, overlap):
+def restore(plan, legacy, overlap, provenance=None):
     restored = set()
     deadline = time.monotonic() + 35 * 60
     with TemporaryDirectory(prefix="g6-flat-current-") as workspace:
@@ -111,6 +111,7 @@ def restore(plan, legacy, overlap):
                     if not wanted:
                         continue
                 archive.download(row, filename, deadline, attempts=6)
+                prior = len(restored)
                 with zipfile.ZipFile(filename) as package:
                     if group == "legacy":
                         restore_legacy(package, wanted, restored)
@@ -126,6 +127,8 @@ def restore(plan, legacy, overlap):
                             found = archive.restore_tar(payload, manifest, wanted, restored)
                         if group == "new" and found != wanted:
                             raise ValueError(f"Missing proofs from {row['name']}: {sorted(wanted - found)}")
+                if provenance is not None and len(restored) > prior:
+                    provenance.append({key: row[key] for key in ("repository", "run", "id", "name", "digest")})
                 filename.unlink()
     return {binary_module(p) for p in restored if p.endswith(".olean")}
 

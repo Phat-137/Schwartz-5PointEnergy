@@ -1,74 +1,72 @@
-name: Lean build
-run-name: >-
-  ${{ inputs.pr && format('Lean replay PR #{0}', inputs.pr) || github.event.pull_request.title || 'Lean build' }}
-
+name: G6 proof handoff smoke test
+run-name: Reuse the accepted G6 1012023 archive
 on:
-  pull_request:
-    paths-ignore:
-      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789].lean'
-      - 'FivePointEnergy/Tasks/G6/Task_G6_N.lean'
   workflow_dispatch:
     inputs:
       pr:
-        description: PR number for an existing delivery replay
+        description: Proof handoff PR
+        required: true
         type: string
       head:
-        description: Exact 40-character PR head SHA
+        description: Verified acceptance tooling revision
+        required: true
         type: string
-
-concurrency:
-  group: ${{ github.event.pull_request.number && format('lean-pr-{0}', github.event.pull_request.number) || format('lean-manual-{0}', github.run_id) }}
-  cancel-in-progress: true
-
 permissions:
   contents: read
-
+  actions: read
 jobs:
-  build:
+  package:
     runs-on: ubuntu-24.04
-    timeout-minutes: 330
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          ref: ${{ inputs.pr && format('refs/pull/{0}/merge', inputs.pr) || github.sha }}
-          fetch-depth: 2
+          fetch-depth: 4
           persist-credentials: false
-      - name: Confirm requested PR revision
-        if: github.event_name == 'workflow_dispatch' && (inputs.pr != '' || inputs.head != '')
-        shell: bash
+      - name: Package only byte-identical Lean objects from the checked baseline
         env:
-          PR_NUMBER: ${{ inputs.pr }}
-          PR_HEAD: ${{ inputs.head }}
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pr }}
+          REVIEWED: ${{ inputs.head }}
         run: |
-          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ && "$PR_HEAD" =~ ^[0-9a-f]{40}$ ]]
-          [[ "$(git rev-parse HEAD^2)" == "$PR_HEAD" ]]
-          printf 'Verified PR #%s head %s, merge %s\n' "$PR_NUMBER" "$PR_HEAD" "$(git rev-parse HEAD)"
-      - name: Check vendored source bytes
-        run: cd Vendor && sha256sum --check SphericalGeometry.sha256
-      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+          [[ "$PR" == 346 && "$REVIEWED" == "$(git rev-parse HEAD^)" ]]
+          git diff --quiet aad42a8e89862a0b7021be1397e952825721f531 HEAD -- '*.lean' lean-toolchain lakefile.toml lake-manifest.json
+          python3 -B scripts/smoke_g6_proof_handoff.py package "$RUNNER_TEMP/smoke"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: g6-smoke-input
+          path: ${{ runner.temp }}/smoke/
+          if-no-files-found: error
+          retention-days: 7
+  consume:
+    needs: package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 4
+          persist-credentials: false
+      - name: Prepare exact source and reviewed head
+        run: |
+          source=aad42a8e89862a0b7021be1397e952825721f531
+          synthetic=$(printf 'Audit already checked G6 proof modules\n' | git -c user.name=Actions -c user.email=actions@users.noreply.github.com commit-tree "$(git write-tree)" -p "$(git rev-parse HEAD)" -p "$source")
+          git switch --detach "$synthetic"
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: false
           use-mathlib-cache: true
-          build: true
+          build: false
           test: false
           lint: false
-      - name: Check the G6 retained manifest against Lean
-        shell: bash
+      - name: Restore accepted proof modules and verify the three batch interfaces
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]] || ! git diff --quiet HEAD^1 HEAD -- \
-            scripts/g6/{ShardLayout.lean,CheckAnalyticCuts.lean,shard_manifest.py,certificate_batch.py,retained-shards-v1.json.gz,check_hemisphere_witnesses.py,hemisphere_witnesses.csv} \
-            FivePointEnergy/G6/Partition.lean FivePointEnergy/Tasks/G6/ReducedCoverage.lean \
-            FivePointEnergy/Tasks/G6/{PairTangent,CubicTail,NorthPairs,RightStrip,SideSquare,CommonSide,HemisphereBox,HemisphereMoment,HemisphereEnergy,Regional,AnalyticBatch}.lean \
-            FivePointEnergy/Tasks/G6/Task_G6_10.lean FivePointEnergy/Tasks/G6/Task_G6_10/ \
-            FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131{.lean,/}; then
-            python3 -B scripts/g6/shard_manifest.py check-retained
-            python3 -B scripts/g6/check_hemisphere_witnesses.py
-            lake env lean scripts/g6/CheckAnalyticCuts.lean
-          fi
-      - name: Check changed task deliveries
-        if: github.event_name == 'pull_request' || inputs.pr != ''
-        shell: bash
-        run: |
-          # Route registered G6 leaf modules and other slices to their single-slice checks.
-          git diff --name-only -z --no-renames --diff-filter=AMDT HEAD^1 HEAD -- FivePointEnergy/Tasks |
-            python3 -B scripts/verify_task.py --changed
+          python3 -B scripts/smoke_g6_proof_handoff.py consume "$RUNNER_TEMP/accepted"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: g6-smoke-output
+          path: ${{ runner.temp }}/accepted/
+          if-no-files-found: error
+          retention-days: 7

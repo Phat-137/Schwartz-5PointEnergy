@@ -172,6 +172,8 @@ G4-4 的三个指数段和 G4-9 的两侧均已验收并合并。中段的双割
 
 六次势 `0023120` 已压缩到 22985 叶。`1133120` 的四次、六次和三次势证书分别压缩到 16104、20263 和 46511 叶。四个整根比较均已通过，整势汇总使用对应的新归档。 [六次势 0023120](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48001068117) · [六次势 1133120](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48001479549) · [四次势 1133120](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48001509789) · [三次势 1133120](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48001517749)
 
+四次势 `1133020`、`1023020`、`1023031` 与六次势 `1133020` 的新版整根已通过覆盖、原声明类型及传递公理检查。四根合计由 90684 叶减至 51431 叶，采用 96 个严格有理见证。验收复用 314 个旧 Replay 的编译产物，原调用中退出 164 个 Replay。退出模块在原云端日志中累计编译 14405 秒，新见证和新版根盒组装分别累计编译 1271.69 秒和 283.18 秒。 [#368](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/368) · [归档](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48019475292) · [整根验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48020392600)
+
 四次势 `1012031` 的新版整根通过验收，当前证明引用 449 叶。新版复用 16 个已核验的 Part 编译产物，并退出另外 26 个 Part。 [四次势 1012031](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48005164307)
 
 在 A 和 B− 分别调用 `Regional.retained_of_remaining` 与 `strictOnBlock_of_retained`，将两块的结论传给 `Regional.fullDomain_of_two_blocks`，即可得到该势的 `FullDomainComparison`。剩余子树继续采用[整盒判据](执行说明/G6.md#普通母根的整盒解析证明)和[首坐标截断](执行说明/G6.md#五个势的首坐标截断)。双锐势直接调用[竞争区全域定理](FivePointEnergy/Tasks/G6/Task_G6_10.lean)。剩余节点使用适用的 C1、C2、C3 与数值能量叶。已验收的 `ReducedCoverage.Region.covers` 将每个实际目标点映入保留闭盒。`retained_on_both_roots` 核对三次势在 $x_0=2$ 的共有面。`strictOnBlock_of_retained` 汇合每块的 `RetainedComparisons`，`fullDomain_of_blocks` 或 `fullDomain_of_retained` 汇成整势比较，G6-5 用 `calculation_of_retained` 接入五势总结果。 [已证覆盖与汇总](FivePointEnergy/Tasks/G6/ReducedCoverage.lean)

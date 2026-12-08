@@ -1,98 +1,55 @@
-name: G6-8 sextic root 1023120 compact
-run-name: "G6-8 sextic root 1023120 (89 replacements)"
+name: G6-8 sextic assembly recovery
+run-name: "Recover G6-8 1023120 from checked proof groups"
 
 on:
   workflow_dispatch:
     inputs:
       pr:
-        description: PR number for this optimization
-        required: true
+        description: PR for this proof
         type: string
+        required: true
       head:
-        description: Exact reviewed Lean proof commit
-        required: true
+        description: Exact reviewed PR head
         type: string
+        required: true
 
 permissions:
   contents: read
   actions: read
 
 concurrency:
-  group: verify-g6-sextic-1023120-compact
+  group: verify-g6-sextic-1023120-root-recovery
   cancel-in-progress: false
 
 jobs:
-  plan:
-    name: Match the accepted archives and scoped sources
+  assemble:
+    name: Reuse accepted witnesses and compile only the 1023120 assembly
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 60
+    env:
+      LEAN_NUM_THREADS: 2
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          fetch-depth: 2
           persist-credentials: false
-      - name: Confirm the proof and artifact source revisions
+      - name: Verify exact PR, accepted witness groups and reused source closure
         env:
           PR_NUMBER: ${{ inputs.pr }}
           PROOF_HEAD: ${{ inputs.head }}
+          WITNESS_RUN: '47996929283'
+          GH_TOKEN: ${{ github.token }}
         run: |
-          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ && "$PROOF_HEAD" =~ ^[0-9a-f]{40}$ ]]
-          [[ "$(git rev-parse HEAD^)" == "$PROOF_HEAD" ]]
+          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ && "$PROOF_HEAD" =~ ^[0-9a-f]{40}$ && "$WITNESS_RUN" =~ ^[1-9][0-9]*$ ]]
+          [[ "$(git ls-remote origin "refs/pull/$PR_NUMBER/head" | cut -f1)" == "$PROOF_HEAD" ]]
           plan=.github/g6-replay-plans/1023120-sextic-compact.json
           read -r expected source < <(python3 -c 'import json,sys; p=json.load(open(sys.argv[1])); print(p["proofHead"],p["sourceHead"])' "$plan")
           [[ "$PROOF_HEAD" == "$expected" ]]
-          git fetch --no-tags --depth=1 origin "$source"
+          git fetch --no-tags --depth=1 origin "$PROOF_HEAD" "$source"
+          git diff --quiet "$PROOF_HEAD" HEAD -- '*.lean' lean-toolchain lakefile.toml lake-manifest.json
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$WITNESS_RUN" --jq .head_sha | grep -Fx 4cab947e16b5e4dea2e96dfdcd8d74134ad7a01d
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$WITNESS_RUN/jobs?per_page=100" \
+            --jq '[.jobs[] | select(.name | startswith("Check new sextic witnesses")) | select(.conclusion == "success")] | length' | grep -Fx 5
           python3 -B scripts/certify_g6_sextic_1023120_compact.py "$plan" check-sources
-
-  witness:
-    name: Check new sextic witnesses (group ${{ matrix.group }})
-    needs: plan
-    runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    env:
-      LEAN_NUM_THREADS: 2
-    strategy:
-      fail-fast: false
-      max-parallel: 5
-      matrix:
-        group: [0, 1, 2, 3, 4]
-    steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
-        with:
-          persist-credentials: false
-      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
-        with:
-          auto-config: false
-          use-mathlib-cache: true
-          build: false
-          test: false
-          lint: false
-      - name: Kernel-check the new sparse dual witness modules
-        env:
-          GROUP: ${{ matrix.group }}
-        run: >-
-          python3 -B scripts/certify_g6_sextic_1023120_compact.py
-          .github/g6-replay-plans/1023120-sextic-compact.json witnesses
-          --group "$GROUP" --output "$RUNNER_TEMP/g6-sextic-new"
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: g6-sextic-1023120-witnesses-${{ matrix.group }}
-          path: ${{ runner.temp }}/g6-sextic-new/shard-oleans.tar.gz
-          if-no-files-found: error
-          compression-level: 0
-          retention-days: 90
-
-  assemble:
-    name: Verify complete sextic root 1023120 using accepted proof imports
-    needs: witness
-    runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    env:
-      LEAN_NUM_THREADS: 2
-    steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
-        with:
-          persist-credentials: false
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: false
@@ -102,15 +59,17 @@ jobs:
           lint: false
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
         with:
+          github-token: ${{ github.token }}
+          run-id: '47996929283'
           pattern: g6-sextic-1023120-witnesses-*
-          path: ${{ runner.temp }}/g6-sextic-new
-      - name: Restore existing Replay and witness proofs and audit the root comparison
+          path: ${{ runner.temp }}/g6-sextic-checked
+      - name: Restore prior proof binaries and audit the root comparison
         env:
           GH_TOKEN: ${{ github.token }}
         run: >-
           python3 -B scripts/certify_g6_sextic_1023120_compact.py
           .github/g6-replay-plans/1023120-sextic-compact.json certify
-          --artifacts "$RUNNER_TEMP/g6-sextic-new" --output "$RUNNER_TEMP/g6-sextic-accepted"
+          --artifacts "$RUNNER_TEMP/g6-sextic-checked" --output "$RUNNER_TEMP/g6-sextic-accepted"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: g6-sextic-1023120-accepted-root

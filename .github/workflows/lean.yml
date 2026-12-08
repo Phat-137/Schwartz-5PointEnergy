@@ -1,5 +1,5 @@
-name: G6-9 compact root 0133120
-run-name: "G6-9 compact root 0133120 (20 replacements)"
+name: Seal verified G6-9 root 0133120
+run-name: Archive accepted G6-9 root 0133120
 
 on:
   workflow_dispatch:
@@ -9,7 +9,7 @@ on:
         required: true
         type: string
       head:
-        description: Exact reviewed optimization commit
+        description: Exact proof commit accepted by GitHub Actions
         required: true
         type: string
 
@@ -18,100 +18,33 @@ permissions:
   actions: read
 
 concurrency:
-  group: verify-g6-sharp-0133120-compact
+  group: seal-g6-sharp-0133120-102f36b9
   cancel-in-progress: false
 
 jobs:
-  plan:
-    name: Check artifact provenance and retained sources
+  seal:
+    name: Repack the accepted compiled proofs
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          fetch-depth: 2
+          fetch-depth: 3
           persist-credentials: false
-      - name: Match the exact optimization and original source commits
+      - name: Validate source and gather the accepted compiled proof files
         env:
           PR_NUMBER: ${{ inputs.pr }}
           PROOF_HEAD: ${{ inputs.head }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           [[ "$PR_NUMBER" == 334 && "$PROOF_HEAD" == 102f36b919378452b6be1e0a61b4a7b324b733a4 ]]
-          [[ "$(git rev-parse HEAD^)" == "$PROOF_HEAD" ]]
-          git fetch --no-tags --depth=1 origin b7724b4015d23622855bff136d4905b3a3929238
-          python3 -B scripts/certify_g6_sharp_0133120_compact.py .github/g6-replay-plans/334-compact.json check-sources
-
-  witness:
-    name: Check five replacement witnesses (group ${{ matrix.group }})
-    needs: plan
-    runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    env:
-      LEAN_NUM_THREADS: 2
-    strategy:
-      fail-fast: false
-      matrix:
-        group: [0, 1, 2, 3]
-    steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
-        with:
-          persist-credentials: false
-      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
-        with:
-          auto-config: false
-          use-mathlib-cache: true
-          build: false
-          test: false
-          lint: false
-      - name: Kernel-check the five new witness modules
-        env:
-          GROUP: ${{ matrix.group }}
-        run: >-
-          python3 -B scripts/certify_g6_sharp_0133120_compact.py
-          .github/g6-replay-plans/334-compact.json witnesses
-          --group "$GROUP" --artifacts "$RUNNER_TEMP/g6-sharp-new"
+          python3 -B scripts/seal_g6_sharp_0133120.py .github/g6-replay-plans/334-compact.json "$RUNNER_TEMP/g6-sealed"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: g6-sharp-0133120-witnesses-${{ matrix.group }}
-          path: ${{ runner.temp }}/g6-sharp-new/dual-oleans.tar.gz
+          name: g6-sharp-0133120-sealed-v1
+          path: |
+            ${{ runner.temp }}/g6-sealed/shard-oleans.tar.gz
+            ${{ runner.temp }}/g6-sealed/shard-manifest.json
           if-no-files-found: error
           compression-level: 0
-          retention-days: 7
-
-  assemble:
-    name: Verify complete sharp root 0133120
-    needs: witness
-    runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    env:
-      LEAN_NUM_THREADS: 2
-    steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
-        with:
-          persist-credentials: false
-      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
-        with:
-          auto-config: false
-          use-mathlib-cache: true
-          build: false
-          test: false
-          lint: false
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
-        with:
-          pattern: g6-sharp-0133120-witnesses-*
-          path: ${{ runner.temp }}/g6-sharp-witnesses
-      - name: Restore old Replay artifacts and audit the root comparison
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: >-
-          python3 -B scripts/certify_g6_sharp_0133120_compact.py
-          .github/g6-replay-plans/334-compact.json certify
-          --artifacts "$RUNNER_TEMP/g6-sharp-witnesses"
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: g6-sharp-0133120-compact-root
-          path: |
-            .lake/build/lib/lean/FivePointEnergy/Tasks/G6/Batches/g10Sharp_root0_0133120.olean*
-            .lake/build/lib/lean/FivePointEnergy/Tasks/G6/Batches/g10Sharp_root0_0133120/Data.olean*
-          if-no-files-found: error
-          retention-days: 7
+          retention-days: 90

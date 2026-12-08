@@ -143,14 +143,18 @@ def changed_modules(modules, imports, baseline):
     return changed
 
 
-def build_from_archives(modules, required, plan, imports, fresh):
-    restored = restore_inputs(plan, required - fresh)
+def build_from_archives(modules, required, plan, imports, changed):
+    fresh = required & changed
+    # A sealed domain can contain reassembled Data/root modules whose imports were
+    # made explicit to match independently compiled Replay shards.
+    optional = {module for module in modules if certificate_module(module)} - changed
+    restored = restore_inputs(plan, (required - fresh) | optional)
     missing = sorted(required - fresh - restored)
     if missing:
         raise ValueError(f"Missing {len(missing)} archived numerical modules. First 20: {missing[:20]}")
     os.environ.pop("GH_TOKEN", None)
     # Lake must not traverse a restored proof's dependencies or re-elaborate it.
-    direct = set(required)
+    direct = required | restored
     for module in modules:
         if any(dep in direct for dep in imports(module)):
             direct.add(module)
@@ -165,7 +169,8 @@ def build_from_archives(modules, required, plan, imports, fresh):
             dest = dest.with_suffix(".olean")
             (ROOT / dest).parent.mkdir(parents=True, exist_ok=True)
             assembly.lake("env", "lean", "-DautoImplicit=false", "-o", str(dest), str(source))
-    print(f"Reused {len(restored)} compiled numerical modules; rebuilt {len(fresh)} changed numerical modules.",
+    print(f"Reused {len(restored & required)} compiled numerical modules and "
+          f"{len(restored - required)} archived supporting modules; rebuilt {len(fresh)} changed numerical modules.",
           flush=True)
 
 
@@ -196,8 +201,8 @@ def run(args):
     if args.mode == "analytical" or args.source:
         assembly.lake("build", *(f"+{module}:olean" for module in targets))
     else:
-        fresh = (required & changed_modules(modules, imports, args.refresh_from) if args.refresh_from else set())
-        build_from_archives(modules, required, load_plan(args.plan), imports, fresh)
+        changed = changed_modules(modules, imports, args.refresh_from) if args.refresh_from else set()
+        build_from_archives(modules, required, load_plan(args.plan), imports, changed)
     verify_task.run_lean(verify_task.find_lake(), verify_task.lean_source(checks))
     if args.output:
         revision = assembly.git("rev-parse", "HEAD")

@@ -62,29 +62,42 @@ theorem mul_sound {a b : Bounds} {x y : ℝ} (hx : a.Holds x) (hy : b.Holds y) :
          _ ≤ _ := v
          _ ≤ _ := h
 
-/-- The G4 radicands are close to scale². Seven Newton steps from 2*scale
-give a short kernel computation. Check both squares before using the candidate. -/
-def newton (n : ℕ) : ℕ → ℕ
-  | 0 => 2 * scale
-  | k+1 => let x := newton n k; (x + n/x)/2
+def newton (n seed : ℕ) : ℕ → ℕ
+  | 0 => seed
+  | k+1 => let x := newton n seed k; (x + n/x)/2
 
-def sqrtFloor (n : ℕ) : ℕ :=
-  let x := newton n 7
+def checkedRoot (n x : ℕ) : ℕ :=
   if x^2 ≤ n ∧ n < (x+1)^2 then x else Nat.sqrt n
 
-private theorem sqrtFloor_eq (n : ℕ) : sqrtFloor n = Nat.sqrt n := by
-  dsimp only [sqrtFloor]
+private theorem checkedRoot_eq (n x : ℕ) : checkedRoot n x = Nat.sqrt n := by
+  unfold checkedRoot
   split
   · exact Nat.eq_sqrt'.mpr (by assumption)
   · rfl
 
+/-- G4 radicands are close to scale². A short Newton computation proposes the
+integer square root, whose adjacent squares are checked exactly. -/
+def sqrtFloor (n : ℕ) : ℕ := checkedRoot n (newton n scale 5)
+
+private theorem sqrtFloor_eq (n : ℕ) : sqrtFloor n = Nat.sqrt n := checkedRoot_eq _ _
+
+/-- The two endpoints differ by a few rounding units. Reuse the lower root
+as the starting point for the upper root and check the result separately. -/
 def Bounds.root (a : Bounds) : Bounds :=
-  ⟨sqrtFloor (a.lo * scale), sqrtFloor (a.hi * scale) + 1⟩
+  let lo := sqrtFloor (a.lo * scale)
+  let n := a.hi * scale
+  ⟨lo, checkedRoot n (newton n (lo+2) 1) + 1⟩
+
+private theorem root_lo (a : Bounds) : a.root.lo = Nat.sqrt (a.lo * scale) :=
+  sqrtFloor_eq _
+
+private theorem root_hi (a : Bounds) : a.root.hi = Nat.sqrt (a.hi * scale) + 1 :=
+  congrArg (· + 1) (checkedRoot_eq _ _)
 
 theorem root_sound {a : Bounds} {x : ℝ} (hx : a.Holds x) :
     a.root.Holds (Real.sqrt x) := by
   have hd : (0:ℝ) < scale := by exact_mod_cast scale_pos
-  simp only [Bounds.root, Bounds.Holds, sqrtFloor_eq]
+  simp only [Bounds.Holds, root_lo, root_hi]
   have hsq : (Real.sqrt x * scale)^2 = x * scale * scale := by
     rw [mul_pow, Real.sq_sqrt (nonneg hx)]; ring
   have hl : ((a.lo*scale).sqrt : ℝ)^2 ≤ a.lo*(scale:ℝ) := by exact_mod_cast Nat.sqrt_le' _

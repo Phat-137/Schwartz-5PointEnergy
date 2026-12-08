@@ -1,12 +1,657 @@
 module
 
 public import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Base
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay00
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay01
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay02
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay03
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay04
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay05
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay06
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay07
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay08
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay09
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay10
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay11
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay12
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay13
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay14
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay15
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay16
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay17
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay18
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay19
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay20
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay21
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay22
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay23
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay24
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay25
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay26
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay27
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay28
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay29
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay30
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay31
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay32
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay33
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay34
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay35
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay36
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay37
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay38
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay39
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay40
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay41
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay42
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay43
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay44
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay45
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay46
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay47
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay48
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay49
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay50
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay51
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay52
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay53
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay54
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay55
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay56
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay57
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay58
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay59
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay60
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay61
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay62
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay63
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay64
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay65
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay66
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay67
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay68
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay69
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay70
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay71
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay72
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay73
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay74
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay75
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay76
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay77
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay78
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay79
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay80
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay81
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay82
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay83
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay84
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay85
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay86
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay87
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay88
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay89
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay90
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay91
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay92
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay93
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay94
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay95
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay96
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay97
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay98
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay99
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay100
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay101
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay102
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay103
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay104
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay105
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay106
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay107
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay108
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay109
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay110
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay111
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay112
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay113
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay114
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay115
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay116
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay117
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay118
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay119
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay120
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay121
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay122
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay123
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay124
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay125
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay126
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay127
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay128
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay129
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay130
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay131
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay132
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay133
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay134
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay135
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay136
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay137
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay138
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay139
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay140
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay141
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay142
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay143
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay144
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay145
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay146
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay147
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay148
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay149
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay150
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay151
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay152
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay153
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay154
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay155
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay156
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay157
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay158
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay159
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay160
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay161
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay162
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay163
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay164
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay165
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay166
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay167
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay168
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay169
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay170
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay171
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay172
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay173
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay174
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay175
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay176
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay177
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay178
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay179
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay180
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay181
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay182
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay183
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay184
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay185
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay186
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay187
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay188
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay189
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay190
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay191
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay192
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay193
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay194
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay195
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay196
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay197
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay198
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay199
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay221
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay222
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay223
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay224
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay225
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay226
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay246
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay247
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay248
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay249
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay250
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay251
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay252
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay253
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay254
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay255
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay256
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay257
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay258
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay259
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay260
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay261
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay262
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay263
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay264
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay265
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay266
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay267
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay268
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay269
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay270
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay381
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay382
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay383
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay384
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay385
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay386
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay387
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay388
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay389
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay390
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay391
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay392
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay393
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay394
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay395
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay396
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay397
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay398
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay399
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay400
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay401
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay402
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay403
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay428
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay429
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay430
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay431
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay432
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay433
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay434
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay435
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay436
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay437
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay438
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay439
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay440
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay441
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay442
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay443
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay444
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay445
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay446
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay447
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay448
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay449
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay450
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay451
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay452
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay453
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay454
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay455
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay456
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay457
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay458
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay459
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay460
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay461
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay462
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay463
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay464
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay465
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay466
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay467
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay468
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay469
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay470
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay471
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay472
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay473
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay474
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay475
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay516
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay517
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay518
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay519
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay520
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay521
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay522
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay523
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay524
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay525
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay526
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay527
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay528
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay529
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay530
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay531
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay532
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay533
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay534
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay535
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay536
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay537
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay538
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay539
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay540
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay541
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay542
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay543
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay544
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay545
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay546
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay547
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay548
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay549
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay550
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay551
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay552
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay553
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay595
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay596
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay597
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay598
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay599
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay600
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay601
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay602
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay603
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay604
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay605
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay606
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay607
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay608
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay609
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay675
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay676
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay735
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay736
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay737
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay738
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay739
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay740
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay741
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay742
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay743
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay744
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay745
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay746
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay747
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay748
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay749
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay750
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay833
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay834
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay835
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay836
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay837
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay838
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay839
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay840
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay841
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay986
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay987
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay988
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay989
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay990
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay991
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay992
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay993
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay994
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay995
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay996
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay997
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay998
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay999
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1000
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1001
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1002
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1003
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1004
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1005
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1051
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1052
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1153
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1154
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1155
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1156
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1157
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1158
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1159
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1160
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1161
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1162
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1163
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1164
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1165
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1166
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1167
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1168
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1169
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1170
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1171
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1172
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1173
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1174
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1175
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1176
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1177
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1178
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1179
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1180
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1181
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1182
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1183
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1184
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1185
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1186
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1187
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1188
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1189
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1190
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1191
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1192
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1193
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1194
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1244
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1245
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1246
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1247
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1248
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1249
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1250
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1251
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1252
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1253
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1254
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1255
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1256
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1280
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1281
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1282
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1283
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1284
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1285
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1286
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1287
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1288
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1289
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1290
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1291
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1292
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1293
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1294
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1295
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1296
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1297
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1298
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1299
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1300
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1301
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1302
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1303
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1304
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1305
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1306
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1307
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1308
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1309
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1310
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1311
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1312
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1313
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1314
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1315
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1316
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1317
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1318
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1319
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1320
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1321
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1322
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1323
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1324
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1325
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1326
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1327
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1328
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1329
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1330
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1331
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1332
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1333
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1334
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1335
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1336
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1337
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1338
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1339
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1340
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1341
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1342
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1343
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1344
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1345
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1346
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1347
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1348
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1349
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1350
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1351
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1352
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1353
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1354
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1355
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1356
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1357
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1358
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1359
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1360
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1361
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1362
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1363
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1364
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1365
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1366
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1367
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1368
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1369
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1370
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1371
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1372
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1373
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1374
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1375
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1376
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1377
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1378
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1379
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1380
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1381
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1382
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1383
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1384
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1385
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1386
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1387
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1388
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1389
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1390
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1391
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1392
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1393
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1394
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1395
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1396
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1397
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1398
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1399
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1400
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1401
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1402
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1403
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1404
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1405
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1406
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1407
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1408
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1409
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1410
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1411
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1412
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1413
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1414
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1415
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1416
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1417
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1418
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1419
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1420
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1421
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1422
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1423
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1424
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1425
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1426
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1427
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1428
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1429
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1430
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1431
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1432
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1433
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1434
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1435
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1436
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1437
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1438
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1439
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1440
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1441
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1442
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1443
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1444
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1445
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1446
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1447
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1448
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.Replay1449
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch000
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch001
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch002
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch003
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch004
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch005
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch006
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch007
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch008
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch009
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch010
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch011
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch012
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch013
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch014
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch015
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch016
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch017
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch018
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch019
 
-/-! Generated by `scripts/g6/certificate_g10Sharp_tbp_0133120.py`. -/
+/-! Assemble the retained TBP replay proofs and the checks of the replacement ancestors. -/
 
 @[expose] public section
 
@@ -957,102 +1602,6 @@ private theorem subTree_19 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 4 part2816 part2817) part2818)
     part2819) part2820)))
 
-private theorem subTree_20 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, false), (3, false), (0, false), (4, false), (1, false), (5, false), (6, true), (2, true), (3, true), (0, false), (0, true), (6, true), (2, true), (4, false), (1, false), (5, false), (3, true)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part2939 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part2940 part2941)
-    part2942)) (strictOnBlock_of_split 2 part2943 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part2944
-    part2945) part2946))) part2947) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split
-    0 part2948 part2949) (strictOnBlock_of_split 6 part2950 part2951)) part2952)) (strictOnBlock_of_split 3
-    part2953 part2954)) (strictOnBlock_of_split 5 part2955 part2956)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part2957 part2958) (strictOnBlock_of_split 3 part2959
-    part2960)) part2961)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part2962 part2963) part2964)
-    part2965) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part2966 part2967)
-    part2968) part2969)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part2970 part2971) (strictOnBlock_of_split 1 part2972 part2973))
-    (strictOnBlock_of_split 5 part2974 part2975)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part2976 part2977) (strictOnBlock_of_split 1 part2978 part2979))
-    (strictOnBlock_of_split 5 part2980 part2981)))) part2982) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    2 (strictOnBlock_of_split 6 part2983 part2984) (strictOnBlock_of_split 6 part2985 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part2986 part2987) part2988))) part2989)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part2990 part2991) part2992) part2993))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part2994 part2995) part2996)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part2997 part2998) (strictOnBlock_of_split 3 part2999
-    part3000)) part3001))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part3002 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part3003 part3004)
-    part3005)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3006 part3007) part3008)) part3009)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part3010 part3011)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3012 part3013) part3014)) part3015))
-    (strictOnBlock_of_split 3 part3016 (strictOnBlock_of_split 0 part3017 part3018))) (strictOnBlock_of_split 5
-    part3019 part3020)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3021
-    part3022) (strictOnBlock_of_split 3 part3023 part3024)) part3025)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part3026 part3027) part3028) part3029) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part3030 part3031) part3032)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3033 part3034)
-    (strictOnBlock_of_split 5 part3035 part3036)) part3037) part3038) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part3039 part3040) part3041) part3042))) part3043)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part3044 part3045) part3046) (strictOnBlock_of_split 0 (strictOnBlock_of_split 1
-    part3047 part3048) part3049)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1
-    part3050 part3051) part3052) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part3053 part3054)
-    part3055))) part3056)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part3057 part3058) part3059) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part3060 part3061)
-    part3062))) (strictOnBlock_of_split 5 part3063 part3064)) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 3 part3065 part3066) (strictOnBlock_of_split 3 part3067 part3068)) part3069))))
-
-private theorem subTree_21 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, false), (3, false), (0, false), (4, false), (1, false), (5, false), (6, true), (2, true), (3, true), (0, false), (0, true), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part2821
-    (strictOnBlock_of_split 4 part2822 (strictOnBlock_of_split 1 part2823 part2824))) (strictOnBlock_of_split 2
-    part2825 part2826)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 part2827
-    part2828) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part2829 part2830) part2831) part2832) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part2833 part2834) part2835) part2836)))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 part2837 part2838) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part2839
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part2840 part2841) part2842)) part2843) part2844)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part2845 part2846) part2847)
-    part2848))))) part2849) part2850) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part2851 part2852) part2853) part2854)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part2855 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part2856 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part2857 part2858)
-    part2859)) (strictOnBlock_of_split 2 part2860 part2861)) part2862)) part2863) part2864)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part2865 part2866) part2867)
-    part2868)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part2869 (strictOnBlock_of_split 0 part2870 part2871)) part2872) part2873)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part2874 part2875) part2876))) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part2877
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part2878 part2879) part2880)) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part2881 part2882) part2883)) part2884) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 part2885 part2886) part2887) part2888) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part2889 part2890) part2891) part2892) (strictOnBlock_of_split 1 part2893 part2894)) (strictOnBlock_of_split
-    5 part2895 part2896))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part2897 part2898) part2899) part2900) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part2901 part2902) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part2903 part2904) part2905)) (strictOnBlock_of_split 5 part2906 part2907))))
-    part2908)) (strictOnBlock_of_split 3 part2909 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part2910
-    part2911) part2912))) (strictOnBlock_of_split 5 part2913 part2914)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part2915 part2916) (strictOnBlock_of_split 3 part2917
-    part2918)) part2919)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part2920 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part2921 part2922) part2923)
-    part2924) (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part2925 part2926) part2927) part2928) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part2929 part2930) part2931))) part2932)) part2933) part2934)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part2935 part2936) part2937)
-    part2938)))) subTree_20) part3070) part3071) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3072 part3073) part3074) part3075)))
-
 private theorem subTree_22 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, false)]) :=
   (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
     (strictOnBlock_of_split 5 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 3
@@ -1078,7 +1627,7 @@ private theorem subTree_22 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     part2593) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
     (strictOnBlock_of_split 3 part2594 (strictOnBlock_of_split 2 part2595 (strictOnBlock_of_split 6 part2596
     part2597))) part2598) part2599) part2600)))) part2601) (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    part2602 (strictOnBlock_of_split 6 subTree_19 subTree_21)) part3076)))) part3077) part3078)
+    part2602 (strictOnBlock_of_split 6 subTree_19 DualReplacement.cert17)) part3076)))) part3077) part3078)
     (strictOnBlock_of_split 1 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part3079 part3080)
     (strictOnBlock_of_split 2 part3081 part3082)) part3083)) part3084) (strictOnBlock_of_split 0
     (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1
@@ -1113,95 +1662,6 @@ private theorem subTree_22 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     (strictOnBlock_of_split 4 part3158 part3159) part3160))) part3161) part3162) part3163) part3164))))
     part3165) part3166) part3167) part3168)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 2 part3169
     part3170) part3171))) part3172))
-
-private theorem subTree_23 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (4, false), (2, true), (1, false), (5, false), (3, true)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part3290 part3291) part3292) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part3293 (strictOnBlock_of_split 4 part3294 part3295)) part3296)) part3297) part3298) part3299)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3300 part3301) part3302)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part3303 (strictOnBlock_of_split 4 part3304 part3305))
-    (strictOnBlock_of_split 6 part3306 (strictOnBlock_of_split 4 part3307 part3308))) part3309) part3310)
-    part3311) part3312) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3313 part3314) part3315)))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 part3316 part3317) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part3318
-    part3319) (strictOnBlock_of_split 5 part3320 part3321))) part3322) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part3323 part3324)
-    (strictOnBlock_of_split 5 part3325 part3326)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 part3327 part3328) part3329) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 part3330 part3331) part3332) (strictOnBlock_of_split 1 part3333 part3334))))
-    part3335)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part3336
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part3337 part3338) (strictOnBlock_of_split 1 part3339
-    part3340))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 part3341 part3342) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part3343 part3344) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3345
-    part3346) part3347)))) part3348)) part3349) part3350) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3351 part3352) part3353) part3354)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part3355 part3356) (strictOnBlock_of_split 5 part3357 part3358)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3359 part3360) part3361)
-    (strictOnBlock_of_split 5 part3362 part3363)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part3364 part3365) part3366) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part3367 part3368) part3369)) part3370))) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3371 part3372) part3373)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3374 part3375) part3376)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3377 part3378) part3379)
-    (strictOnBlock_of_split 5 part3380 part3381)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3382 part3383) (strictOnBlock_of_split 3 part3384 part3385)) part3386))))
-    part3387) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part3388
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part3389 part3390) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 part3391 part3392) part3393))) (strictOnBlock_of_split 6 part3394
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part3395 part3396) part3397)
-    (strictOnBlock_of_split 1 part3398 part3399)))) part3400)) part3401) part3402) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part3403 part3404) part3405) part3406) part3407) part3408))))
-
-private theorem subTree_24 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (4, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part3174 (strictOnBlock_of_split 4 part3175 part3176))
-    (strictOnBlock_of_split 2 part3177 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part3178 part3179)
-    part3180))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 part3181
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3182 part3183) part3184)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3185
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3186 part3187) part3188)) part3189) part3190)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3191 part3192) part3193))) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    part3194 part3195) part3196) part3197) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3198
-    part3199) part3200)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3201
-    (strictOnBlock_of_split 6 part3202 (strictOnBlock_of_split 4 part3203 part3204))) part3205)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part3206 part3207)
-    (strictOnBlock_of_split 6 part3208 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 part3209 part3210) part3211) part3212))) part3213)) part3214) part3215)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3216 part3217) part3218)
-    part3219))))) part3220) part3221) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3222
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3223 (strictOnBlock_of_split 6 part3224 part3225))
-    part3226)) part3227) part3228) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3229 part3230)
-    part3231)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3232 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part3233 (strictOnBlock_of_split 4 part3234 part3235)) part3236)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part3237 (strictOnBlock_of_split 4 part3238 part3239))
-    part3240))) part3241) part3242) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    3 part3243 part3244) part3245) part3246))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3247
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3248 part3249) part3250)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3251 (strictOnBlock_of_split 4 part3252 part3253))
-    part3254))) part3255) part3256) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3257 part3258)
-    part3259)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3260 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 part3261 (strictOnBlock_of_split 1 part3262 part3263))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part3264 part3265) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 part3266 part3267) part3268))) part3269) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part3270 part3271)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3272 part3273) part3274)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3275 part3276) part3277) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3278 part3279) part3280) part3281))) part3282)))
-    part3283) part3284) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3285
-    (strictOnBlock_of_split 2 part3286 part3287)) part3288) part3289)))) subTree_23) part3409) part3410))
 
 private theorem subTree_25 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (4, false), (2, false), (1, false), (5, false), (3, true), (6, true)]) :=
   (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
@@ -1244,486 +1704,9 @@ private theorem subTree_25 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3598 (strictOnBlock_of_split 2 part3599 part3600))
     (strictOnBlock_of_split 3 part3601 part3602)) part3603)))
 
-private theorem subTree_26 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, true), (6, false), (2, false), (4, false), (1, false), (5, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3695 part3696) part3697)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part3698 part3699) part3700)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part3701 part3702) part3703) part3704) (strictOnBlock_of_split 5 part3705 part3706)) (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part3707 part3708) part3709)
-    part3710) part3711))) part3712) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3713 part3714)
-    (strictOnBlock_of_split 3 part3715 part3716)) (strictOnBlock_of_split 5 part3717 part3718))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part3719 part3720) part3721) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part3722 part3723)
-    part3724)) part3725)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3726 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3727 part3728)
-    part3729)) (strictOnBlock_of_split 3 part3730 part3731)) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    part3732 part3733) part3734)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part3735 part3736) part3737) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part3738 part3739) part3740)) part3741))) part3742)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part3743 part3744) part3745) part3746)
-    (strictOnBlock_of_split 1 part3747 part3748)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3749
-    part3750) part3751)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 part3752 part3753) (strictOnBlock_of_split 3 part3754 part3755))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 part3756 part3757) (strictOnBlock_of_split 3 part3758
-    part3759))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part3760 part3761) part3762) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part3763 part3764) part3765)) part3766))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 part3767 part3768)
-    (strictOnBlock_of_split 3 part3769 part3770)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 part3771
-    part3772) part3773)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3774 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part3775 part3776) part3777)) part3778)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part3779 part3780) part3781) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part3782 part3783) part3784)) (strictOnBlock_of_split 3 part3785 part3786)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3787 part3788) part3789)
-    part3790) (strictOnBlock_of_split 3 part3791 part3792))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part3793 part3794) part3795) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part3796 part3797) part3798)) part3799)))) part3800))
-
-private theorem subTree_27 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, true), (6, false), (2, true), (4, false), (1, false), (5, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    part3812 part3813) (strictOnBlock_of_split 3 part3814 part3815)) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3816 part3817) part3818)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3819 part3820) (strictOnBlock_of_split 3 part3821 part3822)) part3823))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3824 (strictOnBlock_of_split 6 part3825 part3826))
-    part3827) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3828 (strictOnBlock_of_split 6 part3829
-    part3830)) part3831)) (strictOnBlock_of_split 3 part3832 part3833)) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3834 part3835) part3836)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3837 part3838) (strictOnBlock_of_split 3 part3839 part3840)) part3841)))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part3842 part3843) part3844)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part3845
-    (strictOnBlock_of_split 4 part3846 part3847)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 part3848
-    part3849) (strictOnBlock_of_split 5 part3850 part3851))) part3852)) (strictOnBlock_of_split 3 part3853
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3854 part3855) part3856))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3857 part3858) part3859)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3860 part3861) (strictOnBlock_of_split 3 part3862 part3863)) part3864))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part3865
-    (strictOnBlock_of_split 4 part3866 part3867)) (strictOnBlock_of_split 6 part3868 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part3869 part3870) part3871))) part3872) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part3873 part3874)
-    (strictOnBlock_of_split 5 part3875 (strictOnBlock_of_split 1 part3876 part3877))) (strictOnBlock_of_split 6
-    part3878 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part3879 part3880) (strictOnBlock_of_split 1
-    part3881 part3882)))) part3883)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    2 part3884 part3885) part3886) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3887 part3888)
-    part3889))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3890 part3891) part3892))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3893 part3894)
-    (strictOnBlock_of_split 3 part3895 part3896)) part3897)))) part3898) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 part3899 part3900) (strictOnBlock_of_split 3 part3901
-    part3902)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 part3903 part3904) part3905))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3906 (strictOnBlock_of_split 3 part3907 part3908))
-    part3909)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 part3910 part3911) part3912) (strictOnBlock_of_split 1 part3913 part3914))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3915 (strictOnBlock_of_split 3 part3916 part3917))
-    part3918))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part3919 (strictOnBlock_of_split 4 part3920 part3921)) (strictOnBlock_of_split 6
-    part3922 (strictOnBlock_of_split 5 part3923 part3924))) part3925) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part3926 part3927) part3928) part3929))
-    (strictOnBlock_of_split 3 part3930 part3931)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3932 part3933) part3934) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part3935 part3936) part3937)) (strictOnBlock_of_split 3 part3938 part3939)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3940 part3941)
-    (strictOnBlock_of_split 3 part3942 part3943)) part3944)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part3945 part3946) (strictOnBlock_of_split 5 part3947
-    part3948)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part3949 part3950) (strictOnBlock_of_split 5
-    part3951 part3952))) part3953) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3954 part3955)
-    part3956)) (strictOnBlock_of_split 3 part3957 part3958)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part3959 part3960) part3961) (strictOnBlock_of_split 0
-    part3962 part3963)) part3964)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    part3965 part3966) (strictOnBlock_of_split 3 part3967 part3968)) part3969)))) part3970))
-
-private theorem subTree_28 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, true), (6, true), (2, false), (4, false), (1, false), (5, false), (3, true), (0, false), (6, true), (2, true)]) :=
-  (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    part4168 (strictOnBlock_of_split 1 part4169 part4170)) (strictOnBlock_of_split 5 part4171
-    (strictOnBlock_of_split 1 part4172 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4173 part4174)
-    part4175)))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part4176
-    part4177) (strictOnBlock_of_split 1 part4178 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4179
-    part4180) part4181))) (strictOnBlock_of_split 5 part4182 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part4183 part4184) part4185) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4186 part4187) part4188) part4189) part4190)))))
-    part4191) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part4192 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part4193 part4194) part4195)) part4196) (strictOnBlock_of_split 5 part4197
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4198 part4199) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part4200 part4201) part4202)))) (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 4 part4203 part4204) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4205
-    part4206) part4207)) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4208
-    part4209) part4210) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4211
-    part4212) part4213) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part4214 part4215) part4216) part4217) part4218))))) part4219))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4220 part4221) part4222)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4223 (strictOnBlock_of_split 6 part4224 part4225))
-    part4226))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part4227 part4228)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4229 part4230) part4231)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4232 part4233) part4234) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part4235 part4236) part4237))) part4238) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part4239 part4240) part4241) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4242
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4243 part4244) part4245)) part4246))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4247
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4248 part4249) part4250)) part4251)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part4252 part4253)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4254 part4255) part4256)) part4257))) part4258))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4259 part4260) part4261)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4262 part4263) part4264)))) (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4265 part4266) part4267)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part4268 part4269)
-    (strictOnBlock_of_split 6 part4270 part4271)) part4272)) (strictOnBlock_of_split 5 part4273 part4274)))
-
-private theorem subTree_29 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, true), (6, true), (2, false), (4, false), (1, false), (5, false), (3, true), (0, false)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part4048 (strictOnBlock_of_split 6 part4049 part4050)) part4051) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part4052 (strictOnBlock_of_split 6 part4053 part4054)) part4055))
-    (strictOnBlock_of_split 3 part4056 part4057)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part4058 part4059) part4060) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part4061 part4062) part4063)) (strictOnBlock_of_split 3 part4064 part4065)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part4066 part4067) part4068) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4069 part4070)
-    part4071)) part4072)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part4073 (strictOnBlock_of_split 4 part4074 part4075)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    part4076 part4077) (strictOnBlock_of_split 5 part4078 (strictOnBlock_of_split 1 part4079 part4080))))
-    part4081) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part4082
-    (strictOnBlock_of_split 4 part4083 part4084)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 part4085
-    part4086) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part4087 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part4088 part4089) part4090)) part4091))) part4092)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4093 part4094) part4095) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part4096 part4097) part4098))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4099 (strictOnBlock_of_split 6 part4100
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4101 part4102) part4103))) part4104)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4105 (strictOnBlock_of_split 6 part4106
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4107 part4108) part4109))) part4110))
-    (strictOnBlock_of_split 3 part4111 part4112))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4113 part4114) part4115) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part4116 part4117) part4118)) part4119))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part4120
-    (strictOnBlock_of_split 4 part4121 part4122)) (strictOnBlock_of_split 2 part4123 (strictOnBlock_of_split 5
-    part4124 (strictOnBlock_of_split 1 part4125 part4126)))) part4127) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part4128 (strictOnBlock_of_split 4 part4129 part4130))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 part4131 part4132) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part4133 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part4134 part4135)
-    part4136)) part4137))) part4138)) (strictOnBlock_of_split 3 part4139 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part4140 part4141) part4142))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part4143 (strictOnBlock_of_split 2 part4144 part4145))
-    part4146) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part4147
-    (strictOnBlock_of_split 5 part4148 part4149)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part4150 part4151) part4152) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part4153 part4154) part4155))) part4156)) (strictOnBlock_of_split 3 part4157 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part4158 part4159) part4160)))) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4161 part4162) part4163) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part4164 part4165) part4166)) part4167)) subTree_28))
-
-private theorem subTree_30 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, true), (6, true), (2, true), (4, false), (1, false), (5, false), (3, false), (0, false), (6, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part4290 part4291) (strictOnBlock_of_split 2 part4292 part4293)) part4294) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part4295 part4296)
-    (strictOnBlock_of_split 5 part4297 (strictOnBlock_of_split 1 part4298 part4299))) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part4300 part4301) (strictOnBlock_of_split 1 part4302
-    part4303)) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part4304 part4305) (strictOnBlock_of_split 1
-    part4306 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4307 part4308) part4309))))) part4310))
-    (strictOnBlock_of_split 3 part4311 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4312
-    (strictOnBlock_of_split 6 part4313 (strictOnBlock_of_split 5 part4314 part4315))) part4316)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part4317 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part4318 part4319) part4320)) part4321)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part4322 part4323) (strictOnBlock_of_split 3 part4324
-    part4325)) part4326)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part4327 part4328) part4329) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part4330 part4331) part4332) part4333))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part4334 part4335) part4336)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part4337 part4338) part4339))) part4340)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4341 part4342) part4343) (strictOnBlock_of_split 1
-    part4344 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4345 part4346) part4347)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4348 part4349) part4350)
-    (strictOnBlock_of_split 1 part4351 (strictOnBlock_of_split 4 part4352 part4353)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part4354 part4355) (strictOnBlock_of_split 1 part4356
-    (strictOnBlock_of_split 4 part4357 part4358))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part4359 part4360) part4361) (strictOnBlock_of_split 1 part4362
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part4363 part4364) part4365) part4366) part4367))))) part4368)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part4369 part4370) part4371) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part4372 part4373) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4374 part4375) part4376) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part4377 part4378) part4379))) part4380))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part4381 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4382 part4383)
-    part4384)) (strictOnBlock_of_split 3 part4385 part4386))) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 3 part4387 part4388) (strictOnBlock_of_split 3 part4389 part4390)) part4391)))
-
-private theorem subTree_31 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, true), (6, true), (2, true), (4, false), (1, false), (5, false), (3, false), (0, false), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part4392 part4393) part4394)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part4395 (strictOnBlock_of_split 1 part4396 part4397)) (strictOnBlock_of_split 5 part4398
-    (strictOnBlock_of_split 1 part4399 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4400 part4401)
-    part4402)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part4403 (strictOnBlock_of_split 1 part4404
-    part4405)) (strictOnBlock_of_split 5 part4406 (strictOnBlock_of_split 1 part4407 (strictOnBlock_of_split 0
-    part4408 part4409))))) part4410)) (strictOnBlock_of_split 3 part4411 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part4412 part4413) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part4414 part4415) part4416)) part4417))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part4418 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4419 part4420)
-    part4421)) part4422)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part4423
-    part4424) (strictOnBlock_of_split 3 part4425 part4426)) part4427)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part4428 part4429) part4430) part4431) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part4432 part4433) part4434)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part4435 part4436) part4437) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part4438 part4439) part4440) part4441))) part4442) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    part4443 part4444) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part4445 part4446)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part4447 part4448) part4449) part4450) part4451))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part4452 part4453) part4454) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    part4455 part4456) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part4457 part4458) part4459) part4460) part4461)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part4462 part4463) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 part4464 part4465) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4466 part4467) part4468) part4469) part4470)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4471 part4472) part4473)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part4474 part4475) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4476 part4477) part4478)
-    part4479) part4480))))) part4481)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part4482 part4483) part4484) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4485 part4486) part4487)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4488 part4489) part4490)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4491 part4492) part4493) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part4494 part4495) part4496))) part4497))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part4498 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part4499
-    (strictOnBlock_of_split 2 part4500 part4501)) part4502)) (strictOnBlock_of_split 3 part4503 part4504)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part4505 part4506)
-    (strictOnBlock_of_split 3 part4507 part4508)) part4509)))
-
-private theorem subTree_32 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, true), (6, true), (2, true), (4, false), (1, false), (5, false), (3, true), (0, false), (6, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 part4511 (strictOnBlock_of_split 1 part4512 part4513)) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4514 part4515) part4516) (strictOnBlock_of_split 1
-    part4517 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4518 part4519) part4520))))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    part4521 part4522) part4523) (strictOnBlock_of_split 1 part4524 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part4525 part4526) part4527))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part4528 part4529) part4530) (strictOnBlock_of_split 1 part4531
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part4532 part4533) part4534)
-    part4535))))) part4536) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 part4537 part4538) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part4539
-    (strictOnBlock_of_split 1 part4540 part4541)) part4542)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part4543 part4544) part4545) (strictOnBlock_of_split 5 part4546
-    (strictOnBlock_of_split 1 part4547 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4548 part4549)
-    part4550))))) part4551)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part4552 part4553) part4554) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4555 part4556)
-    part4557))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part4558 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part4559 part4560) part4561)) (strictOnBlock_of_split 6 part4562
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4563 (strictOnBlock_of_split 0 part4564 part4565))
-    part4566))) part4567) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part4568
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4569 part4570) part4571)) (strictOnBlock_of_split 6
-    part4572 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4573 part4574) part4575))) part4576))
-    (strictOnBlock_of_split 3 part4577 (strictOnBlock_of_split 0 part4578 part4579)))) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part4580 part4581) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 part4582 part4583) (strictOnBlock_of_split 0 part4584 part4585))) part4586))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4587 part4588) part4589) (strictOnBlock_of_split 1
-    part4590 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4591 part4592) part4593)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4594 part4595) part4596)
-    (strictOnBlock_of_split 1 part4597 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4598 part4599)
-    part4600)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part4601 part4602) part4603) (strictOnBlock_of_split 1 part4604
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part4605 part4606) part4607) part4608) part4609))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part4610 part4611) part4612) (strictOnBlock_of_split 1 part4613
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part4614 part4615) part4616) part4617) part4618))))) part4619) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part4620
-    (strictOnBlock_of_split 4 part4621 part4622)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part4623
-    part4624) part4625)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part4626 (strictOnBlock_of_split 1
-    part4627 part4628)) (strictOnBlock_of_split 5 part4629 (strictOnBlock_of_split 1 part4630 part4631))))
-    part4632)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4633 part4634)
-    part4635) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part4636 part4637) part4638)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part4639 part4640) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part4641 (strictOnBlock_of_split 0 part4642 part4643)) part4644)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4645 (strictOnBlock_of_split 0 part4646 part4647))
-    part4648))) part4649) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part4650 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4651 part4652) part4653) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4654 part4655) part4656) part4657))) part4658))
-    (strictOnBlock_of_split 3 part4659 part4660))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part4661 part4662) (strictOnBlock_of_split 3 part4663 part4664)) part4665)))
-
-private theorem subTree_33 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, true), (6, true), (2, true), (4, false), (1, false), (5, false), (3, true), (0, false), (6, true), (2, false), (4, false), (5, false)]) :=
-  (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part4666 part4667)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4668 part4669) part4670)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part4671 part4672) part4673) part4674) part4675))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part4676 part4677) part4678) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part4679 part4680) part4681) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4682 part4683) part4684) part4685) part4686))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part4687 part4688)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4689 part4690) part4691)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part4692 part4693) part4694) part4695) part4696))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part4697 part4698) part4699) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4700 part4701) part4702)
-    part4703) part4704) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part4705 part4706) part4707) part4708) part4709))))) part4710)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4711 part4712) part4713) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4714 part4715) part4716) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4717 part4718) part4719)
-    part4720) part4721))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4722
-    part4723) part4724) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4725
-    part4726) part4727) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part4728 part4729) part4730) part4731) part4732)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4733 part4734) part4735)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4736 part4737) part4738)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 2 part4739 part4740) (strictOnBlock_of_split 2 part4741 part4742)) part4743)
-    part4744) part4745))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4746
-    part4747) part4748) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4749 part4750) part4751) part4752) part4753)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part4754 (strictOnBlock_of_split 2 part4755 part4756)) part4757) part4758) part4759))))) part4760))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part4761 part4762) (strictOnBlock_of_split 6 part4763 part4764)) part4765) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part4766 part4767) (strictOnBlock_of_split 6 part4768
-    part4769)) part4770)))
-
-private theorem subTree_34 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, true), (6, true), (2, true), (4, false), (1, false), (5, false), (3, true), (0, false), (6, true), (2, true), (4, false), (5, false)]) :=
-  (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part4843 part4844) part4845) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part4846 part4847) part4848) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part4849 part4850) part4851) part4852) part4853))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4854 part4855) part4856) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4857 part4858) part4859) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4860 part4861) part4862)
-    part4863) part4864)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part4865 part4866) part4867) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4868 part4869) part4870)
-    part4871) (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 part4872 part4873) part4874))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part4875 part4876) part4877) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4878 part4879)
-    part4880)) part4881))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part4882 part4883) part4884) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4885 part4886) part4887) part4888) part4889)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part4890 part4891) part4892) (strictOnBlock_of_split 0 part4893 part4894)) part4895))))) part4896)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part4897 part4898) part4899) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 part4900 part4901) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4902 part4903) part4904) part4905) part4906)))
-    (strictOnBlock_of_split 5 part4907 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part4908 part4909)
-    (strictOnBlock_of_split 4 part4910 part4911)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 part4912 part4913) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4914 part4915) part4916)
-    part4917) part4918) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part4919 (strictOnBlock_of_split 6 part4920 part4921)) part4922) part4923)
-    part4924))) (strictOnBlock_of_split 5 part4925 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4926 part4927) part4928)
-    part4929) part4930) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part4931 part4932) part4933) part4934) part4935))))) part4936))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part4937 part4938) (strictOnBlock_of_split 2 part4939 part4940)) part4941) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part4942 part4943) (strictOnBlock_of_split 2 part4944
-    part4945)) part4946)))
-
-private theorem subTree_35 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, true), (6, true), (2, true), (4, false), (1, false), (5, false), (3, true), (0, false), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 subTree_33
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4771
-    (strictOnBlock_of_split 0 part4772 part4773)) part4774) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4775 part4776) part4777) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part4778 part4779) part4780)) part4781)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part4782 part4783)
-    (strictOnBlock_of_split 0 part4784 part4785)) part4786) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4787 part4788) part4789) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part4790 part4791) part4792)) part4793))) part4794) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 part4795 part4796) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4797
-    part4798) part4799)) part4800) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part4801 part4802) part4803) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part4804 part4805) part4806)) part4807)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4808 part4809) part4810)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4811 part4812) part4813)) part4814)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part4815 part4816) part4817) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4818 part4819)
-    part4820)) part4821))) part4822)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part4823 part4824) part4825) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part4826 part4827) part4828)))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part4829 part4830) part4831) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part4832 part4833) part4834)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part4835 part4836) part4837) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part4838 part4839) part4840))) (strictOnBlock_of_split 5 part4841 part4842))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 subTree_34 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part4947 part4948) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part4949 part4950) part4951)) part4952) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part4953 part4954) part4955) part4956))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part4957 part4958) part4959) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part4960 part4961) part4962)) part4963) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4964
-    part4965) part4966))) part4967) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part4968 part4969) part4970) part4971) part4972) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part4973 part4974) part4975)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part4976 part4977) part4978) (strictOnBlock_of_split 0
-    part4979 part4980)) part4981) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part4982 part4983)
-    part4984))) part4985)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part4986 part4987) part4988) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part4989 part4990)
-    part4991)))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part4992 part4993) part4994) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part4995 part4996) part4997)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part4998 part4999) part5000) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part5001 part5002) part5003))) part5004)))
-
 private theorem subTree_36 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, true), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part3984 part3985) part3986) part3987) (strictOnBlock_of_split 5 part3988
-    part3989)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 part3990 part3991)
-    part3992) part3993)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3994 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part3995 (strictOnBlock_of_split 4 part3996 part3997)) (strictOnBlock_of_split 2
-    part3998 (strictOnBlock_of_split 5 part3999 part4000))) part4001)) (strictOnBlock_of_split 3 part4002
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part4003 part4004) part4005))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part4006 part4007) part4008)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part4009 part4010) part4011) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part4012 part4013) part4014)) part4015))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part4016 part4017) part4018) part4019) (strictOnBlock_of_split 5 part4020
-    part4021)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part4022 part4023) part4024))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    part4025 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part4026
-    (strictOnBlock_of_split 5 part4027 part4028)) (strictOnBlock_of_split 2 part4029 (strictOnBlock_of_split 5
-    part4030 part4031))) part4032)) (strictOnBlock_of_split 3 part4033 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part4034 part4035) part4036))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    part4037 part4038) part4039)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part4040 part4041) part4042) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part4043 part4044) part4045)) part4046)))) part4047) (strictOnBlock_of_split 0 subTree_29 part4275))
-    (strictOnBlock_of_split 3 part4276 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part4277 part4278)
-    part4279))) part4280) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 2 part4281 part4282) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part4283
-    (strictOnBlock_of_split 2 part4284 part4285)) part4286)) (strictOnBlock_of_split 3 part4287 part4288))
-    part4289)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 subTree_30 subTree_31)
-    part4510) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 subTree_32 subTree_35) part5005))
+  (strictOnBlock_of_split 2 DualReplacement.cert14 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
+    DualReplacement.cert3
     (strictOnBlock_of_split 3 part5006 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5
     (strictOnBlock_of_split 6 part5007 part5008) part5009) part5010))) part5011) (strictOnBlock_of_split 1
     (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
@@ -1765,22 +1748,10 @@ private theorem subTree_37 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     part3681) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part3682 part3683) part3684))
     (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part3685 part3686) part3687))) part3688)) part3689)
     part3690) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part3691 part3692)
-    part3693) part3694)))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 subTree_26 (strictOnBlock_of_split 3 part3801 part3802))
-    part3803) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 2 part3804 part3805) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part3806
-    part3807) part3808)) (strictOnBlock_of_split 3 part3809 part3810)) part3811)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 subTree_27 (strictOnBlock_of_split 3 part3971 part3972))
-    part3973) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part3974 part3975) part3976) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 6 part3977 part3978) part3979) part3980))
-    (strictOnBlock_of_split 3 part3981 part3982)) part3983))) subTree_36))
+    part3693) part3694)))) (strictOnBlock_of_split 6 DualReplacement.cert13 subTree_36))
 
 private theorem subTree_38 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, false)]) :=
-  (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 part3173 (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    4 subTree_24 (strictOnBlock_of_split 1 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part3411 part3412) part3413) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    part3414 part3415) part3416)) part3417)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 2
+  (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 part3173 (strictOnBlock_of_split 6 DualReplacement.cert18 (strictOnBlock_of_split 4 (strictOnBlock_of_split 2
     (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
     (strictOnBlock_of_split 2 part3418 (strictOnBlock_of_split 4 part3419 part3420)) (strictOnBlock_of_split 2
     part3421 (strictOnBlock_of_split 4 part3422 part3423))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
@@ -1854,127 +1825,6 @@ private theorem subTree_39 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     (strictOnBlock_of_split 4 part5249 part5250) part5251) part5252) (strictOnBlock_of_split 3 part5253
     part5254)) part5255))
 
-private theorem subTree_40 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, false), (6, true), (2, false), (4, false), (1, false), (5, false), (3, false), (0, false), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part5340 (strictOnBlock_of_split 4 part5341 part5342)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    part5343 part5344) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part5345 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part5346 part5347) part5348)) part5349))) part5350) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part5351 part5352) part5353)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part5354 part5355) part5356) part5357)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part5358 (strictOnBlock_of_split 5 part5359 part5360)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    part5361 part5362) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part5363 part5364) part5365)))
-    part5366) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part5367 part5368) part5369))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part5370 part5371) part5372)
-    part5373))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part5374 part5375) part5376) part5377) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part5378 part5379) part5380) part5381)))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part5382 part5383) part5384) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    part5385 (strictOnBlock_of_split 1 part5386 (strictOnBlock_of_split 0 part5387 part5388))) part5389))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part5390 part5391) part5392)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part5393 (strictOnBlock_of_split 1 part5394
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part5395 part5396) part5397)
-    part5398))) (strictOnBlock_of_split 5 part5399 part5400)))) part5401) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part5402 part5403) part5404)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part5405 (strictOnBlock_of_split 6 part5406 part5407)) part5408) part5409))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part5410 part5411) part5412)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part5413 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part5414 part5415) part5416)) part5417)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part5418 part5419) part5420) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part5421 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part5422 part5423)
-    part5424)) part5425))) part5426) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part5427 part5428)
-    part5429)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part5430 part5431)
-    part5432) part5433))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part5434 part5435) part5436) part5437) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part5438 part5439) part5440) part5441))))
-
-private theorem subTree_41 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, false), (6, true), (2, true), (1, false), (4, false), (5, false), (3, false), (0, false)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part5465 part5466) part5467) part5468) part5469) (strictOnBlock_of_split 3
-    part5470 part5471)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part5472 part5473) part5474) part5475) part5476)) (strictOnBlock_of_split 5
-    part5477 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part5478 part5479)
-    part5480) part5481))) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part5482 part5483) part5484) (strictOnBlock_of_split 5 part5485 part5486))
-    part5487)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5
-    part5488 part5489) part5490) part5491) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part5492
-    (strictOnBlock_of_split 4 part5493 part5494)) part5495)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part5496 (strictOnBlock_of_split 1 part5497 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part5498 part5499) part5500) part5501)))
-    (strictOnBlock_of_split 5 part5502 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part5503 part5504)
-    part5505))) (strictOnBlock_of_split 5 part5506 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part5507
-    part5508) (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part5509 part5510) part5511))))) part5512)
-    part5513) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part5514 part5515) part5516) part5517) part5518)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part5519 part5520) part5521) (strictOnBlock_of_split 0
-    part5522 part5523)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part5524
-    (strictOnBlock_of_split 0 part5525 part5526)) part5527) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part5528 part5529) part5530))) part5531) part5532) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part5533 part5534) part5535) part5536))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part5537 part5538) part5539) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part5540 part5541) part5542) part5543)))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 part5544 part5545) part5546) part5547) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part5548 (strictOnBlock_of_split 1 part5549 part5550))
-    part5551) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part5552 part5553) part5554))) part5555)
-    part5556) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part5557 part5558)
-    part5559) part5560)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part5561 (strictOnBlock_of_split 2 part5562 part5563)) part5564) part5565)
-    (strictOnBlock_of_split 3 part5566 part5567))) (strictOnBlock_of_split 5 part5568 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part5569 part5570) part5571) part5572)))))
-
-private theorem subTree_42 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (2, true), (1, false), (5, false), (3, false)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 part5262 part5263) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part5264 part5265) (strictOnBlock_of_split 1 part5266
-    part5267)) (strictOnBlock_of_split 5 part5268 (strictOnBlock_of_split 1 part5269 part5270))))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part5271 part5272) part5273)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part5274 part5275) (strictOnBlock_of_split 1 part5276 part5277)) part5278) (strictOnBlock_of_split 5
-    part5279 (strictOnBlock_of_split 1 part5280 part5281))))) part5282) part5283) part5284) part5285)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part5286 part5287) part5288)
-    part5289)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part5290
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5
-    part5291 part5292) part5293) (strictOnBlock_of_split 5 part5294 part5295)) part5296)) part5297) part5298)
-    part5299) part5300) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part5301 part5302) part5303)))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part5304 part5305) part5306) part5307)
-    (strictOnBlock_of_split 3 part5308 part5309)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part5310 part5311) part5312) part5313)
-    (strictOnBlock_of_split 3 part5314 part5315))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part5316
-    part5317) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part5318 part5319)
-    part5320) part5321))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part5322
-    (strictOnBlock_of_split 6 part5323 part5324)) part5325) part5326) (strictOnBlock_of_split 3 part5327
-    part5328)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part5329 part5330) part5331) part5332) (strictOnBlock_of_split 3 part5333
-    part5334))) (strictOnBlock_of_split 5 part5335 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part5336 part5337) part5338) part5339)))) subTree_40) part5442)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part5443 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part5444 part5445)
-    (strictOnBlock_of_split 5 part5446 part5447)) part5448) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part5449 part5450) part5451))) part5452)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part5453 part5454) part5455) part5456)) part5457) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part5458 part5459) part5460) part5461) (strictOnBlock_of_split 3 part5462 part5463)) part5464))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 subTree_41 part5573) part5574) part5575) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part5576 part5577) part5578)
-    part5579) part5580)) part5581)))
-
 private theorem subTree_43 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true)]) :=
   (strictOnBlock_of_split 4 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
     (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
@@ -2009,7 +1859,7 @@ private theorem subTree_43 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part5146 part5147) (strictOnBlock_of_split 3 part5148
     part5149)) part5150)) subTree_39)) (strictOnBlock_of_split 6 part5256 (strictOnBlock_of_split 2
     (strictOnBlock_of_split 4 part5257 part5258) part5259))) part5260) part5261) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 subTree_42 part5582) part5583) part5584))
+    DualReplacement.cert15 part5584))
     (strictOnBlock_of_split 1 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
     (strictOnBlock_of_split 4 part5585 part5586) part5587) part5588) part5589) part5590))
 
@@ -2176,172 +2026,6 @@ private theorem subTree_46 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     (strictOnBlock_of_split 3 part6042 part6043) part6044)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
     (strictOnBlock_of_split 3 part6045 part6046) (strictOnBlock_of_split 3 part6047 part6048)) part6049))))
 
-private theorem subTree_47 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, true), (0, false), (0, true), (3, false), (1, false), (4, false), (5, false), (6, true), (2, false), (3, true), (6, true), (2, false), (1, false), (4, false), (5, false), (3, false), (0, false), (6, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part6143 part6144) part6145) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part6146 part6147) part6148)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part6149 part6150) part6151) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part6152 part6153) part6154))) part6155) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part6156 part6157) part6158) (strictOnBlock_of_split 1 part6159 (strictOnBlock_of_split 4 part6160
-    part6161))) (strictOnBlock_of_split 5 part6162 (strictOnBlock_of_split 1 part6163 (strictOnBlock_of_split 4
-    part6164 part6165)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part6166 (strictOnBlock_of_split 1
-    part6167 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part6168 part6169) part6170)))
-    (strictOnBlock_of_split 5 part6171 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part6172 part6173)
-    (strictOnBlock_of_split 4 part6174 part6175))))) part6176)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6177 part6178) part6179) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part6180 part6181) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part6182 part6183) part6184) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part6185 part6186) part6187))) part6188))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6189 part6190) part6191)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6192 part6193) part6194)) part6195))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part6196 part6197)
-    (strictOnBlock_of_split 3 part6198 part6199)) part6200)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part6201 part6202) part6203)
-    (strictOnBlock_of_split 5 part6204 part6205)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part6206 part6207) part6208) (strictOnBlock_of_split 5 part6209
-    (strictOnBlock_of_split 1 part6210 part6211)))) part6212) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part6213 (strictOnBlock_of_split 1 part6214 part6215))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part6216 part6217) part6218)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part6219 (strictOnBlock_of_split 1 part6220 (strictOnBlock_of_split 4 part6221
-    part6222))) (strictOnBlock_of_split 5 part6223 (strictOnBlock_of_split 1 part6224 part6225)))) part6226))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6227 part6228) part6229)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6230 (strictOnBlock_of_split 2 part6231 part6232))
-    part6233))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part6234 part6235) (strictOnBlock_of_split 3
-    part6236 part6237))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part6238
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6239 part6240) part6241)) part6242) part6243)))
-
-private theorem subTree_48 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, true), (0, false), (0, true), (3, false), (1, false), (4, false), (5, false), (6, true), (2, false), (3, true), (6, true), (2, false), (1, false), (4, false), (5, false), (3, false), (0, false), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part6244 part6245) part6246) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 part6247 part6248) part6249)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part6250 (strictOnBlock_of_split 1 part6251 part6252)) part6253)
-    (strictOnBlock_of_split 5 part6254 part6255))) part6256) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part6257 part6258) part6259) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part6260 part6261)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part6262 part6263) part6264))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 part6265 part6266) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part6267
-    part6268) (strictOnBlock_of_split 4 part6269 part6270)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part6271 part6272) part6273) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 part6274 part6275) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part6276 part6277) part6278) part6279) part6280)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part6281 part6282) part6283)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part6284 part6285) (strictOnBlock_of_split 4 part6286
-    part6287))))) part6288)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part6289 part6290) part6291) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part6292 part6293) part6294) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part6295 part6296) part6297)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part6298 part6299) part6300) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part6301 part6302) part6303))) part6304))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part6305
-    part6306) (strictOnBlock_of_split 3 part6307 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6308
-    part6309) part6310)))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part6311 part6312) part6313) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part6314 (strictOnBlock_of_split 2 part6315 part6316)) part6317))
-    (strictOnBlock_of_split 3 part6318 part6319)) part6320)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part6321 (strictOnBlock_of_split 1 part6322 part6323))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part6324 part6325) part6326)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part6327 part6328) part6329) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part6330 part6331) part6332))) part6333) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part6334
-    (strictOnBlock_of_split 1 part6335 (strictOnBlock_of_split 4 part6336 part6337))) (strictOnBlock_of_split 5
-    part6338 (strictOnBlock_of_split 1 part6339 part6340))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part6341 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part6342 part6343) (strictOnBlock_of_split 4
-    part6344 part6345))) (strictOnBlock_of_split 5 part6346 (strictOnBlock_of_split 1 part6347
-    (strictOnBlock_of_split 4 part6348 part6349))))) part6350)) (strictOnBlock_of_split 3 part6351 part6352))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part6353 part6354) part6355) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part6356 part6357) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part6358
-    part6359) part6360) part6361)) part6362)) (strictOnBlock_of_split 3 part6363 part6364)))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    part6365 part6366) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part6367 part6368) part6369))
-    (strictOnBlock_of_split 3 part6370 part6371)) part6372)))
-
-private theorem subTree_49 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, true), (0, false), (0, true), (3, false), (1, false), (4, false), (5, false), (6, true), (2, false), (3, true), (6, true), (2, false), (1, false), (4, false), (5, false), (3, true), (0, false), (6, true), (2, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part6446 part6447) part6448) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 part6449 part6450) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part6451 part6452) part6453) part6454) part6455)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part6456 part6457) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 part6458 part6459) (strictOnBlock_of_split 4 part6460 part6461))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part6462 part6463) part6464) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part6465 part6466) part6467) part6468) part6469)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part6470 (strictOnBlock_of_split 6 part6471 part6472)) part6473) part6474) part6475)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part6476 part6477) part6478)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part6479 part6480) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part6481 part6482) part6483)
-    part6484) part6485))))) part6486) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part6487 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part6488 part6489) part6490)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5
-    part6491 part6492) part6493)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part6494
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part6495 part6496) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part6497 part6498) part6499)
-    part6500) part6501))) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part6502 (strictOnBlock_of_split 1
-    part6503 part6504)) part6505))) part6506)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part6507 part6508) (strictOnBlock_of_split 2 part6509
-    part6510)) part6511) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6512 part6513) part6514)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 part6515 part6516) part6517)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part6518 part6519) part6520)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part6521 part6522) part6523)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part6524 part6525) part6526) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part6527 part6528) part6529))) part6530) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part6531 part6532) part6533) part6534) part6535) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part6536 part6537) part6538) part6539)) part6540))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6541 part6542) part6543)
-    part6544)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 part6545 part6546) part6547)))
-
-private theorem subTree_50 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, true), (0, false), (0, true), (3, false), (1, false), (4, false), (5, false), (6, true), (2, false), (3, true), (6, true), (2, false), (1, false), (4, false), (5, false), (3, true), (0, false)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part6374 part6375)
-    (strictOnBlock_of_split 1 part6376 part6377)) (strictOnBlock_of_split 5 part6378 (strictOnBlock_of_split 1
-    part6379 part6380))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part6381 (strictOnBlock_of_split 1
-    part6382 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part6383 part6384) part6385) part6386) part6387))) (strictOnBlock_of_split 5
-    part6388 (strictOnBlock_of_split 1 part6389 (strictOnBlock_of_split 4 part6390 part6391))))) part6392)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6393 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part6394 part6395) part6396) part6397)) part6398))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6399 part6400) part6401)
-    part6402)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part6403 part6404) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part6405 part6406) part6407) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part6408 part6409) part6410))) part6411) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part6412 (strictOnBlock_of_split 2 part6413 part6414)) part6415))
-    (strictOnBlock_of_split 3 part6416 part6417))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part6418 part6419) (strictOnBlock_of_split 3 part6420 part6421)) part6422))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 part6423 part6424) part6425) part6426) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part6427 (strictOnBlock_of_split 1 part6428 part6429))
-    part6430) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part6431 part6432) part6433))) part6434)
-    part6435) (strictOnBlock_of_split 3 part6436 part6437)) part6438) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part6439 part6440) part6441) part6442) (strictOnBlock_of_split 3 part6443 part6444)) part6445)))
-    (strictOnBlock_of_split 2 subTree_49 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part6548 (strictOnBlock_of_split 1 part6549 part6550))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part6551 (strictOnBlock_of_split 1 part6552 part6553))
-    part6554)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part6555 (strictOnBlock_of_split 1 part6556
-    (strictOnBlock_of_split 4 part6557 part6558))) (strictOnBlock_of_split 5 part6559 (strictOnBlock_of_split 1
-    part6560 part6561)))) part6562) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6563
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part6564 part6565) part6566)
-    part6567)) part6568)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part6569
-    part6570) part6571) part6572)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 part6573 part6574)
-    part6575)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part6576 part6577)
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part6578 part6579) part6580)
-    part6581)) part6582) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6583 part6584) part6585))
-    (strictOnBlock_of_split 3 part6586 part6587)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 part6588
-    part6589) part6590)))))
-
 private theorem subTree_51 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, false), (5, false), (2, true), (0, false), (0, true), (3, false), (1, false), (4, false), (5, false), (6, true), (2, false), (3, true), (6, true), (2, true), (1, false), (5, false), (4, false), (3, false), (0, false)]) :=
   (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
     (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
@@ -2415,12 +2099,7 @@ private theorem subTree_52 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part6131 part6132)
     (strictOnBlock_of_split 4 part6133 part6134)) part6135))) part6136) part6137) part6138)
     (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part6139 part6140) part6141)) part6142))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 subTree_47 subTree_48)
-    part6373) (strictOnBlock_of_split 0 subTree_50 part6591)) (strictOnBlock_of_split 3 part6592 part6593))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part6594 part6595) (strictOnBlock_of_split 2 part6596 part6597)) part6598)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part6599 part6600) part6601)) part6602)) part6603)
+    (strictOnBlock_of_split 2 DualReplacement.cert10
     (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
     (strictOnBlock_of_split 0 subTree_51 part6709) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
     (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
@@ -2560,175 +2239,6 @@ private theorem subTree_55 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     (strictOnBlock_of_split 3 part7052 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part7053 part7054)
     part7055)) part7056) part7057))))
 
-private theorem subTree_56 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false), (2, false), (4, false), (1, false), (5, false), (3, true), (0, false), (6, false), (2, true), (4, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part7200
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7201 part7202) part7203)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7204 part7205) part7206))) (strictOnBlock_of_split 5
-    part7207 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7208 part7209)
-    part7210) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7211 part7212) part7213) part7214) part7215)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part7216 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part7217 part7218) part7219) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part7220 part7221) part7222))) (strictOnBlock_of_split 5 part7223 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7224 part7225) part7226) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7227 part7228) part7229)
-    part7230) part7231))))) part7232) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part7233 part7234)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7235 part7236) part7237)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7238 part7239) part7240) part7241) part7242))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part7243 part7244) part7245) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part7246 (strictOnBlock_of_split 0 part7247 part7248)) part7249)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 2 part7250 part7251) (strictOnBlock_of_split 2 part7252 part7253)) part7254)
-    (strictOnBlock_of_split 0 part7255 part7256)) part7257)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split
-    5 part7258 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7259 part7260)
-    part7261) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7262 (strictOnBlock_of_split 2 part7263 part7264)) part7265) part7266)
-    part7267))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part7268 part7269) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7270 part7271) part7272) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7273 part7274)
-    part7275)) part7276) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part7277 part7278) part7279) part7280)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7281 part7282) part7283)) part7284))))) part7285))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part7286
-    (strictOnBlock_of_split 6 part7287 part7288)) part7289) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part7290 part7291) (strictOnBlock_of_split 6 part7292 part7293)) part7294)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part7295 part7296) part7297)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part7298 part7299) part7300)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part7301 part7302) part7303) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part7304 part7305) part7306))) part7307) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part7308 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7309 part7310) part7311)) part7312)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part7313 part7314) part7315) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7316 part7317)
-    part7318)) part7319)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7320 part7321) part7322) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part7323 part7324) part7325)) part7326) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7327 part7328) part7329)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7330 part7331) part7332) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7333 part7334)
-    part7335)) part7336)) part7337))) part7338)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part7339 part7340) part7341) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part7342 part7343) (strictOnBlock_of_split 6 part7344 part7345)) part7346))))
-
-private theorem subTree_57 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false), (2, false), (4, false), (1, false), (5, false), (3, true), (0, false), (6, true), (2, true), (4, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part7435
-    (strictOnBlock_of_split 1 part7436 part7437)) (strictOnBlock_of_split 5 part7438 (strictOnBlock_of_split 1
-    part7439 part7440))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part7441 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7442 part7443) part7444) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7445 part7446) part7447)
-    part7448) part7449))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part7450 part7451)
-    (strictOnBlock_of_split 1 part7452 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7453 part7454)
-    part7455))))) part7456) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 part7457 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part7458 part7459) part7460) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7461 (strictOnBlock_of_split 6 part7462 part7463))
-    part7464) (strictOnBlock_of_split 0 part7465 part7466)) part7467))) (strictOnBlock_of_split 5 part7468
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7469 part7470) part7471)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7472 (strictOnBlock_of_split 6 part7473 part7474)) part7475) part7476) part7477))))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part7478 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7479 part7480) part7481) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7482 part7483)
-    part7484)) part7485) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part7486 part7487) part7488) part7489)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7490 part7491) part7492)) part7493)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part7494 part7495) part7496)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7497 part7498) part7499) part7500) part7501) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2
-    part7502 part7503) part7504) part7505) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7506
-    part7507) part7508)) part7509))))) part7510)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part7511 (strictOnBlock_of_split 6 part7512 part7513)) part7514)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    part7515 part7516) part7517) (strictOnBlock_of_split 6 part7518 part7519)) part7520)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part7521 part7522) (strictOnBlock_of_split 5 part7523
-    part7524)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part7525 part7526)
-    part7527) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part7528 part7529) part7530))) part7531)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7532 part7533) part7534)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part7535 part7536) part7537)
-    part7538)) part7539) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part7540 part7541) (strictOnBlock_of_split 0 part7542
-    part7543)) part7544) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7545 part7546) part7547) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7548 part7549) part7550)) part7551)) part7552)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7553 part7554) part7555)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7556 part7557) part7558)) part7559)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part7560 part7561) part7562) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7563 part7564) part7565) part7566) part7567)) part7568))) part7569))
-    (strictOnBlock_of_split 3 part7570 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part7571 part7572) (strictOnBlock_of_split 6 part7573 part7574)) part7575))))
-
-private theorem subTree_58 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false), (2, false), (4, false), (1, false), (5, false), (3, true), (0, false)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part7128 (strictOnBlock_of_split 5 part7129 (strictOnBlock_of_split 1 part7130
-    part7131))) (strictOnBlock_of_split 2 part7132 (strictOnBlock_of_split 5 part7133 (strictOnBlock_of_split 1
-    part7134 part7135)))) part7136) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part7137 (strictOnBlock_of_split 0 part7138 part7139))
-    part7140) (strictOnBlock_of_split 5 part7141 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part7142
-    part7143) (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part7144 part7145) part7146))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part7147 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part7148 part7149) part7150) part7151))
-    (strictOnBlock_of_split 5 part7152 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part7153 part7154) part7155) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7156 part7157) part7158) part7159) part7160)))))
-    part7161)) (strictOnBlock_of_split 3 part7162 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part7163
-    (strictOnBlock_of_split 6 part7164 part7165)) part7166))) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part7167
-    (strictOnBlock_of_split 5 part7168 part7169)) (strictOnBlock_of_split 2 part7170 (strictOnBlock_of_split 5
-    part7171 part7172))) part7173) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part7174 part7175) part7176) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part7177 part7178) part7179)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part7180 part7181) part7182) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part7183 part7184) part7185))) part7186)) (strictOnBlock_of_split 3 part7187 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part7188 part7189) part7190)))) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7191 part7192) part7193) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7194 (strictOnBlock_of_split 6 part7195 part7196)) part7197))
-    (strictOnBlock_of_split 5 part7198 part7199))) (strictOnBlock_of_split 4 subTree_56 (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2
-    part7347 part7348) (strictOnBlock_of_split 6 part7349 part7350)) part7351) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part7352 part7353) (strictOnBlock_of_split 6 part7354
-    part7355)) part7356)) (strictOnBlock_of_split 5 part7357 part7358)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part7359
-    (strictOnBlock_of_split 5 part7360 (strictOnBlock_of_split 1 part7361 part7362))) (strictOnBlock_of_split 2
-    part7363 (strictOnBlock_of_split 5 part7364 part7365))) part7366) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part7367
-    (strictOnBlock_of_split 1 part7368 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7369 part7370)
-    part7371))) (strictOnBlock_of_split 5 part7372 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part7373 part7374) part7375) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7376 part7377) part7378) part7379) part7380))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part7381 (strictOnBlock_of_split 1 part7382
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7383 part7384) part7385))) (strictOnBlock_of_split 5
-    part7386 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7387 part7388)
-    part7389) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7390 part7391) part7392) part7393) part7394))))) part7395))
-    (strictOnBlock_of_split 3 part7396 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part7397
-    (strictOnBlock_of_split 6 part7398 part7399)) part7400))) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part7401 part7402) part7403) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part7404 part7405) part7406) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    part7407 part7408) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7409 part7410) part7411))
-    part7412)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part7413 part7414)
-    part7415) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part7416 part7417)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7418 part7419) part7420)) part7421))) part7422))
-    (strictOnBlock_of_split 3 part7423 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part7424 part7425)
-    part7426)))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7427 part7428) part7429) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7430 (strictOnBlock_of_split 2 part7431 part7432)) part7433)) part7434)) (strictOnBlock_of_split 4
-    subTree_57 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7576 (strictOnBlock_of_split 6 part7577 part7578)) part7579)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part7580 part7581)
-    (strictOnBlock_of_split 6 part7582 part7583)) part7584)) (strictOnBlock_of_split 5 part7585 part7586)))))
-
 private theorem subTree_59 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, false), (0, false)]) :=
   (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
     (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
@@ -2787,664 +2297,16 @@ private theorem subTree_59 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part7758 (strictOnBlock_of_split 0
     (strictOnBlock_of_split 2 part7759 part7760) part7761)) part7762) part7763))))
 
-private theorem subTree_60 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (0, false), (6, false), (2, false), (5, false), (4, false), (1, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part7765 part7766) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7767 part7768) part7769) part7770) part7771) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7772 (strictOnBlock_of_split 6 part7773 part7774))
-    part7775) part7776) part7777))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    1 part7778 part7779) part7780) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7781 part7782) part7783) part7784) part7785)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7786 part7787) part7788) part7789) part7790)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part7791 part7792) part7793) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7794 part7795) part7796) part7797) part7798) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7799 (strictOnBlock_of_split 6 part7800 part7801))
-    part7802) part7803) part7804))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    1 part7805 part7806) part7807) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7808 part7809) part7810) part7811) part7812)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7813 part7814) part7815) part7816) part7817))))) part7818) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part7819 part7820) part7821) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7822 part7823) part7824)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7825 part7826) part7827)) part7828)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7829 part7830) part7831) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7832 part7833)
-    part7834)) part7835))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part7836 part7837) part7838) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7839 part7840) part7841) part7842) part7843)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7844 part7845) part7846) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7847 part7848)
-    part7849)) part7850)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part7851 part7852) part7853) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7854 part7855) part7856)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7857 part7858) part7859)) part7860)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7861 part7862) part7863) part7864) (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7865 part7866) part7867) part7868)))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part7869 part7870) part7871) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7872 part7873) part7874) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7875 part7876)
-    part7877)) part7878) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7879 part7880) part7881) part7882) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7883 part7884) part7885) part7886)))))) part7887))
-
-private theorem subTree_61 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (0, false), (6, false), (2, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 subTree_60
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part7888 part7889) (strictOnBlock_of_split 6 part7890 part7891)) part7892) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part7893 part7894) (strictOnBlock_of_split 2 part7895
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part7896 part7897) part7898))) part7899)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part7900 part7901) part7902) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part7903 part7904)
-    part7905)) part7906)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part7907 part7908) part7909) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7910 part7911) part7912) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part7913 part7914) part7915)) part7916)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part7917 part7918) part7919) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part7920 part7921)
-    part7922)) part7923) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part7924 part7925) part7926) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part7927 part7928) part7929)) part7930))) part7931) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part7932 part7933) part7934) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part7935 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7936 part7937) part7938)) part7939))
-    part7940) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part7941 part7942) part7943) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7944 part7945) part7946) part7947) part7948))
-    part7949)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part7950 part7951)
-    (strictOnBlock_of_split 0 part7952 part7953)) part7954) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7955 part7956) part7957) part7958)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7959 part7960) part7961)
-    part7962))) part7963) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7964 part7965) part7966)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part7967 part7968) part7969)) part7970)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7971 part7972) part7973) part7974) (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7975 part7976) part7977) part7978))) part7979))) part7980))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part7981 part7982) part7983)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part7984 part7985) part7986))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part7987 part7988) part7989)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part7990 part7991)
-    (strictOnBlock_of_split 2 part7992 part7993)) part7994)) part7995)))
-
-private theorem subTree_62 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (0, false), (6, false), (2, true), (5, false), (4, false), (1, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part7996 part7997) part7998)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7999 part8000) part8001) part8002) part8003) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8004 part8005) part8006)
-    part8007) (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8008 part8009)
-    part8010) part8011)))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part8012 part8013) part8014) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8015 part8016) part8017) part8018) part8019)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8020 part8021) part8022) part8023) (strictOnBlock_of_split 0 part8024 part8025)))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part8026 part8027) part8028) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8029 part8030) part8031) part8032) part8033)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8034 part8035) part8036) part8037) (strictOnBlock_of_split 0 part8038 part8039))))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8040 part8041) part8042)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8043 part8044) part8045) part8046) part8047) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8048 part8049) part8050)
-    part8051) part8052))))) part8053) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part8054 part8055) part8056) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8057 part8058) part8059) part8060) part8061)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8062 part8063) part8064) part8065) (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8066 part8067) part8068) part8069)))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8070 part8071) part8072) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8073 part8074) part8075) part8076) part8077) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part8078 part8079) part8080)
-    part8081) part8082) part8083)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 1 part8084 part8085) part8086) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8087 part8088) part8089)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8090 part8091) part8092)) part8093)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 part8094 part8095) part8096) part8097) part8098) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8099 part8100) part8101) part8102))))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8103 part8104) part8105)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8106 part8107) part8108) part8109) part8110) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8111 part8112) part8113)
-    part8114) part8115))))) part8116))
-
-private theorem subTree_63 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (0, false), (6, false), (2, true)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 subTree_62
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part8117 part8118) (strictOnBlock_of_split 2 part8119 part8120)) part8121) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part8122 part8123) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part8124 part8125) part8126) part8127)) part8128)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part8129 part8130) part8131) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part8132 part8133)
-    part8134)) part8135)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8136 part8137) part8138)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8139 part8140) part8141)) part8142)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part8143 part8144) part8145) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8146 part8147)
-    part8148)) part8149)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8150 part8151) part8152) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part8153 part8154) part8155)) part8156) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8157 part8158) part8159)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8160 part8161) part8162)) part8163))) part8164)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8165 part8166) part8167)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8168 part8169) part8170)) part8171)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part8172 part8173) part8174) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8175 part8176)
-    part8177)) part8178)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8179 part8180) part8181) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8182 part8183)
-    part8184)) part8185) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8186 part8187) part8188) part8189) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8190 part8191) part8192) part8193))) part8194)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part8195 part8196) part8197) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8198 part8199)
-    part8200)) part8201))) part8202)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part8203 part8204) part8205) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part8206 part8207) part8208))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part8209 part8210) part8211) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part8212 part8213) (strictOnBlock_of_split 2 part8214 part8215)) part8216))
-    part8217)))
-
-private theorem subTree_64 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (0, false), (6, true), (2, false), (4, false), (1, false), (5, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8218 part8219) part8220)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    part8221 part8222) part8223) part8224) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8225 (strictOnBlock_of_split 2 part8226 part8227))
-    part8228) part8229) part8230))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    1 part8231 part8232) part8233) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part8234 part8235) part8236) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8237 part8238) part8239) part8240) part8241)))) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8242 part8243) part8244)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8245 part8246) part8247) part8248) part8249) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8250
-    (strictOnBlock_of_split 2 part8251 part8252)) part8253) part8254) part8255))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 part8256 part8257) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part8258 part8259) part8260) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8261 part8262) part8263) part8264) part8265)))))
-    part8266) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8267 part8268) part8269)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8270 part8271) part8272) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8273 part8274) part8275)) part8276) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8277 part8278) part8279) part8280)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8281 part8282) part8283)
-    part8284)))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8285
-    part8286) part8287) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8288 part8289) part8290) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8291 part8292) part8293)) part8294) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part8295 part8296) part8297) part8298) part8299) (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8300 part8301) part8302) part8303))))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8304 part8305) part8306)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8307 part8308) part8309) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8310 part8311) part8312)) part8313) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part8314 part8315) part8316)
-    part8317) part8318) (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8319
-    part8320) part8321) part8322)))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    1 part8323 part8324) part8325) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8326 part8327) part8328) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8329 part8330) part8331)) part8332) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8333 part8334) part8335)
-    part8336) (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8337 part8338)
-    part8339) part8340)))))) part8341))
-
-private theorem subTree_65 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (0, false), (6, true), (2, false), (4, false)]) :=
-  (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 subTree_64 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8342 part8343) part8344)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8345 part8346) part8347)) part8348)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part8349 (strictOnBlock_of_split 0 part8350 part8351))
-    part8352)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8353 part8354) part8355) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part8356 part8357) part8358)) part8359) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part8360 part8361) part8362))) part8363) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8364 part8365) part8366) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8367 part8368)
-    part8369)) part8370) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8371 part8372) part8373) part8374) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8375 part8376) part8377) part8378))) part8379)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8380 part8381) part8382) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8383 part8384) part8385)) part8386) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8387 part8388) part8389)
-    part8390) (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8391 part8392)
-    part8393) part8394))) part8395)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8396 part8397) part8398) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8399 part8400)
-    part8401)) part8402) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8403 part8404) part8405) part8406) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8407 part8408) part8409) part8410))) part8411)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8412 part8413) part8414) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8415 part8416) part8417)) part8418) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8419 part8420) part8421)
-    part8422) (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8423 part8424)
-    part8425) part8426))) part8427))) part8428))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part8429 part8430)
-    (strictOnBlock_of_split 6 part8431 part8432)) part8433) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part8434 part8435) part8436)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part8437 part8438) part8439)) (strictOnBlock_of_split 2
-    part8440 part8441)) part8442)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part8443 part8444) part8445) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part8446 part8447) (strictOnBlock_of_split 2 part8448 part8449)) part8450))))
-
-private theorem subTree_66 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (0, false), (6, true), (2, true), (5, false), (4, false), (1, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8463 part8464) part8465)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8466 part8467) part8468) part8469) part8470) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8471 part8472) part8473)
-    part8474) part8475))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8476
-    part8477) part8478) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8479 part8480) part8481) part8482) part8483)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8484 part8485) part8486) part8487) part8488)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8489 part8490) part8491) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part8492 part8493) part8494)
-    part8495) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8496 (strictOnBlock_of_split 2 part8497 part8498)) part8499) part8500)
-    part8501))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8502 part8503)
-    part8504) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8505 part8506)
-    part8507) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8508 part8509) part8510) part8511) part8512))))) part8513)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8514 part8515) part8516) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8517 part8518) part8519) (strictOnBlock_of_split 0 part8520 part8521)) part8522) (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8523 part8524) part8525)
-    part8526) (strictOnBlock_of_split 0 part8527 part8528)))) (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 1 part8529 part8530) part8531) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8532 part8533) part8534)
-    part8535) part8536) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8537 part8538) part8539) part8540) part8541)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8542 part8543) part8544)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8545 part8546) part8547) part8548) part8549) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8550 part8551) part8552)
-    part8553) part8554))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part8555 part8556)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8557 part8558) part8559) part8560) part8561) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8562 part8563) part8564)
-    part8565) part8566))))) part8567))
-
-private theorem subTree_67 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (0, false), (6, true), (2, true)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 subTree_66
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part8568 part8569) (strictOnBlock_of_split 6 part8570 part8571)) part8572) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part8573 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 part8574 part8575) part8576)) (strictOnBlock_of_split 2 part8577
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part8578 part8579) part8580))) part8581)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part8582 part8583) part8584) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part8585 part8586)
-    part8587)) part8588)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8589 part8590) part8591)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8592 part8593) part8594)) part8595)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part8596 part8597) part8598) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8599 part8600)
-    part8601)) part8602)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8603 part8604) part8605) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part8606 part8607) part8608)) part8609) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8610 part8611) part8612)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8613 part8614) part8615)) part8616))) part8617)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8618 part8619) part8620)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8621 part8622) part8623) part8624) (strictOnBlock_of_split 0 part8625 part8626))) part8627)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part8628 part8629) part8630) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    part8631 part8632) part8633) part8634)) part8635)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8636 part8637) part8638)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part8639 part8640) part8641) part8642) part8643)) part8644) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8645 part8646) part8647)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8648 part8649) part8650)) part8651))) part8652))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part8653 part8654) part8655)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part8656 part8657) part8658))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part8659 part8660) part8661)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part8662 part8663)
-    (strictOnBlock_of_split 2 part8664 part8665)) part8666)) part8667)))
-
 private theorem subTree_68 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7076 part7077) part7078) part7079) (strictOnBlock_of_split 5 part7080
-    part7081)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part7082 part7083) part7084))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    part7085 part7086) part7087) part7088) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part7089
-    part7090) part7091))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part7092 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part7093 (strictOnBlock_of_split 5 part7094 part7095))
-    (strictOnBlock_of_split 2 part7096 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part7097 part7098)
-    part7099))) part7100)) (strictOnBlock_of_split 3 part7101 (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 part7102 part7103) part7104))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part7105 part7106)
-    part7107)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part7108 part7109) part7110) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part7111 part7112) part7113)) part7114)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part7115 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part7116 (strictOnBlock_of_split 6 part7117 part7118)) part7119))
-    (strictOnBlock_of_split 3 part7120 part7121)) (strictOnBlock_of_split 5 part7122 part7123))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part7124 part7125) part7126)))) part7127)
-    (strictOnBlock_of_split 0 subTree_58 part7587)) (strictOnBlock_of_split 3 part7588 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 2 part7589 part7590) part7591)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 2 part7592 part7593) part7594)) part7595))) part7596)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part7597 part7598) part7599) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part7600 part7601) part7602)) (strictOnBlock_of_split 3 part7603 part7604)) part7605))
+  (strictOnBlock_of_split 2 DualReplacement.cert9
     (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 subTree_59 part7764) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 subTree_61 subTree_63) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    subTree_65 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part8451 part8452) (strictOnBlock_of_split 6 part8453
-    part8454)) part8455) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part8456
-    part8457) (strictOnBlock_of_split 6 part8458 part8459)) part8460)) (strictOnBlock_of_split 5 part8461
-    part8462))) subTree_67)) part8668)) (strictOnBlock_of_split 3 part8669 (strictOnBlock_of_split 0
+    (strictOnBlock_of_split 0 subTree_59 part7764) DualReplacement.cert1) (strictOnBlock_of_split 3 part8669 (strictOnBlock_of_split 0
     (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 2 part8670 part8671) part8672)
     (strictOnBlock_of_split 5 (strictOnBlock_of_split 2 part8673 part8674) part8675)) part8676)))
     (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
     part8677 part8678) part8679) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
     part8680 part8681) (strictOnBlock_of_split 2 part8682 part8683)) part8684)) (strictOnBlock_of_split 3
     part8685 part8686))) part8687))
-
-private theorem subTree_69 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, true), (2, false), (1, false), (4, false), (5, false), (3, true), (0, false), (2, true), (6, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 part8789 (strictOnBlock_of_split 1 part8790 part8791)) part8792) part8793)
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part8794 (strictOnBlock_of_split 1 part8795 part8796))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part8797 part8798) part8799))) part8800)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part8801 part8802) part8803) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8804 part8805) part8806) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8807
-    (strictOnBlock_of_split 2 part8808 part8809)) part8810) part8811) part8812))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 part8813 part8814) (strictOnBlock_of_split 1 part8815 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8816 part8817) part8818)
-    part8819) part8820)))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part8821 part8822) part8823) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8824 part8825) part8826)
-    part8827) part8828) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part8829 part8830) (strictOnBlock_of_split 2 part8831
-    part8832)) part8833) part8834) part8835))) (strictOnBlock_of_split 5 part8836 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8837 part8838) part8839) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8840
-    (strictOnBlock_of_split 2 part8841 part8842)) part8843) part8844) part8845))))) part8846))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part8847 part8848) part8849)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part8850 part8851)
-    (strictOnBlock_of_split 6 part8852 part8853)) part8854))) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part8855 (strictOnBlock_of_split 2 part8856 part8857)) part8858) part8859))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part8860 part8861) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part8862 part8863) part8864)
-    part8865) part8866)) part8867) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part8868 part8869) part8870) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8871 part8872)
-    part8873)) part8874) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part8875 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part8876 part8877) part8878)) part8879)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part8880 part8881) part8882) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8883 part8884) part8885) part8886) part8887)) part8888)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part8889 part8890) part8891) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8892 part8893)
-    part8894)) part8895))) part8896)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8897
-    (strictOnBlock_of_split 2 part8898 part8899)) part8900)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
-    part8901 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part8902 part8903)
-    (strictOnBlock_of_split 6 part8904 part8905)) part8906)) part8907)))
-
-private theorem subTree_70 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, true), (2, false), (1, false), (4, false), (5, false), (3, true), (0, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part8701 (strictOnBlock_of_split 6 part8702 part8703)) part8704) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part8705
-    (strictOnBlock_of_split 1 part8706 part8707)) (strictOnBlock_of_split 5 part8708 (strictOnBlock_of_split 1
-    part8709 part8710))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part8711 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8712 part8713) part8714) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8715 part8716) part8717)
-    part8718) part8719))) (strictOnBlock_of_split 5 part8720 (strictOnBlock_of_split 1 part8721
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8722 part8723) part8724))))) part8725))
-    (strictOnBlock_of_split 3 part8726 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part8727
-    (strictOnBlock_of_split 6 part8728 part8729)) part8730))) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part8731 part8732) part8733) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part8734 part8735) part8736) (strictOnBlock_of_split 5 part8737 part8738)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part8739 part8740) part8741) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part8742 part8743) part8744))) part8745)) (strictOnBlock_of_split 3 part8746
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part8747 part8748) part8749)))) (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8750 part8751) part8752)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8753 (strictOnBlock_of_split 2 part8754 part8755))
-    part8756)) part8757)) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 part8758 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part8759 part8760) part8761)
-    part8762) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part8763 (strictOnBlock_of_split 1 part8764
-    part8765)) part8766)) part8767)) (strictOnBlock_of_split 3 part8768 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part8769 part8770) part8771))) (strictOnBlock_of_split 1 part8772 part8773))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 part8774
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part8775 part8776)
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part8777 part8778) part8779) part8780) part8781)) part8782)) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part8783 part8784) part8785)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
-    part8786 part8787) part8788)))) (strictOnBlock_of_split 6 subTree_69 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part8908 part8909) part8910) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part8911 (strictOnBlock_of_split 1 part8912
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8913 part8914) part8915))) (strictOnBlock_of_split 5
-    part8916 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part8917 part8918) part8919)))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part8920 part8921)
-    (strictOnBlock_of_split 1 part8922 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 part8923 part8924) part8925) part8926))) (strictOnBlock_of_split 5 part8927
-    (strictOnBlock_of_split 1 part8928 part8929)))) part8930)) (strictOnBlock_of_split 3 part8931
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part8932 (strictOnBlock_of_split 6 part8933 part8934))
-    part8935))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8936 part8937)
-    part8938) part8939)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part8940 part8941) part8942) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part8943 part8944) part8945) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part8946 part8947)
-    part8948)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part8949
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part8950 part8951) part8952)) part8953)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part8954 part8955) part8956))) part8957))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part8958 part8959) part8960)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 part8961 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part8962 part8963)
-    part8964)) part8965)))))
-
-private theorem subTree_71 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, true), (2, true), (1, false), (5, false), (4, false), (3, true), (0, false), (6, false), (2, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    part9017 (strictOnBlock_of_split 1 part9018 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9019
-    part9020) part9021))) (strictOnBlock_of_split 5 part9022 (strictOnBlock_of_split 1 part9023 part9024)))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part9025 part9026) part9027) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part9028 part9029) part9030) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part9031 part9032) part9033) part9034) part9035))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 part9036 part9037) (strictOnBlock_of_split 1 part9038 part9039)))) part9040)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    part9041 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9042 part9043) part9044) part9045) part9046)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 2 part9047 part9048) (strictOnBlock_of_split 2 part9049 part9050)) part9051)
-    part9052) part9053))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part9054
-    part9055) part9056) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9057
-    part9058) part9059) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part9060 (strictOnBlock_of_split 2 part9061 part9062)) part9063) part9064)
-    part9065)))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part9066
-    part9067) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9068 part9069) part9070) part9071) part9072)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 2 part9073 part9074) part9075) part9076) part9077) part9078)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part9079 part9080) part9081)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9082 part9083) part9084)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part9085 (strictOnBlock_of_split 2 part9086 part9087)) part9088) part9089) part9090))))) part9091))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9092 part9093) part9094)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part9095 part9096)
-    (strictOnBlock_of_split 6 part9097 part9098)) part9099))) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part9100 (strictOnBlock_of_split 6 part9101 part9102)) part9103) part9104))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part9105 part9106) part9107) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part9108 part9109)
-    part9110)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9111 part9112)
-    part9113) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9114 part9115) part9116))) part9117)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9118 part9119) part9120)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part9121 part9122) part9123) part9124) part9125)) part9126) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9127 part9128) part9129)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part9130 part9131) part9132) part9133) part9134)) part9135)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part9136 part9137) part9138) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9139 part9140)
-    part9141)) part9142) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part9143 part9144) part9145) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part9146 part9147) part9148)) part9149))) part9150)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part9151 (strictOnBlock_of_split 6 part9152 part9153)) part9154)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 part9155 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part9156 part9157) (strictOnBlock_of_split 6 part9158 part9159)) part9160))
-    part9161)))
-
-private theorem subTree_72 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, true), (2, true), (1, false), (5, false), (4, false), (3, true), (0, false), (6, false), (2, true), (4, false), (1, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part9162 part9163) part9164) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part9165 part9166) part9167) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part9168 part9169) part9170) part9171) part9172))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 part9173 part9174) (strictOnBlock_of_split 1 part9175 part9176)))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part9177 part9178) part9179) (strictOnBlock_of_split 1 part9180 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9181 part9182) part9183)
-    part9184) part9185))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part9186 part9187)
-    (strictOnBlock_of_split 1 part9188 part9189)))) part9190) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part9191 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part9192 part9193) part9194) part9195) part9196) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part9197 part9198) part9199)
-    part9200) part9201) part9202))) (strictOnBlock_of_split 5 part9203 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9204 part9205) part9206) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9207
-    (strictOnBlock_of_split 6 part9208 part9209)) part9210) part9211) part9212)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part9213 part9214) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 part9215 part9216) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9217 (strictOnBlock_of_split 6 part9218 part9219))
-    part9220) part9221) part9222))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part9223 part9224)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part9225 part9226) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9227 part9228) part9229)
-    part9230) part9231))))) part9232)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part9233 part9234) part9235) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9236 part9237)
-    part9238)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9239 part9240)
-    part9241) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9242 part9243) part9244))) part9245)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9246 part9247) part9248)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part9249 part9250) part9251) part9252) part9253)) part9254) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part9255 part9256) part9257)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part9258 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9259 part9260)
-    part9261)) part9262) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9263 (strictOnBlock_of_split 0
-    part9264 part9265)) part9266))) part9267)))
-
-private theorem subTree_73 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, true), (2, true), (1, false), (5, false), (4, false), (3, true), (0, false), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part9291 part9292) (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part9293
-    part9294) part9295) part9296)) part9297) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part9298 part9299)
-    (strictOnBlock_of_split 1 part9300 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9301 part9302) part9303) part9304) part9305)))
-    (strictOnBlock_of_split 5 part9306 (strictOnBlock_of_split 1 part9307 part9308))) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part9309 part9310) part9311)
-    (strictOnBlock_of_split 1 part9312 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9313 part9314) part9315) part9316) part9317)))
-    (strictOnBlock_of_split 5 part9318 (strictOnBlock_of_split 1 part9319 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part9320 part9321) part9322))))) part9323)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9324 part9325) part9326) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part9327 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9328 part9329) part9330)) part9331)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9332 part9333) part9334)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9335 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part9336 part9337) part9338)) part9339) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part9340 part9341) part9342))) part9343))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part9344 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part9345 part9346) (strictOnBlock_of_split 6 part9347 part9348)) part9349))
-    (strictOnBlock_of_split 3 part9350 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9351 part9352)
-    part9353)))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part9354 part9355) part9356) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part9357 part9358) part9359)) part9360)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part9361 part9362) part9363) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 part9364 part9365) part9366)) part9367) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    part9368 part9369) (strictOnBlock_of_split 1 part9370 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 part9371 part9372) part9373) part9374))) (strictOnBlock_of_split 5 part9375
-    (strictOnBlock_of_split 1 part9376 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9377 part9378)
-    part9379)))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part9380 (strictOnBlock_of_split 1 part9381
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9382 part9383) part9384))) (strictOnBlock_of_split 5
-    part9385 (strictOnBlock_of_split 1 part9386 part9387)))) part9388)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9389 part9390) part9391) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part9392 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part9393 part9394) part9395)) part9396)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9397 part9398) part9399)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9400 part9401) part9402) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part9403 part9404) part9405))) part9406))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 part9407 part9408) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part9409 part9410) part9411) part9412))
-    (strictOnBlock_of_split 3 part9413 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9414 part9415)
-    part9416)))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part9417 part9418) part9419) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part9420 part9421) part9422)) part9423)))
-
-private theorem subTree_74 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, false), (2, true), (1, false), (4, false), (5, false), (3, true), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part8688 part8689) part8690)
-    part8691) part8692) (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 part8693 part8694) part8695) part8696) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part8697 part8698) part8699))) part8700) (strictOnBlock_of_split 0 subTree_70
-    part8966)) (strictOnBlock_of_split 3 part8967 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part8968
-    part8969) part8970))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part8971 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part8972 part8973) part8974)) part8975)) part8976) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 part8977 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part8978 (strictOnBlock_of_split 6 part8979 part8980)) part8981)) part8982)
-    (strictOnBlock_of_split 4 part8983 part8984)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part8985
-    part8986) part8987)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part8988
-    part8989) part8990) part8991)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part8992 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5
-    part8993 part8994) part8995) part8996) (strictOnBlock_of_split 6 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 part8997 part8998) part8999) part9000)) part9001)) (strictOnBlock_of_split 3
-    part9002 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9003 part9004) part9005)))
-    (strictOnBlock_of_split 5 part9006 part9007)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part9008 part9009) part9010) part9011)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part9012 part9013) part9014) part9015))) part9016)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 subTree_71
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 subTree_72 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9268 part9269) part9270)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part9271 part9272)
-    (strictOnBlock_of_split 2 part9273 part9274)) part9275)) (strictOnBlock_of_split 3 part9276
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part9277 part9278)
-    (strictOnBlock_of_split 2 part9279 part9280)) part9281)))) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9282 part9283) part9284) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part9285 (strictOnBlock_of_split 6 part9286 part9287)) part9288))
-    (strictOnBlock_of_split 5 part9289 part9290)))) subTree_73) part9424)) (strictOnBlock_of_split 3 part9425
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part9426 part9427) part9428))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 part9429 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 part9430 part9431) part9432) part9433)) (strictOnBlock_of_split 3 part9434
-    part9435))) part9436))
 
 private theorem subTree_75 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, false), (0, false), (0, true), (6, true), (2, true), (1, false), (5, false), (4, false), (3, true)]) :=
   (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
@@ -3500,390 +2362,8 @@ private theorem subTree_75 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part9607 part9608) part9609)
     part9610) part9611)) part9612)) part9613) part9614) part9615)))
 
-private theorem subTree_76 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, false), (3, false), (6, false), (2, false), (4, false), (1, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 part9621 part9622) part9623) (strictOnBlock_of_split 1 part9624 part9625))
-    (strictOnBlock_of_split 5 part9626 part9627)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9628 part9629) part9630)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9631 part9632) part9633)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9634 part9635) part9636) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part9637 part9638) part9639))) (strictOnBlock_of_split 5 part9640
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9641 part9642) part9643)
-    part9644)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9645 part9646) part9647)
-    part9648) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9649 part9650)
-    part9651) part9652)) (strictOnBlock_of_split 5 part9653 part9654)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part9655 part9656) part9657) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9658 part9659)
-    part9660)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9661 part9662)
-    part9663) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9664 part9665) part9666)))
-    (strictOnBlock_of_split 5 part9667 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part9668 part9669) part9670) part9671))))) part9672) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part9673 part9674) (strictOnBlock_of_split 1 part9675 part9676))
-    (strictOnBlock_of_split 5 part9677 part9678)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9679 part9680) part9681)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9682 part9683) part9684)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9685 part9686) part9687) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part9688 part9689) part9690))) (strictOnBlock_of_split 5 part9691 part9692)))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9693 part9694) part9695) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part9696 part9697) part9698)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    part9699 part9700) part9701)) (strictOnBlock_of_split 5 part9702 part9703)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part9704 part9705) part9706) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9707 part9708)
-    part9709)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9710 part9711)
-    part9712) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9713 part9714) part9715)))
-    (strictOnBlock_of_split 5 part9716 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part9717 part9718)
-    part9719))))) part9720)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part9721 part9722) part9723) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9724 part9725)
-    part9726)))
-
-private theorem subTree_77 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, false), (3, false), (6, false), (2, true), (4, false), (1, false), (5, false), (3, false), (0, false), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part9807 part9808) part9809)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9810 (strictOnBlock_of_split 6 part9811 part9812))
-    part9813)) (strictOnBlock_of_split 3 part9814 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9815
-    part9816) part9817))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part9818 part9819) part9820) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part9821 (strictOnBlock_of_split 6 part9822 part9823)) part9824)) (strictOnBlock_of_split 3 part9825
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9826 part9827) part9828)))) (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9829 part9830) part9831)
-    part9832) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9833 part9834)
-    part9835) part9836))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 part9837 part9838) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part9839
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part9840 part9841) part9842)) part9843))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 part9844 part9845) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part9846 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part9847 part9848)
-    part9849)) part9850))) part9851) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 4 part9852 part9853) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part9854
-    part9855) part9856)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part9857
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part9858 part9859) part9860)) part9861)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part9862 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part9863 part9864) part9865)) part9866))) part9867)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part9868 part9869)
-    (strictOnBlock_of_split 2 part9870 part9871)) part9872) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part9873 part9874) (strictOnBlock_of_split 6 part9875 part9876)) part9877)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part9878 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9879 part9880)
-    part9881)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part9882 part9883) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part9884 part9885) part9886))) part9887) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part9888 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part9889 part9890) part9891)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part9892 part9893) part9894) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part9895 part9896) part9897))) part9898)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part9899 part9900) part9901) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part9902 (strictOnBlock_of_split 6 part9903 part9904)) part9905)))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9906 part9907) part9908)
-    part9909) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9910 part9911)
-    part9912) (strictOnBlock_of_split 0 part9913 part9914)))))
-
-private theorem subTree_78 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, false), (3, false), (6, false), (2, true), (4, false), (1, false), (5, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part9735 part9736) part9737) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part9738 part9739) part9740)) (strictOnBlock_of_split 3 part9741 part9742))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part9743 part9744) part9745) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9746 part9747)
-    part9748)) (strictOnBlock_of_split 3 part9749 part9750))) (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 0 part9751 part9752) part9753) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part9754 part9755) part9756) part9757))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part9758 part9759) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 part9760 part9761) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part9762
-    part9763) part9764))) part9765) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split
-    6 part9766 part9767) (strictOnBlock_of_split 6 part9768 (strictOnBlock_of_split 4 part9769 part9770)))
-    part9771)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9772 part9773)
-    part9774) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9775 part9776) part9777)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part9778 part9779) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part9780
-    part9781) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9782 part9783) part9784))) part9785)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part9786 part9787)
-    (strictOnBlock_of_split 6 part9788 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9789 part9790)
-    part9791))) part9792)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part9793 part9794) part9795) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9796 part9797)
-    part9798)))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part9799 part9800) part9801) part9802) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9803 part9804) part9805) part9806)))) subTree_77)
-    part9915) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    part9916 part9917) (strictOnBlock_of_split 3 part9918 part9919)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 part9920 part9921) (strictOnBlock_of_split 3 part9922 part9923)))
-    (strictOnBlock_of_split 5 part9924 (strictOnBlock_of_split 1 part9925 part9926))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part9927 (strictOnBlock_of_split 6 part9928 part9929)) part9930) part9931)
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9932 part9933) part9934)
-    part9935)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part9936 part9937) part9938) part9939) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9940 part9941) part9942) part9943)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9944 part9945) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9946 part9947) part9948) part9949))))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9950 part9951) part9952)
-    part9953) (strictOnBlock_of_split 3 part9954 part9955)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9956 part9957) part9958) part9959)
-    (strictOnBlock_of_split 3 part9960 part9961))) (strictOnBlock_of_split 5 part9962 (strictOnBlock_of_split 1
-    part9963 part9964))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part9965 part9966) (strictOnBlock_of_split 6 part9967 (strictOnBlock_of_split 4 part9968 part9969)))
-    part9970) part9971) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9972
-    part9973) part9974) part9975)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part9976 part9977) (strictOnBlock_of_split 6 part9978
-    (strictOnBlock_of_split 1 part9979 part9980))) part9981) part9982) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part9983 part9984) part9985) part9986)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part9987 part9988) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part9989 part9990) part9991) part9992))))) part9993))
-
-private theorem subTree_79 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, false), (3, false), (6, true), (2, false), (4, false), (1, false), (5, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10016 part10017) part10018) part10019) (strictOnBlock_of_split 1 part10020
-    part10021)) (strictOnBlock_of_split 5 part10022 part10023)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part10024 part10025) part10026) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10027 part10028)
-    part10029)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10030
-    (strictOnBlock_of_split 6 part10031 part10032)) part10033) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part10034 part10035) part10036))) (strictOnBlock_of_split 5 part10037 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10038 part10039) part10040) part10041))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10042 part10043) part10044) part10045)
-    (strictOnBlock_of_split 1 part10046 part10047)) (strictOnBlock_of_split 5 part10048 part10049))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10050 part10051) part10052) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part10053 part10054) part10055)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10056 part10057) part10058) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part10059 part10060) part10061))) (strictOnBlock_of_split 5 part10062 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10063 part10064) part10065) part10066)))))
-    part10067) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10068 part10069) part10070) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part10071 part10072) part10073)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10074 part10075) part10076) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part10077 part10078) part10079))) (strictOnBlock_of_split 5 part10080 part10081)) (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part10082 part10083) part10084) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10085 part10086)
-    part10087)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10088
-    part10089) part10090) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10091 part10092) part10093)))
-    (strictOnBlock_of_split 5 part10094 part10095))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part10096 part10097) part10098) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10099 part10100)
-    part10101)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 part10102 part10103) part10104) part10105) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10106 part10107) part10108))) (strictOnBlock_of_split 5 part10109
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10110 part10111)
-    part10112) part10113))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part10114 part10115)
-    (strictOnBlock_of_split 2 part10116 part10117)) part10118) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part10119 part10120) part10121)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part10122 part10123) (strictOnBlock_of_split 2 part10124
-    part10125)) part10126) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10127 part10128) part10129)))
-    (strictOnBlock_of_split 5 part10130 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10131 part10132) part10133) part10134))))) part10135))
-
-private theorem subTree_80 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, false), (3, false), (6, true), (2, true), (1, false), (4, false), (5, false), (3, false), (0, false), (2, true)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 part10224 part10225) (strictOnBlock_of_split 5 part10226 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10227 part10228) part10229) part10230)))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 part10231 part10232) (strictOnBlock_of_split 5 part10233
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10234 part10235)
-    part10236) part10237)))) part10238) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10239
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10240 part10241) part10242)) part10243)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10244 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part10245 part10246) part10247)) part10248)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10249 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part10250 part10251) part10252)) part10253) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part10254 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10255 part10256)
-    part10257)) part10258))) part10259)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part10260 (strictOnBlock_of_split 6 part10261 part10262)) part10263)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part10264
-    (strictOnBlock_of_split 4 part10265 part10266)) (strictOnBlock_of_split 6 part10267 (strictOnBlock_of_split
-    4 part10268 part10269))) part10270))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part10271 part10272) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part10273 part10274) part10275))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part10276 part10277) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part10278 part10279) part10280))) part10281) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part10282 part10283) part10284) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part10285 part10286)
-    part10287)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part10288
-    part10289) part10290) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part10291 part10292) part10293)))
-    part10294)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part10295
-    part10296) part10297) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part10298 part10299) (strictOnBlock_of_split 6 part10300 part10301)) part10302)))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10303 part10304)
-    part10305) part10306) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part10307 part10308) part10309) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10310 part10311)
-    part10312)))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 part10313 (strictOnBlock_of_split 4 part10314 part10315)) part10316)
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part10317 (strictOnBlock_of_split 1 part10318
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part10319 part10320) part10321)))
-    (strictOnBlock_of_split 5 part10322 (strictOnBlock_of_split 1 part10323 part10324)))) part10325)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part10326 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10327 part10328)
-    part10329)) part10330) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10331 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 1 part10332 part10333) part10334)) part10335)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10336 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part10337 part10338) part10339)) part10340) (strictOnBlock_of_split 5 part10341
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10342 part10343)
-    part10344) part10345)))) part10346)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part10347 (strictOnBlock_of_split 6 part10348 part10349)) part10350)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    part10351 part10352) part10353) (strictOnBlock_of_split 6 part10354 part10355)) part10356)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part10357 part10358) part10359) (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part10360 part10361) part10362)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part10363 part10364) part10365))) part10366)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part10367 part10368) part10369) (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    1 part10370 part10371) part10372)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part10373 part10374) part10375) (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    1 part10376 part10377) part10378))) part10379)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part10380 part10381) part10382) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    2 (strictOnBlock_of_split 6 part10383 part10384) (strictOnBlock_of_split 6 part10385 part10386))
-    part10387)))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10388 part10389) part10390) part10391) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10392 part10393) part10394) part10395))))
-
-private theorem subTree_81 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, false), (3, false), (6, true), (2, true), (1, false), (4, false), (5, false), (3, true), (0, false), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part10487 (strictOnBlock_of_split 4 part10488 part10489)) (strictOnBlock_of_split 2 part10490
-    (strictOnBlock_of_split 4 part10491 part10492))) part10493) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part10494 part10495) part10496)) (strictOnBlock_of_split 3 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 part10497 (strictOnBlock_of_split 2 part10498 part10499)) part10500)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part10501 part10502) part10503)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part10504 part10505) (strictOnBlock_of_split 2 part10506 part10507)) part10508)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part10509 part10510) part10511)) (strictOnBlock_of_split
-    3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part10512 part10513) part10514)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part10515 part10516) part10517))))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part10518 part10519) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10520 part10521) part10522) part10523)))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part10524 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10525 part10526)
-    part10527)) part10528) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10529 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 1 part10530 part10531) part10532)) part10533)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10534 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part10535 part10536) part10537)) part10538) (strictOnBlock_of_split 5 part10539
-    (strictOnBlock_of_split 1 part10540 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part10541 part10542)
-    part10543))))) part10544) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part10545 part10546) (strictOnBlock_of_split 2 part10547 part10548)) part10549)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part10550 part10551)
-    (strictOnBlock_of_split 2 part10552 part10553)) part10554) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 part10555 (strictOnBlock_of_split 2 part10556 part10557)) part10558))) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 1 part10559 part10560) (strictOnBlock_of_split 1 part10561 (strictOnBlock_of_split 5
-    part10562 part10563))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 part10564 part10565)
-    (strictOnBlock_of_split 1 part10566 part10567))) part10568) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part10569 part10570) (strictOnBlock_of_split 2 part10571
-    part10572)) part10573)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part10574 part10575) (strictOnBlock_of_split 2 part10576 part10577)) part10578)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part10579 (strictOnBlock_of_split 2 part10580
-    part10581)) part10582)))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10583 part10584) part10585) part10586) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10587 part10588) part10589) part10590))))
-
-private theorem subTree_82 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, false), (3, false), (6, true), (2, true), (1, false), (4, false), (5, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part10159 part10160) part10161) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part10162 part10163) (strictOnBlock_of_split 2
-    part10164 part10165)) part10166)) (strictOnBlock_of_split 3 part10167 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part10168 part10169) part10170))) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part10171 part10172)
-    part10173) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part10174
-    part10175) (strictOnBlock_of_split 2 part10176 part10177)) part10178)) (strictOnBlock_of_split 3 part10179
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part10180 part10181) part10182))))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part10183 part10184) part10185) part10186) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10187 part10188) part10189) part10190))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part10191 part10192) part10193) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 part10194 (strictOnBlock_of_split 4 part10195 part10196))
-    (strictOnBlock_of_split 2 part10197 part10198)) part10199)) (strictOnBlock_of_split 3 part10200
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part10201 part10202) part10203)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part10204 part10205) part10206) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    2 part10207 part10208) (strictOnBlock_of_split 2 part10209 part10210)) part10211)) (strictOnBlock_of_split 3
-    part10212 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part10213 part10214) part10215))))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part10216 part10217) part10218) part10219) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10220 part10221) part10222) part10223)))) subTree_80) part10396)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part10397 part10398) (strictOnBlock_of_split 6 part10399
-    part10400)) part10401) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part10402 part10403) part10404))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part10405 part10406)
-    part10407) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part10408 part10409) part10410)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part10411 (strictOnBlock_of_split 6 part10412 part10413)) part10414) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part10415 part10416) part10417)) (strictOnBlock_of_split 3 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 2 part10418 part10419) part10420) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part10421 part10422) part10423)))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part10424 part10425) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10426 part10427) part10428) part10429))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    part10430 part10431) part10432) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10433
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10434 part10435) part10436)) part10437))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10438
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10439 part10440) part10441)) part10442)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10443 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part10444 part10445) part10446)) part10447))) part10448) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part10449 part10450) part10451)) (strictOnBlock_of_split 3 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part10452 part10453) (strictOnBlock_of_split 6
-    part10454 part10455)) part10456) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part10457 part10458)
-    part10459))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 1 part10460 part10461)
-    (strictOnBlock_of_split 1 part10462 part10463)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 1
-    part10464 part10465) (strictOnBlock_of_split 1 part10466 (strictOnBlock_of_split 5 part10467 part10468))))
-    part10469) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part10470 part10471) part10472))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part10473 part10474) (strictOnBlock_of_split 6 part10475 part10476)) part10477) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part10478 part10479) part10480)))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part10481 part10482) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10483 part10484) part10485) part10486)))) subTree_81) part10591))
-
 private theorem subTree_83 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 subTree_76 (strictOnBlock_of_split 5 part9727 part9728)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 part9729 part9730) part9731)
-    (strictOnBlock_of_split 3 part9732 part9733)) part9734)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 subTree_78 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part9994 (strictOnBlock_of_split 2 part9995 part9996)) part9997)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part9998 (strictOnBlock_of_split 2 part9999 part10000))
-    part10001))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part10002 part10003) part10004))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part10005 part10006) part10007) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 part10008 part10009) part10010)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part10011 part10012) part10013) part10014)) part10015))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 subTree_79
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part10136 part10137)
-    part10138) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part10139 (strictOnBlock_of_split 6 part10140
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part10141 part10142) part10143))) part10144)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part10145 part10146) part10147)) (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part10148 part10149) part10150) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part10151 part10152)
-    part10153)) (strictOnBlock_of_split 3 part10154 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part10155 part10156) part10157))) part10158)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 subTree_82 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part10592 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 part10593 part10594) part10595)) (strictOnBlock_of_split 2 part10596
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part10597 part10598) part10599))) part10600)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part10601 part10602)
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part10603 part10604)
-    part10605) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part10606 part10607) part10608)))
-    part10609))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part10610 part10611) part10612) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 part10613 part10614) part10615)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part10616 part10617) part10618) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 part10619 part10620) part10621)))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part10622 part10623) part10624) part10625)))) (strictOnBlock_of_split 6
+  (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 DualReplacement.cert12 DualReplacement.cert6) (strictOnBlock_of_split 6
     (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
     (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
     part10626 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part10627 part10628) part10629))
@@ -3918,752 +2398,6 @@ private theorem subTree_83 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fals
     part10710) part10711) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10712 part10713) part10714))
     part10715) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part10716
     part10717) part10718) part10719)))))
-
-private theorem subTree_84 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, false), (1, false), (4, false), (5, false), (3, false), (0, false), (6, false), (2, true), (4, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    part10815 (strictOnBlock_of_split 1 part10816 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10817 (strictOnBlock_of_split 2 part10818 part10819)) part10820) part10821)))
-    (strictOnBlock_of_split 5 part10822 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10823 part10824)
-    part10825))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10826 (strictOnBlock_of_split 1
-    part10827 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 2 part10828 part10829) part10830) part10831) part10832))) (strictOnBlock_of_split 5
-    part10833 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10834 part10835) part10836))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10837
-    (strictOnBlock_of_split 1 part10838 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part10839 part10840) part10841) part10842) part10843)))
-    (strictOnBlock_of_split 5 part10844 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10845 part10846)
-    part10847))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part10848 part10849)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10850 part10851) part10852) part10853) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part10854 part10855)
-    part10856) part10857) part10858)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10859 part10860)
-    part10861))))) part10862) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 part10863 part10864) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part10865
-    part10866) part10867)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    part10868 (strictOnBlock_of_split 1 part10869 part10870)) part10871) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part10872 part10873) part10874))) part10875)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part10876 part10877)
-    (strictOnBlock_of_split 6 part10878 part10879)) part10880) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    2 (strictOnBlock_of_split 6 part10881 part10882) (strictOnBlock_of_split 6 part10883 part10884))
-    part10885))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part10886 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part10887 part10888) part10889)) part10890)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part10891 part10892) part10893) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part10894 part10895)
-    part10896)) part10897)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part10898 part10899) part10900) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part10901 part10902) part10903) part10904)) part10905)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part10906 part10907) part10908) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part10909 part10910) part10911) part10912) part10913)) part10914))) part10915)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1
-    part10916 part10917) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part10918 part10919) part10920))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 part10921 part10922) (strictOnBlock_of_split 1 part10923
-    part10924))) part10925)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part10926 part10927) (strictOnBlock_of_split 6 part10928 part10929)) part10930)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part10931 part10932) part10933))))
-
-private theorem subTree_85 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, false), (1, false), (4, false), (5, false), (3, false), (0, false), (6, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10720 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part10721 part10722) part10723)) part10724) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part10725 (strictOnBlock_of_split 1 part10726 part10727)) part10728))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10729
-    (strictOnBlock_of_split 1 part10730 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10731 part10732) part10733) part10734))) part10735) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part10736 (strictOnBlock_of_split 1 part10737 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10738 part10739) part10740) part10741)))
-    (strictOnBlock_of_split 5 part10742 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10743 part10744)
-    part10745))))) part10746) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 part10747 part10748) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10749
-    (strictOnBlock_of_split 1 part10750 part10751)) part10752)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 part10753 part10754) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10755
-    (strictOnBlock_of_split 1 part10756 part10757)) part10758))) part10759)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part10760 part10761)
-    (strictOnBlock_of_split 6 part10762 part10763)) part10764) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    2 (strictOnBlock_of_split 6 part10765 part10766) (strictOnBlock_of_split 6 part10767 part10768))
-    part10769))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part10770 part10771) part10772) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part10773 part10774)
-    part10775)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part10776
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part10777 part10778) part10779)) part10780)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part10781 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part10782 part10783) part10784)) part10785))) part10786) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 1 part10787 part10788)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part10789 part10790) part10791)) (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 1 part10792 part10793) (strictOnBlock_of_split 1 part10794 part10795)))
-    part10796)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part10797
-    (strictOnBlock_of_split 6 part10798 part10799)) part10800) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    2 part10801 part10802) part10803)))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10804 part10805) part10806) part10807)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part10808 part10809) part10810) part10811) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10812
-    part10813) part10814)))) (strictOnBlock_of_split 4 subTree_84 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part10934 part10935) part10936) part10937) part10938) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part10939 part10940) part10941) part10942) part10943))))
-
-private theorem subTree_86 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, false), (1, false), (4, false), (5, false), (3, false), (0, false), (6, true), (2, false), (4, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    part10944 (strictOnBlock_of_split 1 part10945 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part10946 part10947) part10948) part10949))) (strictOnBlock_of_split 5 part10950
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10951 part10952) part10953)))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10954 (strictOnBlock_of_split 1 part10955
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10956 part10957)
-    part10958) part10959))) (strictOnBlock_of_split 5 part10960 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part10961 part10962) part10963)))) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10964 (strictOnBlock_of_split 1 part10965
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part10966 part10967) (strictOnBlock_of_split 2 part10968 part10969)) part10970) part10971)))
-    (strictOnBlock_of_split 5 part10972 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part10973 part10974)
-    part10975))) (strictOnBlock_of_split 5 part10976 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part10977 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part10978
-    (strictOnBlock_of_split 2 part10979 part10980)) part10981) part10982)) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part10983 part10984) part10985))))) part10986) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    part10987 (strictOnBlock_of_split 1 part10988 part10989)) part10990) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part10991 (strictOnBlock_of_split 1 part10992 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 part10993 part10994) part10995))) part10996)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part10997 (strictOnBlock_of_split 1 part10998
-    part10999)) (strictOnBlock_of_split 5 part11000 part11001)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part11002 (strictOnBlock_of_split 1 part11003 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11004 part11005) part11006) part11007)))
-    (strictOnBlock_of_split 5 part11008 (strictOnBlock_of_split 0 part11009 part11010))))) part11011))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part11012 part11013) (strictOnBlock_of_split 6 part11014 (strictOnBlock_of_split 4 part11015 part11016)))
-    part11017) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part11018
-    part11019) (strictOnBlock_of_split 6 part11020 (strictOnBlock_of_split 4 part11021 part11022))) part11023)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part11024 part11025)
-    part11026) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part11027 part11028) part11029) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 part11030 part11031) part11032)) part11033)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part11034 part11035) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part11036 part11037) part11038)) part11039) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11040 part11041)
-    part11042) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11043 part11044) part11045) part11046) part11047)) part11048))) part11049)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part11050 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11051 part11052)
-    part11053)) part11054) (strictOnBlock_of_split 1 part11055 (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 part11056 part11057) part11058) part11059))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part11060 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part11061 part11062) part11063)) part11064) (strictOnBlock_of_split 1 part11065
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11066 part11067) part11068) part11069) part11070) part11071)))) part11072))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part11073 part11074) (strictOnBlock_of_split 6 part11075 part11076)) part11077) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part11078 part11079) (strictOnBlock_of_split 6 part11080
-    part11081)) part11082))))
-
-private theorem subTree_87 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, false), (1, false), (4, false), (5, false), (3, false), (0, false), (6, true), (2, true), (4, false), (5, false), (1, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part11095 part11096)
-    part11097) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part11098 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part11099 part11100)
-    (strictOnBlock_of_split 2 part11101 part11102)) part11103) part11104)) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part11105 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11106 part11107)
-    part11108)) part11109))) (strictOnBlock_of_split 5 part11110 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part11111 part11112) part11113) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11114 part11115)
-    part11116)) part11117) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11118 part11119) (strictOnBlock_of_split 6 part11120
-    part11121)) part11122) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11123 part11124) part11125))
-    part11126)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part11127 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part11128 part11129) part11130) part11131) (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11132 part11133) (strictOnBlock_of_split 2 part11134
-    part11135)) part11136) part11137)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part11138
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11139 part11140) part11141)) part11142)))
-    (strictOnBlock_of_split 5 part11143 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11144 part11145)
-    part11146) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11147 part11148) part11149)) part11150)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 part11151 part11152) (strictOnBlock_of_split 6 part11153 part11154)) part11155)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11156 part11157) part11158)) part11159)))))
-    part11160) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part11161 (strictOnBlock_of_split 1 part11162
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11163 part11164)
-    part11165) part11166))) (strictOnBlock_of_split 5 part11167 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part11168 part11169) part11170))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part11171 (strictOnBlock_of_split 1 part11172 part11173)) (strictOnBlock_of_split
-    5 part11174 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part11175 part11176) part11177))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part11178
-    (strictOnBlock_of_split 1 part11179 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11180 part11181) part11182) part11183))) (strictOnBlock_of_split 5 part11184
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part11185 part11186) part11187)))
-    (strictOnBlock_of_split 5 part11188 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part11189
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11190 part11191)
-    part11192) part11193)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part11194 part11195)
-    part11196))))) part11197))
-
-private theorem subTree_88 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, false), (1, false), (4, false), (5, false), (3, false), (0, false), (6, true), (2, true), (4, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 subTree_87 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    part11198 part11199) (strictOnBlock_of_split 1 part11200 part11201)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part11202 part11203) part11204) (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part11205 part11206) part11207) part11208)))
-    part11209) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part11210
-    part11211) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 part11212 part11213) (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part11214 part11215) part11216) part11217)))
-    part11218))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11219 part11220) part11221) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11222 part11223)
-    part11224) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11225 part11226) part11227)) part11228))
-    part11229) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part11230 part11231) (strictOnBlock_of_split 0 part11232
-    part11233)) part11234) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11235 part11236) part11237) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part11238 part11239) part11240)) part11241)) part11242)) (strictOnBlock_of_split 2 (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11243 part11244)
-    part11245) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11246 part11247) part11248) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part11249 part11250) part11251)) part11252)) part11253) (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part11254 part11255) part11256) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11257 part11258)
-    part11259)) part11260) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11261 part11262) part11263) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part11264 part11265) part11266)) part11267)) part11268))) part11269) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    part11270 part11271) (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11272
-    part11273) part11274) part11275)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part11276 part11277) part11278) part11279)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11280 part11281)
-    part11282) part11283))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11284 part11285) part11286) part11287)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11288 part11289) part11290) part11291) part11292) part11293))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part11294 part11295) part11296) part11297) (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11298 part11299)
-    part11300) part11301) part11302) part11303)))) part11304)) (strictOnBlock_of_split 3 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part11305 part11306) (strictOnBlock_of_split 2
-    part11307 part11308)) part11309) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    2 part11310 part11311) (strictOnBlock_of_split 2 part11312 part11313)) part11314))))
-
-private theorem subTree_89 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, false), (1, false), (4, false), (5, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 subTree_85
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 subTree_86 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11083 part11084)
-    part11085) part11086) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 part11087 part11088) (strictOnBlock_of_split 6 part11089 part11090)) part11091)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11092 part11093) part11094))))
-    (strictOnBlock_of_split 4 subTree_88 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11315 part11316)
-    part11317) part11318) part11319) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 (strictOnBlock_of_split 6 part11320 part11321) (strictOnBlock_of_split 6 part11322 part11323)) part11324)
-    part11325))))) part11326) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part11327 part11328) part11329) part11330)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11331 part11332) part11333)) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part11334 part11335)
-    part11336) part11337) part11338)) (strictOnBlock_of_split 5 part11339 (strictOnBlock_of_split 1 part11340
-    part11341))) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part11342 part11343) (strictOnBlock_of_split 1 part11344 part11345))
-    (strictOnBlock_of_split 5 part11346 part11347)) part11348)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part11349 part11350)
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 part11351 part11352) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part11353 part11354) part11355))) part11356) part11357) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part11358 (strictOnBlock_of_split 2 part11359
-    part11360)) part11361) part11362)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part11363 part11364)
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 part11365 part11366) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part11367 part11368) part11369))) part11370) part11371) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part11372 (strictOnBlock_of_split 2 part11373
-    part11374)) part11375) part11376))) (strictOnBlock_of_split 5 part11377 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11378 part11379) part11380) part11381)))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11382 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11383 part11384) part11385) part11386)) part11387)
-    part11388) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11389
-    part11390) part11391) part11392)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11393 (strictOnBlock_of_split 2 part11394
-    part11395)) part11396) (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11397 part11398) part11399))
-    part11400)) (strictOnBlock_of_split 5 part11401 (strictOnBlock_of_split 1 part11402 part11403)))))
-    part11404))
-
-private theorem subTree_90 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, true), (1, false), (5, false), (4, false), (3, false), (0, false), (6, false), (2, false), (4, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part11426
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11427 part11428) part11429) part11430) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part11431 part11432)
-    part11433) part11434) part11435)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part11436 part11437)
-    part11438))) (strictOnBlock_of_split 5 part11439 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part11440 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 part11441 part11442) part11443) part11444) part11445)) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part11446 part11447) part11448)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part11449 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11450 part11451)
-    part11452) (strictOnBlock_of_split 0 part11453 part11454)) part11455) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part11456 part11457) part11458) part11459) part11460) part11461))) (strictOnBlock_of_split 5 part11462
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11463 part11464) part11465) part11466) part11467) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part11468 part11469) part11470) part11471) part11472) part11473))))) part11474) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part11475 part11476) part11477) part11478) (strictOnBlock_of_split 2 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 part11479 (strictOnBlock_of_split 4 part11480 part11481)) part11482) part11483))
-    part11484)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part11485 part11486) (strictOnBlock_of_split 2 part11487 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 part11488 part11489) part11490))) part11491) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part11492 (strictOnBlock_of_split 2 part11493 part11494)) part11495)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part11496 part11497) part11498) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 part11499 part11500) part11501)) part11502) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11503 part11504) part11505) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 part11506 part11507) part11508)) part11509)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part11510 (strictOnBlock_of_split 0 part11511 part11512)) part11513) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11514 part11515)
-    part11516) part11517) part11518)) part11519) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11520 part11521) part11522) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11523 part11524)
-    part11525) part11526) part11527)) part11528))) part11529) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part11530 part11531) part11532)
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part11533 part11534) part11535) part11536) part11537)) part11538)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part11539 part11540)
-    (strictOnBlock_of_split 2 part11541 part11542)) part11543) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 part11544 part11545) part11546))))
-
-private theorem subTree_91 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, true), (1, false), (5, false), (4, false), (3, false), (0, false), (6, true), (2, false), (4, false), (5, false)]) :=
-  (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part11630 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part11631 part11632) part11633) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11634 part11635)
-    part11636)) part11637) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11638 part11639) part11640) part11641)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11642 part11643) part11644)) part11645)))
-    (strictOnBlock_of_split 5 part11646 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11647 part11648)
-    part11649) (strictOnBlock_of_split 0 part11650 part11651)) part11652) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part11653 part11654) part11655) part11656) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11657
-    part11658) part11659)) part11660)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part11661
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11662 part11663) part11664) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part11665 part11666) part11667)) part11668) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11669 part11670)
-    part11671) part11672) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11673 part11674) part11675))
-    part11676))) (strictOnBlock_of_split 5 part11677 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11678 part11679)
-    part11680) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11681 part11682) part11683)) part11684)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 part11685 part11686) part11687) part11688) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11689 part11690) part11691)) part11692))))) part11693) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part11694
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part11695 part11696)
-    part11697) part11698)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part11699 (strictOnBlock_of_split
-    1 part11700 part11701)) part11702)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part11703
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11704 part11705)
-    part11706) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part11707 part11708) part11709)))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part11710 (strictOnBlock_of_split 1 part11711
-    (strictOnBlock_of_split 4 part11712 part11713))) part11714))) part11715)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part11716 part11717) part11718) part11719)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part11720 part11721)
-    part11722) part11723)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part11724 part11725) part11726) part11727) (strictOnBlock_of_split 1 part11728
-    part11729))) part11730) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 1 part11731 part11732) part11733) (strictOnBlock_of_split 2 (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 5 part11734 part11735) part11736) part11737)) part11738)))
-
-private theorem subTree_92 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, true), (1, false), (5, false), (4, false), (3, false), (0, false), (6, true), (2, true)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part11838 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11839 part11840) part11841) part11842) part11843)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 part11844 part11845) part11846) part11847) part11848) part11849)))
-    (strictOnBlock_of_split 5 part11850 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part11851 part11852) part11853) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11854 part11855)
-    part11856) part11857) part11858) part11859)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part11860
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11861 part11862) part11863) part11864) part11865) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part11866 part11867) part11868) part11869) part11870) part11871))) (strictOnBlock_of_split 5 part11872
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11873 part11874)
-    part11875) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11876 part11877) part11878) part11879) part11880)
-    part11881))))) part11882) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part11883
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part11884
-    (strictOnBlock_of_split 1 part11885 part11886)) part11887) part11888)) part11889)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part11890 part11891)
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part11892 part11893)
-    part11894) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part11895 part11896) part11897))) part11898)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part11899 part11900) part11901)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part11902 part11903) part11904) part11905) part11906)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part11907 part11908) part11909) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part11910 part11911) part11912) part11913) part11914)) part11915)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part11916 part11917) part11918) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11919 part11920)
-    part11921)) part11922)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11923 part11924) part11925) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11926 part11927)
-    part11928) part11929) part11930)) part11931) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11932 part11933) part11934) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 part11935 part11936) part11937)) part11938))) part11939) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 part11940 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part11941 part11942) part11943) part11944) part11945))
-    part11946)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11947
-    part11948) part11949) part11950)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part11951 part11952)
-    (strictOnBlock_of_split 2 part11953 part11954)) part11955) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 part11956 part11957) part11958)) part11959)))
-
-private theorem subTree_93 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, true), (1, false), (5, false), (4, false), (3, false), (0, false), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 subTree_91
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11739 part11740)
-    part11741) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11742 part11743) part11744)) part11745)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part11746 part11747) part11748) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11749 part11750)
-    part11751)) part11752)) part11753) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part11754 part11755)
-    (strictOnBlock_of_split 0 part11756 part11757)) part11758) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11759 part11760) part11761)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11762 part11763) part11764)) part11765)) part11766))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11767 part11768)
-    part11769) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11770 part11771) part11772)) part11773)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part11774 part11775) part11776) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11777 part11778)
-    part11779)) part11780)) part11781) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part11782 part11783) part11784) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11785 part11786)
-    part11787)) part11788) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11789 part11790) part11791) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part11792 part11793) part11794)) part11795)) part11796))) part11797) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 part11798
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part11799 part11800)
-    part11801) part11802)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part11803 part11804) part11805) part11806)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part11807 part11808)
-    part11809) part11810) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part11811 part11812) part11813))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part11814 part11815)
-    part11816) part11817))) part11818)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part11819 part11820) (strictOnBlock_of_split 2 part11821
-    part11822)) part11823) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part11824 (strictOnBlock_of_split
-    2 part11825 part11826)) part11827)))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11828 part11829)
-    part11830) part11831) part11832) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 (strictOnBlock_of_split 6 part11833 part11834) part11835) part11836) part11837))) subTree_92)
-
-private theorem subTree_94 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, true), (1, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 subTree_90
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 part11547 part11548) part11549) part11550) part11551) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11552 part11553)
-    part11554) part11555) part11556))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part11557 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11558 part11559) part11560) (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11561 part11562)
-    part11563) part11564) part11565))) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part11566
-    (strictOnBlock_of_split 1 part11567 part11568)) part11569)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part11570 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part11571 part11572)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 part11573 part11574) part11575) part11576) part11577) part11578)))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part11579 (strictOnBlock_of_split 1 part11580
-    (strictOnBlock_of_split 4 part11581 part11582))) part11583))) part11584) part11585) (strictOnBlock_of_split
-    3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part11586 part11587)
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 part11588 part11589) part11590)) part11591) part11592))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part11593
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11594 part11595) part11596)) part11597)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part11598 part11599)
-    part11600) part11601)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part11602 part11603) part11604) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 part11605 part11606) part11607)) part11608) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part11609 (strictOnBlock_of_split 4 part11610
-    part11611)) part11612) part11613))) part11614) part11615) (strictOnBlock_of_split 3 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 part11616 (strictOnBlock_of_split 2 part11617 part11618)) part11619)
-    part11620))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part11621 part11622) part11623) part11624) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part11625 part11626)
-    part11627) part11628) part11629)))) subTree_93) part11960) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 part11961 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part11962 part11963) part11964) part11965) part11966)) part11967))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part11968 part11969)
-    part11970) part11971)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 6 part11972 (strictOnBlock_of_split 2 part11973
-    part11974)) part11975) part11976) part11977) (strictOnBlock_of_split 3 part11978 part11979)))
-
-private theorem subTree_95 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, true), (2, false), (1, false), (5, false), (4, false), (3, false), (0, false), (6, false), (2, false), (4, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part11981
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part11982 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11983 (strictOnBlock_of_split 6 part11984
-    part11985)) part11986) part11987)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part11988 part11989)
-    part11990))) (strictOnBlock_of_split 5 part11991 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part11992 part11993) part11994) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part11995 part11996) part11997) part11998)
-    part11999)))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part12000 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12001 part12002) part12003) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part12004 part12005) part12006) part12007) part12008) part12009))) (strictOnBlock_of_split 5 part12010
-    (strictOnBlock_of_split 1 part12011 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part12012 part12013)
-    part12014) part12015) part12016) part12017))))) part12018) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part12019
-    (strictOnBlock_of_split 1 part12020 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part12021 part12022) part12023) part12024))) (strictOnBlock_of_split 5 part12025
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part12026 part12027) part12028)))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part12029 (strictOnBlock_of_split 1 part12030
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12031 part12032)
-    part12033) part12034))) (strictOnBlock_of_split 5 part12035 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part12036 part12037) part12038)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part12039 (strictOnBlock_of_split 1 part12040
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12041 part12042)
-    part12043) part12044))) (strictOnBlock_of_split 5 part12045 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 part12046 part12047) part12048))) (strictOnBlock_of_split 5 part12049
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part12050 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12051 part12052) part12053) part12054))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part12055 part12056) part12057))))) part12058))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 part12059 part12060) part12061) (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    1 part12062 part12063) (strictOnBlock_of_split 1 part12064 part12065))) part12066) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 part12067 part12068)
-    (strictOnBlock_of_split 4 part12069 part12070)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    part12071 part12072) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part12073
-    part12074) part12075) part12076))) part12077))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12078 part12079)
-    part12080) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12081 part12082) part12083)) part12084)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part12085 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part12086 part12087) part12088)) part12089)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part12090 part12091) part12092) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part12093 part12094) part12095) part12096) part12097)) part12098)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part12099 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12100 part12101)
-    part12102) part12103) part12104)) part12105))) part12106) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 part12107 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12108 part12109) part12110) part12111))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part12112 part12113) part12114) part12115) (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12116 part12117)
-    part12118) part12119) part12120) part12121))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12122 part12123)
-    part12124) part12125) (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part12126 part12127) part12128) part12129)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12130 part12131) part12132) part12133)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part12134 part12135) part12136) part12137) part12138) part12139)))) part12140))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part12141 part12142) (strictOnBlock_of_split 6 part12143 part12144)) part12145) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part12146 part12147) (strictOnBlock_of_split 2 part12148
-    part12149)) part12150))))
-
-private theorem subTree_96 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, true), (2, false), (1, false), (5, false), (4, false), (3, false), (0, false), (6, false), (2, true), (4, false), (5, false)]) :=
-  (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part12161 part12162)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12163 part12164)
-    part12165) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part12166 part12167) (strictOnBlock_of_split 6 part12168
-    part12169)) part12170) (strictOnBlock_of_split 0 part12171 part12172)) part12173))) (strictOnBlock_of_split
-    5 part12174 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12175 part12176) part12177) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part12178 part12179) part12180)) part12181) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2
-    part12182 part12183) (strictOnBlock_of_split 6 part12184 part12185)) part12186) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part12187 part12188) part12189)) part12190)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part12191 part12192) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12193 part12194) part12195) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2
-    part12196 part12197) (strictOnBlock_of_split 2 part12198 part12199)) part12200) part12201) part12202)))
-    (strictOnBlock_of_split 5 part12203 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part12204 part12205) part12206) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part12207 part12208)
-    (strictOnBlock_of_split 6 part12209 part12210)) part12211) part12212) part12213))))) part12214)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part12215 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part12216 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12217 part12218) part12219) part12220))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part12221 part12222) part12223)))
-    (strictOnBlock_of_split 5 part12224 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part12225 part12226) part12227) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12228 part12229) part12230) part12231)
-    part12232)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part12233 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12234 part12235) part12236) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12237 part12238)
-    part12239) part12240) part12241))) (strictOnBlock_of_split 5 part12242 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12243 part12244) part12245) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12246 part12247)
-    part12248) part12249) part12250))))) part12251)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    part12252 part12253) part12254) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part12255 part12256)
-    part12257)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part12258
-    part12259) part12260) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part12261 part12262) part12263)))
-    part12264) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part12265 part12266)
-    part12267) part12268) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part12269 (strictOnBlock_of_split
-    0 part12270 part12271)) part12272)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 part12273 (strictOnBlock_of_split 0 part12274 part12275)) part12276)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part12277 part12278) part12279))) part12280)))
-
-private theorem subTree_97 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, true), (2, false), (1, false), (5, false), (4, false), (3, false), (0, false), (6, false), (2, true)]) :=
-  (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 subTree_96 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part12281 part12282) part12283) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part12284 part12285) part12286) part12287) part12288)) part12289)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12290 part12291) part12292) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part12293 part12294) part12295)) part12296) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12297 part12298)
-    part12299) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12300 part12301) part12302)) part12303))
-    part12304)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12305 part12306) part12307) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12308 part12309)
-    part12310) part12311) part12312)) part12313) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12314 part12315) part12316) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12317 part12318)
-    part12319) part12320) part12321)) part12322))) part12323) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part12324 part12325) part12326) part12327) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part12328 part12329) part12330) part12331) part12332) part12333)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12334 part12335)
-    part12336) part12337) (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12338 part12339) part12340) part12341) part12342)
-    part12343))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12344 part12345) part12346) part12347)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part12348 part12349) part12350) part12351) part12352) part12353))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part12354 part12355) part12356) part12357) (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12358 part12359)
-    part12360) part12361) part12362) part12363)))) part12364)) (strictOnBlock_of_split 3 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part12365 part12366) (strictOnBlock_of_split 2
-    part12367 part12368)) part12369) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    2 part12370 part12371) (strictOnBlock_of_split 2 part12372 part12373)) part12374)))) (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part12375 part12376) (strictOnBlock_of_split 6 part12377 part12378)) part12379) part12380)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part12381 part12382) (strictOnBlock_of_split 6 part12383 part12384)) part12385) part12386)))
-
-private theorem subTree_98 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, true), (2, false), (1, false), (5, false), (4, false), (3, false), (0, false), (6, true), (2, false), (4, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part12387
-    (strictOnBlock_of_split 1 part12388 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12389 part12390)
-    part12391))) (strictOnBlock_of_split 5 part12392 (strictOnBlock_of_split 1 part12393 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 part12394 part12395) part12396)))) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 part12397 (strictOnBlock_of_split 1 part12398 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12399 part12400)
-    part12401) part12402) part12403))) (strictOnBlock_of_split 5 part12404 (strictOnBlock_of_split 1 part12405
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part12406 part12407) part12408) part12409) part12410))))) part12411) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part12412
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part12413 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12414 part12415) part12416) part12417)) part12418))
-    (strictOnBlock_of_split 5 part12419 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part12420 part12421)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part12422 part12423) part12424) part12425) part12426)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part12427 (strictOnBlock_of_split 1 part12428 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12429
-    part12430) part12431))) (strictOnBlock_of_split 5 part12432 (strictOnBlock_of_split 1 part12433
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part12434 part12435) part12436) part12437) part12438))))) part12439)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part12440 part12441)
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 1 part12442 part12443) part12444)) part12445)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part12446
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part12447 part12448) part12449)) (strictOnBlock_of_split
-    2 part12450 (strictOnBlock_of_split 1 part12451 part12452))) part12453))) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part12454 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part12455 part12456) part12457)) part12458) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part12459 part12460) part12461)) (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 1 part12462 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12463
-    part12464) part12465)) part12466) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part12467 part12468)
-    part12469))) part12470) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 1 part12471 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part12472 part12473) part12474) part12475)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 part12476 part12477) part12478) (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part12479 part12480) part12481) part12482) part12483) part12484))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 1 part12485 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part12486 part12487) part12488) part12489)) (strictOnBlock_of_split 1 part12490
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12491 part12492)
-    part12493) part12494)))) part12495)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part12496 part12497) (strictOnBlock_of_split 6 part12498
-    part12499)) part12500) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part12501 part12502) (strictOnBlock_of_split 2 part12503 part12504)) part12505))))
-
-private theorem subTree_99 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, true), (2, false), (1, false), (5, false), (4, false), (3, false), (0, false), (6, true), (2, true)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    part12516 (strictOnBlock_of_split 1 part12517 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12518 part12519) part12520) part12521) part12522)))
-    (strictOnBlock_of_split 5 part12523 (strictOnBlock_of_split 1 part12524 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12525 part12526)
-    part12527) part12528) part12529)))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 part12530 part12531) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part12532 part12533) part12534) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12535 part12536) part12537) part12538)
-    part12539))) (strictOnBlock_of_split 5 part12540 (strictOnBlock_of_split 1 part12541 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12542 part12543)
-    part12544) part12545) part12546))))) part12547) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part12548 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12549 part12550) part12551) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12552 part12553)
-    part12554) part12555) part12556))) (strictOnBlock_of_split 5 part12557 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12558 part12559) part12560) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12561 part12562)
-    part12563) part12564) part12565)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part12566
-    (strictOnBlock_of_split 1 part12567 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12568 part12569) part12570) part12571) part12572)))
-    (strictOnBlock_of_split 5 part12573 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part12574 part12575) part12576) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12577 part12578) part12579) part12580)
-    part12581))))) part12582)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 1 part12583 part12584) part12585) (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 1 part12586 part12587) part12588)) part12589) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    part12590 part12591) part12592) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part12593 part12594)
-    part12595)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part12596
-    part12597) part12598) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part12599 part12600) part12601)))
-    part12602))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12603
-    part12604) part12605) part12606)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part12607 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12608 part12609)
-    part12610) part12611) part12612)) part12613) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part12614
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12615 part12616) part12617)) part12618))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part12619 part12620) part12621) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12622 part12623) part12624) part12625) part12626))
-    part12627) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part12628 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part12629 part12630) part12631)) part12632))) part12633) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12634 part12635) part12636) part12637)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part12638 part12639) part12640) part12641) part12642) part12643))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part12644 part12645) part12646) part12647) (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12648 part12649)
-    part12650) part12651) part12652) part12653))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 part12654
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12655 part12656)
-    part12657) part12658)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part12659 part12660)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12661 part12662)
-    part12663) part12664)))) part12665)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 2 part12666 part12667) (strictOnBlock_of_split 6 part12668 part12669)) part12670))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part12671 part12672) (strictOnBlock_of_split 6 part12673 part12674)) part12675)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part12676 part12677)
-    (strictOnBlock_of_split 2 part12678 part12679)) part12680)) part12681)))
 
 private theorem subTree_100 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, true), (2, false), (1, false), (5, false), (4, false), (3, true), (0, false), (6, false)]) :=
   (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
@@ -4751,231 +2485,9 @@ private theorem subTree_101 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fal
     0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part12897 part12898) (strictOnBlock_of_split 2
     part12899 part12900)) part12901) part12902) part12903))))
 
-private theorem subTree_102 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, true), (2, true), (1, false), (5, false), (4, false), (3, false), (0, false), (6, false), (2, false), (5, false), (4, false)]) :=
-  (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part12933 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part12934 part12935) part12936) (strictOnBlock_of_split 0 part12937 part12938)) part12939)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 part12940 part12941) (strictOnBlock_of_split 6 part12942 part12943)) part12944)
-    (strictOnBlock_of_split 0 part12945 part12946)) part12947))) (strictOnBlock_of_split 5 part12948
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part12949 part12950) part12951) part12952) part12953) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part12954 part12955) (strictOnBlock_of_split 6 part12956 part12957)) part12958) part12959) part12960))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part12961 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12962 part12963) part12964) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2
-    part12965 part12966) (strictOnBlock_of_split 6 part12967 part12968)) part12969) part12970) part12971)))
-    (strictOnBlock_of_split 5 part12972 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part12973 part12974) part12975) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part12976 part12977)
-    (strictOnBlock_of_split 6 part12978 part12979)) part12980) part12981) part12982))))) part12983)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part12984 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12985 part12986)
-    part12987) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part12988 part12989) part12990) part12991) part12992))) (strictOnBlock_of_split 5
-    part12993 (strictOnBlock_of_split 1 part12994 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12995
-    part12996) part12997)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part12998
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part12999 part13000)
-    part13001) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13002 part13003) part13004) part13005) part13006))) (strictOnBlock_of_split 5
-    part13007 (strictOnBlock_of_split 1 part13008 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13009
-    part13010) part13011))))) part13012)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 part13013 part13014)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part13015 part13016) part13017)) (strictOnBlock_of_split
-    2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part13018 part13019) part13020)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part13021 part13022) part13023))) part13024)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 part13025 part13026) part13027) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    5 part13028 part13029) part13030)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 part13031 part13032) part13033) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    5 part13034 part13035) part13036))) part13037)))
-
-private theorem subTree_103 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, true), (2, true), (1, false), (5, false), (4, false), (3, false), (0, false), (6, false), (2, true), (4, false)]) :=
-  (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part13132
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13133 part13134) part13135) part13136) part13137) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part13138 part13139) part13140) part13141) part13142) part13143))) (strictOnBlock_of_split 5 part13144
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13145 part13146)
-    part13147) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part13148 part13149) part13150) part13151) part13152)
-    part13153)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part13154 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13155 part13156) part13157) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part13158 part13159) part13160) part13161) part13162) part13163))) (strictOnBlock_of_split 5 part13164
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13165 part13166)
-    part13167) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13168 part13169) part13170) part13171) part13172))))) part13173)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 part13174 (strictOnBlock_of_split 1 part13175 part13176)) part13177)
-    (strictOnBlock_of_split 0 part13178 part13179)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part13180 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part13181 part13182) part13183))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part13184 part13185) part13186))) part13187))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part13188 part13189) part13190) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part13191 part13192) part13193) part13194) part13195)) part13196)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part13197 part13198) part13199)) (strictOnBlock_of_split
-    2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part13200 part13201) part13202) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13203 part13204)
-    part13205)) part13206) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part13207 part13208) part13209)))
-    part13210) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part13211 part13212)
-    part13213) part13214) part13215) (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 1 part13216 part13217) part13218) part13219) part13220)) part13221)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part13222 part13223)
-    part13224) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part13225 part13226) part13227))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part13228 part13229)
-    part13230) part13231)) part13232) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part13233 part13234) (strictOnBlock_of_split 2 part13235 part13236)) part13237))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part13238 part13239) (strictOnBlock_of_split 2 part13240 part13241)) part13242) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part13243 part13244) part13245))))
-
-private theorem subTree_104 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, true), (2, true), (1, false), (5, false), (4, false), (3, false), (0, false), (6, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 subTree_102
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part13038 part13039) part13040) part13041) part13042)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 part13043 part13044) (strictOnBlock_of_split 0 part13045 part13046)) part13047)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part13048 part13049) part13050) (strictOnBlock_of_split 0 part13051 part13052)) part13053)) part13054)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    part13055 part13056) part13057) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part13058 part13059) part13060) part13061) part13062)) part13063))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part13064 part13065) part13066) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13067 part13068) part13069) part13070) part13071))
-    part13072) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part13073 part13074) part13075) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13076 part13077) part13078) part13079) part13080))
-    part13081))) part13082) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    part13083 part13084) part13085) part13086) (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13087 part13088)
-    part13089) part13090) part13091) part13092)) (strictOnBlock_of_split 1 part13093 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part13094 part13095) part13096) part13097)))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part13098 part13099) part13100) part13101) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part13102 part13103) part13104) part13105) part13106) part13107)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part13108 part13109) part13110) (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13111 part13112) part13113) part13114))))
-    part13115)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part13116
-    part13117) (strictOnBlock_of_split 6 part13118 part13119)) part13120)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part13121 part13122) (strictOnBlock_of_split 2 part13123 part13124)) part13125) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part13126 part13127) (strictOnBlock_of_split 2 part13128
-    part13129)) part13130)) part13131))) (strictOnBlock_of_split 4 subTree_103 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13246 part13247)
-    part13248) part13249) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 part13250 part13251) part13252) part13253) part13254))))
-
-private theorem subTree_105 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, true), (2, true), (1, false), (5, false), (4, false), (3, false), (0, false), (6, true), (2, false), (4, false), (1, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part13255 part13256)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13257 part13258)
-    part13259) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13260 part13261) part13262) part13263) part13264))) (strictOnBlock_of_split 5
-    part13265 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13266 part13267)
-    part13268) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13269 part13270) part13271) part13272) part13273)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part13274 (strictOnBlock_of_split 1 part13275 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13276 part13277)
-    part13278) part13279) part13280))) (strictOnBlock_of_split 5 part13281 (strictOnBlock_of_split 1 part13282
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part13283 part13284)
-    part13285) part13286))))) part13287) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part13288 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13289 part13290) part13291) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13292 part13293)
-    part13294) part13295) part13296))) (strictOnBlock_of_split 5 part13297 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 part13298 part13299) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 part13300 part13301) part13302) part13303)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part13304 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part13305 part13306) part13307) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13308 part13309) part13310) part13311)
-    part13312))) (strictOnBlock_of_split 5 part13313 (strictOnBlock_of_split 1 part13314 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 part13315 part13316) part13317))))) part13318)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13319 part13320)
-    part13321) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13322 part13323) part13324) part13325) part13326)) part13327)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part13328 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part13329 part13330) part13331)) part13332)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part13333 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part13334 part13335) part13336)) part13337) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part13338 part13339) part13340))) part13341) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13342 part13343) part13344) part13345)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13346 part13347) part13348) part13349) part13350) part13351))
-    (strictOnBlock_of_split 1 part13352 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part13353 part13354) part13355) part13356))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 1 part13357 part13358) (strictOnBlock_of_split 1 part13359 part13360))) part13361)))
-
-private theorem subTree_106 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, true), (2, true), (1, false), (5, false), (4, false), (3, false), (0, false), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 subTree_105
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part13362 part13363)
-    part13364) part13365) (strictOnBlock_of_split 2 part13366 part13367)) part13368) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    part13369 part13370) part13371) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part13372 part13373)
-    part13374)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part13375
-    part13376) part13377) (strictOnBlock_of_split 1 part13378 part13379))) part13380)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part13381 part13382)
-    (strictOnBlock_of_split 2 part13383 part13384)) part13385) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 part13386 part13387) (strictOnBlock_of_split 2 part13388 part13389))
-    part13390)))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13391 part13392) part13393) part13394) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13395 part13396) part13397) part13398)))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part13399 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13400 part13401)
-    part13402) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13403 part13404) part13405) part13406) part13407))) (strictOnBlock_of_split 5
-    part13408 (strictOnBlock_of_split 1 part13409 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13410
-    part13411) part13412)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part13413
-    (strictOnBlock_of_split 1 part13414 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part13415 part13416)
-    part13417))) (strictOnBlock_of_split 5 part13418 (strictOnBlock_of_split 1 part13419 part13420))))
-    part13421) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part13422 (strictOnBlock_of_split 1 part13423 part13424)) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 5 part13425 part13426) part13427)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part13428 (strictOnBlock_of_split 1 part13429 part13430)) part13431)) part13432))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part13433 part13434) part13435) (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 1 part13436 part13437) part13438)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part13439 part13440) part13441) (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 1 part13442 part13443) part13444))) part13445) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part13446 part13447) part13448) part13449) part13450) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part13451 part13452) part13453) part13454)) part13455)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part13456 part13457)
-    part13458) part13459) (strictOnBlock_of_split 2 part13460 part13461)) part13462) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part13463 part13464) part13465) part13466))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part13467 part13468)
-    part13469) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part13470 part13471) part13472))))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part13473 part13474) part13475) part13476) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13477 part13478) part13479) part13480))))
-
 private theorem subTree_107 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, false), (4, false), (1, false), (5, false), (2, true), (3, false), (6, true)]) :=
   (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 subTree_95 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12151 part12152) part12153) part12154)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2
-    part12155 part12156) (strictOnBlock_of_split 6 part12157 part12158)) part12159) part12160))) subTree_97)
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 subTree_98 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12506 part12507)
-    part12508) part12509) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part12510 part12511) part12512) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part12513 part12514)
-    part12515)))) subTree_99)) part12682) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 subTree_100
+    (strictOnBlock_of_split 3 DualReplacement.cert4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 subTree_100
     subTree_101) part12904)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
     part12905 part12906) part12907) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part12908 part12909)
     part12910))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
@@ -4985,452 +2497,7 @@ private theorem subTree_107 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fal
     (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 2
     part12921 part12922) part12923) (strictOnBlock_of_split 2 part12924 part12925)) part12926))
     (strictOnBlock_of_split 3 part12927 part12928))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part12929 part12930) part12931) part12932)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 subTree_104 subTree_106) part13481) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part13482 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part13483 part13484) part13485)) part13486)
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part13487 part13488) part13489)) part13490)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6
-    part13491 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part13492 part13493) part13494)) part13495)
-    part13496) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part13497
-    part13498) part13499) part13500))) part13501) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part13502 part13503) part13504) part13505)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part13506 part13507)
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 0 part13508 part13509) part13510)) part13511) part13512)
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part13513 part13514) part13515) (strictOnBlock_of_split 2 part13516 part13517))
-    part13518) part13519)) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 part13520 part13521) (strictOnBlock_of_split 2 part13522
-    part13523)) part13524) part13525) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part13526 part13527) part13528) part13529))) (strictOnBlock_of_split 5 part13530
-    (strictOnBlock_of_split 1 part13531 part13532))) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part13533 part13534) (strictOnBlock_of_split 5 part13535
-    part13536)) part13537) part13538))) part13539)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part13540 part13541) part13542) part13543)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 2 part13544 part13545) part13546) (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    2 part13547 part13548) part13549)) part13550) part13551) (strictOnBlock_of_split 3 part13552 part13553)))
-    part13554))
-
-private theorem subTree_108 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (1, false), (5, false), (2, false), (3, false), (6, false), (2, false), (4, false), (1, false), (5, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part13576 part13577) (strictOnBlock_of_split 1 part13578 part13579)) part13580) part13581)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part13582 part13583)
-    part13584) part13585)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13586 part13587)
-    part13588) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13589 part13590) part13591))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13592 part13593)
-    part13594) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13595 part13596) part13597)))
-    (strictOnBlock_of_split 5 part13598 (strictOnBlock_of_split 1 part13599 part13600))) (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part13601 part13602)
-    (strictOnBlock_of_split 1 part13603 part13604)) part13605) (strictOnBlock_of_split 5 part13606 part13607))))
-    part13608) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13609 part13610) part13611) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part13612 part13613) part13614)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13615 part13616) part13617) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part13618 part13619) part13620))) (strictOnBlock_of_split 5 part13621 part13622)) (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part13623 part13624) part13625) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13626 part13627)
-    part13628)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13629
-    part13630) part13631) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13632 part13633) part13634)))
-    (strictOnBlock_of_split 5 part13635 part13636))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 6 part13637 part13638) (strictOnBlock_of_split 6 part13639 part13640)) part13641)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13642 part13643) part13644)) (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part13645 part13646)
-    (strictOnBlock_of_split 6 part13647 part13648)) part13649) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part13650 part13651) part13652))) (strictOnBlock_of_split 5 part13653 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13654 part13655) part13656) part13657)))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13658 part13659) part13660) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part13661 part13662) part13663)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13664 part13665) part13666) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part13667 part13668) part13669))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part13670 part13671)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13672 part13673)
-    part13674) part13675))))) part13676))
-
-private theorem subTree_109 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (1, false), (5, false), (2, false), (3, false), (6, false), (2, true), (1, false), (5, false), (4, false), (3, false), (0, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13693
-    (strictOnBlock_of_split 2 part13694 (strictOnBlock_of_split 6 part13695 part13696))) part13697)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13698 (strictOnBlock_of_split 2 part13699
-    part13700)) part13701)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part13702 (strictOnBlock_of_split 2 part13703 (strictOnBlock_of_split 6 part13704 part13705))) part13706)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13707 (strictOnBlock_of_split 2 part13708
-    part13709)) part13710))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part13711 part13712)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13713 part13714)
-    part13715) part13716))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13717 part13718) part13719) part13720)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13721 part13722)
-    part13723) part13724)) (strictOnBlock_of_split 5 part13725 (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    0 part13726 part13727) part13728)))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part13729 (strictOnBlock_of_split 6 part13730 part13731)) part13732)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    part13733 (strictOnBlock_of_split 4 part13734 part13735)) part13736) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 part13737 (strictOnBlock_of_split 1 part13738 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part13739 part13740) part13741))) (strictOnBlock_of_split 5 part13742 part13743)))
-    part13744)) (strictOnBlock_of_split 3 part13745 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part13746 part13747) (strictOnBlock_of_split 6 part13748 part13749)) part13750)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part13751 (strictOnBlock_of_split 6 part13752 part13753)) part13754) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part13755 part13756) part13757) part13758) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part13759 part13760) part13761) (strictOnBlock_of_split 1 part13762 part13763)))
-    part13764)) (strictOnBlock_of_split 3 part13765 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part13766 (strictOnBlock_of_split 6 part13767 part13768)) part13769)))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13770 part13771)
-    part13772) part13773) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part13774 part13775) part13776) part13777))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13778
-    (strictOnBlock_of_split 2 part13779 part13780)) part13781) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part13782 (strictOnBlock_of_split 2 part13783 part13784)) part13785)) (strictOnBlock_of_split 1 part13786
-    part13787)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13788 (strictOnBlock_of_split 2 part13789 part13790)) part13791)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13792 part13793) part13794)) (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13795 part13796) part13797) part13798)))))
-
-private theorem subTree_110 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (1, false), (5, false), (2, false), (3, false), (6, false), (2, true), (1, false), (5, false), (4, false), (3, true), (0, false)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2
-    part13800 (strictOnBlock_of_split 6 part13801 part13802)) (strictOnBlock_of_split 6 part13803 part13804))
-    part13805) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part13806
-    (strictOnBlock_of_split 6 part13807 part13808)) (strictOnBlock_of_split 6 part13809 part13810)) part13811))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2
-    part13812 (strictOnBlock_of_split 6 part13813 part13814)) (strictOnBlock_of_split 6 part13815 part13816))
-    part13817) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part13818
-    part13819) (strictOnBlock_of_split 6 part13820 part13821)) part13822))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part13823 part13824) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13825 part13826) part13827) part13828))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part13829
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part13830 part13831)
-    part13832) part13833)) (strictOnBlock_of_split 5 part13834 part13835)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 part13836 (strictOnBlock_of_split 1 part13837 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part13838 part13839) part13840))) (strictOnBlock_of_split 5 part13841
-    (strictOnBlock_of_split 1 part13842 (strictOnBlock_of_split 0 part13843 part13844))))) part13845)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part13846 part13847)
-    (strictOnBlock_of_split 2 part13848 part13849)) part13850)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part13851 part13852)
-    (strictOnBlock_of_split 6 part13853 part13854)) part13855) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 part13856 part13857) (strictOnBlock_of_split 2 part13858 part13859))
-    part13860))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 1 part13861 part13862)
-    (strictOnBlock_of_split 1 part13863 part13864)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 1
-    part13865 part13866) (strictOnBlock_of_split 1 part13867 part13868))) part13869) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part13870 part13871) (strictOnBlock_of_split 2 part13872
-    part13873)) part13874)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part13875 part13876) (strictOnBlock_of_split 6 part13877 part13878)) part13879)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part13880 part13881) part13882))))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part13883 part13884) part13885) part13886) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13887 part13888) part13889) part13890)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part13891 part13892) (strictOnBlock_of_split 2 part13893
-    part13894)) part13895) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2
-    part13896 part13897) (strictOnBlock_of_split 2 part13898 part13899)) part13900)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part13901 part13902)
-    (strictOnBlock_of_split 2 part13903 part13904)) part13905) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 (strictOnBlock_of_split 2 part13906 part13907) (strictOnBlock_of_split 2 part13908 part13909))
-    part13910))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part13911 part13912)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13913 part13914)
-    part13915) part13916))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    part13917 part13918) (strictOnBlock_of_split 6 part13919 part13920)) (strictOnBlock_of_split 6 part13921
-    part13922)) part13923) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2
-    part13924 part13925) (strictOnBlock_of_split 6 part13926 part13927)) part13928)) (strictOnBlock_of_split 1
-    part13929 part13930)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part13931 (strictOnBlock_of_split 6 part13932
-    part13933)) (strictOnBlock_of_split 6 part13934 part13935)) part13936) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part13937 part13938) part13939)) (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part13940 part13941) (strictOnBlock_of_split 6
-    part13942 part13943)) part13944) part13945)))))
-
-private theorem subTree_111 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (1, false), (5, false), (2, false), (3, false), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part13972 part13973) part13974) (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part13975 part13976) part13977) part13978) part13979))
-    part13980) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part13981 part13982)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part13983 part13984) part13985)) (strictOnBlock_of_split
-    5 part13986 part13987)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    part13988 part13989) part13990) part13991)) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part13992 part13993) part13994) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13995 part13996)
-    part13997)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part13998
-    part13999) part14000) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14001 part14002) part14003)))
-    (strictOnBlock_of_split 5 part14004 part14005)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part14006 part14007) part14008) (strictOnBlock_of_split
-    1 part14009 part14010)) part14011))) part14012)) (strictOnBlock_of_split 3 part14013 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 2 part14014 (strictOnBlock_of_split 6 part14015 part14016)) part14017)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part14018 part14019) (strictOnBlock_of_split 3 part14020
-    part14021))) part14022) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    part14023 part14024) part14025) (strictOnBlock_of_split 1 part14026 part14027)) part14028)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part14029 part14030) part14031)) (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part14032 part14033) part14034) part14035) (strictOnBlock_of_split 5 part14036
-    part14037)) (strictOnBlock_of_split 5 part14038 part14039)) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part14040 part14041) part14042) part14043))) part14044)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part14045 part14046) part14047) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14048 part14049)
-    part14050)) part14051) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part14052 part14053) part14054) part14055) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14056 part14057) part14058) part14059)))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part14060 part14061) part14062) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part14063 part14064) part14065)) (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part14066 part14067) part14068) part14069)) (strictOnBlock_of_split 5 part14070
-    part14071))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 (strictOnBlock_of_split 2
-    part14072 part14073) (strictOnBlock_of_split 2 part14074 part14075)) part14076) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 2 part14077 part14078) (strictOnBlock_of_split 2 part14079
-    part14080)) part14081)) (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part14082 part14083) part14084) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14085 part14086)
-    part14087))) (strictOnBlock_of_split 5 part14088 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part14089 part14090) part14091) part14092))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part14093 part14094) part14095) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14096 part14097)
-    part14098)) (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14099
-    part14100) part14101) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14102 part14103) part14104)))
-    (strictOnBlock_of_split 5 part14105 part14106)))) part14107)) (strictOnBlock_of_split 3 part14108
-    part14109)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 part14110 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part14111 part14112) part14113) part14114))
-    (strictOnBlock_of_split 3 part14115 part14116))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5
-    part14117 part14118) part14119)))
-
-private theorem subTree_112 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (1, false), (5, false), (2, false), (3, true), (6, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part14120 part14121) part14122) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part14123 part14124) part14125)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part14126 part14127) part14128) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part14129 part14130) part14131))) (strictOnBlock_of_split 5 part14132 part14133)) (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part14134 part14135) part14136) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14137 part14138)
-    part14139)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14140
-    part14141) part14142) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14143 part14144) part14145)))
-    (strictOnBlock_of_split 5 part14146 (strictOnBlock_of_split 1 part14147 part14148))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14149 part14150) part14151) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part14152 part14153) part14154)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14155 part14156) part14157) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part14158 part14159) part14160))) (strictOnBlock_of_split 5 part14161
-    part14162)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14163 part14164) part14165) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part14166 part14167) part14168)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14169 part14170) part14171) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part14172 part14173) part14174))) (strictOnBlock_of_split 5 part14175
-    (strictOnBlock_of_split 1 part14176 part14177))))) part14178) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part14179 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part14180 part14181)
-    part14182)) part14183)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part14184 part14185) (strictOnBlock_of_split 2 part14186 part14187)) part14188)
-    part14189)) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part14190 part14191) part14192))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part14193 part14194)
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 part14195 part14196) part14197)) part14198))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part14199 part14200) part14201) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14202 part14203)
-    part14204)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 part14205
-    part14206) (strictOnBlock_of_split 3 part14207 part14208)) part14209)) (strictOnBlock_of_split 5 part14210
-    (strictOnBlock_of_split 1 part14211 part14212))) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part14213 part14214) (strictOnBlock_of_split 1 part14215
-    part14216)) (strictOnBlock_of_split 5 part14217 part14218)) part14219)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part14220 part14221) part14222) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part14223 part14224) part14225)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 part14226 part14227) part14228) part14229)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14230 part14231) part14232)))
-    (strictOnBlock_of_split 5 part14233 (strictOnBlock_of_split 1 part14234 part14235))) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    part14236 part14237) part14238) part14239) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 part14240 part14241) part14242) (strictOnBlock_of_split 4 part14243 part14244)))
-    part14245))) part14246) part14247) (strictOnBlock_of_split 3 part14248 part14249)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 2 part14250 part14251) part14252) part14253)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 2 part14254 part14255)
-    part14256) part14257)) part14258) part14259) (strictOnBlock_of_split 3 part14260 part14261))) part14262))
-
-private theorem subTree_113 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (1, false), (5, false), (2, false), (3, true), (6, true)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part14263 part14264) part14265) part14266) (strictOnBlock_of_split 1 part14267
-    (strictOnBlock_of_split 0 part14268 part14269))) (strictOnBlock_of_split 5 part14270 part14271))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part14272 part14273) part14274) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part14275 part14276) part14277)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part14278 part14279) part14280) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part14281 part14282) part14283))) (strictOnBlock_of_split 5 part14284 part14285))) (strictOnBlock_of_split
-    2 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part14286 part14287) (strictOnBlock_of_split 1 part14288 part14289)) (strictOnBlock_of_split 5 part14290
-    part14291)) part14292) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part14293 part14294) part14295) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    4 part14296 part14297) part14298)) part14299))) part14300) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part14301 part14302)
-    part14303) part14304) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part14305 part14306) part14307) part14308)) part14309)) (strictOnBlock_of_split 3 part14310 part14311))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part14312 part14313) part14314) part14315) part14316) (strictOnBlock_of_split 3
-    part14317 part14318))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    part14319 part14320) part14321) part14322)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14323 part14324) part14325) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part14326 part14327) part14328)) part14329) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 part14330 part14331)
-    part14332) (strictOnBlock_of_split 4 part14333 part14334)) part14335)) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part14336 part14337)
-    (strictOnBlock_of_split 1 part14338 part14339)) (strictOnBlock_of_split 5 part14340 part14341)) part14342))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part14343 part14344) (strictOnBlock_of_split 1 part14345 part14346)) part14347)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part14348 part14349) part14350)) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part14351 part14352)
-    (strictOnBlock_of_split 1 part14353 part14354)) part14355) part14356))) part14357) part14358)
-    (strictOnBlock_of_split 3 part14359 part14360)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part14361 part14362) part14363) part14364) part14365) part14366) (strictOnBlock_of_split 3 part14367
-    part14368))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part14369 part14370) part14371)))
-
-private theorem subTree_114 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, false), (1, false), (5, false), (4, false), (3, false), (0, false), (2, false)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 part14372 (strictOnBlock_of_split 1 part14373 part14374)) part14375)
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part14376 (strictOnBlock_of_split 1 part14377
-    part14378)) part14379)) part14380) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part14381 (strictOnBlock_of_split 1 part14382
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part14383 part14384) part14385)))
-    (strictOnBlock_of_split 5 part14386 (strictOnBlock_of_split 1 part14387 (strictOnBlock_of_split 0 part14388
-    part14389)))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 part14390 (strictOnBlock_of_split 1
-    part14391 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part14392 part14393) part14394)))
-    (strictOnBlock_of_split 5 part14395 (strictOnBlock_of_split 1 part14396 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part14397 part14398) part14399))))) part14400)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part14401 part14402) part14403) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part14404 part14405) (strictOnBlock_of_split 6
-    part14406 part14407)) part14408))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part14409 part14410) part14411) part14412)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part14413 part14414) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part14415 part14416) part14417) part14418)) part14419) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 1 part14420
-    (strictOnBlock_of_split 5 part14421 part14422)) (strictOnBlock_of_split 1 part14423 part14424))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 1 part14425 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part14426 part14427) part14428) part14429))
-    (strictOnBlock_of_split 1 part14430 (strictOnBlock_of_split 5 part14431 part14432)))) part14433))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14434 part14435) part14436)) (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part14437 part14438)
-    part14439) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part14440
-    part14441) (strictOnBlock_of_split 6 part14442 part14443)) part14444)) part14445))) (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part14446 part14447) part14448) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    2 (strictOnBlock_of_split 6 part14449 part14450) (strictOnBlock_of_split 6 part14451 part14452)) part14453))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part14454 part14455)
-    part14456) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part14457 (strictOnBlock_of_split 6 part14458
-    part14459)) part14460))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part14461
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part14462 part14463) part14464)) (strictOnBlock_of_split
-    3 part14465 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part14466 part14467) part14468))))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part14469 part14470) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14471 part14472) part14473) part14474))))
-
-private theorem subTree_115 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, false), (1, false), (5, false), (4, false), (3, false), (0, false), (2, true)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 part14475 (strictOnBlock_of_split 1 part14476 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part14477 part14478) part14479))) (strictOnBlock_of_split 5 part14480
-    (strictOnBlock_of_split 1 part14481 part14482))) (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    part14483 (strictOnBlock_of_split 1 part14484 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part14485
-    part14486) part14487))) (strictOnBlock_of_split 5 part14488 (strictOnBlock_of_split 1 part14489
-    part14490)))) part14491) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part14492 (strictOnBlock_of_split 1 part14493 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part14494 part14495) part14496))) (strictOnBlock_of_split 5 part14497
-    (strictOnBlock_of_split 1 part14498 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part14499 part14500)
-    part14501)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part14502 (strictOnBlock_of_split 1
-    part14503 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part14504 part14505) part14506)))
-    (strictOnBlock_of_split 5 part14507 (strictOnBlock_of_split 1 part14508 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part14509 part14510) part14511))))) part14512)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part14513 part14514) part14515) (strictOnBlock_of_split 5 part14516 part14517))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part14518 part14519)
-    part14520) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part14521 part14522) part14523))) part14524)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1
-    part14525 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part14526 part14527)
-    part14528) part14529)) (strictOnBlock_of_split 1 part14530 part14531)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 1 part14532 (strictOnBlock_of_split 5 part14533 part14534)) (strictOnBlock_of_split
-    1 part14535 part14536))) part14537))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part14538 part14539)
-    (strictOnBlock_of_split 6 part14540 part14541)) part14542) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 part14543 part14544) (strictOnBlock_of_split 2 part14545 part14546)) part14547))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part14548 part14549)
-    part14550) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part14551
-    part14552) (strictOnBlock_of_split 2 part14553 part14554)) part14555)))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14556 part14557)
-    part14558) part14559) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part14560 part14561) part14562) part14563))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part14564 part14565) part14566) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split
-    6 part14567 part14568) (strictOnBlock_of_split 6 part14569 part14570)) part14571)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part14572 part14573) part14574) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part14575 part14576) part14577) part14578)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part14579 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part14580 part14581) part14582)) (strictOnBlock_of_split 3 part14583
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part14584 part14585) part14586))))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part14587 part14588)
-    part14589) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14590
-    part14591) part14592) part14593))))
-
-private theorem subTree_116 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, false), (1, false), (5, false), (4, false), (3, true), (0, false), (6, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part14595 (strictOnBlock_of_split 1 part14596 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part14597 part14598) part14599))) (strictOnBlock_of_split 5 part14600
-    (strictOnBlock_of_split 1 part14601 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part14602 part14603)
-    part14604)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part14605 (strictOnBlock_of_split 1
-    part14606 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part14607 part14608) part14609)))
-    (strictOnBlock_of_split 5 part14610 (strictOnBlock_of_split 1 part14611 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part14612 part14613) part14614))))) part14615) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part14616 part14617) (strictOnBlock_of_split 2 part14618
-    part14619)) part14620)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part14621 part14622) (strictOnBlock_of_split 2 part14623 part14624)) part14625)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part14626 part14627)
-    part14628) part14629))) (strictOnBlock_of_split 1 part14630 part14631)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 part14632 part14633) (strictOnBlock_of_split 1 part14634
-    part14635)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 part14636 part14637) (strictOnBlock_of_split
-    1 part14638 part14639))) part14640) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part14641 part14642) (strictOnBlock_of_split 2 part14643 part14644)) part14645))
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14646 part14647) part14648)) (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part14649 part14650) (strictOnBlock_of_split 2 part14651 part14652)) part14653) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part14654 part14655) part14656)) part14657))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part14658
-    (strictOnBlock_of_split 1 part14659 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part14660 part14661)
-    part14662))) (strictOnBlock_of_split 5 part14663 (strictOnBlock_of_split 1 part14664 part14665)))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part14666 (strictOnBlock_of_split 1 part14667
-    (strictOnBlock_of_split 0 part14668 part14669))) (strictOnBlock_of_split 5 part14670 part14671))) part14672)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part14673 part14674) part14675)) (strictOnBlock_of_split
-    3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1
-    part14676 part14677) (strictOnBlock_of_split 0 part14678 part14679)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 1 part14680 part14681) part14682)) part14683) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part14684 part14685) part14686))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part14687 part14688) (strictOnBlock_of_split 2 part14689 part14690)) part14691) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part14692 part14693) part14694)) (strictOnBlock_of_split 3 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part14695 part14696) (strictOnBlock_of_split 2
-    part14697 part14698)) part14699) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part14700 part14701)
-    part14702)))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part14703 part14704)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14705 part14706)
-    part14707) part14708))))
+    (strictOnBlock_of_split 3 part12929 part12930) part12931) part12932)) DualReplacement.cert7)
 
 private theorem subTree_117 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (1, false), (5, false), (2, true), (3, false), (6, false), (2, true), (1, false), (4, false), (5, false), (3, false), (0, false), (6, false)]) :=
   (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
@@ -5557,40 +2624,7 @@ private theorem subTree_119 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fal
     2 part15114 part15115) part15116) part15117)) (strictOnBlock_of_split 3 part15118 part15119)))
 
 private theorem subTree_120 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true), (4, false), (1, false), (5, false), (2, true), (3, false)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    subTree_114 subTree_115) part14594) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 subTree_116
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 part14709 part14710) part14711) (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    5 part14712 part14713) part14714)) part14715) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part14716
-    part14717) part14718)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part14719 part14720) (strictOnBlock_of_split 6 part14721 part14722)) part14723)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part14724 part14725) part14726)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part14727 part14728) part14729) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part14730 part14731)
-    part14732)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part14733
-    part14734) part14735) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part14736 part14737) part14738))))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part14739 part14740) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14741 part14742) part14743) part14744)))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part14745 part14746)
-    part14747) part14748) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part14749 part14750) part14751))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part14752 part14753) part14754) part14755) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part14756
-    part14757) part14758))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part14759 part14760) part14761) part14762)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part14763 part14764) part14765)) (strictOnBlock_of_split
-    3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part14766 part14767) part14768) part14769)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part14770 part14771) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part14772 part14773) part14774) part14775)))))
-    part14776)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part14777
-    part14778) part14779) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part14780 part14781) part14782)))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part14783 part14784) part14785) part14786) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part14787 part14788) (strictOnBlock_of_split 2 part14789
-    part14790)) part14791)) (strictOnBlock_of_split 3 part14792 part14793))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part14794 part14795) part14796) part14797))
+  (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 DualReplacement.cert11
     (strictOnBlock_of_split 1 subTree_118 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part15008
     part15009) part15010))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 subTree_119
     (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part15120 part15121) part15122)) (strictOnBlock_of_split
@@ -5623,24 +2657,7 @@ private theorem subTree_120 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fal
 
 private theorem subTree_121 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, false), (3, true), (0, false), (0, true), (6, true)]) :=
   (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 subTree_108 (strictOnBlock_of_split 3 part13677
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part13678 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 part13679 part13680) part13681)) part13682))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part13683 part13684) part13685)) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 3 part13686 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part13687
-    part13688) part13689)) (strictOnBlock_of_split 3 part13690 part13691)) part13692)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    subTree_109 part13799) (strictOnBlock_of_split 0 subTree_110 part13946)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part13947 part13948) part13949) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 part13950 part13951) part13952))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part13953
-    (strictOnBlock_of_split 6 part13954 part13955)) part13956) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part13957 part13958)
-    part13959) (strictOnBlock_of_split 0 part13960 part13961)) (strictOnBlock_of_split 2 part13962
-    (strictOnBlock_of_split 0 part13963 part13964))) part13965)) (strictOnBlock_of_split 3 part13966
-    part13967))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part13968
-    part13969) part13970) part13971))) subTree_111) (strictOnBlock_of_split 6 subTree_112 subTree_113))
+    (strictOnBlock_of_split 3 DualReplacement.cert8 DualReplacement.cert19)
     (strictOnBlock_of_split 3 subTree_120 (strictOnBlock_of_split 6 (strictOnBlock_of_split 0
     (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
     (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
@@ -5673,7 +2690,7 @@ private theorem subTree_122 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fal
     (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
     part7066 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part7067 (strictOnBlock_of_split 6
     (strictOnBlock_of_split 0 part7068 part7069) part7070)) part7071)) part7072) part7073) part7074) part7075))
-    (strictOnBlock_of_split 6 subTree_68 subTree_74)) part9437) part9438) part9439)) (strictOnBlock_of_split 2
+    (strictOnBlock_of_split 6 subTree_68 DualReplacement.cert2)) part9437) part9438) part9439)) (strictOnBlock_of_split 2
     (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
     part9440 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 4
     (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
@@ -5689,16 +2706,7 @@ private theorem subTree_122 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fal
     (strictOnBlock_of_split 3 part9472 subTree_75) part9616) part9617) part9618)))) part9619)
     (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 part9620 (strictOnBlock_of_split 6
     (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 2
-    subTree_83 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 subTree_89
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 2 part11405 part11406) part11407) (strictOnBlock_of_split 2 part11408 part11409))
-    part11410) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 6 part11411
-    part11412) part11413) part11414))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part11415 part11416) part11417) (strictOnBlock_of_split
-    0 part11418 part11419)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 part11420 part11421)
-    part11422))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part11423 part11424) part11425))
-    (strictOnBlock_of_split 1 subTree_94 part11980)) subTree_107) (strictOnBlock_of_split 0
+    subTree_83 (strictOnBlock_of_split 3 (strictOnBlock_of_split 6 DualReplacement.cert0 subTree_107) (strictOnBlock_of_split 0
     (strictOnBlock_of_split 6 part13555 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1
     (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
     (strictOnBlock_of_split 6 part13556 part13557) part13558) part13559) part13560) part13561) part13562)
@@ -5706,203 +2714,6 @@ private theorem subTree_122 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fal
     (strictOnBlock_of_split 2 (strictOnBlock_of_split 3 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
     (strictOnBlock_of_split 6 part13567 part13568) part13569) part13570) part13571) (strictOnBlock_of_split 3
     part13572 part13573)) part13574) part13575)) subTree_121)) part15250))
-
-private theorem subTree_123 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, true), (3, false), (0, false), (0, true), (6, false), (1, false), (2, false), (5, false), (4, false), (3, true), (6, false), (2, false), (1, false), (5, false), (4, false), (3, false), (0, false), (6, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part15293 part15294) part15295) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 5 part15296 part15297) part15298)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part15299 part15300) part15301) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part15302 part15303) part15304) part15305)))
-    part15306) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part15307 part15308)
-    part15309) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part15310 part15311) (strictOnBlock_of_split
-    4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part15312 part15313)
-    part15314) part15315) part15316))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part15317 part15318) part15319) (strictOnBlock_of_split 1 part15320
-    (strictOnBlock_of_split 4 part15321 part15322)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part15323 part15324) part15325) (strictOnBlock_of_split
-    1 part15326 (strictOnBlock_of_split 4 part15327 part15328))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part15329 part15330) part15331) (strictOnBlock_of_split
-    1 part15332 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part15333 part15334) part15335) part15336) part15337))))) part15338))
-    (strictOnBlock_of_split 3 part15339 part15340)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part15341 part15342) part15343) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part15344 part15345) part15346) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15347 part15348)
-    part15349)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15350
-    part15351) part15352) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15353 part15354) part15355)))
-    part15356)) (strictOnBlock_of_split 3 part15357 part15358))) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part15359 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part15360 part15361) part15362) part15363))
-    (strictOnBlock_of_split 3 part15364 part15365)) part15366)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 part15367 part15368) part15369) part15370) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part15371 part15372) part15373) part15374))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15375 part15376)
-    part15377) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 5 part15378
-    part15379) part15380) part15381))) part15382) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part15383 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 part15384 part15385) (strictOnBlock_of_split 4 part15386 part15387)))
-    (strictOnBlock_of_split 5 part15388 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part15389 part15390)
-    part15391))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part15392
-    part15393) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part15394 part15395) part15396))
-    (strictOnBlock_of_split 5 part15397 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part15398 part15399)
-    part15400)))) part15401)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part15402 part15403) part15404) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    2 (strictOnBlock_of_split 5 part15405 part15406) part15407) (strictOnBlock_of_split 2 part15408 part15409))
-    part15410))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part15411 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part15412 part15413) part15414)) (strictOnBlock_of_split 3 part15415 part15416)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part15417 part15418)
-    (strictOnBlock_of_split 3 part15419 part15420)) part15421)))
-
-private theorem subTree_124 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, true), (3, false), (0, false), (0, true), (6, false), (1, false), (2, false), (5, false), (4, false), (3, true), (6, false), (2, false), (1, false), (5, false), (4, false), (3, true), (0, false), (6, false), (2, false)]) :=
-  (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part15492 part15493) part15494) (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part15495 part15496) part15497) part15498) part15499) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part15500 part15501) part15502) part15503) part15504)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part15505 part15506)
-    part15507) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15508
-    part15509) part15510) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part15511 part15512) part15513) part15514) part15515)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part15516 part15517)
-    part15518) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part15519 part15520) part15521) part15522) part15523)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part15524 part15525) part15526) part15527) part15528))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part15529 part15530) part15531) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 part15532 part15533) part15534) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part15535 part15536)
-    part15537) part15538) part15539))))) part15540) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part15541 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 part15542 part15543) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part15544 part15545) part15546) part15547) part15548)))
-    (strictOnBlock_of_split 5 part15549 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part15550 part15551) part15552) (strictOnBlock_of_split 4 part15553 part15554))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part15555 part15556)
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 0
-    part15557 part15558) part15559) part15560) (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part15561 part15562) part15563) part15564) part15565)))
-    (strictOnBlock_of_split 5 part15566 (strictOnBlock_of_split 1 (strictOnBlock_of_split 4 part15567 part15568)
-    (strictOnBlock_of_split 4 part15569 part15570))))) part15571)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6 part15572 part15573)
-    (strictOnBlock_of_split 6 part15574 part15575)) part15576) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 part15577 part15578) (strictOnBlock_of_split 2 part15579 part15580))
-    part15581))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part15582 part15583) part15584) part15585) part15586)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part15587 part15588) part15589) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    4 part15590 part15591) part15592)) part15593) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15594
-    part15595) part15596)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15597 part15598) part15599) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 part15600 part15601) part15602)) part15603) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part15604 part15605) part15606))) part15607) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1
-    part15608 part15609) part15610) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    1 part15611 part15612) part15613) part15614)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part15615 part15616) part15617) (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    1 part15618 part15619) part15620))) part15621)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part15622 part15623) part15624) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 part15625 part15626) part15627))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part15628 part15629) part15630) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 part15631 part15632) part15633)) part15634)))
-
-private theorem subTree_125 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, true), (3, false), (0, false), (0, true), (6, false), (1, false), (2, false), (5, false), (4, false), (3, true), (6, false), (2, false), (1, false), (5, false), (4, false), (3, true), (0, false), (6, true), (2, false), (4, false)]) :=
-  (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part15694 part15695) part15696) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part15697 part15698)
-    part15699) part15700) part15701) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part15702 part15703) part15704) part15705) part15706))) (strictOnBlock_of_split
-    5 part15707 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15708
-    part15709) part15710) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part15711 part15712) part15713) part15714) part15715)))) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part15716 part15717) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15718 part15719) part15720) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part15721 part15722)
-    part15723) part15724) part15725))) (strictOnBlock_of_split 5 part15726 (strictOnBlock_of_split 1 part15727
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15728 part15729) part15730))))) part15731)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 part15732 part15733) (strictOnBlock_of_split 1 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part15734 part15735)
-    part15736) part15737) part15738) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 3 part15739 part15740) part15741) part15742) part15743))) (strictOnBlock_of_split
-    5 part15744 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15745
-    part15746) part15747) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15748 part15749) part15750))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part15751 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15752 part15753) part15754) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part15755 part15756)
-    part15757) part15758) part15759))) (strictOnBlock_of_split 5 part15760 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15761 part15762) part15763) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 part15764 part15765) part15766))))) part15767)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part15768 part15769) part15770) (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    1 part15771 part15772) part15773)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part15774 part15775) part15776) (strictOnBlock_of_split 5 (strictOnBlock_of_split
-    1 part15777 part15778) part15779))) part15780) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15781 part15782)
-    part15783) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15784 part15785) part15786))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15787 part15788)
-    part15789) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15790 part15791) part15792)))
-    part15793))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 part15794 part15795) (strictOnBlock_of_split 2 part15796
-    part15797)) part15798) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    part15799 part15800) (strictOnBlock_of_split 2 part15801 part15802)) part15803)) (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part15804 part15805) part15806) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 part15807 part15808) part15809))))
-
-private theorem subTree_126 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, true), (3, false), (0, false), (0, true), (6, false), (1, false), (2, false), (5, false), (4, false), (3, true), (6, false), (2, false), (1, false), (5, false), (4, false), (3, true), (0, false)]) :=
-  (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 subTree_124 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part15635
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part15636 part15637) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part15638 part15639) part15640))) (strictOnBlock_of_split 5 part15641
-    (strictOnBlock_of_split 1 part15642 part15643))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part15644 (strictOnBlock_of_split 1 part15645 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15646
-    part15647) part15648))) (strictOnBlock_of_split 5 part15649 (strictOnBlock_of_split 1 part15650
-    part15651)))) part15652) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part15653 (strictOnBlock_of_split 1 part15654
-    part15655)) part15656) part15657) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part15658
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 1 part15659 part15660) part15661)) part15662)) part15663))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15664 part15665) part15666) part15667)
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15668 part15669)
-    part15670) part15671)) part15672) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 part15673 part15674) (strictOnBlock_of_split 2 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15675 part15676) part15677) part15678) part15679))
-    part15680))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part15681 part15682) part15683) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 part15684 part15685) part15686)) (strictOnBlock_of_split 3 part15687 part15688))) (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part15689 part15690) (strictOnBlock_of_split 3
-    part15691 part15692)) part15693))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 subTree_125
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part15810 part15811)
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part15812 part15813)
-    part15814) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part15815 part15816) part15817))) part15818))
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part15819 (strictOnBlock_of_split 1 part15820 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15821
-    part15822) part15823))) (strictOnBlock_of_split 5 part15824 (strictOnBlock_of_split 1 part15825 part15826)))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part15827 (strictOnBlock_of_split 1 part15828
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part15829 part15830) part15831)))
-    (strictOnBlock_of_split 5 part15832 part15833))) part15834) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part15835
-    (strictOnBlock_of_split 1 part15836 part15837)) part15838) (strictOnBlock_of_split 2 (strictOnBlock_of_split
-    5 part15839 (strictOnBlock_of_split 1 part15840 part15841)) part15842)) part15843)) (strictOnBlock_of_split
-    3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 1 part15844 part15845) part15846) part15847) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15848 part15849) part15850) part15851)) part15852)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15853 part15854) part15855) part15856) part15857)
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15858 part15859)
-    part15860) part15861)) part15862))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part15863 part15864) part15865) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 6 part15866 part15867) part15868)) (strictOnBlock_of_split 3 part15869
-    part15870))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part15871
-    part15872) (strictOnBlock_of_split 3 part15873 part15874)) part15875))))
 
 private theorem subTree_127 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, true), (3, false), (0, false), (0, true), (6, false), (1, false), (2, false), (5, false), (4, false), (3, true), (6, false), (2, true), (1, false), (5, false), (4, false)]) :=
   (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
@@ -5950,153 +2761,13 @@ private theorem subTree_127 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, fal
     5 part16002 part16003) part16004)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
     (strictOnBlock_of_split 5 part16005 part16006) part16007) part16008))) part16009))
 
-private theorem subTree_128 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, true), (3, false), (0, false), (0, true), (6, false), (1, false), (2, false), (5, false), (4, false), (3, true), (6, true), (2, false), (1, false), (5, false), (4, false), (3, true), (0, false), (6, false)]) :=
-  (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part16061 part16062) (strictOnBlock_of_split 1 part16063
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part16064 part16065) part16066)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part16067 part16068) (strictOnBlock_of_split 1 part16069
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part16070 part16071) part16072))))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part16073 (strictOnBlock_of_split 1 part16074
-    part16075)) (strictOnBlock_of_split 5 part16076 (strictOnBlock_of_split 4 part16077 part16078)))) part16079)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part16080 (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part16081 part16082)
-    part16083) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 0 part16084
-    part16085) part16086) part16087))) (strictOnBlock_of_split 5 part16088 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 0 part16089 part16090) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part16091
-    part16092) part16093)))) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part16094
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 0 part16095 part16096) (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 4 part16097 part16098) part16099))) (strictOnBlock_of_split 5 part16100
-    (strictOnBlock_of_split 1 part16101 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part16102 part16103)
-    part16104))))) part16105)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part16106 part16107)
-    part16108) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part16109 part16110) part16111))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part16112 part16113)
-    part16114) part16115)) part16116) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part16117 part16118)
-    part16119) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part16120 part16121) part16122))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part16123 part16124)
-    part16125) (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part16126 part16127) part16128)))
-    part16129))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part16130 part16131) part16132) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 part16133 part16134) part16135) part16136)) (strictOnBlock_of_split 3 part16137
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part16138 part16139) part16140))))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part16141 part16142) part16143) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part16144 part16145)
-    part16146)) part16147)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part16148 (strictOnBlock_of_split 4 part16149 part16150)) (strictOnBlock_of_split
-    5 part16151 part16152)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part16153 part16154) part16155))
-    part16156) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 5 part16157 (strictOnBlock_of_split 1 part16158 part16159)) part16160)
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part16161 part16162) part16163)) part16164))
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part16165 part16166)
-    part16167) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part16168 part16169) part16170)))
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 part16171 part16172)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part16173 part16174) part16175)) (strictOnBlock_of_split
-    3 part16176 part16177))) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 3 part16178 part16179) part16180) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    3 part16181 part16182) part16183)) part16184)))
-
-private theorem subTree_129 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, true), (3, false), (0, false), (0, true), (6, false), (1, false), (2, false), (5, false), (4, false), (3, true), (6, true), (2, false), (1, false), (5, false), (4, false)]) :=
-  (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    part16015 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part16016 part16017) part16018) part16019)
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part16020 part16021)
-    part16022) part16023)) part16024)) (strictOnBlock_of_split 3 part16025 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part16026 part16027) part16028))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part16029 part16030) part16031)) (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    5 part16032 part16033) part16034)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 part16035 part16036) part16037) part16038)) (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    part16039 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part16040 part16041) part16042) part16043)
-    (strictOnBlock_of_split 6 part16044 part16045)) part16046)) (strictOnBlock_of_split 3 part16047
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part16048 part16049) part16050)))
-    (strictOnBlock_of_split 5 part16051 part16052)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    part16053 part16054) part16055)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split
-    5 part16056 part16057) part16058) part16059))) part16060) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 subTree_128 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 6 part16185 part16186) (strictOnBlock_of_split 6 part16187 part16188)) part16189)
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5
-    part16190 (strictOnBlock_of_split 1 part16191 (strictOnBlock_of_split 0 (strictOnBlock_of_split 4 part16192
-    part16193) part16194))) (strictOnBlock_of_split 5 part16195 part16196)) (strictOnBlock_of_split 2 part16197
-    part16198)) part16199)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part16200 part16201) part16202) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split
-    2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part16203 part16204) part16205) part16206) part16207)
-    part16208))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part16209 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 6 part16210 part16211) part16212)) (strictOnBlock_of_split 3 part16213 part16214)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 0 (strictOnBlock_of_split 3
-    part16215 part16216) part16217) (strictOnBlock_of_split 0 (strictOnBlock_of_split 3 part16218 part16219)
-    part16220)) part16221)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part16222 part16223)
-    part16224) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part16225 part16226) part16227))
-    (strictOnBlock_of_split 3 part16228 (strictOnBlock_of_split 0 part16229 part16230))) (strictOnBlock_of_split
-    5 (strictOnBlock_of_split 3 part16231 part16232) (strictOnBlock_of_split 3 part16233 part16234)))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part16235 part16236) part16237)))) part16238))
-
 private theorem subTree_130 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, true), (3, false), (0, false), (0, true), (6, false), (1, false), (2, false), (5, false), (4, false), (3, true)]) :=
   (strictOnBlock_of_split 6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    subTree_123 (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2
-    part15422 part15423) part15424) (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part15425 part15426) (strictOnBlock_of_split 1
-    part15427 part15428)) (strictOnBlock_of_split 5 part15429 (strictOnBlock_of_split 4 part15430 part15431)))
-    (strictOnBlock_of_split 6 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 part15432 part15433)
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part15434 part15435) part15436)) (strictOnBlock_of_split
-    5 part15437 (strictOnBlock_of_split 4 part15438 part15439)))) part15440)) (strictOnBlock_of_split 3
-    part15441 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 1 part15442 part15443) part15444) part15445)
-    (strictOnBlock_of_split 6 part15446 part15447)) part15448))) (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part15449 (strictOnBlock_of_split 0 (strictOnBlock_of_split 2 part15450 part15451)
-    part15452)) part15453)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    part15454 part15455) (strictOnBlock_of_split 3 part15456 part15457)) part15458)) (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0
-    (strictOnBlock_of_split 2 part15459 part15460) part15461) (strictOnBlock_of_split 0 (strictOnBlock_of_split
-    6 (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part15462 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part15463 part15464) part15465)) (strictOnBlock_of_split 5 part15466
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part15467 part15468) part15469)))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 part15470 (strictOnBlock_of_split 4 part15471
-    part15472)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 part15473 part15474) part15475)))
-    part15476)) (strictOnBlock_of_split 3 part15477 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part15478 part15479) part15480))) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part15481
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part15482 part15483) part15484)) part15485))
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part15486 part15487)
-    (strictOnBlock_of_split 3 part15488 part15489)) part15490)))) part15491) (strictOnBlock_of_split 0
-    subTree_126 part15876)) (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part15877 part15878) part15879) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part15880 part15881)
-    part15882))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 part15883 (strictOnBlock_of_split 0
+    DualReplacement.cert5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 part15883 (strictOnBlock_of_split 0
     (strictOnBlock_of_split 5 (strictOnBlock_of_split 6 part15884 part15885) part15886) part15887)) part15888))
     part15889) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 subTree_127
     (strictOnBlock_of_split 3 part16010 part16011)) (strictOnBlock_of_split 4 part16012 part16013)) part16014))
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4
-    subTree_129 (strictOnBlock_of_split 3 part16239 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    part16240 part16241) part16242))) (strictOnBlock_of_split 4 (strictOnBlock_of_split 3 part16243
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 5 (strictOnBlock_of_split 6 part16244 part16245)
-    part16246) part16247)) part16248)) part16249) (strictOnBlock_of_split 1 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6
-    (strictOnBlock_of_split 2 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5
-    (strictOnBlock_of_split 3 part16250 (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part16251 part16252)
-    part16253)) part16254) (strictOnBlock_of_split 5 part16255 part16256)) (strictOnBlock_of_split 1
-    (strictOnBlock_of_split 5 part16257 part16258) part16259)) (strictOnBlock_of_split 4 (strictOnBlock_of_split
-    1 (strictOnBlock_of_split 5 part16260 part16261) part16262) part16263)) (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part16264 part16265) part16266) (strictOnBlock_of_split
-    0 (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 part16267 part16268) part16269) part16270)))
-    part16271) (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 (strictOnBlock_of_split 2
-    (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    (strictOnBlock_of_split 0 (strictOnBlock_of_split 6 part16272 part16273) part16274) part16275)
-    (strictOnBlock_of_split 3 part16276 part16277)) (strictOnBlock_of_split 5 (strictOnBlock_of_split 3
-    part16278 part16279) part16280)) (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part16281 part16282)
-    part16283)) (strictOnBlock_of_split 4 (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 part16284
-    part16285) part16286) part16287)) (strictOnBlock_of_split 2 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part16288 part16289)
-    (strictOnBlock_of_split 3 part16290 part16291)) (strictOnBlock_of_split 5 part16292 part16293))
-    (strictOnBlock_of_split 1 part16294 part16295)) (strictOnBlock_of_split 0 (strictOnBlock_of_split 4
-    (strictOnBlock_of_split 1 part16296 part16297) part16298) part16299))) part16300)) part16301)
-    (strictOnBlock_of_split 5 (strictOnBlock_of_split 3 part16302 part16303) part16304)) part16305)))
+    DualReplacement.cert16)
 
 private theorem subTree_131 : StrictOnBlock .g10Sharp (boxAt [(0, true), (1, false), (5, false), (1, false), (5, false), (0, true), (2, false), (6, true), (4, false), (3, false), (0, true), (1, false), (5, false), (4, false), (6, false), (3, false), (3, false), (2, true), (3, false), (4, false), (2, false), (6, true), (1, false), (5, false), (4, false), (6, true), (2, false), (3, true), (6, false), (4, false), (1, false), (5, false), (0, true), (0, true), (2, true), (0, false), (3, false), (4, false), (1, false), (6, true), (5, false), (2, true), (3, false), (0, false), (0, true), (6, true), (1, false)]) :=
   (strictOnBlock_of_split 2 (strictOnBlock_of_split 5 (strictOnBlock_of_split 4 (strictOnBlock_of_split 3

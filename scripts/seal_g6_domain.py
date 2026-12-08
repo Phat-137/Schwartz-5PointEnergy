@@ -91,6 +91,9 @@ def seal(task, legacy, updates, output, check_only, sharp_witnesses=None):
     restored = assembly.restore(legacy, legacy_scope)
     for stem, row in sorted(updates.items()):
         restored.update(restore_inputs({"artifacts": [row]}, {m for m in new if module_scope(stem, m)}))
+    if legacy.get("shared_artifacts"):
+        shared = {m for m in required - restored if not m.startswith(assembly.BATCH + "g10Sharp_")}
+        restored.update(restore_inputs({"artifacts": legacy["shared_artifacts"]}, shared))
     if sharp_witnesses:
         from certify_g6_sharp_1023120_followup import restore_witness
         for i in (78, 79, 80):

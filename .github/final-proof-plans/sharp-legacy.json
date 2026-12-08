@@ -164,5 +164,55 @@
       "sha256:6396d9675c4c76b837b6e8ed248f1a0d17296cda5a629e82b020ead4bb57eb85",
       "shard-g10Sharp-slice-g10Sharp_root0_1023031-0150"
     ]
+  ],
+  "shared_artifacts": [
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16156394880,
+      "name": "final-input-G6-7-01",
+      "digest": "sha256:a02ef0a3123b5f2f0f13e2d26f92f1ee28dac67bfe357d6a9ab627761afd9d40"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16158580989,
+      "name": "final-input-G6-7-02",
+      "digest": "sha256:15162a73de6f43fb40ae71ecf15ed2f2f9318c901bb953926417873a68187c21"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16158536080,
+      "name": "final-input-G6-7-03",
+      "digest": "sha256:0c1767691c6b5d6d4ef4cd4c127ca37b6e6554724f527b34befe52126b3bb1fd"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16157897103,
+      "name": "final-input-G6-7-04",
+      "digest": "sha256:1f1e67e3c04076fab0d9660615e8c1f3026f07628bfea53fdb59c05fa67a80eb"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16158630865,
+      "name": "final-input-G6-7-05",
+      "digest": "sha256:9d364a4b5a6dbed540634cd58fab94c080cc795a6b80293927b437f7f8f4a7e9"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16156644525,
+      "name": "final-input-G6-7-06",
+      "digest": "sha256:99a0b90bbcac590f67e4bfe8fe6ef326bb89a4b17a77f54f01e203c38f4022e2"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16156589713,
+      "name": "final-input-G6-7-07",
+      "digest": "sha256:b206c3a8b87eaf7f89a49cdce39be180e20b2ab7d304a8171d44b5b1b29fea54"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16156809148,
+      "name": "final-input-G6-7-08",
+      "digest": "sha256:7f9ea8c91eadbd8d876b0a22dd402d5cfb1063cf1488bb593d9df298e54d97a1"
+    }
   ]
 }

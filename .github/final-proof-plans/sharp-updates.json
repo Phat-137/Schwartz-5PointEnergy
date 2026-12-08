@@ -35,12 +35,6 @@
       "id": 16175381997,
       "name": "sharp1133120-accepted",
       "digest": "sha256:30a7b37453a332260b54a442547f624af326827bc7571afa2887e972d61ee09b"
-    },
-    "FivePointEnergy.Tasks.G6.PairBatches.root0_0022031": {
-      "repository": "Phat-137/Schwartz-5PointEnergy",
-      "id": 16158057691,
-      "name": "sealed-domain-G6-6",
-      "digest": "sha256:719d3dbebb54f281521c68558d064d685b942761a768641573cc2daf7e0dccab"
     }
   }
 }

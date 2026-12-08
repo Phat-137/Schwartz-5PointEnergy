@@ -5,8 +5,14 @@ run-name: >-
 on:
   pull_request:
     paths-ignore:
-      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789].lean'
-      - 'FivePointEnergy/Tasks/G6/Task_G6_N.lean'
+      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789N].lean'
+      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789N]/Certificate.lean'
+      - 'FivePointEnergy/Tasks/G6/Task_G6_[9N]/Coverage.lean'
+      - 'FivePointEnergy/Tasks/G6/Numerical*.lean'
+      - 'FivePointEnergy/Tasks/G6/OrdinaryCoverage.lean'
+      - 'FivePointEnergy/Tasks/G6/Task_G6_5.lean'
+      - 'FivePointEnergy/Tasks/AnalyticalTheorems.lean'
+      - 'FivePointEnergy/Tasks/MainTheorems.lean'
   workflow_dispatch:
     inputs:
       pr:
@@ -70,5 +76,14 @@ jobs:
         shell: bash
         run: |
           # Route registered G6 leaf modules and other slices to their single-slice checks.
-          git diff --name-only -z --no-renames --diff-filter=AMDT HEAD^1 HEAD -- FivePointEnergy/Tasks |
+          # The final-proof workflow checks this exact set independently of archived replay.
+          git diff --name-only -z --no-renames --diff-filter=AMDT HEAD^1 HEAD -- FivePointEnergy/Tasks \
+            ':(exclude,glob)FivePointEnergy/Tasks/G6/Task_G6_[6789N].lean' \
+            ':(exclude,glob)FivePointEnergy/Tasks/G6/Task_G6_[6789N]/Certificate.lean' \
+            ':(exclude,glob)FivePointEnergy/Tasks/G6/Task_G6_[9N]/Coverage.lean' \
+            ':(exclude,glob)FivePointEnergy/Tasks/G6/Numerical*.lean' \
+            ':(exclude,glob)FivePointEnergy/Tasks/G6/OrdinaryCoverage.lean' \
+            ':(exclude,glob)FivePointEnergy/Tasks/G6/Task_G6_5.lean' \
+            ':(exclude,glob)FivePointEnergy/Tasks/AnalyticalTheorems.lean' \
+            ':(exclude,glob)FivePointEnergy/Tasks/MainTheorems.lean' |
             python3 -B scripts/verify_task.py --changed

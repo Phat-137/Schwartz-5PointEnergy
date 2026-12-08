@@ -1,6 +1,6 @@
 module
 
-public import FivePointEnergy.Tasks.G6.Batch
+public import FivePointEnergy.Tasks.G6.NumericalStatements
 public import FivePointEnergy.Tasks.G6.Regional
 import Mathlib.Tactic.FinCases
 
@@ -78,61 +78,6 @@ theorem fullDomain_of_ordinaryPaths (hb : BatchComparison .g3 initial ordinaryPa
     rcases hr with rfl | rfl <;> simp [needsComparison, hk, hc]
   exact Regional.fullDomain_of_two_blocks .g3 (region .near (Or.inl rfl))
     (region .ordinaryLower (Or.inr rfl))
-
-/-- Paths grouped by the upstream cubic batch declarations. Each row can be discharged
-by a single comparison on the ordinary mother root. -/
-def cubicBatches : List (List (List (Fin 4))) :=
-  [[[0, 0, 2, 2, 0, 2, 0]],
-   [[0, 0, 2, 2, 0, 3, 1]],
-   [[0, 0, 2, 3, 1, 2, 0]],
-   [[0, 0, 2, 3, 1, 3, 1]],
-   [[0, 1, 3, 2, 0, 3, 1]],
-   [[0, 1, 3, 3, 1, 2, 0]],
-   [[0, 1, 3, 3, 1, 3, 1]],
-   [[1, 0, 1, 2, 0, 2, 0]],
-   [[1, 0, 1, 2, 0, 2, 3],
-    [1, 0, 3, 2, 0, 2, 0],
-    [1, 0, 3, 2, 0, 2, 3],
-    [1, 1, 0, 2, 0, 3, 0],
-    [1, 1, 0, 2, 0, 3, 2],
-    [1, 1, 0, 3, 1, 3, 0]],
-   [[1, 0, 1, 2, 0, 3, 0]],
-   [[1, 0, 1, 2, 0, 3, 1], [1, 0, 2, 3, 0, 2, 3], [1, 0, 2, 3, 0, 3, 2]],
-   [[1, 0, 1, 2, 0, 3, 2],
-    [1, 0, 1, 3, 0, 2, 0],
-    [1, 0, 1, 3, 0, 3, 1],
-    [1, 0, 1, 3, 1, 2, 3],
-    [1, 0, 1, 3, 1, 3, 2]],
-   [[1, 0, 1, 3, 1, 2, 0]],
-   [[1, 0, 1, 3, 1, 3, 0], [1, 0, 2, 2, 0, 2, 3], [1, 1, 3, 3, 0, 3, 2]],
-   [[1, 0, 1, 3, 1, 3, 1]],
-   [[1, 0, 2, 2, 0, 2, 0]],
-   [[1, 0, 2, 2, 0, 3, 0]],
-   [[1, 0, 2, 2, 0, 3, 1]],
-   [[1, 0, 2, 2, 0, 3, 2]],
-   [[1, 0, 2, 3, 0, 2, 0]],
-   [[1, 0, 2, 3, 1, 2, 3]],
-   [[1, 0, 2, 3, 1, 3, 0]],
-   [[1, 0, 2, 3, 1, 3, 1]],
-   [[1, 0, 2, 3, 1, 3, 2]],
-   [[1, 0, 3, 2, 0, 3, 1], [1, 0, 3, 3, 1, 2, 0]],
-   [[1, 0, 3, 2, 0, 3, 2], [1, 0, 3, 3, 1, 2, 3], [1, 0, 3, 3, 1, 3, 2]],
-   [[1, 0, 3, 3, 1, 3, 1]],
-   [[1, 1, 0, 2, 0, 3, 1], [1, 1, 0, 3, 0, 2, 0], [1, 1, 0, 3, 0, 3, 1]],
-   [[1, 1, 0, 3, 1, 2, 0], [1, 1, 0, 3, 1, 3, 1]],
-   [[1, 1, 0, 3, 1, 2, 3], [1, 1, 0, 3, 1, 3, 2]],
-   [[1, 1, 3, 2, 0, 3, 0]],
-   [[1, 1, 3, 2, 0, 3, 1]],
-   [[1, 1, 3, 2, 0, 3, 2], [1, 1, 3, 3, 1, 3, 0]],
-   [[1, 1, 3, 3, 0, 2, 0]],
-   [[1, 1, 3, 3, 0, 2, 3]],
-   [[1, 1, 3, 3, 0, 3, 1]],
-   [[1, 1, 3, 3, 1, 2, 0]],
-   [[1, 1, 3, 3, 1, 2, 3]],
-   [[1, 1, 3, 3, 1, 3, 1]],
-   [[1, 1, 3, 3, 1, 3, 2]],
-   [[1, 0, 2, 3, 0, 3, 1]],
-   [[1, 0, 2, 3, 1, 2, 0]]]
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 25000000 in

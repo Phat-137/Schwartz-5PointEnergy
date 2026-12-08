@@ -1,0 +1,95 @@
+name: Final proof checks
+run-name: Final proof ${{ inputs.stage || 'analytical' }} ${{ inputs.group }}
+on:
+  pull_request:
+    paths:
+      - FivePointEnergy/Tasks/AnalyticalTheorems.lean
+      - FivePointEnergy/Tasks/MainTheorems.lean
+      - FivePointEnergy/Tasks/G6/Numerical*.lean
+      - FivePointEnergy/Tasks/G6/OrdinaryCoverage.lean
+      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789N].lean'
+      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789N]/Certificate.lean'
+      - 'FivePointEnergy/Tasks/G6/Task_G6_[9N]/Coverage.lean'
+      - 'FivePointEnergy/Tasks/G6/Task_G6_5.lean'
+      - scripts/verify_final_proof.py
+      - .github/workflows/final-proof.yml
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: Proof stage
+        type: choice
+        options: [analytical, numerical, assemble]
+        required: true
+      group:
+        description: One numerical group (for numerical stage)
+        type: choice
+        options: ['', interpolation, local, critical, G6-6, G6-7, G6-8, G6-9, G6-10, G6-N]
+      plan:
+        description: Checked archive plan under .github/final-proof-plans (omit for analytical or from-source)
+        type: string
+      from_source:
+        description: Independently replay the selected numerical group from source
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: final-proof-${{ github.event.pull_request.number || github.ref }}-${{ inputs.stage || 'analytical' }}-${{ inputs.group || 'no-group' }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    name: Verify ${{ inputs.stage || 'analytical' }} ${{ inputs.group }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Verify the selected stage
+        shell: bash
+        env:
+          STAGE: ${{ inputs.stage || 'analytical' }}
+          GROUP: ${{ inputs.group }}
+          PLAN: ${{ inputs.plan }}
+          FROM_SOURCE: ${{ inputs.from_source }}
+          GH_TOKEN: ${{ github.event_name == 'workflow_dispatch' && github.token || '' }}
+        run: |
+          set -euo pipefail
+          args=("$STAGE")
+          if [[ -n "$GROUP" ]]; then args+=(--group "$GROUP"); fi
+          if [[ "$FROM_SOURCE" == true ]]; then args+=(--source); fi
+          if [[ "$STAGE" == numerical ]]; then args+=(--output "$RUNNER_TEMP/numerical-proof"); fi
+          if [[ -n "$PLAN" ]]; then
+            [[ "$PLAN" =~ ^[a-zA-Z0-9_-]+[.]json$ ]]
+            plan=".github/final-proof-plans/$PLAN"
+            while read -r repository revision; do
+              git fetch --no-tags --depth=1 "https://github.com/$repository.git" "$revision"
+            done < <(python3 -B -c '
+          import sys
+          from pathlib import Path
+          sys.path.insert(0, "scripts")
+          from verify_final_proof import load_plan
+          for a in load_plan(Path(sys.argv[1]))["artifacts"]:
+              if "legacy_source" in a:
+                  print(a["repository"], a["legacy_source"])
+          ' "$plan")
+            args+=(--plan "$plan")
+          fi
+          python3 -B scripts/verify_final_proof.py "${args[@]}"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: inputs.stage == 'numerical'
+        with:
+          name: final-numerical-${{ inputs.group }}-${{ github.sha }}
+          path: ${{ runner.temp }}/numerical-proof/
+          compression-level: 0
+          retention-days: 90
+          if-no-files-found: error

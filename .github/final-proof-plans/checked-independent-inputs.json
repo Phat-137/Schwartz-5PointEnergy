@@ -1,0 +1,22 @@
+{
+  "artifacts": [
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16147469691,
+      "name": "final-input-critical",
+      "digest": "sha256:324c91459113f4282788aa754570bcf3c56d7cbc37c285cfd228d7554e9e3066"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16148949332,
+      "name": "final-input-local",
+      "digest": "sha256:bd893fb6a225effa76883ab809ad4f38eff6ffc45247ff65b01f103973835246"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16148846635,
+      "name": "final-input-G6-10",
+      "digest": "sha256:3254ea91eafb6a78dd02de89fa2aa24acc4f49ebb2592e8f301cf96568bb38ec"
+    }
+  ]
+}

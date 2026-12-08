@@ -134,6 +134,30 @@ G4-4 的三个指数段和 G4-9 的两侧均已验收并合并。中段的双割
 
 整势 PR 只提交 `Task_G6_*.lean` 中的全域汇总。根盒证书先走各批次验收。维护者将通过的分组产物编号、GitHub 归档摘要和重放源码提交写入 `.github/g6-replay-plans/<PR>.json`，然后用 PR 编号与当前头提交运行 **G6 grouped assembly**。作业检查工具链、依赖锁及 Lean 导入树的源码，恢复已通过的证明模块，并编译汇总层。Lean 核对覆盖和登记的 `FullDomainComparison`，公理审计遍历整个证明。源码变更时，更新受影响的分组结果后再组装。 [整势验收工作流](.github/workflows/g6-grouped-assembly.yml)
 
+### G6 分组验收与产物交接
+
+以完整根盒的批次 ID 分组。每组按已有实测分配至 55 分钟，并预留 5 分钟给环境部署与归档。独立 runner 并行执行，每台顺序编译组内新增的数值证明；共享的旧数值依赖从登记的归档导入。Lean 按批次清单核对闭盒比较命题的类型和传递公理。[G6 shard acceptance](.github/workflows/g6-shard-acceptance.yml)
+
+维护者在 `.github/g6-shard-plans/<PR>.json` 登记精确 PR 头提交和分组。单组三势根盒的登记格式如下。
+
+```json
+{
+  "head": "<40 位 PR 头提交>",
+  "groups": {
+    "1012023": {
+      "estimated_minutes": 25,
+      "slices": [
+        ["G6-6", "batch-g4-root0-1012023"],
+        ["G6-8", "batch-g6-root0-1012023"],
+        ["G6-9", "batch-g10Sharp-root0-1012023"]
+      ]
+    }
+  }
+}
+```
+
+`artifacts` 列出每组复用的编译产物，每条填写 `repository`、`id`、`name`、`digest`。旧归档还登记 `legacy_source`，用对应提交核对归档所覆盖的 Lean 源依赖。纯汇总组设 `assemble_only: true`，已有数值产物缺失时终止。已验收组上传 `shard-oleans.tar.gz` 与 `shard-manifest.json`，记录编译模块、输入源码和工具链摘要及核验的批次。整势计划在 `artifact_inputs` 中登记这些归档，按实际导入的模块核对源码闭包并复用。
+
 ### G6 根盒认领快照
 
 截至 2026-12-08 12:28（北京时间），剩余 **1 份**，均已认领并有开放 PR，空闲 **0 份**。

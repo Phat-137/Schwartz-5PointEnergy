@@ -1,19 +1,17 @@
 """Assemble a retained G6 domain from a maintainer-approved replay run."""
 from argparse import ArgumentParser
-from concurrent.futures import ThreadPoolExecutor
-from pathlib import Path, PurePosixPath
+from pathlib import Path
 import hashlib
-import io
 import json
 import os
 import re
 import subprocess
 import sys
-import tarfile
 import urllib.error
 import urllib.request
-import zipfile
 
+from g6.proof_archive import verify_archive
+from g6.proof_imports import guarded_modules
 import verify_task
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -90,39 +88,27 @@ def download_artifact(repository, artifact):
     return package
 
 
+def artifact_specs(plan):
+    for entry in plan.get("artifacts", []):
+        yield plan["repository"], entry, True
+    for entry in plan.get("artifact_inputs", []):
+        yield entry["repository"], (entry["id"], entry["digest"], entry["name"]), False
+
+
 def restore(plan, dependencies_to_restore):
     restored = {}
-    repository = plan["repository"]
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        packages = pool.map(lambda artifact: download_artifact(repository, artifact), plan["artifacts"])
-        for package in packages:
-            with zipfile.ZipFile(io.BytesIO(package)) as archive:
-                if archive.namelist() != ["shard-oleans.tar.gz"]:
-                    raise ValueError("Unexpected replay archive layout")
-                payload = io.BytesIO(archive.read("shard-oleans.tar.gz"))
-            with tarfile.open(fileobj=payload) as tar:
-                for entry in tar:
-                    path = PurePosixPath(entry.name)
-                    if not entry.isfile() or ".." in path.parts or path.is_absolute():
-                        raise ValueError(f"Unexpected artifact member: {entry.name}")
-                    try:
-                        relative = path.relative_to(".lake/build/lib/lean")
-                    except ValueError:
-                        raise ValueError(f"Unexpected artifact location: {entry.name}") from None
-                    match = OLEAN.fullmatch(relative.as_posix())
-                    if not match:
-                        raise ValueError(f"Unexpected artifact type: {entry.name}")
-                    module = match[1].replace("/", ".")
-                    if module not in dependencies_to_restore:
-                        continue
-                    blob = tar.extractfile(entry).read()
-                    fingerprint = hashlib.sha256(blob).digest()
-                    if relative in restored and restored[relative] != fingerprint:
-                        raise ValueError(f"Conflicting versions of {relative}")
-                    destination = LIB / relative
-                    destination.parent.mkdir(parents=True, exist_ok=True)
-                    destination.write_bytes(blob)
-                    restored[relative] = fingerprint
+    for repository, artifact, allow_legacy in artifact_specs(plan):
+        package = download_artifact(repository, artifact)
+        members = verify_archive(package, ROOT, dependencies_to_restore, allow_legacy=allow_legacy)
+        for name, data in members.items():
+            relative = Path(name).relative_to(".lake/build/lib/lean")
+            fingerprint = hashlib.sha256(data).digest()
+            if relative in restored and restored[relative] != fingerprint:
+                raise ValueError(f"Conflicting versions of {relative}")
+            destination = LIB / relative
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            destination.write_bytes(data)
+            restored[relative] = fingerprint
     return {olean[1].replace("/", ".") for path in restored if path.suffix == ".olean"
             if (olean := OLEAN.fullmatch(path.as_posix()))}
 
@@ -167,10 +153,10 @@ def certify(plan, head, check_only=False):
 
     # Legacy split jobs removed sibling imports before compiling a Replay
     # slice. List every such module explicitly in its Data assembly.
-    sliced = {BATCH + match[1] for _, _, name in plan["artifacts"]
+    sliced = {BATCH + match[1] for _, (_, _, name), allow_legacy in artifact_specs(plan) if allow_legacy
               if (match := re.fullmatch(r"shard-\w+-slice-(\w+)-[0-9]+", name))}
     reassemble = sliced | {stem + ".Data" for stem in sliced}
-    numerical = {m for m in modules if re.search(r"\.(?:Replay|Leaf)\d+$", m)}
+    numerical = guarded_modules(ROOT, modules)
     replay_dependent = set()
     for module in modules:
         if module in numerical or any(dep in replay_dependent for dep in dependencies(module)):
@@ -193,7 +179,7 @@ def certify(plan, head, check_only=False):
     for module in modules:
         if module in compiled:
             continue
-        if re.search(r"\.(?:Replay|Leaf)\d+$", module):
+        if module in numerical:
             raise ValueError(f"Numerical proof missing from approved shards: {module}")
         source = source_for(module)
         if module in reassemble and module.endswith(".Data"):

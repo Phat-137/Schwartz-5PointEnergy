@@ -14,7 +14,7 @@ import verify_task
 
 ROOT = assembly.ROOT
 POTENTIAL = "G6-N"
-STEMS = ("1023031", "0023120", "0023131", "1133031", "1133131", "1022031", "0133120")
+STEMS = ("1023120",)
 PLAN = Path(".github/final-proof-plans/cubic-followup.json")
 
 

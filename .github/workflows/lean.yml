@@ -7,7 +7,7 @@ on:
         description: Cubic root batch
         required: true
         type: choice
-        options: ['1023031', '0023120', '0023131', '1133031', '1133131', '1022031', '0133120']
+        options: ['1023120']
 permissions:
   contents: read
 concurrency:

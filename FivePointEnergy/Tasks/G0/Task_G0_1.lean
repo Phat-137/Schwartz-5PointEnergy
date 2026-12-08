@@ -1,7 +1,7 @@
 module
 
 public import FivePointEnergy.TaskStatements.G0
-public import FivePointEnergy.Tasks.G4.Task_G4_10
+public import FivePointEnergy.Tasks.G4.Task_G4_10.Geometry
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

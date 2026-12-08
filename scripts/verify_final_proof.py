@@ -65,6 +65,7 @@ def main_checks():
         check(FINAL, "positive", PHASE, spec),
         check(FINAL, "negativeAndAuxiliary", NEGATIVE, spec),
         check(f"{TASKS}.G6.Task_G6_5", "proof", f"{CONTRACTS}.Calculation", f"{STATEMENTS}.G6"),
+        check(f"{TASKS}.G0.Task_G0_P", "proof", f"{STATEMENTS}.G0.G0_P", spec),
     ]
 
 

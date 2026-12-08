@@ -14,7 +14,7 @@ import verify_task
 
 ROOT = assembly.ROOT
 POTENTIAL = "G6-N"
-STEMS = ("1023120",)
+STEMS = ("1012031",)
 PLAN = Path(".github/final-proof-plans/cubic-followup.json")
 
 
@@ -28,7 +28,7 @@ def plan_for(stem):
 
 def graph(stem, groups):
     root = f"{assembly.BATCH}g3_root0_{stem}"
-    data = f"{root}.Data"
+    data = f"{root}.Root1012031"
     checks = verify_task.g6_batch_checks(POTENTIAL, f"batch-g3-root0-{stem}")
     reader = dependency_reader(ROOT)
     order = dependency_order(ROOT, verify_task.required_modules(checks), reader)
@@ -114,7 +114,7 @@ def run(args):
         times.update({module: build(module) for module in (data, root)})
         verify_task.run_lean(verify_task.find_lake(), verify_task.lean_source(checks))
         print(f"Verified the original batch comparison, closed coverage and transitive axioms for {root}")
-        write_archive(ROOT, restored | {data, root, f"{root}.Base"}, args.output)
+        write_archive(ROOT, restored | {data, root, f"{root}.Root1012031.Base"}, args.output)
         write_manifest(ROOT, args.output, verified_head=proof, source_revision=revision,
                        group=f"cubic-{args.root}-compact",
                        checks=[f"{POTENTIAL}/batch-g3-root0-{args.root}"], build_seconds=times)

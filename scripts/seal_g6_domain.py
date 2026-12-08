@@ -57,7 +57,7 @@ def explicit_data_imports(root, modules, sliced):
         yield path, original, rewritten
 
 
-def seal(task, legacy, updates, output, check_only):
+def seal(task, legacy, updates, output, check_only, sharp_witnesses=None):
     root = assembly.ROOT
     imports = dependency_reader(root)
     checks = list(final.numerical_checks(task))
@@ -73,10 +73,16 @@ def seal(task, legacy, updates, output, check_only):
     sliced = {assembly.BATCH + match[1] for row in legacy_rows(legacy)
               if (match := re.fullmatch(r"shard-\w+-slice-(\w+)-[0-9]+", row["name"]))}
     legacy_scope = {m for m in direct if certificate_module(m)} - new - sliced - {m + ".Data" for m in sliced}
-    needed_old = required - new
+    sharp = assembly.BATCH + "g10Sharp_root0_1023120"
+    supplemental = {f"{sharp}.DualBatch{i:03}" for i in (78, 79, 80)} if sharp_witnesses else set()
+    if sharp_witnesses:
+        legacy_scope -= supplemental | {sharp, sharp + ".Data"}
+    needed_old = required - new - supplemental
     if needed_old - legacy_scope:
         raise ValueError(f"Guarded proof classified as a lightweight layer: {sorted(needed_old - legacy_scope)}")
     check_old_inputs(legacy, legacy_scope)
+    if sharp_witnesses:
+        check_old_inputs({"source": "97967d1d0d53b1530a14d33f66ae526c70345f9c"}, supplemental)
     print(f"{task}: {len(needed_old)} old proof inputs; {len(required & new)} proof inputs from optimized roots.",
           flush=True)
     if check_only:
@@ -85,6 +91,11 @@ def seal(task, legacy, updates, output, check_only):
     restored = assembly.restore(legacy, legacy_scope)
     for stem, row in sorted(updates.items()):
         restored.update(restore_inputs({"artifacts": [row]}, {m for m in new if module_scope(stem, m)}))
+    if sharp_witnesses:
+        from certify_g6_sharp_1023120_followup import restore_witness
+        for i in (78, 79, 80):
+            restore_witness(i, sharp_witnesses / f"g6-sharp-1023120-witness-{i}" / "witness-olean.tar.gz")
+        restored.update(supplemental)
     if missing := sorted(required - restored):
         raise ValueError(f"Approved archives missing {len(missing)} guarded proof modules: {missing[:20]}")
     os.environ.pop("GH_TOKEN", None)
@@ -119,11 +130,12 @@ def seal(task, legacy, updates, output, check_only):
 
 def main():
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--task", choices=("G6-6", "G6-8"), required=True)
+    parser.add_argument("--task", choices=("G6-6", "G6-8", "G6-9"), required=True)
     parser.add_argument("--legacy", type=Path, required=True)
     parser.add_argument("--updates", type=Path, required=True)
     parser.add_argument("--output", type=Path)
     parser.add_argument("--check-only", action="store_true")
+    parser.add_argument("--sharp-witnesses", type=Path)
     args = parser.parse_args()
     if not args.output and not args.check_only:
         parser.error("--output is required when sealing a proof")
@@ -131,7 +143,7 @@ def main():
     if legacy["task"] != args.task:
         parser.error("the legacy plan must match the target")
     updates = json.loads(args.updates.read_text(encoding="utf-8"))[args.task]
-    seal(args.task, legacy, updates, args.output, args.check_only)
+    seal(args.task, legacy, updates, args.output, args.check_only, args.sharp_witnesses)
 
 
 if __name__ == "__main__":

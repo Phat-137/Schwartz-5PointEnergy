@@ -9,7 +9,6 @@ import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay21
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay22
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay27
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay38
-import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay48
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay50
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay54
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay56
@@ -29,14 +28,10 @@ import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay181
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay211
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay213
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay216
-import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay341
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay342
-import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay346
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay366
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay367
-import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay368
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay374
-import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay375
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay380
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay381
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay382
@@ -44,7 +39,6 @@ import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay384
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay385
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay386
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay387
-import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay411
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay417
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay420
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay421
@@ -52,7 +46,6 @@ import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay429
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay430
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay432
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay433
-import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay440
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay444
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay469
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay470
@@ -67,6 +60,15 @@ import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay482
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay483
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay484
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.Replay485
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.DualBatch153
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.DualBatch159
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.DualBatch160
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.DualBatch161
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.DualBatch170
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.DualBatch174
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.DualBatch182
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.DualBatch186
+import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.DualBatch190
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.DualBatch000
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.DualBatch001
 import FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_1133020.DualBatch002
@@ -481,12 +483,7 @@ private theorem checkedComparison : StrictOnBlock .g10Sharp checkedRoot :=
     true), (6, true), (4, false), (2, true), (3, true), (1, false), (4, false), (5, false), (2, true), (1,
     false), (3, true), (6, true), (4, false), (2, false), (6, true), (6, true), (6, true), (0, false), (1,
     false), (5, false), (6, true), (2, true), (4, false), (6, true), (3, true), (1, false), (5, false)]) 2
-    DualReplacement.cert19 DualReplacement.cert31) DualReplacement.cert101) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false),
-    (5, false), (4, false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false), (6, false), (5,
-    false), (0, false), (5, false), (6, true), (6, true), (4, false), (2, true), (3, true), (1, false), (4,
-    false), (5, false), (2, true), (1, false), (3, true), (6, true), (4, false), (2, false), (6, true), (6,
-    true), (6, true), (0, false), (1, false), (5, false), (6, true), (2, true), (4, false), (6, true), (3,
-    true), (1, true)]) 4 part972 part973)))) DualReplacement.cert54))) part1008)
+    DualReplacement.cert19 DualReplacement.cert31) DualReplacement.cert101) DualReplacement.cert170))) DualReplacement.cert54))) part1008)
     part1009) DualReplacement.cert34))))
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5, false), (4, false), (3, true), (3,
     true), (3, true), (2, false), (0, false), (1, false), (6, false), (5, false), (0, false), (5, false), (6,
@@ -976,23 +973,7 @@ private theorem checkedComparison : StrictOnBlock .g10Sharp checkedRoot :=
     false), (2, true), (1, false), (3, true), (4, false), (4, false), (2, true), (1, false), (5, false), (6,
     false), (3, true), (0, false), (4, false), (2, false), (6, false), (1, false), (5, false), (6, false), (2,
     true), (4, false), (3, true), (1, false), (6, true), (0, false), (2, false), (5, false), (4, false), (6,
-    false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5, false), (4, false), (3,
-    true), (3, true), (3, true), (2, false), (0, false), (1, false), (6, true), (5, false), (0, false), (6,
-    false), (5, false), (2, true), (1, false), (3, true), (4, false), (4, false), (2, true), (1, false), (5,
-    false), (6, false), (3, true), (0, false), (4, false), (2, false), (6, false), (1, false), (5, false), (6,
-    false), (2, true), (4, false), (3, true), (1, false), (6, true), (0, false), (2, false), (5, false), (4,
-    false), (6, false), (2, false)]) 3 part5652 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1,
-    false), (5, false), (4, false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false), (6,
-    true), (5, false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4,
-    false), (2, true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, false), (6,
-    false), (1, false), (5, false), (6, false), (2, true), (4, false), (3, true), (1, false), (6, true), (0,
-    false), (2, false), (5, false), (4, false), (6, false), (2, false), (3, true)]) 1 part5653
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5, false), (4, false), (3, true), (3,
-    true), (3, true), (2, false), (0, false), (1, false), (6, true), (5, false), (0, false), (6, false), (5,
-    false), (2, true), (1, false), (3, true), (4, false), (4, false), (2, true), (1, false), (5, false), (6,
-    false), (3, true), (0, false), (4, false), (2, false), (6, false), (1, false), (5, false), (6, false), (2,
-    true), (4, false), (3, true), (1, false), (6, true), (0, false), (2, false), (5, false), (4, false), (6,
-    false), (2, false), (3, true), (1, true)]) 4 part5654 part5655))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
+    false)]) 2 DualReplacement.cert161 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
     (b := boxAt [(1, false), (5, false), (4, false), (3, true), (3, true), (3, true), (2, false), (0, false),
     (1, false), (6, true), (5, false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4,
     false), (4, false), (2, true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2,
@@ -1030,22 +1011,7 @@ private theorem checkedComparison : StrictOnBlock .g10Sharp checkedRoot :=
     false), (2, true), (1, false), (3, true), (4, false), (4, false), (2, true), (1, false), (5, false), (6,
     false), (3, true), (0, false), (4, false), (2, false), (6, false), (1, false), (5, false), (6, false), (2,
     true), (4, false), (3, true), (1, false), (6, true), (0, false), (2, true), (5, false), (4, false)]) 2
-    DualReplacement.cert128 DualReplacement.cert118) DualReplacement.cert69) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5,
-    false), (4, false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false), (6, true), (5,
-    false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4, false), (2,
-    true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, false), (6, false), (1,
-    false), (5, false), (6, false), (2, true), (4, false), (3, true), (1, false), (6, true), (0, false), (2,
-    true), (5, true)]) 4 part5718 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5,
-    false), (4, false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false), (6, true), (5,
-    false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4, false), (2,
-    true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, false), (6, false), (1,
-    false), (5, false), (6, false), (2, true), (4, false), (3, true), (1, false), (6, true), (0, false), (2,
-    true), (5, true), (4, true)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5,
-    false), (4, false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false), (6, true), (5,
-    false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4, false), (2,
-    true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, false), (6, false), (1,
-    false), (5, false), (6, false), (2, true), (4, false), (3, true), (1, false), (6, true), (0, false), (2,
-    true), (5, true), (4, true), (5, false)]) 6 part5719 part5720) part5721))))
+    DualReplacement.cert128 DualReplacement.cert118) DualReplacement.cert69) DualReplacement.cert153))
     DualReplacement.cert17)) DualReplacement.cert102))
     DualReplacement.cert14)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5, false), (4,
     false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false), (6, true), (5, false), (0,
@@ -1124,12 +1090,7 @@ private theorem checkedComparison : StrictOnBlock .g10Sharp checkedRoot :=
     true), (5, false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4,
     false), (2, true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, false), (6,
     false), (1, false), (5, false), (6, true), (2, false), (4, false), (0, false), (3, true), (1, false), (5,
-    false), (2, true), (6, true)]) 4 part6045 part6046))) DualReplacement.cert94) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1,
-    false), (5, false), (4, false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false), (6,
-    true), (5, false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4,
-    false), (2, true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, false), (6,
-    false), (1, false), (5, false), (6, true), (2, false), (4, false), (0, false), (3, true), (1, true)]) 4
-    part6057 part6058))) DualReplacement.cert38) DualReplacement.cert45)
+    false), (2, true), (6, true)]) 4 part6045 part6046))) DualReplacement.cert94) DualReplacement.cert182)) DualReplacement.cert38) DualReplacement.cert45)
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5, false), (4, false), (3, true), (3,
     true), (3, true), (2, false), (0, false), (1, false), (6, true), (5, false), (0, false), (6, false), (5,
     false), (2, true), (1, false), (3, true), (4, false), (4, false), (2, true), (1, false), (5, false), (6,
@@ -1197,12 +1158,7 @@ private theorem checkedComparison : StrictOnBlock .g10Sharp checkedRoot :=
     false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4, false), (2,
     true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, false), (6, false), (1,
     false), (5, false), (6, true), (2, true), (4, false), (3, true), (0, false), (1, false), (5, false), (6,
-    true), (2, true)]) 4 part6154 part6155))) DualReplacement.cert106) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5,
-    false), (4, false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false), (6, true), (5,
-    false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4, false), (2,
-    true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, false), (6, false), (1,
-    false), (5, false), (6, true), (2, true), (4, false), (3, true), (0, false), (1, true)]) 4 part6164
-    part6165)) DualReplacement.cert36))
+    true), (2, true)]) 4 part6154 part6155))) DualReplacement.cert106) DualReplacement.cert186) DualReplacement.cert36))
     DualReplacement.cert50))) DualReplacement.cert141) part6244)
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5, false), (4, false), (3, true), (3,
     true), (3, true), (2, false), (0, false), (1, false), (6, true), (5, false), (0, false), (6, false), (5,
@@ -1430,16 +1386,7 @@ private theorem checkedComparison : StrictOnBlock .g10Sharp checkedRoot :=
     DualReplacement.cert47
     DualReplacement.cert25)
     DualReplacement.cert33)
-    DualReplacement.cert92) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5, false), (4,
-    false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false), (6, true), (5, false), (0,
-    false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4, false), (2, true), (1,
-    false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, true), (6, false), (1, false), (5,
-    false), (6, false), (2, false), (4, false), (3, true), (6, true), (1, true)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5, false), (4, false), (3, true), (3,
-    true), (3, true), (2, false), (0, false), (1, false), (6, true), (5, false), (0, false), (6, false), (5,
-    false), (2, true), (1, false), (3, true), (4, false), (4, false), (2, true), (1, false), (5, false), (6,
-    false), (3, true), (0, false), (4, false), (2, true), (6, false), (1, false), (5, false), (6, false), (2,
-    false), (4, false), (3, true), (6, true), (1, true), (5, false)]) 4 part6732 part6733) part6734))))
+    DualReplacement.cert92) DualReplacement.cert160)))
     DualReplacement.cert42) DualReplacement.cert49)
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5, false), (4, false), (3, true), (3,
     true), (3, true), (2, false), (0, false), (1, false), (6, true), (5, false), (0, false), (6, false), (5,
@@ -1718,33 +1665,11 @@ private theorem checkedComparison : StrictOnBlock .g10Sharp checkedRoot :=
     DualReplacement.cert113)
     DualReplacement.cert62))
     DualReplacement.cert111)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5, false), (4, false), (3, true), (3,
-    true), (3, true), (2, false), (0, false), (1, false), (6, true), (5, false), (0, false), (6, false), (5,
-    false), (2, true), (1, false), (3, true), (4, false), (4, false), (2, true), (1, false), (5, false), (6,
-    false), (3, true), (0, false), (4, false), (2, true), (6, true), (1, false), (5, false), (2, true), (6,
-    false), (3, true), (4, false), (1, true)]) 0 part7143 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(1, false), (5, false), (4, false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false),
-    (6, true), (5, false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4,
-    false), (2, true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, true), (6,
-    true), (1, false), (5, false), (2, true), (6, false), (3, true), (4, false), (1, true), (0, true)]) 2
-    part7144 part7145))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5, false), (4,
-    false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false), (6, true), (5, false), (0,
-    false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4, false), (2, true), (1,
-    false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, true), (6, true), (1, false), (5,
-    false), (2, true), (6, false), (3, true), (4, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(1, false), (5, false), (4, false), (3, true), (3, true), (3, true), (2, false), (0, false), (1,
-    false), (6, true), (5, false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4,
-    false), (4, false), (2, true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2,
-    true), (6, true), (1, false), (5, false), (2, true), (6, false), (3, true), (4, true), (1, false)]) 5
-    part7146 part7147) part7148))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5,
+    DualReplacement.cert159) DualReplacement.cert174)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5,
     false), (4, false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false), (6, true), (5,
     false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4, false), (2,
     true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, true), (6, true), (1,
-    false), (5, false), (2, true), (6, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1,
-    false), (5, false), (4, false), (3, true), (3, true), (3, true), (2, false), (0, false), (1, false), (6,
-    true), (5, false), (0, false), (6, false), (5, false), (2, true), (1, false), (3, true), (4, false), (4,
-    false), (2, true), (1, false), (5, false), (6, false), (3, true), (0, false), (4, false), (2, true), (6,
-    true), (1, false), (5, false), (2, true), (6, true), (3, false)]) 3 part7149 part7150)
+    false), (5, false), (2, true), (6, true)]) 3 DualReplacement.cert190
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(1, false), (5, false), (4, false), (3, true), (3,
     true), (3, true), (2, false), (0, false), (1, false), (6, true), (5, false), (0, false), (6, false), (5,
     false), (2, true), (1, false), (3, true), (4, false), (4, false), (2, true), (1, false), (5, false), (6,

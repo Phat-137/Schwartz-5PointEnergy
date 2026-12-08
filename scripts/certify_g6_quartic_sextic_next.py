@@ -131,7 +131,7 @@ def download(entry):
 def preserve(plan, output):
     module=module_name(plan)
     for archive in plan["archives"]:
-        expected={f"{module}.{module}" for module in archive["modules"]}
+        expected={f"{module}.{name}" for name in archive["modules"]}
         contents=verify_archive(download(archive),ROOT,expected,allow_legacy=True)
         for module in expected:
             stem=LIB/Path(*module.split("."))

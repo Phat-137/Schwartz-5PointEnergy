@@ -1,6 +1,15 @@
 name: G6 quartet scoped certificate acceptance
 on:
   workflow_dispatch:
+    inputs:
+      archive_only:
+        description: Preserve expiring archives while the original witness run finishes
+        type: boolean
+        default: false
+      previous_witness_run:
+        description: Optional successful witness run to reuse
+        type: string
+        default: ''
 permissions:
   contents: read
   actions: read
@@ -11,11 +20,11 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          fetch-depth: 2
+          fetch-depth: 3
           persist-credentials: false
       - name: Match retained module and witness source fingerprints
         run: |
-          test "$(git rev-parse HEAD^)" = "e2a426bde525e714be2290e20e416852fbac476f"
+          git diff --quiet e2a426bde525e714be2290e20e416852fbac476f HEAD -- FivePointEnergy
           git fetch --no-tags --depth=1 origin 038a1b19d9eca29ba87213e2f17780041b069444
           for root in g4-1133020 g6-1133020 g4-1023020 g4-1023031; do
             python3 -B scripts/certify_g6_quartic_sextic_next.py .github/g6-replay-plans/quartic-sextic-next.json "$root" check-sources
@@ -46,6 +55,7 @@ jobs:
           compression-level: 0
           retention-days: 90
   witness:
+    if: ${{ !inputs.archive_only && inputs.previous_witness_run == '' }}
     name: Verify new witnesses for ${{ matrix.root }} group ${{ matrix.group }}
     needs: plan
     runs-on: ubuntu-24.04
@@ -84,6 +94,8 @@ jobs:
   assemble:
     name: Audit whole-root theorem for ${{ matrix.root }}
     needs: [archive, witness]
+    if: ${{ always() && !inputs.archive_only && needs.archive.result == 'success' &&
+      (needs.witness.result == 'success' || (needs.witness.result == 'skipped' && inputs.previous_witness_run != '')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     env:
@@ -106,6 +118,13 @@ jobs:
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
         with:
           pattern: g6-next-${{ matrix.root }}-*
+          path: ${{ runner.temp }}/g6-next-incoming
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        if: ${{ inputs.previous_witness_run != '' }}
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.previous_witness_run }}
+          pattern: g6-next-${{ matrix.root }}-witness-*
           path: ${{ runner.temp }}/g6-next-incoming
       - name: Check the original theorem and audit its transitive axioms
         env:

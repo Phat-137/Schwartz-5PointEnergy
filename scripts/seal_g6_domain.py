@@ -66,12 +66,13 @@ def seal(task, legacy, updates, output, check_only):
     if set(targets) - set(modules):
         raise ValueError("Some current theorem source modules are missing")
     required = guarded_modules(root, modules)
+    direct = final.replay_dependents(modules, required, imports)
 
-    new = {module for module in modules
+    new = {module for module in direct
            if certificate_module(module) and any(module_scope(stem, module) for stem in updates)}
     sliced = {assembly.BATCH + match[1] for row in legacy_rows(legacy)
               if (match := re.fullmatch(r"shard-\w+-slice-(\w+)-[0-9]+", row["name"]))}
-    legacy_scope = {m for m in modules if certificate_module(m)} - new - sliced - {m + ".Data" for m in sliced}
+    legacy_scope = {m for m in direct if certificate_module(m)} - new - sliced - {m + ".Data" for m in sliced}
     needed_old = required - new
     if needed_old - legacy_scope:
         raise ValueError(f"Guarded proof classified as a lightweight layer: {sorted(needed_old - legacy_scope)}")
@@ -88,10 +89,6 @@ def seal(task, legacy, updates, output, check_only):
         raise ValueError(f"Approved archives missing {len(missing)} guarded proof modules: {missing[:20]}")
     os.environ.pop("GH_TOKEN", None)
 
-    direct = required | restored
-    for module in modules:
-        if any(d in direct for d in imports(module)):
-            direct.add(module)
     support = set(modules) - direct
     ends = support - {dep for m in support for dep in imports(m)}
     assembly.lake("build", *(f"+{module}:olean" for module in sorted(ends)))

@@ -144,21 +144,26 @@ def changed_modules(modules, imports, baseline):
     return changed
 
 
+def replay_dependents(modules, required, imports):
+    dependent = set(required)
+    for module in modules:
+        if any(dep in dependent for dep in imports(module)):
+            dependent.add(module)
+    return dependent
+
+
 def build_from_archives(modules, required, plan, imports, changed):
     fresh = required & changed
     # A sealed domain can contain reassembled Data/root modules whose imports were
     # made explicit to match independently compiled Replay shards.
-    optional = {module for module in modules if certificate_module(module)} - changed
+    direct = replay_dependents(modules, required, imports)
+    optional = {module for module in direct if certificate_module(module)} - changed
     restored = restore_inputs(plan, (required - fresh) | optional)
     missing = sorted(required - fresh - restored)
     if missing:
         raise ValueError(f"Missing {len(missing)} archived numerical modules. First 20: {missing[:20]}")
     os.environ.pop("GH_TOKEN", None)
     # Lake must not traverse a restored proof's dependencies or re-elaborate it.
-    direct = required | restored
-    for module in modules:
-        if any(dep in direct for dep in imports(module)):
-            direct.add(module)
     support = set(modules) - direct
     ends = support - {dep for mod in support for dep in imports(mod)}
     if ends:

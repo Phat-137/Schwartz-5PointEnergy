@@ -1,0 +1,574 @@
+{
+  "proof": "59e16368ad7f1bcbfb4dd080d356ad37311d27a8",
+  "roots": {
+    "1133020": {
+      "historicalSeconds": 25870.1,
+      "groups": {
+        "cubic-1133020-01": {
+          "modules": [
+            "Replay19",
+            "Replay107",
+            "Replay119",
+            "Replay30",
+            "Replay51",
+            "Replay41",
+            "Replay106",
+            "Replay109",
+            "Replay110",
+            "Replay112",
+            "Replay37",
+            "Replay39",
+            "Replay43",
+            "DualBatch000",
+            "Replay250"
+          ],
+          "estimatedSeconds": 1773
+        },
+        "cubic-1133020-02": {
+          "modules": [
+            "Replay38",
+            "Replay47",
+            "Replay01",
+            "Replay143",
+            "Replay15",
+            "Replay54",
+            "Replay152",
+            "Replay53",
+            "Replay05",
+            "Replay121",
+            "Replay194",
+            "Replay22",
+            "Replay32",
+            "Replay129"
+          ],
+          "estimatedSeconds": 1765
+        },
+        "cubic-1133020-03": {
+          "modules": [
+            "Replay151",
+            "Replay20",
+            "Replay21",
+            "Replay229",
+            "Replay45",
+            "Replay100",
+            "Replay114",
+            "Replay187",
+            "Replay238",
+            "Replay31",
+            "Replay58",
+            "Replay153",
+            "Replay16",
+            "Replay36",
+            "DualBatch001"
+          ],
+          "estimatedSeconds": 1769
+        },
+        "cubic-1133020-04": {
+          "modules": [
+            "Replay48",
+            "Replay55",
+            "Replay79",
+            "Replay123",
+            "Replay07",
+            "Replay122",
+            "Replay130",
+            "Replay34",
+            "Replay44",
+            "Replay50",
+            "Replay76",
+            "Replay125",
+            "Replay128",
+            "Replay247",
+            "Replay249"
+          ],
+          "estimatedSeconds": 1791
+        },
+        "cubic-1133020-05": {
+          "modules": [
+            "Replay62",
+            "Replay77",
+            "Replay102",
+            "Replay108",
+            "Replay115",
+            "Replay142",
+            "Replay233",
+            "Replay42",
+            "Replay52",
+            "Replay117",
+            "Replay127",
+            "Replay14",
+            "Replay173",
+            "Replay24",
+            "Replay28",
+            "DualBatch002"
+          ],
+          "estimatedSeconds": 1796
+        },
+        "cubic-1133020-06": {
+          "modules": [
+            "Replay29",
+            "Replay35",
+            "Replay75",
+            "Replay78",
+            "Replay02",
+            "Replay04",
+            "Replay06",
+            "Replay118",
+            "Replay126",
+            "Replay131",
+            "Replay174",
+            "Replay18",
+            "Replay26",
+            "Replay49",
+            "Replay00",
+            "DualBatch003"
+          ],
+          "estimatedSeconds": 1773
+        },
+        "cubic-1133020-07": {
+          "modules": [
+            "Replay03",
+            "Replay116",
+            "Replay134",
+            "Replay175",
+            "Replay193",
+            "Replay248",
+            "Replay80",
+            "Replay88",
+            "Replay105",
+            "Replay111",
+            "Replay141",
+            "Replay160",
+            "Replay17",
+            "Replay46",
+            "Replay87",
+            "Replay184"
+          ],
+          "estimatedSeconds": 1800
+        },
+        "cubic-1133020-08": {
+          "modules": [
+            "Replay13",
+            "Replay161",
+            "Replay27",
+            "Replay57",
+            "Replay96",
+            "Replay135",
+            "Replay150",
+            "Replay190",
+            "Replay23",
+            "Replay25",
+            "Replay68",
+            "Replay70",
+            "Replay132",
+            "Replay162",
+            "Replay164",
+            "Replay188"
+          ],
+          "estimatedSeconds": 1773
+        },
+        "cubic-1133020-09": {
+          "modules": [
+            "Replay101",
+            "Replay124",
+            "Replay198",
+            "Replay204",
+            "Replay246",
+            "Replay74",
+            "Replay86",
+            "Replay89",
+            "Replay104",
+            "Replay08",
+            "Replay113",
+            "Replay133",
+            "Replay181",
+            "Replay192",
+            "Replay11",
+            "Replay149",
+            "Replay99"
+          ],
+          "estimatedSeconds": 1798
+        },
+        "cubic-1133020-10": {
+          "modules": [
+            "Replay183",
+            "Replay186",
+            "Replay197",
+            "Replay202",
+            "Replay203",
+            "Replay12",
+            "Replay189",
+            "Replay64",
+            "Replay103",
+            "Replay185",
+            "Replay163",
+            "Replay244",
+            "Replay63",
+            "Replay239",
+            "Replay67",
+            "Replay180",
+            "Replay95",
+            "DualBatch004"
+          ],
+          "estimatedSeconds": 1782
+        },
+        "cubic-1133020-11": {
+          "modules": [
+            "Replay65",
+            "Replay73",
+            "Replay91",
+            "Replay97",
+            "Replay66",
+            "Replay98",
+            "Replay182",
+            "Replay245",
+            "Replay179",
+            "Replay94",
+            "Replay176",
+            "DualBatch005",
+            "DualBatch006",
+            "DualBatch007",
+            "DualBatch008",
+            "DualBatch009",
+            "DualBatch010",
+            "DualBatch011",
+            "DualBatch012",
+            "DualBatch013",
+            "DualBatch014",
+            "DualBatch015",
+            "DualBatch016",
+            "DualBatch017",
+            "DualBatch018",
+            "DualBatch019",
+            "DualBatch020"
+          ],
+          "estimatedSeconds": 1759
+        },
+        "cubic-1133020-12": {
+          "modules": [
+            "DualBatch021",
+            "DualBatch022",
+            "DualBatch023",
+            "DualBatch024",
+            "DualBatch025"
+          ],
+          "estimatedSeconds": 225
+        }
+      }
+    },
+    "1023020": {
+      "historicalSeconds": 27534.8,
+      "groups": {
+        "cubic-1023020-01": {
+          "modules": [
+            "Replay143",
+            "Replay142",
+            "Replay50",
+            "Replay141",
+            "Replay132",
+            "Replay56",
+            "Replay151",
+            "Replay147",
+            "Replay59",
+            "Replay146",
+            "Replay41",
+            "Replay133",
+            "Replay148",
+            "DualBatch000",
+            "Replay292"
+          ],
+          "estimatedSeconds": 1780
+        },
+        "cubic-1023020-02": {
+          "modules": [
+            "Replay255",
+            "Replay124",
+            "Replay49",
+            "Replay128",
+            "Replay121",
+            "Replay140",
+            "Replay149",
+            "Replay29",
+            "Replay08",
+            "Replay09",
+            "Replay12",
+            "Replay122",
+            "Replay40",
+            "Replay07",
+            "Replay155"
+          ],
+          "estimatedSeconds": 1800
+        },
+        "cubic-1023020-03": {
+          "modules": [
+            "Replay138",
+            "Replay28",
+            "Replay257",
+            "Replay26",
+            "Replay36",
+            "Replay252",
+            "Replay30",
+            "Replay04",
+            "Replay154",
+            "Replay173",
+            "Replay177",
+            "Replay21",
+            "Replay23",
+            "Replay55",
+            "Replay120",
+            "DualBatch001"
+          ],
+          "estimatedSeconds": 1783
+        },
+        "cubic-1023020-04": {
+          "modules": [
+            "Replay123",
+            "Replay131",
+            "Replay61",
+            "Replay135",
+            "Replay14",
+            "Replay176",
+            "Replay256",
+            "Replay37",
+            "Replay161",
+            "Replay178",
+            "Replay42",
+            "Replay10",
+            "Replay134",
+            "Replay64",
+            "Replay136",
+            "Replay153"
+          ],
+          "estimatedSeconds": 1794
+        },
+        "cubic-1023020-05": {
+          "modules": [
+            "Replay24",
+            "Replay258",
+            "Replay27",
+            "Replay48",
+            "Replay57",
+            "Replay84",
+            "Replay86",
+            "Replay127",
+            "Replay13",
+            "Replay175",
+            "Replay187",
+            "Replay189",
+            "Replay20",
+            "Replay284",
+            "Replay43",
+            "Replay45",
+            "DualBatch002"
+          ],
+          "estimatedSeconds": 1780
+        },
+        "cubic-1023020-06": {
+          "modules": [
+            "Replay53",
+            "Replay88",
+            "Replay89",
+            "Replay01",
+            "Replay185",
+            "Replay285",
+            "Replay02",
+            "Replay05",
+            "Replay118",
+            "Replay145",
+            "Replay181",
+            "Replay225",
+            "Replay227",
+            "Replay231",
+            "Replay263",
+            "Replay280",
+            "Replay15"
+          ],
+          "estimatedSeconds": 1800
+        },
+        "cubic-1023020-07": {
+          "modules": [
+            "Replay46",
+            "Replay47",
+            "Replay116",
+            "Replay152",
+            "Replay17",
+            "Replay174",
+            "Replay186",
+            "Replay249",
+            "Replay291",
+            "Replay32",
+            "Replay78",
+            "Replay82",
+            "Replay00",
+            "Replay209",
+            "Replay223",
+            "Replay260",
+            "Replay288"
+          ],
+          "estimatedSeconds": 1782
+        },
+        "cubic-1023020-08": {
+          "modules": [
+            "Replay38",
+            "Replay63",
+            "Replay74",
+            "Replay80",
+            "Replay81",
+            "Replay129",
+            "Replay137",
+            "Replay180",
+            "Replay19",
+            "Replay210",
+            "Replay22",
+            "Replay248",
+            "Replay250",
+            "Replay254",
+            "Replay58",
+            "Replay68",
+            "Replay11",
+            "DualBatch003"
+          ],
+          "estimatedSeconds": 1800
+        },
+        "cubic-1023020-09": {
+          "modules": [
+            "Replay119",
+            "Replay126",
+            "Replay188",
+            "Replay205",
+            "Replay224",
+            "Replay25",
+            "Replay282",
+            "Replay44",
+            "Replay67",
+            "Replay93",
+            "Replay207",
+            "Replay232",
+            "Replay290",
+            "Replay39",
+            "Replay62",
+            "Replay69",
+            "Replay79",
+            "Replay113"
+          ],
+          "estimatedSeconds": 1800
+        },
+        "cubic-1023020-10": {
+          "modules": [
+            "Replay85",
+            "Replay18",
+            "Replay204",
+            "Replay275",
+            "Replay31",
+            "Replay34",
+            "Replay72",
+            "Replay159",
+            "Replay162",
+            "Replay259",
+            "Replay261",
+            "Replay281",
+            "Replay70",
+            "Replay117",
+            "Replay150",
+            "Replay16",
+            "Replay206",
+            "Replay228"
+          ],
+          "estimatedSeconds": 1774
+        },
+        "cubic-1023020-11": {
+          "modules": [
+            "Replay253",
+            "Replay33",
+            "Replay35",
+            "Replay76",
+            "Replay220",
+            "Replay283",
+            "Replay287",
+            "Replay75",
+            "Replay222",
+            "Replay229",
+            "Replay236",
+            "Replay286",
+            "Replay125",
+            "Replay208",
+            "Replay233",
+            "Replay251",
+            "Replay289",
+            "Replay54",
+            "Replay112"
+          ],
+          "estimatedSeconds": 1799
+        },
+        "cubic-1023020-12": {
+          "modules": [
+            "Replay60",
+            "Replay87",
+            "Replay91",
+            "Replay06",
+            "Replay215",
+            "Replay226",
+            "Replay279",
+            "Replay90",
+            "Replay213",
+            "Replay238",
+            "Replay243",
+            "Replay97",
+            "Replay214",
+            "Replay230",
+            "Replay77",
+            "Replay03",
+            "Replay221",
+            "Replay71",
+            "Replay92",
+            "DualBatch004"
+          ],
+          "estimatedSeconds": 1776
+        },
+        "cubic-1023020-13": {
+          "modules": [
+            "Replay160",
+            "Replay234",
+            "Replay246",
+            "Replay247",
+            "Replay235",
+            "Replay237",
+            "Replay244",
+            "Replay245",
+            "Replay211",
+            "Replay83",
+            "Replay212",
+            "Replay262",
+            "Replay242",
+            "Replay73",
+            "Replay94",
+            "Replay96",
+            "Replay98",
+            "Replay114",
+            "Replay115",
+            "Replay95",
+            "Replay241",
+            "DualBatch005"
+          ],
+          "estimatedSeconds": 1784
+        },
+        "cubic-1023020-14": {
+          "modules": [
+            "DualBatch006",
+            "DualBatch007",
+            "DualBatch008",
+            "DualBatch009",
+            "DualBatch010",
+            "DualBatch011",
+            "DualBatch012",
+            "DualBatch013",
+            "DualBatch014",
+            "DualBatch015",
+            "DualBatch016"
+          ],
+          "estimatedSeconds": 495
+        }
+      }
+    }
+  }
+}

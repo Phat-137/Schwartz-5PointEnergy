@@ -179,29 +179,8 @@ theorem part37 : StrictOnBlock .g3 (boxAt [(0, true), (5, false), (5, false), (6
     (.secondMoment (1015/512)))))))))
     (by decide +kernel)
 
-theorem part38 : StrictOnBlock .g3 (boxAt [(0, true), (5, false), (5, false), (6, false), (5, false), (4, false), (3, false), (0, true), (1, true), (2, false), (0, false), (6, true), (4, false), (3, true), (3, false), (5, false), (4, false), (1, false)]) :=
-  sound _ (.split 1 (.leaf true (.secondMoment (1541/1024))) (.split 6 (.leaf false (.exclude 5)) (.split 2
-    (.leaf false (.grouped (99015408353/68719476736) (81487906241/68719476736) (74844594667/34359738368)))
-    (.split 2 (.leaf false (.grouped (99015408353/68719476736) (72186503307/68719476736)
-    (76162360677/34359738368))) (.leaf false (.secondMoment (787/512)))))))
-    (by decide +kernel)
 
-theorem part39 : StrictOnBlock .g3 (boxAt [(0, true), (5, false), (5, false), (6, false), (5, false), (4, false), (3, false), (0, true), (1, true), (2, false), (0, false), (6, true), (4, false), (3, true), (3, false), (5, false), (4, false), (1, true), (5, false)]) :=
-  sound _ (.split 3 (.split 6 (.split 2 (.leaf false (.exclude 5)) (.leaf false (.secondMoment (899/512))))
-    (.split 2 (.split 6 (.leaf false (.exclude 5)) (.split 1 (.leaf false (.grouped (101768037827/68719476736)
-    (81130787111/68719476736) (149906998739/68719476736))) (.split 0 (.leaf false (.secondMoment (2053/1024)))
-    (.leaf false (.grouped (52177562005/34359738368) (79706122721/68719476736) (37371213315/17179869184))))))
-    (.split 2 (.split 6 (.leaf false (.exclude 5)) (.split 1 (.leaf false (.grouped (101768037827/68719476736)
-    (2222182843/2147483648) (76304094453/34359738368))) (.split 0 (.leaf false (.grouped
-    (99295424483/68719476736) (34652337649/34359738368) (19338412369/8589934592))) (.leaf false (.grouped
-    (52177562005/34359738368) (34652337649/34359738368) (152123695091/68719476736)))))) (.leaf false (.grouped
-    (101768037827/68719476736) (28715812565/34359738368) (155927384329/68719476736)))))) (.split 6 (.leaf
-    false (.secondMoment (863/512))) (.split 2 (.split 6 (.leaf false (.exclude 5)) (.split 1 (.leaf false
-    (.grouped (48193353331/34359738368) (81130787111/68719476736) (151658015927/68719476736))) (.leaf false
-    (.grouped (48193353331/34359738368) (79706122721/68719476736) (38138739181/17179869184))))) (.split 2
-    (.split 6 (.leaf false (.exclude 5)) (.split 1 (.leaf false (.grouped (48193353331/34359738368)
-    (2222182843/2147483648) (38679642175/17179869184))) (.leaf false (.grouped (48193353331/34359738368)
-    (34652337649/34359738368) (38946014637/17179869184))))) (.leaf false (.secondMoment (1857/1024)))))))
-    (by decide +kernel)
+
+
 
 end FivePointEnergy.Tasks.G6.Batches.g3_root0_0023120

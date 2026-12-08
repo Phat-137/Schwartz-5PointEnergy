@@ -65,6 +65,12 @@
       "id": 16141568828,
       "name": "g6-cubic-1133120-compact-root",
       "digest": "sha256:a67a54c9a01deac81e246bf2387abaa9224dc991661becc8483df4eae32d499b"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16156624352,
+      "name": "g6-cubic-1023131-preserved-root",
+      "digest": "sha256:586db965575324d619ad87343a9c19579c870d8098d26dae207dfafa826306b9"
     }
   ]
 }

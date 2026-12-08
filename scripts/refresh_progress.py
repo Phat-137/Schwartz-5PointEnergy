@@ -332,6 +332,8 @@ CUBIC_1133023_REUSE_COMMIT = "6af2568ea839b5647ba14b6d5ed501e2f79d3479"
 SAME_PATH_REUSE_COMMIT = "1e231cee56b8157a5acdfce4ff62f00bd1657ff2"
 DIRECT_ADOPTION_COMMITS = (CUBIC_REUSE_COMMIT, CUBIC_1133023_REUSE_COMMIT, SAME_PATH_REUSE_COMMIT)
 ADOPTED_PROOF_FILES = {
+    (372, 312): {f"{G6_BATCHES}/g5Flat_root0_1022031/"},
+    (372, 333): {f"{G6_BATCHES}/g5Flat_root0_1133120/"},
     (370, 121): {
         f"FivePointEnergy/Tasks/G2/Task_G2_3/PowerChecks/{name}.lean"
         for name in ("North2", "North3", "Pair03", "Pair12", "Pair23")

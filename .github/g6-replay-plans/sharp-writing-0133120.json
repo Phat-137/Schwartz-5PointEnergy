@@ -1,0 +1,97 @@
+{
+  "base": "9d1db7dd031942cc9bb30221fc08a37f79700770",
+  "product": "52226e5713cb585ef4779bc6658a9f572f945bbb",
+  "groups": {
+    "0133120-01": {
+      "root": "0133120",
+      "old_seconds": 280.77,
+      "estimated_minutes": 15,
+      "modules": [
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch002",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch005",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch008",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch015",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch017",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch018",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch019",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch020",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch021",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch027",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch031",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch034"
+      ]
+    },
+    "0133120-02": {
+      "root": "0133120",
+      "old_seconds": 279.62,
+      "estimated_minutes": 15,
+      "modules": [
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch003",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch007",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch009",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch010",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch013",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch014",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch038",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch039",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch040",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch041",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch043",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch047"
+      ]
+    },
+    "0133120-03": {
+      "root": "0133120",
+      "old_seconds": 280.09,
+      "estimated_minutes": 15,
+      "modules": [
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch004",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch024",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch025",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch026",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch028",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch030",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch032",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch035",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch036",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch042",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch044",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch046"
+      ]
+    },
+    "0133120-04": {
+      "root": "0133120",
+      "old_seconds": 280.74,
+      "estimated_minutes": 15,
+      "modules": [
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch000",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch001",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch006",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch011",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch012",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch016",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch022",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch023",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch029",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch033",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch037",
+        "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120.DualBatch045"
+      ]
+    }
+  },
+  "roots": {
+    "0133120": {
+      "target": "FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0133120",
+      "old_archives": [
+        {
+          "repository": "Phat-137/Schwartz-5PointEnergy",
+          "run": 47994780486,
+          "id": 16138014052,
+          "name": "g6-sharp-0133120-expanded-root",
+          "digest": "sha256:0ac2f8b25aef08cbc6617637867809eb507396e49f77940b8be61bf334746def",
+          "size_in_bytes": 134139660
+        }
+      ]
+    }
+  }
+}

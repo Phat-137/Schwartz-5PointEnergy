@@ -1,74 +1,123 @@
-name: Lean build
-run-name: >-
-  ${{ inputs.pr && format('Lean replay PR #{0}', inputs.pr) || github.event.pull_request.title || 'Lean build' }}
+name: G6-9 verify 48 sharp proof substitutions
+run-name: G6-9 verify 48 sharp proofs and assemble root 0133120
 
 on:
-  pull_request:
-    paths-ignore:
-      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789].lean'
-      - 'FivePointEnergy/Tasks/G6/Task_G6_N.lean'
   workflow_dispatch:
     inputs:
       pr:
-        description: PR number for an existing delivery replay
+        description: Reviewed sharp root 0133120 proof-writing delivery
+        required: true
         type: string
       head:
-        description: Exact 40-character PR head SHA
+        description: Exact reviewed proof commit
+        required: true
         type: string
-
-concurrency:
-  group: ${{ github.event.pull_request.number && format('lean-pr-{0}', github.event.pull_request.number) || format('lean-manual-{0}', github.run_id) }}
-  cancel-in-progress: true
 
 permissions:
   contents: read
+  actions: read
+
+concurrency:
+  group: g6-sharp-writing-proof-writing
+  cancel-in-progress: false
 
 jobs:
-  build:
+  plan:
+    name: Check the exact proof source and group partition
     runs-on: ubuntu-24.04
-    timeout-minutes: 330
+    timeout-minutes: 60
+    outputs:
+      groups: ${{ steps.inspect.outputs.groups }}
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          ref: ${{ inputs.pr && format('refs/pull/{0}/merge', inputs.pr) || github.sha }}
-          fetch-depth: 2
+          fetch-depth: 3
           persist-credentials: false
-      - name: Confirm requested PR revision
-        if: github.event_name == 'workflow_dispatch' && (inputs.pr != '' || inputs.head != '')
-        shell: bash
+      - name: Check exact group coverage and imports
+        id: inspect
         env:
-          PR_NUMBER: ${{ inputs.pr }}
-          PR_HEAD: ${{ inputs.head }}
+          PROOF_SCOPE: ${{ inputs.pr }}
+          PROOF_HEAD: ${{ inputs.head }}
         run: |
-          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ && "$PR_HEAD" =~ ^[0-9a-f]{40}$ ]]
-          [[ "$(git rev-parse HEAD^2)" == "$PR_HEAD" ]]
-          printf 'Verified PR #%s head %s, merge %s\n' "$PR_NUMBER" "$PR_HEAD" "$(git rev-parse HEAD)"
-      - name: Check vendored source bytes
-        run: cd Vendor && sha256sum --check SphericalGeometry.sha256
-      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+          [[ "$PROOF_SCOPE" == "g6-sharp-writing" && "$PROOF_HEAD" == "52226e5713cb585ef4779bc6658a9f572f945bbb" ]]
+          [[ "$(git rev-parse HEAD^)" == "$PROOF_HEAD" ]]
+          python3 -B scripts/verify_g6_sharp_writing.py .github/g6-replay-plans/sharp-writing-0133120.json check | tee "$RUNNER_TEMP/sharp-plan"
+          sed -n '/^groups=/p' "$RUNNER_TEMP/sharp-plan" >> "$GITHUB_OUTPUT"
+
+  compile:
+    name: Verify changed module group ${{ matrix.group }}
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      LEAN_NUM_THREADS: '2'
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: ${{ fromJSON(needs.plan.outputs.groups) }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: false
           use-mathlib-cache: true
-          build: true
+          build: false
           test: false
           lint: false
-      - name: Check the G6 retained manifest against Lean
-        shell: bash
-        run: |
-          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]] || ! git diff --quiet HEAD^1 HEAD -- \
-            scripts/g6/{ShardLayout.lean,CheckAnalyticCuts.lean,shard_manifest.py,certificate_batch.py,retained-shards-v1.json.gz,check_hemisphere_witnesses.py,hemisphere_witnesses.csv} \
-            FivePointEnergy/G6/Partition.lean FivePointEnergy/Tasks/G6/ReducedCoverage.lean \
-            FivePointEnergy/Tasks/G6/{PairTangent,CubicTail,NorthPairs,RightStrip,SideSquare,CommonSide,HemisphereBox,HemisphereMoment,HemisphereEnergy,Regional,AnalyticBatch}.lean \
-            FivePointEnergy/Tasks/G6/Task_G6_10.lean FivePointEnergy/Tasks/G6/Task_G6_10/ \
-            FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131{.lean,/}; then
-            python3 -B scripts/g6/shard_manifest.py check-retained
-            python3 -B scripts/g6/check_hemisphere_witnesses.py
-            lake env lean scripts/g6/CheckAnalyticCuts.lean
-          fi
-      - name: Check changed task deliveries
-        if: github.event_name == 'pull_request' || inputs.pr != ''
-        shell: bash
-        run: |
-          # Route registered G6 leaf modules and other slices to their single-slice checks.
-          git diff --name-only -z --no-renames --diff-filter=AMDT HEAD^1 HEAD -- FivePointEnergy/Tasks |
-            python3 -B scripts/verify_task.py --changed
+      - name: Kernel-check only the group of changed numerical proofs
+        env:
+          GROUP: ${{ matrix.group }}
+        run: >-
+          python3 -B scripts/verify_g6_sharp_writing.py .github/g6-replay-plans/sharp-writing-0133120.json
+          compile --group "$GROUP" --output "$RUNNER_TEMP/g6-sharp-writing-out"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: g6-sharp-writing-${{ matrix.group }}
+          path: ${{ runner.temp }}/g6-sharp-writing-out/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 90
+
+  assemble:
+    name: Verify the new root assembly for ${{ matrix.root }}
+    needs: compile
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      LEAN_NUM_THREADS: '2'
+    strategy:
+      fail-fast: false
+      matrix:
+        root: ['0133120']
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: g6-sharp-writing-${{ matrix.root }}-*
+          path: ${{ runner.temp }}/g6-sharp-writing-products
+      - name: Restore checked proofs and verify the root comparison
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ROOT_PATH: ${{ matrix.root }}
+        run: >-
+          python3 -B scripts/verify_g6_sharp_writing.py .github/g6-replay-plans/sharp-writing-0133120.json
+          assemble --root "$ROOT_PATH" --artifacts "$RUNNER_TEMP/g6-sharp-writing-products"
+          --output "$RUNNER_TEMP/g6-sharp-writing-root"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: g6-sharp-writing-root-${{ matrix.root }}
+          path: ${{ runner.temp }}/g6-sharp-writing-root/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 90

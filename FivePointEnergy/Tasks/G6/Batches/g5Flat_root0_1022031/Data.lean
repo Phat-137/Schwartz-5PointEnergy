@@ -1,8 +1,118 @@
 module
 
 public import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Base
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay00
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay02
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay04
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay05
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay06
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay07
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay08
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay09
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay10
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay11
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay12
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay13
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay14
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay15
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay16
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay17
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay18
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay19
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay20
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay22
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay23
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay25
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay26
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay27
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay28
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay29
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay31
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay32
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay33
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay34
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay35
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay36
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay37
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay38
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay40
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay41
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay42
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay43
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay44
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay45
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay46
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay47
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay48
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay49
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay53
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay54
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay55
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay56
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay57
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay58
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay59
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay60
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay61
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay65
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay69
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay88
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay91
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay92
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay93
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay100
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay102
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay103
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay104
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay105
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay106
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay107
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay108
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay109
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay110
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay111
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay112
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay113
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay114
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay115
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay116
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay117
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay118
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay119
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay120
 import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay121
 import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.Replay122
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch000
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch001
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch002
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch003
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch004
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch005
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch006
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch007
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch008
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch009
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch010
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch011
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch012
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch013
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch014
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch015
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch017
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch020
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch021
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch026
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch029
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch031
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch036
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch038
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch046
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch047
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch055
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch068
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch074
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch077
+import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_1022031.DualBatch079
 
 /-! Generated by `scripts/g6/certificate_g5flat_grouped_below.py`. -/
 
@@ -54,57 +164,7 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6, false), (0, true), (6,
     true), (4, true), (4, true), (2, true), (5, false)]) 1 part12 part13) part14))))))
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, false), (6, true)]) 4 part15 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false),
-    (6, true), (4, true)]) 4 part16 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6, true), (4, true), (4,
-    true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0,
-    false), (3, false), (2, false), (5, false), (0, false), (6, true), (4, true), (4, true), (2, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, false), (6, true), (4, true), (4, true), (2, false), (3, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, false), (6, true), (4, true), (4, true), (2, false), (3, false), (6,
-    false)]) 5 part17 part18) part19) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6, true), (4, true), (4,
-    true), (2, false), (3, true)]) 0 part20 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6, true), (4, true),
-    (4, true), (2, false), (3, true), (0, true)]) 1 part21 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6,
-    true), (4, true), (4, true), (2, false), (3, true), (0, true), (1, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, false), (6, true), (4, true), (4, true), (2, false), (3, true), (0,
-    true), (1, true), (6, false)]) 5 part22 part23) part24)))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6,
-    true), (4, true), (4, true), (2, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6, true), (4,
-    true), (4, true), (2, true), (0, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6, true), (4,
-    true), (4, true), (2, true), (0, false), (6, false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6,
-    true), (4, true), (4, true), (2, true), (0, false), (6, false), (3, false)]) 5 part25 part26)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, false), (6, true), (4, true), (4, true), (2, true), (0, false), (6,
-    false), (3, true)]) 5 part27 part28)) part29) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6, true), (4,
-    true), (4, true), (2, true), (0, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6, true), (4,
-    true), (4, true), (2, true), (0, true), (6, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6,
-    true), (4, true), (4, true), (2, true), (0, true), (6, false), (5, false)]) 1 part30
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, false), (6, true), (4, true), (4, true), (2, true), (0, true), (6,
-    false), (5, false), (1, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false), (6, true), (4, true), (4,
-    true), (2, true), (0, true), (6, false), (5, false), (1, true), (3, false)]) 4 part31
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, false), (6, true), (4, true), (4, true), (2, true), (0, true), (6,
-    false), (5, false), (1, true), (3, false), (4, true)]) 6 part32 part33))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, false), (6, true), (4, true), (4, true), (2, true), (0, true), (6,
-    false), (5, false), (1, true), (3, true)]) 2 part34 part35))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b
-    := boxAt [(3, false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, false),
-    (6, true), (4, true), (4, true), (2, true), (0, true), (6, false), (5, true)]) 3 part36 part37))
-    part38)))))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0,
+    false), (2, false), (5, false), (0, false), (6, true)]) 4 part15 DualReplacement.cert14)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0,
     false), (3, false), (2, false), (5, false), (0, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
     boxAt [(3, false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, true), (6,
     false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0,
@@ -131,70 +191,7 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     false), (2, false), (5, false), (0, true), (6, false), (5, true), (6, true), (4, true), (4, true), (3,
     true)]) 3 part50 part51)))))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
     false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, true), (6, true)]) 4 part52
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true)]) 4 part53
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, false), (1, false)]) 0
-    part54 part55) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false),
-    (0, false), (3, false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, false), (1,
-    true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0,
-    false), (3, false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, false), (1,
-    true), (3, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    false), (0, false), (3, false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2,
-    false), (1, true), (3, false), (5, false)]) 6 part56 part57) part58)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, false), (1, true), (3,
-    true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0,
-    false), (3, false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, false), (1,
-    true), (3, true), (0, false)]) 2 part59 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, true), (6, true), (4, true), (4,
-    true), (2, false), (1, true), (3, true), (0, false), (2, true)]) 6 part60 part61))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, false), (1, true), (3,
-    true), (0, true)]) 2 part62 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, false), (0, false), (3, false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2,
-    false), (1, true), (3, true), (0, true), (2, true)]) 6 part63 part64)))))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, true)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, true), (1, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, true), (1, false), (6,
-    false)]) 5 part65 part66) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, false), (0, false), (3, false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2,
-    true), (1, false), (6, true)]) 5 part67 part68)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, true), (6, true), (4,
-    true), (4, true), (2, true), (1, true)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, true), (6, true), (4,
-    true), (4, true), (2, true), (1, true), (5, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, true), (6,
-    true), (4, true), (4, true), (2, true), (1, true), (5, false), (6, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, true), (1, true), (5,
-    false), (6, false), (0, false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, true), (6, true), (4, true), (4,
-    true), (2, true), (1, true), (5, false), (6, false), (0, false), (3, false)]) 5 part69 part70)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, true), (1, true), (5,
-    false), (6, false), (0, false), (3, true)]) 2 part71 part72)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b
-    := boxAt [(3, false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, true), (6,
-    true), (4, true), (4, true), (2, true), (1, true), (5, false), (6, false), (0, true)]) 3 part73
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, true), (1, true), (5,
-    false), (6, false), (0, true), (3, true)]) 2 part74 part75))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b
-    := boxAt [(3, false), (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, true), (6,
-    true), (4, true), (4, true), (2, true), (1, true), (5, false), (6, true)]) 0 part76 part77))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
-    false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, true), (1, true), (5,
-    true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0,
-    false), (3, false), (2, false), (5, false), (0, true), (6, true), (4, true), (4, true), (2, true), (1,
-    true), (5, true), (6, false)]) 3 part78 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, false), (0, false), (3, false), (2, false), (5, false), (0, true), (6, true), (4, true), (4,
-    true), (2, true), (1, true), (5, true), (6, false), (3, true)]) 3 part79 part80)) part81))))))))
+    DualReplacement.cert9)))
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, false), (0, false), (3,
     false), (2, false), (5, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
     false), (1, false), (0, false), (3, false), (2, false), (5, true), (6, false)]) 5
@@ -862,89 +859,7 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
     false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, false), (0,
     true), (4, true), (5, false), (4, true)]) 5 part374 part375)) part376)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, true)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, true), (0,
-    false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    false), (5, false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3,
-    true), (0, false), (0, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0, true), (5, false), (6,
-    true), (4, true), (3, true), (0, false), (0, false), (4, false)]) 1 part377
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, true), (0,
-    false), (0, false), (4, false), (1, true)]) 2 part378 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0, true),
-    (5, false), (6, true), (4, true), (3, true), (0, false), (0, false), (4, false), (1, true), (2, true)]) 2
-    part379 part380))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, false), (5, false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4,
-    true), (3, true), (0, false), (0, false), (4, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0,
-    true), (5, false), (6, true), (4, true), (3, true), (0, false), (0, false), (4, true), (2, false)]) 1
-    part381 part382) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true),
-    (2, false), (5, false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3,
-    true), (0, false), (0, false), (4, true), (2, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0,
-    true), (5, false), (6, true), (4, true), (3, true), (0, false), (0, false), (4, true), (2, true), (1,
-    false)]) 3 part383 part384) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4,
-    true), (3, true), (0, false), (0, false), (4, true), (2, true), (1, true)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, true), (0,
-    false), (0, false), (4, true), (2, true), (1, true), (3, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, true), (0,
-    false), (0, false), (4, true), (2, true), (1, true), (3, false), (5, false)]) 4 part385 part386)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, true), (0,
-    false), (0, false), (4, true), (2, true), (1, true), (3, false), (5, true)]) 4 part387 part388)) part389))))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, true), (0,
-    false), (0, true)]) 4 part390 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0, true), (5, false), (6,
-    true), (4, true), (3, true), (0, false), (0, true), (4, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, false),
-    (0, true), (5, false), (6, true), (4, true), (3, true), (0, false), (0, true), (4, true), (2, false)]) 1
-    part391 part392) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true),
-    (2, false), (5, false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3,
-    true), (0, false), (0, true), (4, true), (2, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0,
-    true), (5, false), (6, true), (4, true), (3, true), (0, false), (0, true), (4, true), (2, true), (1,
-    false)]) 3 part393 part394) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4,
-    true), (3, true), (0, false), (0, true), (4, true), (2, true), (1, true)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, true), (0,
-    false), (0, true), (4, true), (2, true), (1, true), (3, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, true), (0,
-    false), (0, true), (4, true), (2, true), (1, true), (3, false), (5, false)]) 4 part395 part396) part397)
-    part398))))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    false), (5, false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3,
-    true), (0, true)]) 4 part399 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4,
-    true), (3, true), (0, true), (4, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0, true), (5,
-    false), (6, true), (4, true), (3, true), (0, true), (4, true), (0, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, true), (0,
-    true), (4, true), (0, false), (2, false)]) 1 part400 part401) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b
-    := boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0,
-    true), (5, false), (6, true), (4, true), (3, true), (0, true), (4, true), (0, false), (2, true)]) 1 part402
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, true), (0,
-    true), (4, true), (0, false), (2, true), (1, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0,
-    true), (5, false), (6, true), (4, true), (3, true), (0, true), (4, true), (0, false), (2, true), (1, true),
-    (3, false)]) 5 part403 part404) part405))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0, true), (5,
-    false), (6, true), (4, true), (3, true), (0, true), (4, true), (0, true)]) 2 part406
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, false), (0, true), (5, false), (6, true), (4, true), (3, true), (0,
-    true), (4, true), (0, true), (2, true)]) 1 part407 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, false), (0, true),
-    (5, false), (6, true), (4, true), (3, true), (0, true), (4, true), (0, true), (2, true), (1, true)]) 5
-    part408 part409))))))))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
+    DualReplacement.cert6))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
     true), (2, false), (5, false), (0, false), (3, false), (6, false), (0, true), (5, true)]) 6
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
     false), (0, false), (3, false), (6, false), (0, true), (5, true), (6, false)]) 5 part410 part411)
@@ -1002,69 +917,7 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, false), (1, true), (2,
     true), (2, true), (2, true), (1, true)]) 6 part432 part433)))))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
     (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true),
-    (0, false), (3, false), (0, false), (4, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false),
-    (3, false), (0, false), (4, true), (6, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false),
-    (3, false), (0, false), (4, true), (6, false), (5, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b
-    := boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0,
-    false), (3, false), (0, false), (4, true), (6, false), (5, false), (6, false)]) 4 part434
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6, false), (5,
-    false), (6, false), (4, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, false), (0,
-    false), (4, true), (6, false), (5, false), (6, false), (4, true), (3, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6, false), (5,
-    false), (6, false), (4, true), (3, false), (5, false)]) 6 part435 part436) part437)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6, false), (5,
-    false), (6, false), (4, true), (3, true)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3,
-    false), (0, false), (4, true), (6, false), (5, false), (6, false), (4, true), (3, true), (5, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6, false), (5,
-    false), (6, false), (4, true), (3, true), (5, false), (3, false)]) 6 part438 part439)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6, false), (5,
-    false), (6, false), (4, true), (3, true), (5, false), (3, true)]) 4 part440 part441))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6, false), (5,
-    false), (6, false), (4, true), (3, true), (5, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0,
-    false), (3, false), (0, false), (4, true), (6, false), (5, false), (6, false), (4, true), (3, true), (5,
-    true), (3, false)]) 6 part442 part443) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, false),
-    (0, false), (4, true), (6, false), (5, false), (6, false), (4, true), (3, true), (5, true), (3, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6, false), (5,
-    false), (6, false), (4, true), (3, true), (5, true), (3, true), (6, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6, false), (5,
-    false), (6, false), (4, true), (3, true), (5, true), (3, true), (6, false), (5, false)]) 4 part444 part445)
-    part446) part447))))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4,
-    true), (6, false), (5, false), (6, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3,
-    false), (0, false), (4, true), (6, false), (5, false), (6, true), (4, false)]) 3 part448 part449) part450))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6, false), (5,
-    true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6,
-    false), (5, true), (4, false)]) 1 part451 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3,
-    false), (0, false), (4, true), (6, false), (5, true), (4, false), (1, true)]) 2 part452
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6, false), (5,
-    true), (4, false), (1, true), (2, true)]) 2 part453 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false),
-    (3, false), (0, false), (4, true), (6, false), (5, true), (4, false), (1, true), (2, true), (2, true)]) 2
-    part454 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6,
-    false), (5, true), (4, false), (1, true), (2, true), (2, true), (2, true)]) 1 part455
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6, false), (5,
-    true), (4, false), (1, true), (2, true), (2, true), (2, true), (1, true)]) 5 part456 part457)))))) part458))
+    (0, false), (3, false), (0, false), (4, true)]) 6 DualReplacement.cert15
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
     false), (0, false), (3, false), (6, true), (0, false), (3, false), (0, false), (4, true), (6, true)]) 4
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
@@ -1238,94 +1091,7 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, false), (1, true)]) 2
     part528 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
     false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, false), (1,
-    true), (2, true)]) 2 part529 part530))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0,
-    true), (4, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4,
-    true), (6, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4,
-    true), (6, false), (5, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0,
-    true), (4, true), (6, false), (5, false), (0, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0,
-    false), (3, true), (0, true), (4, true), (6, false), (5, false), (0, false), (6, false)]) 4 part531
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6, false), (5,
-    false), (0, false), (6, false), (4, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3,
-    true), (0, true), (4, true), (6, false), (5, false), (0, false), (6, false), (4, true), (3, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6, false), (5,
-    false), (0, false), (6, false), (4, true), (3, false), (5, false)]) 4 part532
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6, false), (5,
-    false), (0, false), (6, false), (4, true), (3, false), (5, false), (4, true)]) 3 part533 part534))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6, false), (5,
-    false), (0, false), (6, false), (4, true), (3, false), (5, true)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6, false), (5,
-    false), (0, false), (6, false), (4, true), (3, false), (5, true), (3, false)]) 4 part535 part536) part537))
-    part538)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6,
-    false), (5, false), (0, false), (6, true)]) 4 part539 part540)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true),
-    (0, false), (3, true), (0, true), (4, true), (6, false), (5, false), (0, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6, false), (5,
-    false), (0, true), (6, false)]) 4 part541 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3,
-    true), (0, true), (4, true), (6, false), (5, false), (0, true), (6, false), (4, true)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6, false), (5,
-    false), (0, true), (6, false), (4, true), (3, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0,
-    false), (3, true), (0, true), (4, true), (6, false), (5, false), (0, true), (6, false), (4, true), (3,
-    false), (5, false)]) 4 part542 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0,
-    true), (4, true), (6, false), (5, false), (0, true), (6, false), (4, true), (3, false), (5, false), (4,
-    true)]) 5 part543 part544)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4,
-    true), (6, false), (5, false), (0, true), (6, false), (4, true), (3, false), (5, true)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6, false), (5,
-    false), (0, true), (6, false), (4, true), (3, false), (5, true), (3, false)]) 4 part545 part546) part547))
-    part548)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6,
-    false), (5, false), (0, true), (6, true)]) 4 part549 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false),
-    (3, true), (0, true), (4, true), (6, false), (5, false), (0, true), (6, true), (4, true)]) 3 part550
-    part551)))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6,
-    false), (5, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4,
-    true), (6, false), (5, true), (4, false)]) 1 part552 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false),
-    (3, true), (0, true), (4, true), (6, false), (5, true), (4, false), (1, true)]) 2 part553
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6, false), (5,
-    true), (4, false), (1, true), (2, true)]) 2 part554 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false),
-    (3, true), (0, true), (4, true), (6, false), (5, true), (4, false), (1, true), (2, true), (2, true)]) 2
-    part555 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6,
-    false), (5, true), (4, false), (1, true), (2, true), (2, true), (2, true)]) 1 part556
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6, false), (5,
-    true), (4, false), (1, true), (2, true), (2, true), (2, true), (1, true)]) 2 part557
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6, false), (5,
-    true), (4, false), (1, true), (2, true), (2, true), (2, true), (1, true), (2, true)]) 0 part558
-    part559))))))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true),
-    (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6,
-    false), (5, true), (4, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0,
-    true), (4, true), (6, false), (5, true), (4, true), (3, false)]) 6 part560 part561) part562)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6, true)]) 4
-    part563 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    false), (5, false), (0, false), (3, false), (6, true), (0, false), (3, true), (0, true), (4, true), (6,
-    true), (4, true)]) 5 part564 part565)))))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
+    true), (2, true)]) 2 part529 part530))) DualReplacement.cert7))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
     false), (4, false), (1, true), (2, false), (5, false), (0, false), (3, false), (6, true), (0, true)]) 6
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
     false), (0, false), (3, false), (6, true), (0, true), (6, false)]) 5
@@ -1658,38 +1424,7 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
     false), (0, true), (3, false), (6, true), (6, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
     boxAt [(3, false), (4, false), (1, true), (2, false), (5, false), (0, true), (3, false), (6, true), (6,
-    false), (0, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, false), (5, false), (0, true), (3, false), (6, true), (6, false), (0, false), (5, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, true), (3, false), (6, true), (6, false), (0, false), (5, false), (6, false)]) 4 part710
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, true), (3, false), (6, true), (6, false), (0, false), (5, false), (6, false), (4, true)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, true), (3, false), (6, true), (6, false), (0, false), (5, false), (6, false), (4, true), (0,
-    false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    false), (5, false), (0, true), (3, false), (6, true), (6, false), (0, false), (5, false), (6, false), (4,
-    true), (0, false), (3, false)]) 5 part711 part712) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, false), (5, false), (0, true), (3, false), (6, true), (6, false),
-    (0, false), (5, false), (6, false), (4, true), (0, false), (3, true)]) 4 part713
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, true), (3, false), (6, true), (6, false), (0, false), (5, false), (6, false), (4, true), (0,
-    false), (3, true), (4, true)]) 5 part714 part715))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, false), (5, false), (0, true), (3, false), (6, true), (6, false),
-    (0, false), (5, false), (6, false), (4, true), (0, true)]) 5 part716 part717)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, true), (3, false), (6, true), (6, false), (0, false), (5, false), (6, true)]) 4 part718
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, true), (3, false), (6, true), (6, false), (0, false), (5, false), (6, true), (4, true)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, true), (3, false), (6, true), (6, false), (0, false), (5, false), (6, true), (4, true), (0,
-    false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    false), (5, false), (0, true), (3, false), (6, true), (6, false), (0, false), (5, false), (6, true), (4,
-    true), (0, false), (3, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, false), (5, false), (0, true), (3, false), (6, true), (6, false), (0, false), (5,
-    false), (6, true), (4, true), (0, false), (3, false), (4, false)]) 5 part719 part720) part721)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, false), (5,
-    false), (0, true), (3, false), (6, true), (6, false), (0, false), (5, false), (6, true), (4, true), (0,
-    false), (3, true)]) 4 part722 part723)) part724))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
+    false), (0, false)]) 5 DualReplacement.cert21 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
     [(3, false), (4, false), (1, true), (2, false), (5, false), (0, true), (3, false), (6, true), (6, false),
     (0, false), (5, true)]) 4 part725 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
     false), (1, true), (2, false), (5, false), (0, true), (3, false), (6, true), (6, false), (0, false), (5,
@@ -2043,195 +1778,7 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false)]) 5
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
     false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false)]) 4
-    part894 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3,
-    false), (5, false), (4, true), (2, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0,
-    false), (6, true), (3, false), (5, false), (4, true), (2, false), (0, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, false)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0,
-    false), (6, true), (3, false), (5, false), (4, true), (2, false), (0, false), (1, false), (1, false)]) 6
-    part895 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, false), (1, false), (1, false), (6, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, false), (1, false), (6, true), (2, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, false), (1, false), (6, true), (2, false), (0, false)]) 4 part896
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, false), (1, false), (6, true), (2, false), (0, false), (4, true)]) 4
-    part897 part898)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true),
-    (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, false), (1, false), (1, false), (6, true), (2, false), (0, true)]) 4
-    part899 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, false), (1, false), (1, false), (6, true), (2, false), (0, true), (4,
-    true)]) 4 part900 part901))) part902)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6,
-    true), (3, false), (5, false), (4, true), (2, false), (0, false), (1, false), (1, true)]) 6 part903
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, false), (1, true), (6, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, false), (1, true), (6, true), (2, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, false), (1, true), (6, true), (2, false), (4, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, false), (1, true), (6, true), (2, false), (4, false), (5, false)]) 0
-    part904 part905) part906) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3,
-    false), (5, false), (4, true), (2, false), (0, false), (1, false), (1, true), (6, true), (2, false), (4,
-    true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, false), (1, false), (1, true), (6, true), (2, false), (4, true), (4,
-    false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, false), (1, false), (1, true), (6, true), (2, false), (4, true), (4,
-    false), (5, false)]) 3 part907 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6,
-    true), (3, false), (5, false), (4, true), (2, false), (0, false), (1, false), (1, true), (6, true), (2,
-    false), (4, true), (4, false), (5, false), (3, true)]) 0 part908 part909)) part910) part911)) part912)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0,
-    false), (6, true), (3, false), (5, false), (4, true), (2, false), (0, false), (1, true), (6, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, true), (6, false), (5, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, true), (6, false), (5, false), (2, false)]) 0 part913 part914) part915)
-    part916) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, false), (1, true), (6, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, true), (6, true), (2, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, true), (6, true), (2, false), (4, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, true), (6, true), (2, false), (4, false), (5, false)]) 0 part917
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, true), (6, true), (2, false), (4, false), (5, false), (0, true)]) 3
-    part918 part919)) part920) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3,
-    false), (5, false), (4, true), (2, false), (0, false), (1, true), (6, true), (2, false), (4, true)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, true), (6, true), (2, false), (4, true), (4, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, false), (1, true), (6, true), (2, false), (4, true), (4, false), (5, false)]) 3
-    part921 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, false), (1, true), (6, true), (2, false), (4, true), (4, false), (5,
-    false), (3, true)]) 0 part922 part923)) part924) part925)) part926)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6,
-    true), (3, false), (5, false), (4, true), (2, false), (0, true), (1, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true), (1, false), (1, false)]) 6 part927 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, false),
-    (1, true), (0, false), (6, true), (3, false), (5, false), (4, true), (2, false), (0, true), (1, false), (1,
-    false), (6, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3,
-    false), (5, false), (4, true), (2, false), (0, true), (1, false), (1, false), (6, true), (2, false)]) 4
-    part928 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, true), (1, false), (1, false), (6, true), (2, false), (4, true)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true), (1, false), (1, false), (6, true), (2, false), (4, true), (4, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true), (1, false), (1, false), (6, true), (2, false), (4, true), (4, false), (5,
-    false)]) 0 part929 part930) part931) part932)) part933)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, false), (1,
-    true), (0, false), (6, true), (3, false), (5, false), (4, true), (2, false), (0, true), (1, false), (1,
-    true)]) 6 part934 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true),
-    (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, true), (1, false), (1, true), (6, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true), (1, false), (1, true), (6, true), (2, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true), (1, false), (1, true), (6, true), (2, false), (5, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true), (1, false), (1, true), (6, true), (2, false), (5, false), (4, false)]) 0
-    part935 part936) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true),
-    (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, true), (1, false), (1, true), (6, true), (2, false), (5, false), (4,
-    true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, true), (1, false), (1, true), (6, true), (2, false), (5, false), (4,
-    true), (4, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3,
-    false), (5, false), (4, true), (2, false), (0, true), (1, false), (1, true), (6, true), (2, false), (5,
-    false), (4, true), (4, false), (0, false)]) 3 part937 part938) part939) part940))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true), (1, false), (1, true), (6, true), (2, false), (5, true)]) 4 part941 part942))
-    part943))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, true), (1, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, false), (1,
-    true), (0, false), (6, true), (3, false), (5, false), (4, true), (2, false), (0, true), (1, true), (6,
-    false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, true), (1, true), (6, false), (5, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true), (1, true), (6, false), (5, false), (2, false)]) 0 part944 part945) part946)
-    part947) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, true), (1, true), (6, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true), (1, true), (6, true), (2, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true), (1, true), (6, true), (2, false), (5, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true), (1, true), (6, true), (2, false), (5, false), (4, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, false), (4,
-    true), (2, false), (0, true), (1, true), (6, true), (2, false), (5, false), (4, false), (0, false)]) 3
-    part948 part949) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true),
-    (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, true), (1, true), (6, true), (2, false), (5, false), (4, false), (0,
-    true)]) 1 part950 part951)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3,
-    false), (5, false), (4, true), (2, false), (0, true), (1, true), (6, true), (2, false), (5, false), (4,
-    true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5,
-    false), (4, true), (2, false), (0, true), (1, true), (6, true), (2, false), (5, false), (4, true), (4,
-    false)]) 3 part952 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3,
-    false), (5, false), (4, true), (2, false), (0, true), (1, true), (6, true), (2, false), (5, false), (4,
-    true), (4, false), (3, true)]) 0 part953 part954)) part955)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b
-    := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, false), (1,
-    true), (0, false), (6, true), (3, false), (5, false), (4, true), (2, false), (0, true), (1, true), (6,
-    true), (2, false), (5, true)]) 4 part956 part957)) part958)))) part959))
+    part894 DualReplacement.cert1)
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
     false), (0, false), (3, false), (6, false), (1, true), (0, false), (6, true), (3, false), (5, true)]) 4
     part960 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
@@ -2601,150 +2148,16 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     true), (0, false), (3, true), (4, true), (2, false), (6, true), (4, false)]) 3 part1105 part1106) part1107))
     part1108))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
     true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, false), (2,
-    false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5,
-    false), (2, false), (3, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1,
-    true), (0, true), (5, false), (2, false), (3, false), (6, false)]) 4 part1109
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, false), (2,
-    false), (3, false), (6, false), (4, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    false), (1, true), (0, true), (5, false), (2, false), (3, false), (6, false), (4, true), (1, false)]) 4
-    part1110 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5,
-    false), (2, false), (3, false), (6, false), (4, true), (1, false), (4, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, false), (2,
-    false), (3, false), (6, false), (4, true), (1, false), (4, true), (6, false)]) 5 part1111 part1112)
-    part1113)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5,
-    false), (2, false), (3, false), (6, false), (4, true), (1, true)]) 4 part1114
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, false), (2,
-    false), (3, false), (6, false), (4, true), (1, true), (4, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, false), (2,
-    false), (3, false), (6, false), (4, true), (1, true), (4, true), (6, false)]) 5 part1115 part1116)
-    part1117)))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5,
-    false), (2, false), (3, false), (6, true)]) 4 part1118 part1119)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, false), (0, false), (1, true), (0, true), (5, false), (2, false), (3, true)]) 4 part1120
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, false), (2,
-    false), (3, true), (4, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1,
-    true), (0, true), (5, false), (2, false), (3, true), (4, true), (6, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, false), (2,
-    false), (3, true), (4, true), (6, false), (0, false)]) 4 part1121 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, false), (0, false), (1, true), (0, true), (5, false), (2, false), (3, true), (4, true), (6, false), (0,
-    false), (4, true)]) 6 part1122 part1123)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    false), (1, true), (0, true), (5, false), (2, false), (3, true), (4, true), (6, false), (0, true)]) 1
-    part1124 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5,
-    false), (2, false), (3, true), (4, true), (6, false), (0, true), (1, true)]) 4 part1125 part1126)))
-    part1127))) part1128) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
+    DualReplacement.cert20 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
     true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0,
-    true), (5, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0,
-    true), (5, true), (3, false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1,
-    true), (0, true), (5, true), (3, false), (2, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    false), (0, false), (1, true), (0, true), (5, true), (3, false), (2, false), (4, false)]) 6 part1129
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, true), (3,
-    false), (2, false), (4, false), (6, true)]) 1 part1130 part1131)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, false), (0, false), (1, true), (0, true), (5, true), (3, false), (2, false), (4, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, true), (3,
-    false), (2, false), (4, true), (6, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    false), (1, true), (0, true), (5, true), (3, false), (2, false), (4, true), (6, false), (4, false)]) 5
-    part1132 part1133) part1134) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0,
-    true), (5, true), (3, false), (2, false), (4, true), (6, true)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, true), (3,
-    false), (2, false), (4, true), (6, true), (4, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    false), (0, false), (1, true), (0, true), (5, true), (3, false), (2, false), (4, true), (6, true), (4,
-    false), (5, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0,
-    true), (5, true), (3, false), (2, false), (4, true), (6, true), (4, false), (5, false), (6, false)]) 4
-    part1135 part1136) part1137) part1138) part1139))) part1140) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b
-    := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    false), (0, false), (1, true), (0, true), (5, true), (3, true)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, true), (3,
-    true), (4, false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0,
-    true), (5, true), (3, true), (4, false), (2, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    false), (0, false), (1, true), (0, true), (5, true), (3, true), (4, false), (2, false), (0, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, true), (3,
-    true), (4, false), (2, false), (0, false), (3, false)]) 6 part1141
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, true), (3,
-    true), (4, false), (2, false), (0, false), (3, false), (6, true)]) 6 part1142 part1143)) part1144)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, true), (3,
-    true), (4, false), (2, false), (0, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    false), (1, true), (0, true), (5, true), (3, true), (4, false), (2, false), (0, true), (3, false)]) 6
-    part1145 part1146) part1147)) part1148) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1,
-    true), (0, true), (5, true), (3, true), (4, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false),
-    (0, false), (1, true), (0, true), (5, true), (3, true), (4, true), (2, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, true), (3,
-    true), (4, true), (2, false), (4, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    false), (1, true), (0, true), (5, true), (3, true), (4, true), (2, false), (4, false), (6, false)]) 0
-    part1149 part1150) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0,
-    true), (5, true), (3, true), (4, true), (2, false), (4, false), (6, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, true), (3,
-    true), (4, true), (2, false), (4, false), (6, true), (6, false)]) 5 part1151 part1152) part1153))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, false), (1, true), (0, true), (5, true), (3,
-    true), (4, true), (2, false), (4, true)]) 6 part1154 part1155)) part1156))))))
+    true), (5, true)]) 3 DualReplacement.cert36 DualReplacement.cert26))))
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
     false), (0, false), (3, false), (6, true), (1, false), (0, true)]) 1
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
     false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, false)]) 0
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
     false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, false), (0, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, false), (0, false), (5, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, false), (0, false), (5, false), (6,
-    false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, false), (0, false), (5,
-    false), (6, false), (2, false)]) 4 part1157 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    true), (1, false), (0, false), (5, false), (6, false), (2, false), (4, true)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, false), (0, false), (5, false), (6,
-    false), (2, false), (4, true), (1, false)]) 4 part1158 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    false), (0, true), (1, false), (0, false), (5, false), (6, false), (2, false), (4, true), (1, false), (4,
-    true)]) 3 part1159 part1160)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1,
-    false), (0, false), (5, false), (6, false), (2, false), (4, true), (1, true)]) 3 part1161 part1162)))
-    part1163) part1164) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
+    DualReplacement.cert74 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
     true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, false), (0,
     false), (5, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
     true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, false), (0,
@@ -2769,153 +2182,11 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     false), (0, true), (2, false), (5, true), (4, true)]) 6 part1174 part1175))) part1176))
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
     false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, false), (6, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, false), (6, false), (0,
-    false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, false), (6,
-    false), (0, false), (2, false)]) 4 part1177 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    true), (1, true), (5, false), (6, false), (0, false), (2, false), (4, true)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, false), (6, false), (0,
-    false), (2, false), (4, true), (1, false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    true), (1, true), (5, false), (6, false), (0, false), (2, false), (4, true), (1, false), (3, false)]) 4
-    part1178 part1179) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5,
-    false), (6, false), (0, false), (2, false), (4, true), (1, false), (3, true)]) 0 part1180 part1181))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, false), (6, false), (0,
-    false), (2, false), (4, true), (1, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    true), (1, true), (5, false), (6, false), (0, false), (2, false), (4, true), (1, true), (3, false)]) 4
-    part1182 part1183) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5,
-    false), (6, false), (0, false), (2, false), (4, true), (1, true), (3, true)]) 0 part1184 part1185))))
-    part1186) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, false), (6,
-    false), (0, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5,
-    false), (6, false), (0, true), (2, false)]) 4 part1187 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    false), (0, true), (1, true), (5, false), (6, false), (0, true), (2, false), (4, true)]) 1 part1188
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, false), (6, false), (0,
-    true), (2, false), (4, true), (1, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    true), (1, true), (5, false), (6, false), (0, true), (2, false), (4, true), (1, true), (0, false)]) 3
-    part1189 part1190) part1191))) part1192)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    true), (1, true), (5, false), (6, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    true), (1, true), (5, false), (6, true), (0, false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    false), (0, true), (1, true), (5, false), (6, true), (0, false), (2, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, false), (6, true), (0,
-    false), (2, false), (3, false)]) 4 part1193 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    true), (1, true), (5, false), (6, true), (0, false), (2, false), (3, false), (4, true)]) 4 part1194
-    part1195)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, false), (6,
-    true), (0, false), (2, false), (3, true)]) 4 part1196 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false),
-    (0, true), (1, true), (5, false), (6, true), (0, false), (2, false), (3, true), (4, true)]) 4 part1197
-    part1198))) part1199) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5,
-    false), (6, true), (0, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1,
-    true), (5, false), (6, true), (0, true), (6, false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    false), (0, true), (1, true), (5, false), (6, true), (0, true), (6, false), (2, false)]) 4 part1200
-    part1201) part1202) part1203))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
+    DualReplacement.cert12 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
     false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1,
     true), (5, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
     true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5,
-    true), (2, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5,
-    true), (2, false), (4, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1,
-    true), (5, true), (2, false), (4, false), (0, false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    false), (0, true), (1, true), (5, true), (2, false), (4, false), (0, false), (3, false)]) 6 part1204
-    part1205) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2,
-    false), (4, false), (0, false), (3, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    true), (1, true), (5, true), (2, false), (4, false), (0, false), (3, true), (0, false)]) 6 part1206
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    false), (0, false), (3, true), (0, false), (6, true)]) 6 part1207 part1208))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    false), (0, false), (3, true), (0, true)]) 6 part1209 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false),
-    (0, true), (1, true), (5, true), (2, false), (4, false), (0, false), (3, true), (0, true), (6, true)]) 6
-    part1210 part1211)))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5,
-    true), (2, false), (4, false), (0, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0,
-    true), (1, true), (5, true), (2, false), (4, false), (0, true), (1, false)]) 6 part1212
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    false), (0, true), (1, false), (6, true)]) 6 part1213 part1214)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, false), (0, true), (1, true), (5, true), (2, false), (4, false), (0, true), (1, true)]) 6 part1215
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    false), (0, true), (1, true), (6, true)]) 6 part1216 part1217)))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, false), (0, true), (1, true), (5, true), (2, false), (4, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    true), (6, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5,
-    true), (2, false), (4, true), (6, false), (4, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    false), (0, true), (1, true), (5, true), (2, false), (4, true), (6, false), (4, false), (0, false)]) 3
-    part1218 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2,
-    false), (4, true), (6, false), (4, false), (0, false), (3, true)]) 1 part1219 part1220))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    true), (6, false), (4, false), (0, true)]) 1 part1221 part1222)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, false), (0, true), (1, true), (5, true), (2, false), (4, true), (6, false), (4, true)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    true), (6, false), (4, true), (5, false)]) 6 part1223 part1224) part1225))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    true), (6, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5,
-    true), (2, false), (4, true), (6, true), (4, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    false), (0, true), (1, true), (5, true), (2, false), (4, true), (6, true), (4, false), (0, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    true), (6, true), (4, false), (0, false), (3, false)]) 5 part1226 part1227)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    true), (6, true), (4, false), (0, false), (3, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    false), (0, true), (1, true), (5, true), (2, false), (4, true), (6, true), (4, false), (0, false), (3,
-    true), (6, false)]) 5 part1228 part1229) part1230)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, false),
-    (0, true), (1, true), (5, true), (2, false), (4, true), (6, true), (4, false), (0, true)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    true), (6, true), (4, false), (0, true), (1, false)]) 5 part1231 part1232)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    true), (6, true), (4, false), (0, true), (1, true)]) 5 part1233 part1234)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, false), (0, true), (1, true), (5, true), (2, false), (4,
-    true), (6, true), (4, true)]) 6 part1235 part1236)))) part1237))))
+    true), (2, false)]) 4 DualReplacement.cert29 DualReplacement.cert17) part1237))))
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
     false), (0, false), (3, false), (6, true), (1, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
     boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
@@ -2923,771 +2194,11 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false)]) 6
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
     false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3,
-    false), (4, false), (2, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, false), (2, false), (0, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    false), (2, false), (0, false), (1, false)]) 1 part1238 part1239) part1240)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    false), (2, false), (0, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, false), (2, false), (0, true), (1, false)]) 1 part1241 part1242)
-    part1243)) part1244) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6,
-    false), (3, false), (4, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, true), (2, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, false), (6, false), (3, false), (4, true), (2, false), (0, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, false), (1, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, false), (6, false), (3, false), (4, true), (2, false), (0, false), (1, false), (4, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, false), (1, false), (4, false), (0, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, false), (1, false), (4, false), (0, false), (6, false)]) 3 part1245
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, false), (1, false), (4, false), (0, false), (6, false), (3, true)]) 2 part1246
-    part1247)) part1248) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6,
-    false), (3, false), (4, true), (2, false), (0, false), (1, false), (4, false), (0, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, false), (1, false), (4, false), (0, true), (2, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, false), (1, false), (4, false), (0, true), (2, false), (1, false)]) 6 part1249
-    part1250) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3,
-    false), (4, true), (2, false), (0, false), (1, false), (4, false), (0, true), (2, false), (1, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, false), (1, false), (4, false), (0, true), (2, false), (1, true), (6, false)]) 3
-    part1251 part1252) part1253)) part1254)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, true), (2, false), (0, false), (1, false), (4, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, false), (1, false), (4, true), (6, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, false), (1, false), (4, true), (6, false), (4, false)]) 5 part1255 part1256)
-    part1257) part1258)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6,
-    false), (3, false), (4, true), (2, false), (0, false), (1, true)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, false), (1, true), (4, false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, false), (6, false), (3, false), (4, true), (2, false), (0, false), (1, true), (4,
-    false), (2, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6,
-    false), (3, false), (4, true), (2, false), (0, false), (1, true), (4, false), (2, false), (6, false)]) 3
-    part1259 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3,
-    false), (4, true), (2, false), (0, false), (1, true), (4, false), (2, false), (6, false), (3, true)]) 0
-    part1260 part1261)) part1262) part1263) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, true), (2, false), (0, false), (1, true), (4, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, false), (1, true), (4, true), (6, false)]) 4 part1264 part1265) part1266)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, true), (2, false), (0, true), (1, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, false), (1, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, false), (6, false), (3, false), (4, true), (2, false), (0, true), (1, false), (1,
-    false), (4, false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6,
-    false), (3, false), (4, true), (2, false), (0, true), (1, false), (1, false), (4, false), (2, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, false), (1, false), (4, false), (2, false), (0, false)]) 5 part1267
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, false), (1, false), (4, false), (2, false), (0, false), (5, true)]) 6
-    part1268 part1269)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6,
-    false), (3, false), (4, true), (2, false), (0, true), (1, false), (1, false), (4, false), (2, false), (0,
-    true)]) 5 part1270 part1271)) part1272) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, true), (2, false), (0, true), (1, false), (1, false), (4, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, false), (1, false), (4, true), (6, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, false), (1, false), (4, true), (6, false), (5, false)]) 4 part1273
-    part1274) part1275) part1276)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, true), (2, false), (0, true), (1, false), (1, true)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, false), (1, true), (4, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, false), (1, true), (4, false), (2, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, false), (1, true), (4, false), (2, false), (5, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, false), (1, true), (4, false), (2, false), (5, false), (6, false)]) 0
-    part1277 part1278) part1279) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6,
-    false), (3, false), (4, true), (2, false), (0, true), (1, false), (1, true), (4, false), (2, false), (5,
-    true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3,
-    false), (4, true), (2, false), (0, true), (1, false), (1, true), (4, false), (2, false), (5, true), (6,
-    false)]) 4 part1280 part1281) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, true), (2, false), (0, true), (1, false), (1, true), (4, false), (2,
-    false), (5, true), (6, true)]) 4 part1282 part1283))) part1284) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, true), (0, false), (5, false), (6, false), (3, false), (4, true), (2, false), (0, true), (1, false), (1,
-    true), (4, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6,
-    false), (3, false), (4, true), (2, false), (0, true), (1, false), (1, true), (4, true), (6, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, false), (1, true), (4, true), (6, false), (5, false)]) 4 part1285
-    part1286) part1287) part1288))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, true), (2, false), (0, true), (1, true)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, true), (5, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, false), (6, false), (3, false), (4, true), (2, false), (0, true), (1, true), (5,
-    false), (6, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6,
-    false), (3, false), (4, true), (2, false), (0, true), (1, true), (5, false), (6, false), (4, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, true), (5, false), (6, false), (4, false), (2, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, true), (5, false), (6, false), (4, false), (2, false), (6, false)]) 0
-    part1289 part1290) part1291) part1292) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, true), (2, false), (0, true), (1, true), (5, false), (6, false), (4,
-    true)]) 4 part1293 part1294)) part1295) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, true), (2, false), (0, true), (1, true), (5, true)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, true), (5, true), (4, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, true), (5, true), (4, false), (2, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, false), (4,
-    true), (2, false), (0, true), (1, true), (5, true), (4, false), (2, false), (6, false)]) 4 part1296
-    part1297) part1298) part1299) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, false), (4, true), (2, false), (0, true), (1, true), (5, true), (4, true)]) 6
-    part1300 part1301))))) part1302)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, true), (0, false)]) 4 part1303 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, false), (6, false), (3, true), (0, false), (4, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    false), (4, true), (2, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, true), (0, false), (4, true), (2, false), (0, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    false), (4, true), (2, false), (0, false), (3, false)]) 4 part1304 part1305) part1306)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    false), (4, true), (2, false), (0, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, false), (6, false), (3, true), (0, false), (4, true), (2, false), (0, true), (6, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    false), (4, true), (2, false), (0, true), (6, false), (3, false)]) 4 part1307 part1308) part1309) part1310))
-    part1311)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3,
-    true), (0, true)]) 4 part1312 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, false), (3, true), (0, true), (4, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, false), (6, false), (3, true), (0, true), (4, true), (2, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    true), (4, true), (2, false), (0, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, false), (6, false), (3, true), (0, true), (4, true), (2, false), (0, false), (6, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    true), (4, true), (2, false), (0, false), (6, false), (3, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    true), (4, true), (2, false), (0, false), (6, false), (3, false), (4, false)]) 1 part1313 part1314)
-    part1315) part1316) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6,
-    false), (3, true), (0, true), (4, true), (2, false), (0, false), (6, true)]) 4 part1317 part1318))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    true), (4, true), (2, false), (0, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, false), (6, false), (3, true), (0, true), (4, true), (2, false), (0, true), (6, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    true), (4, true), (2, false), (0, true), (6, false), (4, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    true), (4, true), (2, false), (0, true), (6, false), (4, false), (3, false)]) 1 part1319 part1320) part1321)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    true), (4, true), (2, false), (0, true), (6, false), (4, true)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    true), (4, true), (2, false), (0, true), (6, false), (4, true), (3, false)]) 5 part1322 part1323) part1324))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, false), (3, true), (0,
-    true), (4, true), (2, false), (0, true), (6, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, false), (6, false), (3, true), (0, true), (4, true), (2, false), (0, true), (6,
-    true), (4, false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6,
-    false), (3, true), (0, true), (4, true), (2, false), (0, true), (6, true), (4, false), (3, false)]) 1
-    part1325 part1326) part1327) part1328))) part1329)))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
+    DualReplacement.cert2 DualReplacement.cert13) DualReplacement.cert79) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
     [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, false), (6, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, true), (3, false)]) 4 part1330 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, false), (6, true), (3, false), (4, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, false), (6, true), (3, false), (4, true), (4, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, false), (6, true), (3, false), (4,
-    true), (4, false), (2, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, true), (3, false), (4, true), (4, false), (2, false), (4, false)]) 3 part1331 part1332)
-    part1333) part1334) part1335)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    false), (6, true), (3, true)]) 4 part1336 part1337))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3,
-    false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4,
-    false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4,
-    false), (2, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3,
-    false), (4, false), (2, false), (0, false)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, true), (3, false), (4, false), (2, false), (0, false), (1, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, false), (2,
-    false), (0, false), (1, false), (1, false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, true), (3, false), (4, false), (2, false), (0, false), (1, false), (1, false), (2, false)]) 4
-    part1338 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4,
-    false), (2, false), (0, false), (1, false), (1, false), (2, false), (4, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, false), (2,
-    false), (0, false), (1, false), (1, false), (2, false), (4, true), (6, false)]) 5 part1339 part1340)
-    part1341)) part1342) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3,
-    false), (4, false), (2, false), (0, false), (1, false), (1, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, false), (2,
-    false), (0, false), (1, false), (1, true), (2, false)]) 4 part1343
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, false), (2,
-    false), (0, false), (1, false), (1, true), (2, false), (4, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, false), (2,
-    false), (0, false), (1, false), (1, true), (2, false), (4, true), (6, false)]) 5 part1344 part1345)
-    part1346)) part1347)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3,
-    false), (4, false), (2, false), (0, false), (1, true)]) 4 part1348
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, false), (2,
-    false), (0, false), (1, true), (4, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, true), (3, false), (4, false), (2, false), (0, false), (1, true), (4, true), (2, false)]) 6
-    part1349 part1350) part1351))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    true), (3, false), (4, false), (2, false), (0, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, true), (3, false), (4, false), (2, false), (0, true), (1, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, false), (2,
-    false), (0, true), (1, false), (6, false)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, true), (3, false), (4, false), (2, false), (0, true), (1, false), (6, false), (1, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, false), (2,
-    false), (0, true), (1, false), (6, false), (1, false), (2, false)]) 4 part1352 part1353) part1354) part1355)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, false), (2,
-    false), (0, true), (1, false), (6, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, true), (3, false), (4, false), (2, false), (0, true), (1, false), (6, true), (1, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, false), (2,
-    false), (0, true), (1, false), (6, true), (1, false), (2, false)]) 6 part1356 part1357) part1358) part1359))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, false), (2,
-    false), (0, true), (1, true)]) 4 part1360 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, true), (3, false), (4, false), (2, false), (0, true), (1, true), (4, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, false), (2,
-    false), (0, true), (1, true), (4, true), (2, false)]) 6 part1361 part1362) part1363)))) part1364)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, true)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, true), (4,
-    false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4,
-    true), (4, false), (2, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    true), (3, false), (4, true), (4, false), (2, false), (6, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, true), (4,
-    false), (2, false), (6, false), (5, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, true), (3, false), (4, true), (4, false), (2, false), (6, false), (5, false), (6, false)]) 4
-    part1365 part1366) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3,
-    false), (4, true), (4, false), (2, false), (6, false), (5, false), (6, true)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, true), (4,
-    false), (2, false), (6, false), (5, false), (6, true), (4, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, true), (4,
-    false), (2, false), (6, false), (5, false), (6, true), (4, false), (1, false)]) 0 part1367 part1368)
-    part1369) part1370)) part1371) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    true), (3, false), (4, true), (4, false), (2, false), (6, true)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, true), (4,
-    false), (2, false), (6, true), (5, false)]) 0 part1372 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, true), (3, false), (4, true), (4, false), (2, false), (6, true), (5, false), (0,
-    true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4,
-    true), (4, false), (2, false), (6, true), (5, false), (0, true), (6, false)]) 4 part1373 part1374)
-    part1375)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4,
-    true), (4, false), (2, false), (6, true), (5, true)]) 6 part1376 part1377))) part1378)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, false), (4, true), (4,
-    true)]) 6 part1379 part1380))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    true), (3, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3,
-    true), (0, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3,
-    true), (0, false), (4, false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    true), (3, true), (0, false), (4, false), (2, false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, true), (3, true), (0, false), (4, false), (2, false), (3, false)]) 0 part1381
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, true), (0, false), (4,
-    false), (2, false), (3, false), (0, true)]) 4 part1382 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, true), (3, true), (0, false), (4, false), (2, false), (3, false), (0, true), (4,
-    true)]) 6 part1383 part1384))) part1385) part1386) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, true), (3, true), (0, false), (4, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, true), (3, true), (0, false), (4, true), (2, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, true), (0, false), (4,
-    true), (2, false), (4, false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    true), (3, true), (0, false), (4, true), (2, false), (4, false), (3, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, true), (0, false), (4,
-    true), (2, false), (4, false), (3, false), (6, false)]) 5 part1387 part1388) part1389) part1390)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, true), (0, false), (4,
-    true), (2, false), (4, true)]) 6 part1391 part1392)) part1393)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, true), (0, false), (5, true), (3, true), (0, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, true), (3, true), (0, true), (4, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, true), (0, true), (4,
-    false), (2, false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3,
-    true), (0, true), (4, false), (2, false), (3, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, true), (3, true), (0, true), (4, false), (2, false), (3, false), (0, false)]) 4
-    part1394 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, true), (0,
-    true), (4, false), (2, false), (3, false), (0, false), (4, true)]) 6 part1395
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, true), (0, true), (4,
-    false), (2, false), (3, false), (0, false), (4, true), (6, true)]) 6 part1396 part1397)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, true), (0, true), (4,
-    false), (2, false), (3, false), (0, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, true), (3, true), (0, true), (4, false), (2, false), (3, false), (0, true), (6, false)]) 4
-    part1398 part1399) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3,
-    true), (0, true), (4, false), (2, false), (3, false), (0, true), (6, true)]) 6 part1400 part1401)))
-    part1402) part1403) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3,
-    true), (0, true), (4, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    true), (3, true), (0, true), (4, true), (2, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, false), (5, true), (3, true), (0, true), (4, true), (2, false), (6, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, true), (0, true), (4,
-    true), (2, false), (6, false), (4, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    false), (5, true), (3, true), (0, true), (4, true), (2, false), (6, false), (4, false), (0, false)]) 3
-    part1404 part1405) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3,
-    true), (0, true), (4, true), (2, false), (6, false), (4, false), (0, true)]) 3 part1406 part1407)) part1408)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, true), (0, true), (4,
-    true), (2, false), (6, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, false), (5,
-    true), (3, true), (0, true), (4, true), (2, false), (6, true), (4, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, false), (5, true), (3, true), (0, true), (4,
-    true), (2, false), (6, true), (4, false), (6, false)]) 5 part1409 part1410) part1411) part1412))
-    part1413))))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
+    false), (5, true)]) 3 DualReplacement.cert5 DualReplacement.cert8)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
     true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    false)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2,
-    false), (4, false), (1, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5,
-    false), (6, false), (2, false), (4, false), (1, false), (0, false)]) 3 part1414 part1415) part1416)
-    part1417) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2,
-    false), (4, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6,
-    false), (2, false), (4, true), (1, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, false), (6, false), (2, false), (4, true), (1, false), (0, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, false), (3, false)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, false), (6, false), (2, false), (4, true), (1, false), (0, false), (3, false), (1, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, false), (3, false), (1, false), (4, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, false), (3, false), (1, false), (4, false), (2, false)]) 5 part1418 part1419)
-    part1420) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2,
-    false), (4, true), (1, false), (0, false), (3, false), (1, false), (4, true)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, false), (3, false), (1, false), (4, true), (5, false)]) 6 part1421 part1422)
-    part1423)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2,
-    false), (4, true), (1, false), (0, false), (3, false), (1, true)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, false), (3, false), (1, true), (4, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, false), (3, false), (1, true), (4, false), (2, false)]) 5 part1424 part1425)
-    part1426) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2,
-    false), (4, true), (1, false), (0, false), (3, false), (1, true), (4, true)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, false), (3, false), (1, true), (4, true), (5, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, false), (3, false), (1, true), (4, true), (5, false), (6, false)]) 4 part1427
-    part1428) part1429) part1430))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5,
-    false), (6, false), (2, false), (4, true), (1, false), (0, false), (3, true)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, false), (3, true), (0, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, true), (5, false), (6, false), (2, false), (4, true), (1, false), (0, false), (3, true), (0,
-    false), (4, false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6,
-    false), (2, false), (4, true), (1, false), (0, false), (3, true), (0, false), (4, false), (3, false)]) 6
-    part1431 part1432) part1433) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6,
-    false), (2, false), (4, true), (1, false), (0, false), (3, true), (0, false), (4, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, false), (3, true), (0, false), (4, true), (6, false)]) 3 part1434 part1435)
-    part1436)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2,
-    false), (4, true), (1, false), (0, false), (3, true), (0, true)]) 4 part1437
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, false), (3, true), (0, true), (4, true)]) 6 part1438 part1439))))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5,
-    false), (6, false), (2, false), (4, true), (1, false), (0, true), (1, false)]) 5 part1440
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, true), (1, false), (5, true)]) 4 part1441 part1442))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, true), (1, true)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, false), (6, false), (2, false), (4, true), (1, false), (0, true), (1, true), (5, false)]) 6
-    part1443 part1444) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6,
-    false), (2, false), (4, true), (1, false), (0, true), (1, true), (5, true)]) 4 part1445 part1446))))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6,
-    false), (2, false), (4, true), (1, true), (0, false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, true), (5, false), (6, false), (2, false), (4, true), (1, true), (0, false), (3, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, true), (0, false), (3, false), (6, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, true), (5, false), (6, false), (2, false), (4, true), (1, true), (0, false), (3, false), (6,
-    false), (5, false)]) 4 part1447 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5,
-    false), (6, false), (2, false), (4, true), (1, true), (0, false), (3, false), (6, false), (5, false), (4,
-    true)]) 4 part1448 part1449)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5,
-    false), (6, false), (2, false), (4, true), (1, true), (0, false), (3, false), (6, false), (5, true)]) 4
-    part1450 part1451)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6,
-    false), (2, false), (4, true), (1, true), (0, false), (3, false), (6, true)]) 4 part1452 part1453))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, true), (0, false), (3, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, false), (6, false), (2, false), (4, true), (1, true), (0, false), (3, true), (0, false)]) 4
-    part1454 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2,
-    false), (4, true), (1, true), (0, false), (3, true), (0, false), (4, true)]) 6 part1455 part1456))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, true), (0, false), (3, true), (0, true)]) 4 part1457 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, true), (0, true), (5, false), (6, false), (2, false), (4, true), (1, true), (0, false), (3, true), (0,
-    true), (4, true)]) 6 part1458 part1459)))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, false), (6, false), (2, false), (4, true), (1, true), (0, true)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, true), (0, true), (3, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, false), (6, false), (2, false), (4, true), (1, true), (0, true), (3, false), (6, false)]) 5
-    part1460 part1461) part1462) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6,
-    false), (2, false), (4, true), (1, true), (0, true), (3, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, false), (2, false), (4,
-    true), (1, true), (0, true), (3, true), (6, false)]) 4 part1463 part1464) part1465))))) part1466)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, true)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, true), (0, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, true), (0, false), (3,
-    false)]) 4 part1467 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6,
-    true), (0, false), (3, false), (4, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, false), (6, true), (0, false), (3, false), (4, true), (4, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, true), (0, false), (3,
-    false), (4, true), (4, false), (2, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, false), (6, true), (0, false), (3, false), (4, true), (4, false), (2, false), (6, false)]) 1
-    part1468 part1469) part1470) part1471) part1472)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, false), (6, true), (0, false), (3, true)]) 4 part1473 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, true), (0, true), (5, false), (6, true), (0, false), (3, true), (4, true)]) 4 part1474 part1475)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, true), (0, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, true), (0, true), (6,
-    false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, false), (6, true), (0,
-    true), (6, false), (2, false)]) 4 part1476 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, false), (6, true), (0, true), (6, false), (2, false), (4, true)]) 3 part1477 part1478)) part1479)
-    part1480))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, false), (1,
-    false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4,
-    false), (1, false), (6, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5,
-    true), (2, false), (4, false), (1, false), (6, false), (0, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, false), (1,
-    false), (6, false), (0, false), (3, false)]) 1 part1481 part1482) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, true), (0, true), (5, true), (2, false), (4, false), (1, false), (6, false), (0, false), (3, true)]) 0
-    part1483 part1484)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2,
-    false), (4, false), (1, false), (6, false), (0, true)]) 1 part1485 part1486))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, false), (1,
-    false), (6, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2,
-    false), (4, false), (1, false), (6, true), (0, false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, true), (5, true), (2, false), (4, false), (1, false), (6, true), (0, false), (3, false)]) 1
-    part1487 part1488) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2,
-    false), (4, false), (1, false), (6, true), (0, false), (3, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, false), (1,
-    false), (6, true), (0, false), (3, true), (6, false)]) 0 part1489 part1490) part1491))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, false), (1,
-    false), (6, true), (0, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5,
-    true), (2, false), (4, false), (1, false), (6, true), (0, true), (6, false)]) 1 part1492 part1493)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, false), (1,
-    false), (6, true), (0, true), (6, true)]) 3 part1494 part1495)))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, true), (0, true), (5, true), (2, false), (4, false), (1, true)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, false), (1,
-    true), (3, false)]) 4 part1496 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5,
-    true), (2, false), (4, false), (1, true), (3, false), (4, true)]) 2 part1497 part1498))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, false), (1,
-    true), (3, true)]) 0 part1499 part1500))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, true), (2, false), (4, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, true), (2, false), (4, true), (6, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, true), (5, true), (2, false), (4, true), (6, false), (4, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, true), (6,
-    false), (4, false), (3, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5,
-    true), (2, false), (4, true), (6, false), (4, false), (3, false), (5, false)]) 6 part1501
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, true), (6,
-    false), (4, false), (3, false), (5, false), (6, true)]) 4 part1502 part1503)) part1504)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, true), (6,
-    false), (4, false), (3, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5,
-    true), (2, false), (4, true), (6, false), (4, false), (3, true), (0, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, true), (6,
-    false), (4, false), (3, true), (0, false), (3, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, true), (5, true), (2, false), (4, true), (6, false), (4, false), (3, true), (0, false), (3,
-    false), (5, false)]) 0 part1505 part1506) part1507) part1508) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b
-    := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, true), (5, true), (2, false), (4, true), (6, false), (4, false), (3, true), (0, true)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, true), (6,
-    false), (4, false), (3, true), (0, true), (1, false)]) 5 part1509 part1510) part1511)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, true), (6,
-    false), (4, true)]) 6 part1512 part1513)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, true), (2, false), (4, true), (6, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1,
-    true), (0, true), (5, true), (2, false), (4, true), (6, true), (4, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, true), (6,
-    true), (4, false), (3, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5,
-    true), (2, false), (4, true), (6, true), (4, false), (3, false), (6, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, true), (6,
-    true), (4, false), (3, false), (6, false), (5, false)]) 6 part1514 part1515) part1516)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, true), (6,
-    true), (4, false), (3, false), (6, true)]) 5 part1517 part1518)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true),
-    (1, true), (0, true), (5, true), (2, false), (4, true), (6, true), (4, false), (3, true)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, true), (6,
-    true), (4, false), (3, true), (0, false)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0,
-    true), (5, true), (2, false), (4, true), (6, true), (4, false), (3, true), (0, false), (6, false)]) 5
-    part1519 part1520) part1521) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, true), (5, false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2,
-    false), (4, true), (6, true), (4, false), (3, true), (0, true)]) 6 part1522 part1523)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, false), (6, true), (1, true), (0, true), (5, true), (2, false), (4, true), (6,
-    true), (4, true)]) 3 part1524 part1525)))) part1526))))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, true)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, true), (0, false)]) 0 part1527 part1528) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, true), (0, true)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, true), (0, true), (0, false)]) 4 part1529 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, false), (3, true), (0, true), (0,
-    false), (4, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, false), (3, true), (0, true), (0, false), (4, true), (3, false)]) 4
-    part1530 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, false), (3, true), (0, true), (0, false), (4, true), (3, false), (4, true)]) 1
-    part1531 part1532)) part1533)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, false), (3, true), (0, true), (0, true)]) 4 part1534
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, true), (0, true), (0, true), (4, true)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, true), (0, true), (0, true), (4, true), (3, false)]) 4 part1535
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, false), (3, true), (0, true), (0, true), (4, true), (3, false), (4, true)]) 1 part1536
-    part1537)) part1538))))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
+    DualReplacement.cert0 DualReplacement.cert4)))) DualReplacement.cert55) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
     true), (2, true), (5, false), (0, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
     false), (4, false), (1, true), (2, true), (5, false), (0, true), (3, false)]) 1
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
@@ -3708,118 +2219,10 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     false), (0, true), (3, false), (1, false), (6, true), (1, false), (0, false), (5, true), (2, false)]) 4
     part1544 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
     true), (5, false), (0, true), (3, false), (1, false), (6, true), (1, false), (0, false), (5, true), (2,
-    false), (4, true)]) 6 part1545 part1546)) part1547)) part1548) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b
-    := boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, false), (6,
-    true), (1, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, true), (3, false), (1, false), (6, true), (1, true), (0, false)]) 2
+    false), (4, true)]) 6 part1545 part1546)) part1547)) part1548) DualReplacement.cert38))
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, false), (6, true), (1, true), (0, false), (2, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, false), (6, true), (1, true), (0, false), (2, false), (5, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, false), (6, true), (1, true), (0, false), (2, false), (5, false), (6,
-    false)]) 0 part1549 part1550) part1551) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, false), (6, true), (1, true), (0,
-    false), (2, false), (5, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, false), (6, true), (1, true), (0,
-    false), (2, false), (5, true), (4, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, false), (6, true), (1,
-    true), (0, false), (2, false), (5, true), (4, false), (0, false)]) 1 part1552 part1553) part1554)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, false), (6, true), (1, true), (0, false), (2, false), (5, true), (4,
-    true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, true), (3, false), (1, false), (6, true), (1, true), (0, false), (2, false), (5,
-    true), (4, true), (6, false)]) 4 part1555 part1556) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, false), (6, true), (1,
-    true), (0, false), (2, false), (5, true), (4, true), (6, true)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, false), (6, true), (1, true), (0, false), (2, false), (5, true), (4,
-    true), (6, true), (4, false)]) 6 part1557 part1558) part1559)))) part1560) part1561)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, false), (0, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, false), (0, false), (5, false)]) 6 part1562
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, false), (0, false), (5, false), (6, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, false), (0, false), (5, false), (6, true), (2, false)]) 4
-    part1563 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, true), (3, false), (1, true), (6, false), (0, false), (5, false), (6, true), (2,
-    false), (4, true)]) 1 part1564 part1565)) part1566)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, false), (0,
-    false), (5, true)]) 6 part1567 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, false), (0, false), (5,
-    true), (6, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, false), (0, false), (5, true), (6,
-    true), (2, false)]) 4 part1568 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, false), (0, false), (5,
-    true), (6, true), (2, false), (4, true)]) 1 part1569 part1570)) part1571))) part1572)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, true), (6,
-    true), (0, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, false), (6, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, false), (6, false), (2, false)]) 4
-    part1573 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, false), (6, false), (2,
-    false), (4, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, false), (6,
-    false), (2, false), (4, true), (1, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, true), (0,
-    false), (5, false), (6, false), (2, false), (4, true), (1, false), (0, false)]) 1 part1574
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, false), (6, false), (2, false), (4,
-    true), (1, false), (0, false), (1, true)]) 5 part1575 part1576)) part1577)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, false), (6, false), (2, false), (4,
-    true), (1, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, false), (6,
-    false), (2, false), (4, true), (1, true), (0, false)]) 6 part1578 part1579) part1580))) part1581)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, false), (6, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, false), (6, true), (6, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, false), (6, true), (6, false), (2,
-    false)]) 4 part1582 part1583) part1584) part1585)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, true), (0,
-    false), (5, true)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, true), (2,
-    false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, true), (2, false), (4,
-    false)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, true), (2, false), (4,
-    false), (1, false)]) 6 part1586 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, true), (0, false), (5,
-    true), (2, false), (4, false), (1, false), (6, true)]) 6 part1587 part1588)) part1589)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, true), (2, false), (4, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, true), (2, false), (4, true), (6,
-    false)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, true), (2, false), (4,
-    true), (6, false), (1, false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, true), (0, false), (5,
-    true), (2, false), (4, true), (6, false), (1, false), (4, false)]) 0 part1590 part1591) part1592)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, true), (2, false), (4, true), (6,
-    false), (1, true)]) 4 part1593 part1594)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, true), (0,
-    false), (5, true), (2, false), (4, true), (6, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, true), (6,
-    true), (0, false), (5, true), (2, false), (4, true), (6, true), (4, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    false), (0, true), (3, false), (1, true), (6, true), (0, false), (5, true), (2, false), (4, true), (6,
-    true), (4, false), (1, false)]) 6 part1595 part1596) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, false), (0, true), (3, false), (1, true), (6, true), (0,
-    false), (5, true), (2, false), (4, true), (6, true), (4, false), (1, true)]) 6 part1597 part1598))
-    part1599))) part1600)) part1601))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
+    false), (0, true), (3, false), (1, true)]) 6 DualReplacement.cert77
+    DualReplacement.cert10)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
     false), (1, true), (2, true), (5, false), (0, true), (3, true)]) 0
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
     false), (0, true), (3, true), (0, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
@@ -3900,267 +2303,13 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     false), (4, false), (0, true), (2, false), (3, true), (0, false), (0, true)]) 3 part1636 part1637))
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
     true), (6, true), (0, false), (3, false), (1, false), (1, false), (4, false), (0, true), (2, false), (3,
-    true), (0, true)]) 1 part1638 part1639))) part1640)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1,
-    false), (4, true)]) 6 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, false), (4, true), (6,
-    false)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, false), (4, true), (6, false), (4,
-    false)]) 6 part1641 part1642) part1643) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, false), (4,
-    true), (6, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, false), (4, true), (6,
-    true), (4, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, false), (4, true), (6,
-    true), (4, false), (5, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, false), (4,
-    true), (6, true), (4, false), (5, false), (0, false)]) 3 part1644 part1645) part1646) part1647) part1648)))
+    true), (0, true)]) 1 part1638 part1639))) part1640)) DualReplacement.cert68)
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
     true), (6, true), (0, false), (3, false), (1, false), (1, true)]) 4
+    DualReplacement.cert3
+    DualReplacement.cert47))
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, false), (3,
-    false)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0,
-    false), (3, false), (1, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4,
-    false), (2, false), (0, false), (3, false), (1, false), (5, false)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, false), (3,
-    false), (1, false), (5, false), (6, false)]) 4 part1649 part1650) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1,
-    false), (1, true), (4, false), (2, false), (0, false), (3, false), (1, false), (5, false), (6, true)]) 4
-    part1651 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0,
-    false), (3, false), (1, false), (5, false), (6, true), (4, true)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, false), (3,
-    false), (1, false), (5, false), (6, true), (4, true), (5, false)]) 4 part1652 part1653) part1654)))
-    part1655) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0,
-    false), (3, false), (1, true)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4,
-    false), (2, false), (0, false), (3, false), (1, true), (5, false)]) 6 part1656
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, false), (3,
-    false), (1, true), (5, false), (6, true)]) 4 part1657 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1,
-    true), (4, false), (2, false), (0, false), (3, false), (1, true), (5, false), (6, true), (4, true)]) 4
-    part1658 part1659))) part1660)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4,
-    false), (2, false), (0, false), (3, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1,
-    true), (4, false), (2, false), (0, false), (3, true), (0, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, false), (3,
-    true), (0, false), (3, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4,
-    false), (2, false), (0, false), (3, true), (0, false), (3, false), (0, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, false), (3,
-    true), (0, false), (3, false), (0, false), (5, false)]) 6 part1661 part1662) part1663)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, false), (3,
-    true), (0, false), (3, false), (0, true)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1,
-    true), (4, false), (2, false), (0, false), (3, true), (0, false), (3, false), (0, true), (5, false)]) 6
-    part1664 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0,
-    false), (3, true), (0, false), (3, false), (0, true), (5, false), (6, true)]) 4 part1665 part1666))
-    part1667)) part1668) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2,
-    false), (0, false), (3, true), (0, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1,
-    true), (4, false), (2, false), (0, false), (3, true), (0, true), (0, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, false), (3,
-    true), (0, true), (0, false), (3, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1,
-    true), (4, false), (2, false), (0, false), (3, true), (0, true), (0, false), (3, false), (5, false)]) 6
-    part1669 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0,
-    false), (3, true), (0, true), (0, false), (3, false), (5, false), (6, true)]) 4 part1670
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, false), (3,
-    true), (0, true), (0, false), (3, false), (5, false), (6, true), (4, true)]) 5 part1671 part1672)))
-    part1673) part1674) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2,
-    false), (0, false), (3, true), (0, true), (0, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1,
-    false), (1, true), (4, false), (2, false), (0, false), (3, true), (0, true), (0, true), (3, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, false), (3,
-    true), (0, true), (0, true), (3, false), (5, false)]) 6 part1675 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1,
-    false), (1, true), (4, false), (2, false), (0, false), (3, true), (0, true), (0, true), (3, false), (5,
-    false), (6, true)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2,
-    false), (0, false), (3, true), (0, true), (0, true), (3, false), (5, false), (6, true), (1, false)]) 4
-    part1676 part1677) part1678)) part1679) part1680)))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1,
-    true), (4, false), (2, false), (0, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1,
-    true), (4, false), (2, false), (0, true), (3, false)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1,
-    false), (1, true), (4, false), (2, false), (0, true), (3, false), (1, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, true), (3,
-    false), (1, false), (5, false)]) 6 part1681 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1,
-    true), (4, false), (2, false), (0, true), (3, false), (1, false), (5, false), (6, true)]) 4 part1682
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, true), (3,
-    false), (1, false), (5, false), (6, true), (4, true)]) 5 part1683 part1684))) part1685)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, true), (3,
-    false), (1, true)]) 2 part1686 part1687)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1,
-    true), (4, false), (2, false), (0, true), (3, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1,
-    false), (1, true), (4, false), (2, false), (0, true), (3, true), (0, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, true), (3,
-    true), (0, false), (0, false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4,
-    false), (2, false), (0, true), (3, true), (0, false), (0, false), (3, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, true), (3,
-    true), (0, false), (0, false), (3, false), (5, false)]) 6 part1688
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, true), (3,
-    true), (0, false), (0, false), (3, false), (5, false), (6, true)]) 1 part1689 part1690)) part1691) part1692)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, true), (3,
-    true), (0, false), (0, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4,
-    false), (2, false), (0, true), (3, true), (0, false), (0, true), (3, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, true), (3,
-    true), (0, false), (0, true), (3, false), (5, false)]) 6 part1693 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split
-    (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1,
-    false), (1, true), (4, false), (2, false), (0, true), (3, true), (0, false), (0, true), (3, false), (5,
-    false), (6, true)]) 1 part1694 part1695)) part1696) part1697)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b
-    := boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1,
-    false), (1, true), (4, false), (2, false), (0, true), (3, true), (0, true)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, true), (3,
-    true), (0, true), (3, false)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4,
-    false), (2, false), (0, true), (3, true), (0, true), (3, false), (1, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, true), (3,
-    true), (0, true), (3, false), (1, false), (5, false)]) 6 part1698 part1699) part1700)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, false), (2, false), (0, true), (3,
-    true), (0, true), (3, false), (1, true)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1,
-    true), (4, false), (2, false), (0, true), (3, true), (0, true), (3, false), (1, true), (5, false)]) 6
-    part1701 part1702) part1703)) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,
-    false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4,
-    false), (2, false), (0, true), (3, true), (0, true), (3, true)]) 0 part1704 part1705))))) part1706)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, true)]) 6
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, true), (6, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, true), (6, false), (4, false)]) 6
-    part1707 part1708) part1709) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, true), (6,
-    true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, true), (6, true), (4,
-    false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, true), (6, true), (4,
-    false), (5, false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, true), (6, true),
-    (4, false), (5, false), (2, false)]) 6 part1710 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, false), (1,
-    true), (4, true), (6, true), (4, false), (5, false), (2, false), (6, true)]) 3 part1711
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, false), (1, true), (4, true), (6, true), (4, false), (5,
-    false), (2, false), (6, true), (3, true)]) 0 part1712 part1713))) part1714) part1715) part1716))))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1,
-    true), (4, false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false)]) 3
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, false)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, false), (4, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, false), (4, false), (2,
-    false)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, false), (4,
-    false), (2, false), (1, false)]) 2 part1717 part1718) part1719) part1720)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, false), (4, true)]) 6
-    part1721 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, false), (4,
-    true), (6, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3,
-    false), (4, true), (6, true), (4, false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, true), (4,
-    false), (2, false), (3, false), (4, true), (6, true), (4, false), (2, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, false), (4, true), (6,
-    true), (4, false), (2, false), (5, false)]) 6 part1722 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1,
-    true), (4, false), (2, false), (3, false), (4, true), (6, true), (4, false), (2, false), (5, false), (6,
-    true)]) 5 part1723 part1724)) part1725) part1726) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
-    [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, true), (4,
-    false), (2, false), (3, false), (4, true), (6, true), (4, true)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, false), (4, true), (6,
-    true), (4, true), (5, false)]) 6 part1727 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, true), (4,
-    false), (2, false), (3, false), (4, true), (6, true), (4, true), (5, false), (6, true)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, false), (4, true), (6,
-    true), (4, true), (5, false), (6, true), (2, false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1,
-    true), (4, false), (2, false), (3, false), (4, true), (6, true), (4, true), (5, false), (6, true), (2,
-    false), (5, false)]) 6 part1728 part1729) part1730) part1731)) part1732))))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, true)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, true), (0, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, true), (0, false), (0,
-    false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, true), (0,
-    false), (0, false), (3, false)]) 4 part1733 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, true), (4,
-    false), (2, false), (3, true), (0, false), (0, false), (3, false), (4, true)]) 6 part1734 part1735))
-    part1736) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, true), (0,
-    false), (0, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3,
-    true), (0, false), (0, true), (3, false)]) 0 part1737 part1738) part1739))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, true), (0, true)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, true), (0, true), (0,
-    false)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, true), (0,
-    true), (0, false), (3, false)]) 4 part1740 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, true), (4,
-    false), (2, false), (3, true), (0, true), (0, false), (3, false), (4, true)]) 6 part1741
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, true), (0, true), (0,
-    false), (3, false), (4, true), (6, true)]) 4 part1742 part1743))) part1744)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, true), (0, true), (0,
-    true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, false), (3, false), (1, true), (4, false), (2, false), (3, true), (0,
-    true), (0, true), (3, false)]) 4 part1745 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, true), (4,
-    false), (2, false), (3, true), (0, true), (0, true), (3, false), (4, true)]) 6 part1746 part1747))
-    part1748)))) part1749) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
+    true), (6, true), (0, false), (3, false), (1, true)]) 4 DualReplacement.cert11 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
     true), (2, true), (5, true), (6, true), (0, false), (3, false), (1, true), (4, true)]) 6
     (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
     true), (6, true), (0, false), (3, false), (1, true), (4, true), (6, false)]) 4 part1750 part1751)
@@ -4181,54 +2330,8 @@ private theorem checkedComparison : StrictOnBlock .g5Flat checkedRoot :=
     part1759 part1760))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
     true), (2, true), (5, true), (6, true), (0, true)]) 3 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
     [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, true), (3, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, true), (3, false), (1, false)]) 1 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, true), (3, false), (1,
-    false), (1, false)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, true), (3, false), (1, false), (1, false), (0, false)]) 4
-    part1761 part1762) part1763) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false),
-    (1, true), (2, true), (5, true), (6, true), (0, true), (3, false), (1, false), (1, true)]) 4
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, true), (3, false), (1, false), (1, true), (4, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, true), (3, false), (1, false), (1, true), (4, false), (0, false)]) 2
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, true), (3, false), (1, false), (1, true), (4, false), (0, false), (2, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, true), (3, false), (1, false), (1, true), (4, false), (0, false), (2, false), (1,
-    false)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, true), (3, false), (1, false), (1, true), (4, false), (0, false), (2,
-    false), (1, false), (5, false)]) 6 part1764 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3,
-    false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, true), (3, false), (1, false), (1,
-    true), (4, false), (0, false), (2, false), (1, false), (5, false), (6, true)]) 0 part1765 part1766))
-    part1767) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, true), (3, false), (1, false), (1, true), (4, false), (0, false), (2,
-    false), (1, true)]) 5 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, true), (3, false), (1, false), (1, true), (4, false), (0,
-    false), (2, false), (1, true), (5, false)]) 6 part1768 part1769) part1770)) part1771) part1772)
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, true), (3, false), (1, false), (1, true), (4, true)]) 6 part1773 part1774)))
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, true), (3, false), (1, true)]) 4 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, true), (3, false), (1, true),
-    (4, false)]) 2 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true),
-    (2, true), (5, true), (6, true), (0, true), (3, false), (1, true), (4, false), (2, false)]) 0
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, true), (3, false), (1, true), (4, false), (2, false), (0, false)]) 1
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, true), (3, false), (1, true), (4, false), (2, false), (0, false), (1, false)]) 5
-    (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2, true), (5,
-    true), (6, true), (0, true), (3, false), (1, true), (4, false), (2, false), (0, false), (1, false), (5,
-    false)]) 6 part1775 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1,
-    true), (2, true), (5, true), (6, true), (0, true), (3, false), (1, true), (4, false), (2, false), (0,
-    false), (1, false), (5, false), (6, true)]) 4 part1776 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, true), (3, false), (1, true),
-    (4, false), (2, false), (0, false), (1, false), (5, false), (6, true), (4, true)]) 5 part1777 part1778)))
-    part1779) part1780) part1781) part1782) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false),
-    (4, false), (1, true), (2, true), (5, true), (6, true), (0, true), (3, false), (1, true), (4, true)]) 6
-    part1783 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
-    true), (5, true), (6, true), (0, true), (3, false), (1, true), (4, true), (6, true)]) 4 part1784
-    part1785)))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
+    DualReplacement.cert31
+    DualReplacement.cert46) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4, false), (1, true), (2,
     true), (5, true), (6, true), (0, true), (3, true)]) 0 (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt
     [(3, false), (4, false), (1, true), (2, true), (5, true), (6, true), (0, true), (3, true), (0, false)]) 0
     part1786 part1787) part1788))))))) (PairBatches.BinaryMomentReplay.strictOnBlock_of_split (b := boxAt [(3, false), (4,

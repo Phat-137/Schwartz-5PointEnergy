@@ -22,7 +22,7 @@ HOST_LOGIN = REPO.split("/", 1)[0]
 # Repository maintenance committed with the delegated Codex identity.
 HOST_DELEGATED_COMMITS = {"53fb007c6a6f30250cceecea0147acf076811929"}
 # The maintainer opened this assembly PR for its Lean author.
-ADOPTED_LEAN_PR_AUTHORS = {345: 52362139}
+ADOPTED_LEAN_PR_AUTHORS = {345: "qq290637843"}
 REPO_URL = f"https://github.com/{REPO}"
 API = f"https://api.github.com/repos/{REPO}"
 RAW = f"https://raw.githubusercontent.com/{REPO}"
@@ -477,9 +477,12 @@ def read_contributors(pulls, output, repo, revision):
 
     adopted_changes = {}
     merged_pulls = [pull for pull in pulls if pull["merged_at"] and pull["base"]["ref"] == "main"]
+    authors_by_login = {user["login"]: user for user in authors.values()}
     for pull in merged_pulls:
-        if author_id := ADOPTED_LEAN_PR_AUTHORS.get(pull["number"]):
-            merged[pull["merge_commit_sha"]] = authors[author_id]
+        if login := ADOPTED_LEAN_PR_AUTHORS.get(pull["number"]):
+            user = authors_by_login.get(login) or json.loads(get(f"https://api.github.com/users/{quote(login)}"))
+            authors.setdefault(user["id"], user)
+            merged[pull["merge_commit_sha"]] = user
     by_reference = {pull["number"]: pull["merge_commit_sha"] for pull in merged_pulls}
     # Source PRs also own adapted certificates adopted directly on main.
     by_reference.update((commit, commit) for commit in DIRECT_ADOPTION_COMMITS)

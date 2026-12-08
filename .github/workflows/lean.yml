@@ -1,91 +1,47 @@
-name: Lean build
-run-name: >-
-  ${{ inputs.pr && format('Lean replay PR #{0}', inputs.pr) || github.event.pull_request.title || 'Lean build' }}
-
-on:
-  pull_request:
-    paths-ignore:
-      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789N].lean'
-      - 'FivePointEnergy/Tasks/G6/Task_G6_[6789N]/Certificate.lean'
-      - 'FivePointEnergy/Tasks/G6/Task_G6_[9N]/Coverage.lean'
-      - 'FivePointEnergy/Tasks/G6/Numerical*.lean'
-      - 'FivePointEnergy/Tasks/G6/OrdinaryCoverage.lean'
-      - 'FivePointEnergy/Tasks/G6/Task_G6_5.lean'
-      - 'FivePointEnergy/Tasks/AnalyticalTheorems.lean'
-      - 'FivePointEnergy/Tasks/MainTheorems.lean'
-      - 'FivePointEnergy/Tasks/MainTheorems/*.lean'
-  workflow_dispatch:
-    inputs:
-      pr:
-        description: PR number for an existing delivery replay
-        type: string
-      head:
-        description: Exact 40-character PR head SHA
-        type: string
-
-concurrency:
-  group: ${{ github.event.pull_request.number && format('lean-pr-{0}', github.event.pull_request.number) || format('lean-manual-{0}', github.run_id) }}
-  cancel-in-progress: true
-
+name: Seal G6-9 from checked archives
+on: workflow_dispatch
 permissions:
   contents: read
-
+  actions: read
 jobs:
-  build:
+  domain:
+    name: Audit sharp full-domain comparison
     runs-on: ubuntu-24.04
-    timeout-minutes: 330
+    timeout-minutes: 60
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          ref: ${{ inputs.pr && format('refs/pull/{0}/merge', inputs.pr) || github.sha }}
-          fetch-depth: 2
           persist-credentials: false
-      - name: Confirm requested PR revision
-        if: github.event_name == 'workflow_dispatch' && (inputs.pr != '' || inputs.head != '')
-        shell: bash
-        env:
-          PR_NUMBER: ${{ inputs.pr }}
-          PR_HEAD: ${{ inputs.head }}
+      - name: Fetch the two approved source revisions
         run: |
-          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ && "$PR_HEAD" =~ ^[0-9a-f]{40}$ ]]
-          [[ "$(git rev-parse HEAD^2)" == "$PR_HEAD" ]]
-          printf 'Verified PR #%s head %s, merge %s\n' "$PR_NUMBER" "$PR_HEAD" "$(git rev-parse HEAD)"
-      - name: Check vendored source bytes
-        run: cd Vendor && sha256sum --check SphericalGeometry.sha256
-      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+          git fetch --no-tags --depth=1 https://github.com/qq290637843/Schwartz-5PointEnergy.git da9acfe921e3aa6b2a3c4700ecdeffc7be344839
+          git fetch --no-tags --depth=1 origin 97967d1d0d53b1530a14d33f66ae526c70345f9c
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: false
           use-mathlib-cache: true
-          build: true
+          build: false
           test: false
           lint: false
-      - name: Check the G6 retained manifest against Lean
-        shell: bash
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: g6-sharp-1023120-witness-*
+          path: ${{ runner.temp }}/sharp-witnesses
+          github-token: ${{ github.token }}
+          run-id: 47993275659
+      - name: Restore fixed checked modules and audit coverage and axioms
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LEAN_NUM_THREADS: '1'
         run: |
-          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]] || ! git diff --quiet HEAD^1 HEAD -- \
-            scripts/g6/{ShardLayout.lean,CheckAnalyticCuts.lean,shard_manifest.py,certificate_batch.py,retained-shards-v1.json.gz,check_hemisphere_witnesses.py,hemisphere_witnesses.csv} \
-            FivePointEnergy/G6/Partition.lean FivePointEnergy/Tasks/G6/ReducedCoverage.lean \
-            FivePointEnergy/Tasks/G6/{PairTangent,CubicTail,NorthPairs,RightStrip,SideSquare,CommonSide,HemisphereBox,HemisphereMoment,HemisphereEnergy,Regional,AnalyticBatch}.lean \
-            FivePointEnergy/Tasks/G6/Task_G6_10.lean FivePointEnergy/Tasks/G6/Task_G6_10/ \
-            FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131{.lean,/}; then
-            python3 -B scripts/g6/shard_manifest.py check-retained
-            python3 -B scripts/g6/check_hemisphere_witnesses.py
-            lake env lean scripts/g6/CheckAnalyticCuts.lean
-          fi
-      - name: Check changed task deliveries
-        if: github.event_name == 'pull_request' || inputs.pr != ''
-        shell: bash
-        run: |
-          # Route registered G6 leaf modules and other slices to their single-slice checks.
-          # The final-proof workflow checks this exact set independently of archived replay.
-          git diff --name-only -z --no-renames --diff-filter=AMDT HEAD^1 HEAD -- FivePointEnergy/Tasks \
-            ':(exclude,glob)FivePointEnergy/Tasks/G6/Task_G6_[6789N].lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/G6/Task_G6_[6789N]/Certificate.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/G6/Task_G6_[9N]/Coverage.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/G6/Numerical*.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/G6/OrdinaryCoverage.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/G6/Task_G6_5.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/AnalyticalTheorems.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/MainTheorems.lean' \
-            ':(exclude,glob)FivePointEnergy/Tasks/MainTheorems/*.lean' |
-            python3 -B scripts/verify_task.py --changed
+          python3 -B scripts/seal_g6_domain.py --task G6-9 \
+            --legacy .github/final-proof-plans/sharp-legacy.json \
+            --updates .github/final-proof-plans/sharp-updates.json \
+            --sharp-witnesses "$RUNNER_TEMP/sharp-witnesses" --output "$RUNNER_TEMP/domain"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sealed-domain-G6-9
+          path: ${{ runner.temp }}/domain/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 90

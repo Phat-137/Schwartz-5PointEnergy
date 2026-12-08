@@ -22,7 +22,7 @@ HOST_LOGIN = REPO.split("/", 1)[0]
 # Repository maintenance committed with the delegated Codex identity.
 HOST_DELEGATED_COMMITS = {"53fb007c6a6f30250cceecea0147acf076811929"}
 # The maintainer opened this assembly PR for its Lean author.
-ADOPTED_LEAN_PR_AUTHORS = {345: "qq290637843", 347: "qq290637843", 348: "qq290637843"}
+ADOPTED_LEAN_PR_AUTHORS = {345: "qq290637843", 347: "qq290637843", 348: "qq290637843", 359: "qq290637843"}
 REPO_URL = f"https://github.com/{REPO}"
 API = f"https://api.github.com/repos/{REPO}"
 RAW = f"https://raw.githubusercontent.com/{REPO}"
@@ -332,9 +332,11 @@ CUBIC_1133023_REUSE_COMMIT = "6af2568ea839b5647ba14b6d5ed501e2f79d3479"
 SAME_PATH_REUSE_COMMIT = "1e231cee56b8157a5acdfce4ff62f00bd1657ff2"
 DIRECT_ADOPTION_COMMITS = (CUBIC_REUSE_COMMIT, CUBIC_1133023_REUSE_COMMIT, SAME_PATH_REUSE_COMMIT)
 ADOPTED_PROOF_FILES = {
+    (360, 325): {f"{G6_BATCHES}/g6_root0_1023020/"},
     (358, 324): {f"{G6_BATCHES}/g4_root0_1023120/"},
     (356, 314): {f"{G6_BATCHES}/g10Sharp_root0_0023131/"},
     (355, 325): {f"{G6_BATCHES}/g6_root0_1023120/"},
+    (354, 330): {f"{G6_BATCHES}/g5Flat_root0_0133131/"},
     (353, 322): {f"{G6_BATCHES}/g10Sharp_root0_0023120/"},
     (349, 330): {f"{G6_BATCHES}/g5Flat_root0_0133131/"},
     (340, 330): {

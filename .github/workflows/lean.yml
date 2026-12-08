@@ -10,6 +10,10 @@ on:
         description: Optional successful witness run to reuse
         type: string
         default: ''
+      previous_archive_run:
+        description: Verified source-compatible Replay archive handoff run
+        type: string
+        default: ''
 permissions:
   contents: read
   actions: read
@@ -20,16 +24,22 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          fetch-depth: 3
+          fetch-depth: 5
           persist-credentials: false
       - name: Match retained module and witness source fingerprints
+        env:
+          PRIOR_WITNESS: ${{ inputs.previous_witness_run }}
+          PRIOR_ARCHIVE: ${{ inputs.previous_archive_run }}
         run: |
+          [[ -z "$PRIOR_WITNESS" || "$PRIOR_WITNESS" == 48018619939 ]]
+          [[ -z "$PRIOR_ARCHIVE" || "$PRIOR_ARCHIVE" == 48019086009 ]]
           git diff --quiet e2a426bde525e714be2290e20e416852fbac476f HEAD -- FivePointEnergy
           git fetch --no-tags --depth=1 origin 038a1b19d9eca29ba87213e2f17780041b069444
           for root in g4-1133020 g6-1133020 g4-1023020 g4-1023031; do
             python3 -B scripts/certify_g6_quartic_sextic_next.py .github/g6-replay-plans/quartic-sextic-next.json "$root" check-sources
           done
   archive:
+    if: ${{ inputs.previous_archive_run == '' }}
     name: Preserve existing proofs for ${{ matrix.root }}
     needs: plan
     runs-on: ubuntu-24.04
@@ -94,7 +104,8 @@ jobs:
   assemble:
     name: Audit whole-root theorem for ${{ matrix.root }}
     needs: [archive, witness]
-    if: ${{ always() && !inputs.archive_only && needs.archive.result == 'success' &&
+    if: ${{ always() && !inputs.archive_only &&
+      (needs.archive.result == 'success' || (needs.archive.result == 'skipped' && inputs.previous_archive_run != '')) &&
       (needs.witness.result == 'success' || (needs.witness.result == 'skipped' && inputs.previous_witness_run != '')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 35
@@ -116,6 +127,7 @@ jobs:
           test: false
           lint: false
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        if: ${{ inputs.previous_archive_run == '' || inputs.previous_witness_run == '' }}
         with:
           pattern: g6-next-${{ matrix.root }}-*
           path: ${{ runner.temp }}/g6-next-incoming
@@ -125,6 +137,13 @@ jobs:
           github-token: ${{ github.token }}
           run-id: ${{ inputs.previous_witness_run }}
           pattern: g6-next-${{ matrix.root }}-witness-*
+          path: ${{ runner.temp }}/g6-next-incoming
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        if: ${{ inputs.previous_archive_run != '' }}
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.previous_archive_run }}
+          pattern: g6-next-${{ matrix.root }}-archive
           path: ${{ runner.temp }}/g6-next-incoming
       - name: Check the original theorem and audit its transitive axioms
         env:

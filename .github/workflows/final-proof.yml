@@ -30,6 +30,9 @@ on:
       plan:
         description: Checked archive plan under .github/final-proof-plans (omit for analytical or from-source)
         type: string
+      refresh_from:
+        description: Optional baseline commit SHA for an archive-backed numerical refresh
+        type: string
       from_source:
         description: Independently replay the selected numerical group from source
         type: boolean
@@ -63,6 +66,7 @@ jobs:
           STAGE: ${{ inputs.stage || 'analytical' }}
           GROUP: ${{ inputs.group }}
           SLICE: ${{ inputs.slice }}
+          REFRESH_FROM: ${{ inputs.refresh_from }}
           PLAN: ${{ inputs.plan }}
           FROM_SOURCE: ${{ inputs.from_source }}
           GH_TOKEN: ${{ github.event_name == 'workflow_dispatch' && github.token || '' }}
@@ -71,6 +75,7 @@ jobs:
           args=("$STAGE")
           if [[ -n "$GROUP" ]]; then args+=(--group "$GROUP"); fi
           if [[ -n "$SLICE" ]]; then args+=(--slice "$SLICE"); fi
+          if [[ -n "$REFRESH_FROM" ]]; then args+=(--refresh-from "$REFRESH_FROM"); fi
           if [[ "$FROM_SOURCE" == true ]]; then args+=(--source); fi
           if [[ "$STAGE" == numerical ]]; then args+=(--output "$RUNNER_TEMP/numerical-proof"); fi
           if [[ -n "$PLAN" ]]; then

@@ -11,8 +11,8 @@ import Mathlib.Tactic.Ring
 After the common factor `2^{-s/2}` every coefficient row of G1-2 reads
 `(a₀ + a₁ s) + (b₀ + b₁ s) u + c₀ v` with `u = (2/3)^{s/2}` and `v = (1/2)^{s/2}`.
 On a cell `[lo/1024, hi/1024]` the two powers are enclosed by their endpoint values with
-denominator `2^30`, checked exactly by `rpowPointCheck`. The linear coefficients are bounded
-at the cell ends. A positive integer lower bound proves the row positive on the closed cell.
+denominator `2^30`, checked exactly by `rpowPointCheck` at the reduced rational exponent.
+The linear coefficients are bounded at the cell ends. A positive integer lower bound proves the row positive on the closed cell.
 Adjacent cells are chained and the resulting closed intervals are glued.
 -/
 
@@ -51,16 +51,26 @@ noncomputable def Endpoint.s (e : Endpoint) : ℝ := (e.n : ℝ) / 1024
 def dyadic (k : ℕ) : ℚ := (k : ℚ) / (powerDen : ℚ)
 
 def Endpoint.check (e : Endpoint) : Bool :=
-  rpowPointCheck (2 / 3) e.n 2048 (dyadic e.uLo) (dyadic e.uHi) &&
-  rpowPointCheck (1 / 2) e.n 2048 (dyadic e.vLo) (dyadic e.vHi)
+  let g := Nat.gcd e.n 2048
+  rpowPointCheck (2 / 3) (e.n / g : ℕ) (2048 / g) (dyadic e.uLo) (dyadic e.uHi) &&
+  rpowPointCheck (1 / 2) (e.n / g : ℕ) (2048 / g) (dyadic e.vLo) (dyadic e.vHi)
 
 theorem Endpoint.check_sound {e : Endpoint} (h : e.check = true) :
     u e.s ∈ Set.Icc ((e.uLo : ℝ) / powerDen) ((e.uHi : ℝ) / powerDen) ∧
       v e.s ∈ Set.Icc ((e.vLo : ℝ) / powerDen) ((e.vHi : ℝ) / powerDen) := by
   simp only [Endpoint.check, Bool.and_eq_true] at h
-  have hexp : e.s / 2 = ((e.n : ℤ) : ℝ) / ((2048 : ℕ) : ℝ) := by
-    simp only [Endpoint.s, Int.cast_natCast, Nat.cast_ofNat]
-    ring
+  let g := Nat.gcd e.n 2048
+  have hg : (g : ℝ) ≠ 0 :=
+    Nat.cast_ne_zero.mpr (Nat.ne_of_gt (Nat.gcd_pos_of_pos_right e.n (by decide)))
+  have hn : ((e.n / g : ℕ) : ℝ) * g = e.n := by
+    exact_mod_cast Nat.div_mul_cancel (Nat.gcd_dvd_left e.n 2048)
+  have hd : ((2048 / g : ℕ) : ℝ) * g = 2048 := by
+    exact_mod_cast Nat.div_mul_cancel (Nat.gcd_dvd_right e.n 2048)
+  have hexp : e.s / 2 = (((e.n / g : ℕ) : ℤ) : ℝ) / ((2048 / g : ℕ) : ℝ) := by
+    rw [Int.cast_natCast]
+    calc
+      e.s / 2 = (e.n : ℝ) / 2048 := by unfold Endpoint.s; ring
+      _ = _ := by rw [← hn, ← hd, mul_div_mul_right _ _ hg]
   constructor
   · have hu := rpowPointCheck_sound h.1
     rw [u, hexp]

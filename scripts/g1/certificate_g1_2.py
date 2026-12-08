@@ -11,6 +11,7 @@ Lean replays every enclosure and every row check by `decide +kernel`.
 Run from the repository root: python3 scripts/g1/certificate_g1_2.py
 """
 from decimal import Decimal, ROUND_FLOOR, getcontext
+from math import gcd
 from pathlib import Path
 
 getcontext().prec = 90
@@ -52,12 +53,15 @@ def enclosure(n):
     """Exact 2^-30 enclosures of (2/3)^(n/2048) and (1/2)^(n/2048)."""
     if n in _cache:
         return _cache[n]
+    common = gcd(n, EXP_DEN)
+    exponent_num, exponent_den = n // common, EXP_DEN // common
     out = []
     for p, q in ((2, 3), (1, 2)):
         approx = (Decimal(p) / Decimal(q)) ** (Decimal(n) / Decimal(EXP_DEN))
         k = int((approx * POWER_DEN).to_integral_value(rounding=ROUND_FLOOR))
-        target = p ** n * POWER_DEN ** EXP_DEN
-        if not (k ** EXP_DEN * q ** n <= target <= (k + 1) ** EXP_DEN * q ** n):
+        target = p ** exponent_num * POWER_DEN ** exponent_den
+        scale = q ** exponent_num
+        if not (k ** exponent_den * scale <= target <= (k + 1) ** exponent_den * scale):
             raise ArithmeticError(f"enclosure failed at n={n}")
         out += [k, k + 1]
     _cache[n] = tuple(out)

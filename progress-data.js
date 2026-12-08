@@ -1,9 +1,9 @@
 window.PROJECT_PROGRESS = {
   "source": {
-    "revision": "b2b45c0c128c50c4948af7088a5809a1bb0134a0",
-    "asOf": "2026-12-08T14:58:22+08:00",
-    "activityAsOf": "2026-12-08T07:00:45+00:00",
-    "contributorsAsOf": "2026-12-08T07:00:45+00:00",
+    "revision": "045dbf4408de8cf1026dd627a49136e914367f16",
+    "asOf": "2026-12-08T16:25:23+08:00",
+    "activityAsOf": "2026-12-08T08:28:46+00:00",
+    "contributorsAsOf": "2026-12-08T08:28:46+00:00",
     "repoUrl": "https://github.com/Phat-137/Schwartz-5PointEnergy"
   },
   "tasks": [
@@ -845,28 +845,35 @@ window.PROJECT_PROGRESS = {
   ],
   "pullRequests": [
     {
-      "number": 357,
-      "title": "G6-9: compact the sharp roots 1133020 and 1133120",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/357",
-      "taskId": "G6-9",
-      "isDraft": false
+      "number": 368,
+      "title": "G6: compress four quartic and sextic root certificates with exact witnesses",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/368",
+      "taskId": null,
+      "isDraft": true
     },
     {
-      "number": 350,
-      "title": "G6-9: replace four heavy sharp replay modules for 1023120",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/350",
-      "taskId": "G6-9",
-      "isDraft": false
-    },
-    {
-      "number": 337,
-      "title": "G6-N: assemble the cubic full-domain comparison",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/337",
-      "taskId": "G6-N",
-      "isDraft": false
+      "number": 366,
+      "title": "分离数值定理、条件解析和最终组装",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/366",
+      "taskId": null,
+      "isDraft": true
     }
   ],
   "recent": [
+    {
+      "number": 369,
+      "title": "G1-2: reduce endpoint exponents before exact replay",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/369",
+      "taskId": "G1-2",
+      "mergedAt": "2026-12-08T08:25:23Z"
+    },
+    {
+      "number": 367,
+      "title": "G4: reuse exact dyadic square roots in the Critical II certificates",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/367",
+      "taskId": null,
+      "mergedAt": "2026-12-08T08:18:22Z"
+    },
     {
       "number": 365,
       "title": "G6-6: compact the packed quartic root 1012031",
@@ -922,20 +929,6 @@ window.PROJECT_PROGRESS = {
       "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/359",
       "taskId": "G6-9",
       "mergedAt": "2026-12-08T06:24:10Z"
-    },
-    {
-      "number": 358,
-      "title": "G6-6: replace 124 quartic Replay modules for 1023120",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/358",
-      "taskId": "G6-6",
-      "mergedAt": "2026-12-08T06:19:36Z"
-    },
-    {
-      "number": 355,
-      "title": "G6-8: replace 310 sextic Replay modules for 1023120",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/355",
-      "taskId": "G6-8",
-      "mergedAt": "2026-12-08T06:19:18Z"
     }
   ],
   "contributors": [
@@ -943,8 +936,8 @@ window.PROJECT_PROGRESS = {
       "login": "Phat-137",
       "profileUrl": "https://github.com/Phat-137",
       "avatarUrl": "avatars/59987735.png",
-      "leanLines": 3256394,
-      "mergedLeanPRs": 5,
+      "leanLines": 3256417,
+      "mergedLeanPRs": 7,
       "isHost": true
     },
     {

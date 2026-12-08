@@ -1,0 +1,4177 @@
+{
+  "root": "1012031",
+  "old": 18653,
+  "leafCounts": [
+    449
+  ],
+  "geometryCap": "13/8",
+  "originalSetupBlob": "ed2e5b09dc71e2b866322437c2cad11286fecfc6",
+  "retainedParts": {
+    "Part00": "0d2e8b7b64ba1cafe4087a7637c0a4d0bd217b65e0b2268dfcd41beca793d2ab",
+    "Part03": "c5dd419b8a8f975eba41e2f1b7f08627f6f18e32bb271f8bdd67c4bf8a205729",
+    "Part09": "cab6c65e1b05f2703e0b373e7e57d13c4d60e16e6b96e1404565c4e0887e86d6",
+    "Part10": "1e1ab46bbc04f3928418e041bb61260af6aa37fce25f14ed5941ac30176bcd96",
+    "Part13": "3202c4750bbabf6d245785d74dc00f69346c7dd386e4f02e3fd488be1648f297",
+    "Part18": "205ce9f711341c2609675ff2bbefa175669ef13a9cc09169f70dec533b802b83",
+    "Part25": "18d9bc0619772d79a1849333ab1e9e85b5d4e1d32552f9d389f4392491998aed",
+    "Part30": "36bcae2d894b3cc576c896363a998255310d74cc7f5fa2df635c61ca75e6a589",
+    "Part32": "5c4d916ea0043acc80f0139af6fa4d3c5f20a3c696756b902bbd789a5c82c06a",
+    "Part33": "f607509a06d81dd9d9b95eb39b117ea90c87f040cffbd164fb7ffb5bf0829940",
+    "Part34": "e501e86d11abb809212adeb88af2f5af5e01b60db45dcfd967415f6b830382da",
+    "Part35": "a788a7efe5b672528dbb3a525c97329cee16f91e3cb69b5edf65ded4e5b6317b",
+    "Part36": "e664c66387781ffcb1ddf49b03d89b4016a3e7275316a06d7e0277da65c31ca2",
+    "Part38": "822d382fa3d122ff7a10515b3b4d0b055093ed91d66fa6969755d1e9e1b8d479",
+    "Part40": "01c1dbcddb1d90698d0fa95d729f8667d9d0320134e91c4998ba54fe30b7d41a",
+    "Part41": "f1e7b7e633acc40a9a7e2c33ed199bf5ace4aaabda7e094a0d5d4a0094fa3cc0"
+  },
+  "witnesses": [
+    {
+      "id": 0,
+      "module": "DualBatch000",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 25,
+      "sourceDigest": "f65dda410ba25796b8327ebaaa52a6c07c75588c3ff2a377f8d6c40844f39be6",
+      "activeRows": 43
+    },
+    {
+      "id": 1,
+      "module": "DualBatch001",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "oldLeaves": 12,
+      "sourceDigest": "4ebaed9f1dab97e31e0012bb402ea4adca06f9e8b0668478f946a79b23fe3089",
+      "activeRows": 29
+    },
+    {
+      "id": 2,
+      "module": "DualBatch002",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "oldLeaves": 9,
+      "sourceDigest": "38f55312e1bab7a1a004987e116950ebe0ecc9b027bb425f2336e81e3e9b4712",
+      "activeRows": 29
+    },
+    {
+      "id": 3,
+      "module": "DualBatch003",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "oldLeaves": 39,
+      "sourceDigest": "6d0b79fc93ced9a3d36e96dfcff23ff22573556300c9ea7a4b1a2ec9823680ce",
+      "activeRows": 25
+    },
+    {
+      "id": 4,
+      "module": "DualBatch004",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "oldLeaves": 103,
+      "sourceDigest": "fb8374fbded542e08b5f79b000ca4b416fc48e999e43fbfa2091c80897e9749e",
+      "activeRows": 37
+    },
+    {
+      "id": 5,
+      "module": "DualBatch005",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "oldLeaves": 77,
+      "sourceDigest": "909ab4cdadf14aa5f09011951a8e1d29cbae1355dad748f82d54aadc95ac78e8",
+      "activeRows": 37
+    },
+    {
+      "id": 6,
+      "module": "DualBatch006",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 359,
+      "sourceDigest": "774e5b7d88c4e5cc6a734a4584acb796315043ad6ef2eff8be5518d0a714eb1d",
+      "activeRows": 44
+    },
+    {
+      "id": 7,
+      "module": "DualBatch007",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 362,
+      "sourceDigest": "18f2d4eea46e5ca03dc75a18effe569984fbfff6fb32d9a7124041ea7b56137a",
+      "activeRows": 44
+    },
+    {
+      "id": 8,
+      "module": "DualBatch008",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 13,
+      "sourceDigest": "a272d9454777c399d47fa94861270ef35b2766ebe2dd704864d2f785612cd59a",
+      "activeRows": 41
+    },
+    {
+      "id": 9,
+      "module": "DualBatch009",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 128,
+      "sourceDigest": "4275b54146b78a6a36d3035cef656e16ab370a589d4a80fd849c3ed3396bcdb8",
+      "activeRows": 44
+    },
+    {
+      "id": 10,
+      "module": "DualBatch010",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "oldLeaves": 162,
+      "sourceDigest": "07831a9aeff4fe9e9ef77f8dce4729d69edc3aa24eb9964f7d04d1a4a95155d5",
+      "activeRows": 39
+    },
+    {
+      "id": 11,
+      "module": "DualBatch011",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "oldLeaves": 146,
+      "sourceDigest": "b8a8a372395520f0d54994a4726183b174c681a7df52670dedc049854850b3e7",
+      "activeRows": 38
+    },
+    {
+      "id": 12,
+      "module": "DualBatch012",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 231,
+      "sourceDigest": "4aff86a4d4b76564921172689abac1c5125a13aa139c2e2b0e79bccea3ea72fe",
+      "activeRows": 41
+    },
+    {
+      "id": 13,
+      "module": "DualBatch013",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 881,
+      "sourceDigest": "551b36b116faa30e1e195d8b8f821ec1c9d2c69dfc00beb09f80bcdae162827d",
+      "activeRows": 43
+    },
+    {
+      "id": 14,
+      "module": "DualBatch014",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 356,
+      "sourceDigest": "ac4322863243f31934edba5d15e6496b00bf1384092735d833b47b5de10a8833",
+      "activeRows": 39
+    },
+    {
+      "id": 15,
+      "module": "DualBatch015",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 823,
+      "sourceDigest": "a8d9e6e901bfe88693fb3b8dd9ba7922877912f05635d34adbd76b1ae2c6ae4f",
+      "activeRows": 44
+    },
+    {
+      "id": 16,
+      "module": "DualBatch016",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 550,
+      "sourceDigest": "5f4444ab277771c5a4b9b27fb68f477cd1627ad2efafd656541c1c2800c996aa",
+      "activeRows": 42
+    },
+    {
+      "id": 17,
+      "module": "DualBatch017",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 53,
+      "sourceDigest": "58dff212c6f4b3fdebd26870bd8bcd7125fe4e8209f48e029653fd924f26082b",
+      "activeRows": 42
+    },
+    {
+      "id": 18,
+      "module": "DualBatch018",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 519,
+      "sourceDigest": "88fc7f074abb25131f8197b6426a73b8459d10df787b23e4dd6760afaebef846",
+      "activeRows": 42
+    },
+    {
+      "id": 19,
+      "module": "DualBatch019",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 56,
+      "sourceDigest": "3284640b7ad78b8d4ec32419c373c4aae35d4b79bc6ad1bb38d5ee9e660e6fdf",
+      "activeRows": 37
+    },
+    {
+      "id": 20,
+      "module": "DualBatch020",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "oldLeaves": 85,
+      "sourceDigest": "9edaae30b6bd3eaf71b2033041438d4b3dbf634422f2334c716c3fae26672334",
+      "activeRows": 30
+    },
+    {
+      "id": 21,
+      "module": "DualBatch021",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "oldLeaves": 52,
+      "sourceDigest": "7f26e6a4be6b2a5f8bf0eaaaa517c0387b2de736087c123a8338a9d85916a59a",
+      "activeRows": 30
+    },
+    {
+      "id": 22,
+      "module": "DualBatch022",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 106,
+      "sourceDigest": "d22d96c4ff6c2297b950b574848f20e979d544e7d33217e52a77d33cc3920806",
+      "activeRows": 39
+    },
+    {
+      "id": 23,
+      "module": "DualBatch023",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 211,
+      "sourceDigest": "3ed09b45740bba67e98ea515541a6a182ceba0180226850bcb8fb03bd17bbcf7",
+      "activeRows": 44
+    },
+    {
+      "id": 24,
+      "module": "DualBatch024",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 120,
+      "sourceDigest": "b8ed856d907af3bdc3eed42c29d88a8f1929efdb85417b8227c299ec2914435a",
+      "activeRows": 44
+    },
+    {
+      "id": 25,
+      "module": "DualBatch025",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 29,
+      "sourceDigest": "f61589147c3742d530b1218200cec646da1d675fb92d743efcf30a58e8e5a06e",
+      "activeRows": 43
+    },
+    {
+      "id": 26,
+      "module": "DualBatch026",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 31,
+      "sourceDigest": "b2382181fb09481b371061f8b241cb6415cdf787a63a0d11e06dd98c352648bc",
+      "activeRows": 44
+    },
+    {
+      "id": 27,
+      "module": "DualBatch027",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "oldLeaves": 180,
+      "sourceDigest": "bed8bb1c8d32e460737a2ed9cf80212e0b30785928eacde0cb46b8375885ce46",
+      "activeRows": 41
+    },
+    {
+      "id": 28,
+      "module": "DualBatch028",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "oldLeaves": 201,
+      "sourceDigest": "31d841a8c69e531ae30735bc608870a2a9e326dd702e1ee1973b2e445a309b6b",
+      "activeRows": 36
+    },
+    {
+      "id": 29,
+      "module": "DualBatch029",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "oldLeaves": 629,
+      "sourceDigest": "c38b032c9b6109b3b627c1bb0e278884eec99c4b9b6eed2b72796dc999197e4f",
+      "activeRows": 43
+    },
+    {
+      "id": 30,
+      "module": "DualBatch030",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "oldLeaves": 632,
+      "sourceDigest": "8f5770cc6acc34d5edb8c28b91556b90595c9e177e9b29f4ebd2abff7ed28ee4",
+      "activeRows": 44
+    },
+    {
+      "id": 31,
+      "module": "DualBatch031",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 71,
+      "sourceDigest": "87cbccbb951b34ad5daa5a1bdfe50206a5bbdd39eb1b5ab74bee9077ce2ff8b8",
+      "activeRows": 41
+    },
+    {
+      "id": 32,
+      "module": "DualBatch032",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 158,
+      "sourceDigest": "0baeb2d39f33a2d9ff4eff7785c579686760dd7e12c329d34b441a743ad1a0ae",
+      "activeRows": 43
+    },
+    {
+      "id": 33,
+      "module": "DualBatch033",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 512,
+      "sourceDigest": "eccdfbfe0547a6025ed953116af9ce783088627413878835d442b87bb5b17c1b",
+      "activeRows": 38
+    },
+    {
+      "id": 34,
+      "module": "DualBatch034",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 64,
+      "sourceDigest": "ff8cfbbe2a95fdf1af485ac356e012f209ad2b76507f8737e39b82c5e30a2920",
+      "activeRows": 39
+    },
+    {
+      "id": 35,
+      "module": "DualBatch035",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 152,
+      "sourceDigest": "8d521b954e39d484d4b42c5ca9d8e97fb03ecbb4a1853a4c38da9308b4080823",
+      "activeRows": 43
+    },
+    {
+      "id": 36,
+      "module": "DualBatch036",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 491,
+      "sourceDigest": "22e5acc83326d30886683209c2c8af08d1d891214e4ddace0e30fd32ffa18fea",
+      "activeRows": 39
+    },
+    {
+      "id": 37,
+      "module": "DualBatch037",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "oldLeaves": 103,
+      "sourceDigest": "47e114487ca73dbbd4b72679046fdf07817c5fb518bf9575cfc82fd2add0e250",
+      "activeRows": 40
+    },
+    {
+      "id": 38,
+      "module": "DualBatch038",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "oldLeaves": 72,
+      "sourceDigest": "8c88354b08fe358601ec3986819b75e82c84e54521ed8a6f2bd4fd1d23522e82",
+      "activeRows": 40
+    },
+    {
+      "id": 39,
+      "module": "DualBatch039",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "oldLeaves": 117,
+      "sourceDigest": "4413fe37e0bb53abf99b9398d16dbd9be8601646fc580abaf23ddf1ff66d4bba",
+      "activeRows": 40
+    },
+    {
+      "id": 40,
+      "module": "DualBatch040",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "oldLeaves": 173,
+      "sourceDigest": "8c2734fb884d3bc1ed80327e09b285766d035e2d7f41815e468705bcabd2c34c",
+      "activeRows": 40
+    },
+    {
+      "id": 41,
+      "module": "DualBatch041",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "oldLeaves": 56,
+      "sourceDigest": "e1a2327fc503cf2f06fadfafbb25dbd2053392d7e37e15b6319d45637240544b",
+      "activeRows": 44
+    },
+    {
+      "id": 42,
+      "module": "DualBatch042",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "oldLeaves": 70,
+      "sourceDigest": "f9d2213c05f2902815725dd558447ab6ee4b3611db0a667f0217f6664931363b",
+      "activeRows": 44
+    },
+    {
+      "id": 43,
+      "module": "DualBatch043",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "oldLeaves": 401,
+      "sourceDigest": "d5685f46427635e4eef13b1b4860e556145828128baebc0e0b783dae18fb7780",
+      "activeRows": 45
+    },
+    {
+      "id": 44,
+      "module": "DualBatch044",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "oldLeaves": 98,
+      "sourceDigest": "18acd35472dcf291118a02e5920cd4069d006d13e3a111187e574972c725a593",
+      "activeRows": 45
+    },
+    {
+      "id": 45,
+      "module": "DualBatch045",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "oldLeaves": 25,
+      "sourceDigest": "ef0d472c065221a59f8c9babb993a9b785f5f5841b31b5c480df5cf13e69a378",
+      "activeRows": 43
+    },
+    {
+      "id": 46,
+      "module": "DualBatch046",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "oldLeaves": 88,
+      "sourceDigest": "f6af9bbc3eebe2ee4395a2340410de8420866116247264129b64c6bfdde6e27e",
+      "activeRows": 35
+    },
+    {
+      "id": 47,
+      "module": "DualBatch047",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 54,
+      "sourceDigest": "9cd76af3b61b9138626e128eb8a96880b151bec38fb784f26e6f9991c74fd9eb",
+      "activeRows": 44
+    },
+    {
+      "id": 48,
+      "module": "DualBatch048",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 37,
+      "sourceDigest": "136d71e882ea5d5d6defe37bd2835f04e05b82f60f77fea16c2ef72891ec3877",
+      "activeRows": 43
+    },
+    {
+      "id": 49,
+      "module": "DualBatch049",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 1039,
+      "sourceDigest": "9f30de2a1549571ab1dce39e94b850b47014a1b98b382e13c851edfa37ed8a6d",
+      "activeRows": 43
+    },
+    {
+      "id": 50,
+      "module": "DualBatch050",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "oldLeaves": 203,
+      "sourceDigest": "46635775d6a410e727cb102931884f816b0add48b2757a57c486380830594547",
+      "activeRows": 43
+    },
+    {
+      "id": 51,
+      "module": "DualBatch051",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "oldLeaves": 148,
+      "sourceDigest": "daf73f06defa29732a1dc328c07b34047dc7df2f105ad9a0ced8257e95175c39",
+      "activeRows": 43
+    },
+    {
+      "id": 52,
+      "module": "DualBatch052",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "oldLeaves": 228,
+      "sourceDigest": "52b4a77aeff8705757e9358216c403faa091151934369e2d88e849bdbd7a2319",
+      "activeRows": 45
+    },
+    {
+      "id": 53,
+      "module": "DualBatch053",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "oldLeaves": 19,
+      "sourceDigest": "69a1a28a96501e59039c877cfe8222bbf44556e27cd36cf8ff32292280ea897d",
+      "activeRows": 44
+    },
+    {
+      "id": 54,
+      "module": "DualBatch054",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 31,
+      "sourceDigest": "ea180affd1c9aacb7350a3052a5c9187d113b85b03f5cf60ee85fded6c8fb16f",
+      "activeRows": 38
+    },
+    {
+      "id": 55,
+      "module": "DualBatch055",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 606,
+      "sourceDigest": "cc10b4f0653a2557e8449c9dc92321ba7d902aa7caab8b7231b95b3ef5850c59",
+      "activeRows": 37
+    },
+    {
+      "id": 56,
+      "module": "DualBatch056",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 355,
+      "sourceDigest": "612dbfeaf3d132d90c3e97b824928f738dcd69e0ae7e86f7ae15fd338e243c56",
+      "activeRows": 44
+    },
+    {
+      "id": 57,
+      "module": "DualBatch057",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "oldLeaves": 198,
+      "sourceDigest": "a7caede536a1f0abbb3c2fc08baecc65fc9ce59aa2949c946eeec0f71e124b0a",
+      "activeRows": 44
+    },
+    {
+      "id": 58,
+      "module": "DualBatch058",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "oldLeaves": 145,
+      "sourceDigest": "af5bda4e49da3399bf02c033c55e60f4c674daa0c94e55fefe1d6a77a634994e",
+      "activeRows": 43
+    },
+    {
+      "id": 59,
+      "module": "DualBatch059",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "oldLeaves": 169,
+      "sourceDigest": "64ee5ab20d8d6f759369333895530a521e0a931435a2357af431fd51a5fc3a88",
+      "activeRows": 44
+    },
+    {
+      "id": 60,
+      "module": "DualBatch060",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "oldLeaves": 22,
+      "sourceDigest": "b24dcfaf35bf2fb261ff7310710f591dfd0e09fcb1c2d80d54f8051defa37135",
+      "activeRows": 45
+    },
+    {
+      "id": 61,
+      "module": "DualBatch061",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 35,
+      "sourceDigest": "137090397945330a98a803b9507b72b96db5c5621c40cdeb23e8c699d3a196af",
+      "activeRows": 41
+    },
+    {
+      "id": 62,
+      "module": "DualBatch062",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 274,
+      "sourceDigest": "ac7cfaadad38d9d6274d81f082a52562d42945d03bc6e7d14ad6c5ecde66800a",
+      "activeRows": 45
+    },
+    {
+      "id": 63,
+      "module": "DualBatch063",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 224,
+      "sourceDigest": "e6acec87c0f3fd57cece809ad5e7f2f287b825273187c274240b13535da88694",
+      "activeRows": 45
+    },
+    {
+      "id": 64,
+      "module": "DualBatch064",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "oldLeaves": 25,
+      "sourceDigest": "267a71c881fd82e51d836feefc79c09d714d4fef6b958f205129a19ec8716ffc",
+      "activeRows": 26
+    },
+    {
+      "id": 65,
+      "module": "DualBatch065",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 19,
+      "sourceDigest": "2c60a23c6839cf889fb4214c1bdb59bab8117234eda78498e809ce4f97ea23f5",
+      "activeRows": 39
+    },
+    {
+      "id": 66,
+      "module": "DualBatch066",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 22,
+      "sourceDigest": "e99fe36cf09b29de8da45fe437db49e186283a68e9cc4d0ec2edabd08f6272e1",
+      "activeRows": 43
+    },
+    {
+      "id": 67,
+      "module": "DualBatch067",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 112,
+      "sourceDigest": "889b39ed57d7a62177ef7ead116048a27139ba49954d4917f865b8ba4cc52adf",
+      "activeRows": 39
+    },
+    {
+      "id": 68,
+      "module": "DualBatch068",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "oldLeaves": 23,
+      "sourceDigest": "67ec821efee8a66f0233a05f0fe7b5cfa402ad5c634cb3a29ce780da17e45637",
+      "activeRows": 38
+    },
+    {
+      "id": 69,
+      "module": "DualBatch069",
+      "address": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 83,
+      "sourceDigest": "7f219b4b53a7d631a881979bbfff79e311f10ef4e1729be7f3a106d383d9ff00",
+      "activeRows": 44
+    },
+    {
+      "id": 70,
+      "module": "DualBatch070",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "oldLeaves": 99,
+      "sourceDigest": "b82b8399ed3a5a72994a6d05f4820ba42937f1db146611bb048d5682b18ec3f4",
+      "activeRows": 45
+    },
+    {
+      "id": 71,
+      "module": "DualBatch071",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "oldLeaves": 72,
+      "sourceDigest": "e06218929fcd1a6b3815cd1319f3f579a9b235bf09218d09060ff68e426f44c9",
+      "activeRows": 44
+    },
+    {
+      "id": 72,
+      "module": "DualBatch072",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "oldLeaves": 178,
+      "sourceDigest": "f5ab5e64be91fdcda8628fb492a01c5c2ab2c1a59eb628f47c01d20982b0f244",
+      "activeRows": 44
+    },
+    {
+      "id": 73,
+      "module": "DualBatch073",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "oldLeaves": 237,
+      "sourceDigest": "65d43a60fe85041f1fdb4c45d4033bba46279a4b045d8c04a00c33cc38e0c93f",
+      "activeRows": 45
+    },
+    {
+      "id": 74,
+      "module": "DualBatch074",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "oldLeaves": 19,
+      "sourceDigest": "78abbc60ea39ecae4c3b611d02d1740efc59e4a5473c857eb32ff7b1dafb00f9",
+      "activeRows": 43
+    },
+    {
+      "id": 75,
+      "module": "DualBatch075",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 31,
+      "sourceDigest": "9850808901f946d607e1149b3b250f95e4cdf6c30c98a55e37e8f009b2167728",
+      "activeRows": 42
+    },
+    {
+      "id": 76,
+      "module": "DualBatch076",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 200,
+      "sourceDigest": "da5bc69864c7b29d19fbe5b6f65a2b813e56aad838c6354bd3db543f75fb9e52",
+      "activeRows": 42
+    },
+    {
+      "id": 77,
+      "module": "DualBatch077",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 112,
+      "sourceDigest": "bf57029797115f6cf9c4538d0b008bb138d9e9a41107b5e09e5b8f56ce1dcad7",
+      "activeRows": 44
+    },
+    {
+      "id": 78,
+      "module": "DualBatch078",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "oldLeaves": 19,
+      "sourceDigest": "c1c0da752ff654c40ad050c94daa39aed1724ad44046d7674b0fcdc6c3ceefe3",
+      "activeRows": 44
+    },
+    {
+      "id": 79,
+      "module": "DualBatch079",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 31,
+      "sourceDigest": "9f262f4a91473e9702384a43651cac1ff915330f6b0010fc32c804d42715e3a8",
+      "activeRows": 43
+    },
+    {
+      "id": 80,
+      "module": "DualBatch080",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 271,
+      "sourceDigest": "ed79f43dd74f714c292240855321839d3ebc630417b54444812cd966b6ccb915",
+      "activeRows": 43
+    },
+    {
+      "id": 81,
+      "module": "DualBatch081",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 136,
+      "sourceDigest": "c6990bb75aba21ea569fe1a0c6ff98ed7e143facbaf4750aaee2ac6bff6f2e23",
+      "activeRows": 44
+    },
+    {
+      "id": 82,
+      "module": "DualBatch082",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 34,
+      "sourceDigest": "89456fa35eabcd0f5655bde6ac08019e44ba19d205c25aeb7461fc7917d8900c",
+      "activeRows": 44
+    },
+    {
+      "id": 83,
+      "module": "DualBatch083",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 430,
+      "sourceDigest": "6563d3ac7d4aedb03b713fbaf6c7ac2a62de7acb5fcacaf1e376f5b96ff18da0",
+      "activeRows": 44
+    },
+    {
+      "id": 84,
+      "module": "DualBatch084",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 226,
+      "sourceDigest": "831afb203908bb82fc250cbe3a331451c4f8aa5d486093c3d575dd13f6b86239",
+      "activeRows": 45
+    },
+    {
+      "id": 85,
+      "module": "DualBatch085",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "oldLeaves": 22,
+      "sourceDigest": "8c228f06acb338fe84f3b6aa4ec6737e3dcb2c8696c3c952ee4d444fd3f40340",
+      "activeRows": 45
+    },
+    {
+      "id": 86,
+      "module": "DualBatch086",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 31,
+      "sourceDigest": "ae5f348dfc05f33f4d693b22465229efb46b31ad669d9c43d04fb91a07a55582",
+      "activeRows": 44
+    },
+    {
+      "id": 87,
+      "module": "DualBatch087",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 297,
+      "sourceDigest": "b71ad83071a84b2cd7b6177a36981a13b99681814449940729fe4fdc8f1494d2",
+      "activeRows": 44
+    },
+    {
+      "id": 88,
+      "module": "DualBatch088",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 178,
+      "sourceDigest": "0e614285932c60065cee7804fbe3721626d84dd2889cdba5909edfc73ec2fba4",
+      "activeRows": 45
+    },
+    {
+      "id": 89,
+      "module": "DualBatch089",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "oldLeaves": 118,
+      "sourceDigest": "a3e5e31d25337d50d26e6182126e176632e7b75e7032ebf9dfc01516cf77be51",
+      "activeRows": 42
+    },
+    {
+      "id": 90,
+      "module": "DualBatch090",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 197,
+      "sourceDigest": "58fa4b62a32d94b18b3ecf634dda783f4204773d0f742b67d85a15959f484491",
+      "activeRows": 42
+    },
+    {
+      "id": 91,
+      "module": "DualBatch091",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 34,
+      "sourceDigest": "39418d515a31f0ec5d4fe3ad8d41dd519894a939a957dc17e8484698e643eb7d",
+      "activeRows": 41
+    },
+    {
+      "id": 92,
+      "module": "DualBatch092",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 22,
+      "sourceDigest": "fe9ebbd2079efb15ba02c1bf749b963fcc23bf6129eb63faa5ef11abe74ac71e",
+      "activeRows": 42
+    },
+    {
+      "id": 93,
+      "module": "DualBatch093",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "oldLeaves": 170,
+      "sourceDigest": "3c3903287f12493598b7f21dd0bdaf60ad000e6551dad7c2d86572cb8fbf003b",
+      "activeRows": 44
+    },
+    {
+      "id": 94,
+      "module": "DualBatch094",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 285,
+      "sourceDigest": "1ce6ebfc5dee91bfc5c1c3e396dc4762bd9b233d6dfe8066a3910369d066aaab",
+      "activeRows": 43
+    },
+    {
+      "id": 95,
+      "module": "DualBatch095",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 49,
+      "sourceDigest": "abff522abc9f8c3d13ba6138f2d8037d78f5d81aa3a634cf13b73079b9e63db0",
+      "activeRows": 43
+    },
+    {
+      "id": 96,
+      "module": "DualBatch096",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 22,
+      "sourceDigest": "6978de1ed6ef1dc33499c21b58bd20f8526a66cc5a292249bf4a823d287602c2",
+      "activeRows": 44
+    },
+    {
+      "id": 97,
+      "module": "DualBatch097",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "oldLeaves": 166,
+      "sourceDigest": "2ceb2a2b8256fe3efc017665c9dc726469e48cfb9a4a4cad80516ae14952c3e3",
+      "activeRows": 44
+    },
+    {
+      "id": 98,
+      "module": "DualBatch098",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 284,
+      "sourceDigest": "e84ec138014d57277696fc2b514b12c1d07f5e7962e9c7fdeb1309f3fb43bf02",
+      "activeRows": 43
+    },
+    {
+      "id": 99,
+      "module": "DualBatch099",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 49,
+      "sourceDigest": "aa39411f68fdf0b90ca942248bcb96446da25ccfe1ed6eb8bb587f53345eeac2",
+      "activeRows": 43
+    },
+    {
+      "id": 100,
+      "module": "DualBatch100",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 22,
+      "sourceDigest": "c4f0932ab724d28bce0736b358f7c4a4e48f5c3e9d2904805dfaaaac752a7b17",
+      "activeRows": 44
+    },
+    {
+      "id": 101,
+      "module": "DualBatch101",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "oldLeaves": 119,
+      "sourceDigest": "69ddae4e2b0d6881d94af7f5685a3c2e6baf2073f4613c04652581a52c551315",
+      "activeRows": 44
+    },
+    {
+      "id": 102,
+      "module": "DualBatch102",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "oldLeaves": 182,
+      "sourceDigest": "f9b4263ddfe918064d3e62e33cd75198a29ce1ce4b056392350d3ca29ce7cd19",
+      "activeRows": 44
+    },
+    {
+      "id": 103,
+      "module": "DualBatch103",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "oldLeaves": 43,
+      "sourceDigest": "e308ae922014939f07fb985f0ae9a97899eba08130760addaa6bf4ab441b922e",
+      "activeRows": 43
+    },
+    {
+      "id": 104,
+      "module": "DualBatch104",
+      "address": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "oldLeaves": 22,
+      "sourceDigest": "d52dda84c8396d6ba97cf9f969b848b5d89bae8880bf8484f71adedc1dbaffd3",
+      "activeRows": 44
+    }
+  ],
+  "oldLeavesStillReferenced": 344,
+  "oldLeavesInKeptModules": 7477,
+  "unreferencedLeavesInKeptModules": 7133,
+  "previousFileCounts": {
+    "Part00": {
+      "formerLeaves": 526,
+      "remainingLeaves": 38,
+      "remainingTheorems": {
+        "part0": 1,
+        "part1": 1,
+        "part2": 1,
+        "part19": 1,
+        "part33": 23,
+        "part47": 10,
+        "part48": 1
+      },
+      "originalParts": 49
+    },
+    "Part01": {
+      "formerLeaves": 519,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 37
+    },
+    "Part02": {
+      "formerLeaves": 399,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 20
+    },
+    "Part03": {
+      "formerLeaves": 442,
+      "remainingLeaves": 25,
+      "remainingTheorems": {
+        "part114": 25
+      },
+      "originalParts": 20
+    },
+    "Part04": {
+      "formerLeaves": 397,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 27
+    },
+    "Part05": {
+      "formerLeaves": 414,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 28
+    },
+    "Part06": {
+      "formerLeaves": 488,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 34
+    },
+    "Part07": {
+      "formerLeaves": 448,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 28
+    },
+    "Part08": {
+      "formerLeaves": 509,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 35
+    },
+    "Part09": {
+      "formerLeaves": 406,
+      "remainingLeaves": 23,
+      "remainingTheorems": {
+        "part300": 23
+      },
+      "originalParts": 27
+    },
+    "Part10": {
+      "formerLeaves": 491,
+      "remainingLeaves": 11,
+      "remainingTheorems": {
+        "part317": 10,
+        "part318": 1
+      },
+      "originalParts": 40
+    },
+    "Part11": {
+      "formerLeaves": 426,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 24
+    },
+    "Part12": {
+      "formerLeaves": 416,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 18
+    },
+    "Part13": {
+      "formerLeaves": 580,
+      "remainingLeaves": 26,
+      "remainingTheorems": {
+        "part389": 1,
+        "part400": 25
+      },
+      "originalParts": 33
+    },
+    "Part14": {
+      "formerLeaves": 365,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 27
+    },
+    "Part15": {
+      "formerLeaves": 463,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 32
+    },
+    "Part16": {
+      "formerLeaves": 442,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 25
+    },
+    "Part17": {
+      "formerLeaves": 385,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 20
+    },
+    "Part18": {
+      "formerLeaves": 442,
+      "remainingLeaves": 5,
+      "remainingTheorems": {
+        "part545": 5
+      },
+      "originalParts": 35
+    },
+    "Part19": {
+      "formerLeaves": 447,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 31
+    },
+    "Part20": {
+      "formerLeaves": 395,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 31
+    },
+    "Part21": {
+      "formerLeaves": 377,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 29
+    },
+    "Part22": {
+      "formerLeaves": 411,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 21
+    },
+    "Part23": {
+      "formerLeaves": 450,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 25
+    },
+    "Part24": {
+      "formerLeaves": 398,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 29
+    },
+    "Part25": {
+      "formerLeaves": 540,
+      "remainingLeaves": 35,
+      "remainingTheorems": {
+        "part726": 34,
+        "part727": 1
+      },
+      "originalParts": 41
+    },
+    "Part26": {
+      "formerLeaves": 415,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 23
+    },
+    "Part27": {
+      "formerLeaves": 374,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 22
+    },
+    "Part28": {
+      "formerLeaves": 400,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 24
+    },
+    "Part29": {
+      "formerLeaves": 445,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 26
+    },
+    "Part30": {
+      "formerLeaves": 437,
+      "remainingLeaves": 74,
+      "remainingTheorems": {
+        "part873": 37,
+        "part876": 37
+      },
+      "originalParts": 29
+    },
+    "Part31": {
+      "formerLeaves": 487,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 27
+    },
+    "Part32": {
+      "formerLeaves": 410,
+      "remainingLeaves": 8,
+      "remainingTheorems": {
+        "part932": 4,
+        "part933": 4
+      },
+      "originalParts": 32
+    },
+    "Part33": {
+      "formerLeaves": 459,
+      "remainingLeaves": 37,
+      "remainingTheorems": {
+        "part957": 37
+      },
+      "originalParts": 29
+    },
+    "Part34": {
+      "formerLeaves": 461,
+      "remainingLeaves": 8,
+      "remainingTheorems": {
+        "part1001": 4,
+        "part1002": 4
+      },
+      "originalParts": 25
+    },
+    "Part35": {
+      "formerLeaves": 432,
+      "remainingLeaves": 21,
+      "remainingTheorems": {
+        "part1023": 2,
+        "part1024": 2,
+        "part1025": 17
+      },
+      "originalParts": 25
+    },
+    "Part36": {
+      "formerLeaves": 534,
+      "remainingLeaves": 11,
+      "remainingTheorems": {
+        "part1033": 10,
+        "part1034": 1
+      },
+      "originalParts": 41
+    },
+    "Part37": {
+      "formerLeaves": 475,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 31
+    },
+    "Part38": {
+      "formerLeaves": 478,
+      "remainingLeaves": 4,
+      "remainingTheorems": {
+        "part1116": 4
+      },
+      "originalParts": 34
+    },
+    "Part39": {
+      "formerLeaves": 431,
+      "remainingLeaves": 0,
+      "remainingTheorems": {},
+      "originalParts": 22
+    },
+    "Part40": {
+      "formerLeaves": 451,
+      "remainingLeaves": 1,
+      "remainingTheorems": {
+        "part1171": 1
+      },
+      "originalParts": 29
+    },
+    "Part41": {
+      "formerLeaves": 388,
+      "remainingLeaves": 17,
+      "remainingTheorems": {
+        "part1187": 1,
+        "part1188": 1,
+        "part1189": 1,
+        "part1201": 1,
+        "part1202": 1,
+        "part1203": 1,
+        "part1205": 4,
+        "part1206": 4,
+        "part1211": 1,
+        "part1212": 1,
+        "part1217": 1
+      },
+      "originalParts": 34
+    }
+  },
+  "originalModules": 42,
+  "retainedModules": 16,
+  "sourceHead": "038a1b19d9eca29ba87213e2f17780041b069444",
+  "approvedSupportChanges": {
+    "FivePointEnergy/Tasks/G6/LocalNormalForm/ShapeBox.lean": [
+      "cc22c9105df7d66bceb412232353e43f8cadff1c",
+      "151e1d301a783056b274654e86ca291756a2acf4"
+    ]
+  },
+  "archives": [
+    {
+      "name": "shard-g4-batch-005",
+      "id": 15986261794,
+      "digest": "sha256:c56e05359fa7512ebb31b7495895c559901e446024a6f10d39feca6850cd54d6",
+      "expires": "2026-12-09T11:51:10Z",
+      "repository": "qq290637843/Schwartz-5PointEnergy",
+      "modules": [
+        "Part00",
+        "Part03",
+        "Part09",
+        "Part10",
+        "Part13",
+        "Part18",
+        "Part25",
+        "Part30",
+        "Part32",
+        "Part33",
+        "Part34",
+        "Part35",
+        "Part36",
+        "Part38",
+        "Part40",
+        "Part41"
+      ]
+    }
+  ],
+  "groups": [
+    [
+      0,
+      9,
+      19,
+      27,
+      35,
+      39,
+      41,
+      43,
+      46,
+      58,
+      59,
+      67,
+      70,
+      76,
+      81,
+      95,
+      96
+    ],
+    [
+      11,
+      13,
+      15,
+      20,
+      31,
+      33,
+      40,
+      42,
+      44,
+      45,
+      64,
+      66,
+      69,
+      73,
+      82,
+      89,
+      97,
+      98
+    ],
+    [
+      3,
+      10,
+      21,
+      22,
+      23,
+      25,
+      47,
+      48,
+      52,
+      54,
+      61,
+      71,
+      74,
+      83,
+      84,
+      90,
+      99,
+      100
+    ],
+    [
+      1,
+      2,
+      14,
+      24,
+      29,
+      34,
+      49,
+      53,
+      60,
+      68,
+      72,
+      79,
+      85,
+      86,
+      91,
+      92,
+      101,
+      103
+    ],
+    [
+      4,
+      8,
+      16,
+      18,
+      26,
+      32,
+      36,
+      37,
+      50,
+      55,
+      56,
+      62,
+      77,
+      80,
+      87,
+      88,
+      102
+    ],
+    [
+      5,
+      6,
+      7,
+      12,
+      17,
+      28,
+      30,
+      38,
+      51,
+      57,
+      63,
+      65,
+      75,
+      78,
+      93,
+      94,
+      104
+    ]
+  ],
+  "groupCount": 6,
+  "groupActiveRows": [
+    716,
+    737,
+    736,
+    739,
+    717,
+    716
+  ],
+  "proofHead": "5c06609a7a17f5313ace7d40dd5e893fc1115105"
+}

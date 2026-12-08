@@ -85,3 +85,6 @@ public import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_0133131.DualBatch081
 public import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_0133131.DualBatch082
 public import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_0133131.DualBatch083
 public import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_0133131.DualBatch084
+public import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_0133131.DualBatch085
+public import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_0133131.DualBatch086
+public import FivePointEnergy.Tasks.G6.Batches.g5Flat_root0_0133131.DualBatch087

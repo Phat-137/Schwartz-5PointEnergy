@@ -9,16 +9,15 @@ from certify_g6_shards import ARTIFACT_DIGEST, REPOSITORY, restore_inputs
 from g6.proof_archive import REVISION, write_manifest
 from g6.proof_imports import (LIB, certificate_module, dependency_order, dependency_reader,
                               guarded_modules, source_for, write_archive)
+from verify_analytical_theorems import (NEGATIVE, PHASE, analytical_checks, analytical_dependencies,
+                                        comparison)
 import verify_task
 
 ROOT = assembly.ROOT
 TASKS = "FivePointEnergy.Tasks"
 STATEMENTS = "FivePointEnergy.TaskStatements"
 CONTRACTS = "FivePointEnergy.Contracts"
-ANALYTICAL = f"{TASKS}.AnalyticalTheorems"
 FINAL = f"{TASKS}.MainTheorems"
-PHASE = f"{STATEMENTS}.G0.AuxiliaryComparisons ∧ {CONTRACTS}.PhaseTransition ∧ {CONTRACTS}.UpperEndpoint"
-NEGATIVE = f"{STATEMENTS}.G0.G0_N_A"
 
 POTENTIALS = {"G6-6": "g4", "G6-7": "g5Flat", "G6-8": "g6", "G6-9": "g10Sharp",
               "G6-10": "g10SharpSharp", "G6-N": "g3"}
@@ -31,10 +30,6 @@ GROUPS = {
     **{group: ((group, "proof"),) for group in POTENTIALS},
     **SMALL_GROUPS,
 }
-
-
-def comparison(potential):
-    return f"{STATEMENTS}.G6.FullDomainComparison .{potential}"
 
 
 def check(module, declaration, expected=None, spec=None):
@@ -73,18 +68,6 @@ def main_checks(part):
     return checks
 
 
-def analytical_checks():
-    positive_inputs = [f"{CONTRACTS}.{name}"
-                       for name in ("Interpolation", "LocalAnalysis", "CriticalI", "CriticalII", "CriticalIII")]
-    positive_inputs += [comparison(pot) for task, pot in POTENTIALS.items() if task != "G6-N"]
-    negative_inputs = [f"{STATEMENTS}.G2.G2_N", f"{STATEMENTS}.G1.G1_N",
-                       f"{STATEMENTS}.G0.AuxiliaryComparisons", comparison("g3")]
-    return [
-        check(ANALYTICAL, "positive_from_comparisons", " → ".join(positive_inputs + [f"({PHASE})"])),
-        check(ANALYTICAL, "negative_and_auxiliary_from_comparisons", " → ".join(negative_inputs + [NEGATIVE])),
-    ]
-
-
 def coverage_checks():
     names = [
         ("OrdinaryCoverage", f"Task_G6_{n}.fullDomain_of_numerical") for n in (6, 7, 8)
@@ -110,21 +93,6 @@ def load_plan(path):
         if "legacy_source" in artifact and not REVISION.fullmatch(artifact["legacy_source"]):
             raise ValueError("Expected a complete source SHA for a legacy archive")
     return plan
-
-
-def check_dependencies(imports):
-    analytical_modules = set(dependency_order(ROOT, [ANALYTICAL], imports))
-    numerical_modules = {
-        item.module for group in GROUPS for item in numerical_checks(group)
-    }
-    if ANALYTICAL not in analytical_modules:
-        raise ValueError(f"Missing {ANALYTICAL}")
-    unexpected = (analytical_modules & numerical_modules) | {
-        module for module in analytical_modules if certificate_module(module)
-    }
-    if unexpected:
-        raise ValueError(f"The analytical proof imports numerical deliveries: {sorted(unexpected)}")
-    return analytical_modules
 
 
 def numerical_dependencies(modules, analytical_modules, imports):
@@ -182,7 +150,7 @@ def build_from_archives(modules, required, plan, imports, changed):
 
 def run(args):
     imports = dependency_reader(ROOT)
-    analytical_modules = check_dependencies(imports)
+    analytical_modules = analytical_dependencies(ROOT, imports)
     if args.mode == "analytical":
         checks = analytical_checks() + coverage_checks()
     elif args.slice:

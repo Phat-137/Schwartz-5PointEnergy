@@ -12,6 +12,7 @@ on:
       - 'FivePointEnergy/Tasks/G6/Task_G6_[6789N]/Certificate.lean'
       - 'FivePointEnergy/Tasks/G6/Task_G6_[9N]/Coverage.lean'
       - 'FivePointEnergy/Tasks/G6/Task_G6_5.lean'
+      - scripts/verify_analytical_theorems.py
       - scripts/verify_final_proof.py
       - .github/workflows/final-proof.yml
   workflow_dispatch:

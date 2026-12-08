@@ -4,7 +4,7 @@
 
 ## 从固定提交复现
 
-使用包含结构化 `Replay*.lean`、`Base.lean` 和同名批次清单的干净 Git checkout。可以从当前工具所在的 checkout 调用脚本，把历史 checkout 传给 `--repo`。例如原版锐十次势 `1133020` 的结构化证书在提交 `9b12ce7a8cbf0a1bfaa0633c916b5f3afaf7855a`。搜索记录 Git 提交、Replay 文件的字节摘要、基盒与清单摘要、求解器版本、见证标签和精确余量。独立复核固定同一提交，重建闭盒并检查子树之间无重叠。
+使用包含结构化 `Replay*.lean`、`Base.lean` 和同名批次清单的干净 Git checkout。可以从当前工具所在的 checkout 调用脚本，把历史 checkout 传给 `--repo`。例如原版锐十次势 `1133020` 的结构化证书在提交 `9b12ce7a8cbf0a1bfaa0633c916b5f3afaf7855a`。搜索记录 Git 提交、统一换行后的 Replay 文件、基盒与清单摘要、求解器版本、见证标签和精确余量。独立复核固定同一提交，重建闭盒并检查子树之间无重叠。
 
 搜索使用 Python 3.10+、NumPy 与 SciPy/HiGHS。复核只使用 Python 标准库及固定 checkout 内的箱体与有理行生成器。以下命令从含本目录的工程根目录运行。例中先在当前 checkout 储存试验输出，历史复现时把各条命令的 `--repo .` 换成固定 checkout 的路径。
 

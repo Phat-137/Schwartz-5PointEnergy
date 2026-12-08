@@ -66,14 +66,20 @@ def tree_files(folder, replays):
     return (base, roster, *replays)
 
 
+def normalized_bytes(path):
+    return path.read_bytes().replace(b"\r\n", b"\n")
+
+
 def replay_digest(files):
-    return hashlib.sha256(b"".join(path.read_bytes() for path in files)).hexdigest()
+    return hashlib.sha256(
+        b"".join(normalized_bytes(path) for path in files)
+    ).hexdigest()
 
 
 def tree_digest(folder, replays):
     source_files = tree_files(folder, replays)
     manifest = [
-        (path.name, hashlib.sha256(path.read_bytes()).hexdigest())
+        (path.name, hashlib.sha256(normalized_bytes(path)).hexdigest())
         for path in source_files
     ]
     return hashlib.sha256(
@@ -135,10 +141,16 @@ def git_blob_hash(content):
 
 def verify_fingerprint(folder, replays, entry, leaf_count):
     require(entry["sourceLeafCount"] == leaf_count, f"Leaf count changed in {folder}")
-    require(
-        entry["filesHash"] == replay_digest(replays),
-        f"Replay bytes changed in {folder}",
-    )
+    candidates = {replay_digest(replays)}
+    if (
+        "treeHash" not in entry
+    ):  # The previous research scripts recorded native line endings.
+        lines = b"".join(normalized_bytes(path) for path in replays)
+        candidates.add(hashlib.sha256(lines.replace(b"\n", b"\r\n")).hexdigest())
+        candidates.add(
+            hashlib.sha256(b"".join(path.read_bytes() for path in replays)).hexdigest()
+        )
+    require(entry["filesHash"] in candidates, f"Replay bytes changed in {folder}")
     if "treeHash" in entry:
         require(
             entry["treeHash"] == tree_digest(folder, replays),

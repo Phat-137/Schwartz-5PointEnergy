@@ -159,6 +159,8 @@ def run(args):
     analytical_modules = check_dependencies(imports)
     if args.mode == "analytical":
         checks = analytical_checks() + coverage_checks()
+    elif args.slice:
+        checks = verify_task.g6_slice_checks(args.group, args.slice)
     elif args.group:
         checks = list(numerical_checks(args.group))
     else:
@@ -185,13 +187,14 @@ def run(args):
         revision = assembly.git("rev-parse", "HEAD")
         write_archive(ROOT, required | {item.module for item in checks}, args.output)
         write_manifest(ROOT, args.output, verified_head=revision, source_revision=revision,
-                       group=args.group or args.mode, checks=[item.declaration for item in checks])
+                       group=args.slice or args.group, checks=[item.declaration for item in checks])
 
 
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("analytical", "numerical", "assemble", "inventory"))
     parser.add_argument("--group", choices=GROUPS)
+    parser.add_argument("--slice", help="Only check this registered G6 root or batch")
     parser.add_argument("--source", action="store_true", help="Independently replay one numerical group from source")
     parser.add_argument("--plan", type=Path, help="JSON plan of checked proof archives")
     parser.add_argument("--output", type=Path, help="Export an archive and its input hashes after acceptance")
@@ -200,6 +203,8 @@ def main():
         parser.error("--group is required in numerical mode")
     if args.group and args.mode not in ("numerical", "inventory"):
         parser.error("--group is available in numerical and inventory modes")
+    if args.slice and args.group not in POTENTIALS:
+        parser.error("--slice requires a G6 numerical group")
     if args.source and (args.mode != "numerical" or args.plan):
         parser.error("--source is for one numerical group with no archive plan")
     if args.output and args.mode != "numerical":

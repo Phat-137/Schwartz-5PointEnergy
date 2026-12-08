@@ -81,6 +81,8 @@ def shared_checkers(root, modules):
         fingerprints = {expected}
         if module.startswith(G6 + "Batches.g5Flat_") and SHAPE_REPLAY_CHECKER.fullmatch(module):
             fingerprints.add(COUPLED_SHAPE_REPLAY_SOURCE)
+        if module == G6 + "Batches.g10Sharp_root0_0133120.ShapeReplay":
+            fingerprints.add("dec793761cda116d105dd6b39136951d7d1c13eeed7d0ee600201393f22e1a70")
         if hashlib.sha256(source.encode("utf-8")).hexdigest() in fingerprints:
             safe.add(module)
     return safe

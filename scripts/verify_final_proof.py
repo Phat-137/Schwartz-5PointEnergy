@@ -129,9 +129,20 @@ def numerical_dependencies(modules, analytical_modules, imports):
     return guarded_modules(ROOT, modules) | (small & set(modules))
 
 
-def build_from_archives(modules, required, plan, imports):
-    restored = restore_inputs(plan, required)
-    missing = sorted(required - restored)
+def changed_modules(modules, imports, baseline):
+    paths = set(assembly.git("diff", "--name-only", baseline, "HEAD").splitlines())
+    changed = set()
+    if paths.intersection({"lean-toolchain", "lakefile.toml", "lake-manifest.json"}):
+        return set(modules)
+    for module in modules:
+        if source_for(module).as_posix() in paths or any(dep in changed for dep in imports(module)):
+            changed.add(module)
+    return changed
+
+
+def build_from_archives(modules, required, plan, imports, fresh):
+    restored = restore_inputs(plan, required - fresh)
+    missing = sorted(required - fresh - restored)
     if missing:
         raise ValueError(f"Missing {len(missing)} archived numerical modules. First 20: {missing[:20]}")
     os.environ.pop("GH_TOKEN", None)
@@ -151,7 +162,8 @@ def build_from_archives(modules, required, plan, imports):
             dest = dest.with_suffix(".olean")
             (ROOT / dest).parent.mkdir(parents=True, exist_ok=True)
             assembly.lake("env", "lean", "-DautoImplicit=false", "-o", str(dest), str(source))
-    print(f"Reused {len(restored)} compiled numerical modules; replayed none.", flush=True)
+    print(f"Reused {len(restored)} compiled numerical modules; rebuilt {len(fresh)} changed numerical modules.",
+          flush=True)
 
 
 def run(args):
@@ -181,7 +193,8 @@ def run(args):
     if args.mode == "analytical" or args.source:
         assembly.lake("build", *(f"+{module}:olean" for module in targets))
     else:
-        build_from_archives(modules, required, load_plan(args.plan), imports)
+        fresh = (required & changed_modules(modules, imports, args.refresh_from) if args.refresh_from else set())
+        build_from_archives(modules, required, load_plan(args.plan), imports, fresh)
     verify_task.run_lean(verify_task.find_lake(), verify_task.lean_source(checks))
     if args.output:
         revision = assembly.git("rev-parse", "HEAD")
@@ -197,6 +210,7 @@ def main():
     parser.add_argument("--slice", help="Only check this registered G6 root or batch")
     parser.add_argument("--source", action="store_true", help="Independently replay one numerical group from source")
     parser.add_argument("--plan", type=Path, help="JSON plan of checked proof archives")
+    parser.add_argument("--refresh-from", help="In a numerical group, rebuild only inputs affected since this SHA")
     parser.add_argument("--output", type=Path, help="Export an archive and its input hashes after acceptance")
     args = parser.parse_args()
     if args.mode == "numerical" and not args.group:
@@ -207,6 +221,8 @@ def main():
         parser.error("--slice requires a G6 numerical group")
     if args.source and (args.mode != "numerical" or args.plan):
         parser.error("--source is for one numerical group with no archive plan")
+    if args.refresh_from and (args.mode != "numerical" or not args.plan or not REVISION.fullmatch(args.refresh_from)):
+        parser.error("--refresh-from requires a numerical group, an archive plan and a full Git commit SHA")
     if args.output and args.mode != "numerical":
         parser.error("--output is reserved for checked numerical groups")
     run(args)

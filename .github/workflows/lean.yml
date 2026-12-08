@@ -1,14 +1,14 @@
 name: Lean build
-run-name: Verify current G6-7 full-domain comparison
+run-name: Verify current G6-7 with shared proof archives
 on:
   workflow_dispatch:
     inputs:
       pr:
-        description: Accepted flat quorum PR
+        description: Accepted flat certificate PR
         type: string
         default: '354'
       head:
-        description: Exact main revision before this verification commit
+        description: Exact main revision before the verification commits
         type: string
         required: true
 
@@ -17,8 +17,48 @@ permissions:
   actions: read
 
 jobs:
+  shared-pair:
+    name: Archive the shared 1012020 pair proof
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      LEAN_NUM_THREADS: 4
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 3
+          persist-credentials: false
+      - name: Confirm the supplied revision
+        env:
+          REQUESTED_BASE: ${{ inputs.head }}
+          REQUESTED_PR: ${{ inputs.pr }}
+        run: |
+          test "$REQUESTED_PR" = "354"
+          [[ "$REQUESTED_BASE" =~ ^[0-9a-f]{40}$ ]]
+          test "$(git rev-parse HEAD^^)" = "$REQUESTED_BASE"
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Accept and package the one shared fixed proof
+        run: |
+          python3 -B scripts/certify_g6_flat_shared_support.py \
+            .github/g6-replay-plans/flat-current.json \
+            --output "$RUNNER_TEMP/g6-shared-pair"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: g6-shared-pair-1012020
+          path: ${{ runner.temp }}/g6-shared-pair/
+          compression-level: 0
+          retention-days: 90
+          if-no-files-found: error
+
   certify:
     name: Restore checked shards and verify current G6-7
+    needs: shared-pair
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:
@@ -26,7 +66,7 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          fetch-depth: 2
+          fetch-depth: 3
           persist-credentials: false
       - name: Check pinned Lean source revisions and archive scopes
         env:
@@ -35,9 +75,12 @@ jobs:
         run: |
           test "$REQUESTED_PR" = "354"
           [[ "$REQUESTED_BASE" =~ ^[0-9a-f]{40}$ ]]
-          test "$(git rev-parse HEAD^)" = "$REQUESTED_BASE"
-          git fetch --no-tags --depth=1 https://github.com/qq290637843/Schwartz-5PointEnergy.git 4bb4f5a47fa08a8c54801c66f0a7de48a7b94391
+          test "$(git rev-parse HEAD^^)" = "$REQUESTED_BASE"
+          git fetch --no-tags --depth=1 https://github.com/qq290637843/Schwartz-5PointEnergy.git \
+            4bb4f5a47fa08a8c54801c66f0a7de48a7b94391 \
+            038a1b19d9eca29ba87213e2f17780041b069444
           python3 -B scripts/verify_g6_flat_current.py .github/g6-replay-plans/flat-current.json --check-only
+          python3 -B scripts/certify_g6_flat_shared_support.py .github/g6-replay-plans/flat-current.json
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: false
@@ -45,7 +88,13 @@ jobs:
           build: false
           test: false
           lint: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: g6-shared-pair-1012020
+          path: ${{ runner.temp }}/g6-shared-pair
       - name: Reuse proof artifacts and certify FullDomainComparison
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 -B scripts/verify_g6_flat_current.py .github/g6-replay-plans/flat-current.json
+        run: |
+          python3 -B scripts/verify_g6_flat_current.py .github/g6-replay-plans/flat-current.json \
+            --shared-archive-dir "$RUNNER_TEMP/g6-shared-pair"

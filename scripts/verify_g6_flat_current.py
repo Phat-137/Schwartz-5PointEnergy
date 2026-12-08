@@ -10,6 +10,7 @@ import time
 import zipfile
 
 import certify_g6_assembly as assembly
+import certify_g6_flat_shared_support as shared
 from g6.proof_archive import LOCK_FILES, binary_module
 from g6.proof_imports import dependency_reader, dependency_order, guarded_modules
 import verify_g6_flat_bulk as archive
@@ -38,7 +39,7 @@ def verify_sources(plan, historical, dependencies):
                                     *paths[start:start + 100]).splitlines())
     if changed:
         raise ValueError(f"The previously checked replay source changed: {changed}")
-    if assembly.git("rev-parse", "HEAD^") != plan["base"]:
+    if assembly.git("rev-parse", "HEAD^^") != plan["base"]:
         raise ValueError("The current theorem sources are on a different base revision")
 
 
@@ -110,6 +111,9 @@ def restore(plan, legacy, overlap):
                     wanted -= {binary_module(p) for p in restored if p.endswith(".olean")}
                     if not wanted:
                         continue
+                if group == "legacy" and "modules" in row:
+                    wanted &= set(row["modules"])
+                    shared.source_check(row)
                 archive.download(row, filename, deadline, attempts=6)
                 with zipfile.ZipFile(filename) as package:
                     if group == "legacy":
@@ -159,12 +163,18 @@ def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("plan", type=Path)
     parser.add_argument("--check-only", action="store_true")
+    parser.add_argument("--shared-archive-dir", type=Path)
     args = parser.parse_args()
     plan = json.loads(args.plan.read_text(encoding="utf-8"))
     modules, numeric, support, support_deps, legacy, sliced, overlap, checks = build_plan(plan)
     if args.check_only:
         return
+    if not args.shared_archive_dir:
+        parser.error("--shared-archive-dir is required for shared fixed proof reuse")
     restored = restore(plan, legacy, overlap)
+    if shared.PAIR_DATA in restored:
+        raise ValueError("The shared pair proof already has another archive provider")
+    restored |= shared.restore_pair(plan, args.shared_archive_dir)
     compile_layers(modules, numeric, support, support_deps, restored, sliced)
     verify_task.run_lean(verify_task.find_lake(), verify_task.lean_source(checks))
     print("Verified the current G6-7 FullDomainComparison and transitive axiom allowlist.", flush=True)

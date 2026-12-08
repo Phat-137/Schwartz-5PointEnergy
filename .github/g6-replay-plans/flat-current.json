@@ -268,6 +268,19 @@
       "size_in_bytes": 1931373,
       "run": 47984868202,
       "repository": "qq290637843/Schwartz-5PointEnergy"
+    },
+    {
+      "id": 15985694263,
+      "name": "shard-g4-batch-003",
+      "digest": "sha256:2dedb813264094ce1ff67d4298f9455c2243bcc03620201ffbe2e1e9dc5bd4e4",
+      "size_in_bytes": 41320709,
+      "repository": "qq290637843/Schwartz-5PointEnergy",
+      "run": 47641256012,
+      "source": "038a1b19d9eca29ba87213e2f17780041b069444",
+      "modules": [
+        "FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.Data",
+        "FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.Replay"
+      ]
     }
   ],
   "new": [

@@ -2,7 +2,7 @@ window.PROJECT_PROGRESS = {
   "source": {
     "revision": "cfe228cc1ed862bc2caf782d0ed3dfadd56f2ce8",
     "asOf": "2026-12-08T05:11:30+08:00",
-    "activityAsOf": "2026-12-07T21:14:42+00:00",
+    "activityAsOf": "2026-12-08T03:42:25+00:00",
     "contributorsAsOf": "2026-12-07T21:14:42+00:00",
     "repoUrl": "https://github.com/Phat-137/Schwartz-5PointEnergy"
   },
@@ -845,6 +845,13 @@ window.PROJECT_PROGRESS = {
   ],
   "pullRequests": [
     {
+      "number": 345,
+      "title": "G6-7: assemble the flat-quintic full-domain comparison",
+      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/345",
+      "taskId": "G6-7",
+      "isDraft": false
+    },
+    {
       "number": 337,
       "title": "G6-N: assemble the cubic full-domain comparison",
       "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/337",
@@ -852,30 +859,9 @@ window.PROJECT_PROGRESS = {
       "isDraft": false
     },
     {
-      "number": 335,
-      "title": "G6-7：分组重放 #330 的 720 个模块（第一批）",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/335",
-      "taskId": "G6-7",
-      "isDraft": true
-    },
-    {
       "number": 334,
       "title": "G6-9: certify sharp A root 0133120 with TBP ShapeReplay",
       "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/334",
-      "taskId": "G6-9",
-      "isDraft": false
-    },
-    {
-      "number": 330,
-      "title": "G6-7：交付平五次势 A 区根盒 0133131 的完整证书",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/330",
-      "taskId": "G6-7",
-      "isDraft": false
-    },
-    {
-      "number": 328,
-      "title": "G6-9: certify sharp B− root 1023120 with TBP ShapeReplay",
-      "url": "https://github.com/Phat-137/Schwartz-5PointEnergy/pull/328",
       "taskId": "G6-9",
       "isDraft": false
     }

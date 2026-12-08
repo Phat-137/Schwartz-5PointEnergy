@@ -71,6 +71,12 @@ def main():
     sources = [s.replace("\\", "/") for s in row["sources"]]
     fresh = {str(Path(s).with_suffix("")).replace(os.sep, ".") for s in sources}
     declared = set(row["archiveModules"])
+    rebuilt = {Path(path).with_suffix("").as_posix().replace("/", ".")
+               for path in row.get("rebuildArchives", [])}
+    if not rebuilt <= declared:
+        raise ValueError("Every repair must replace a previously archived module")
+    declared -= rebuilt
+    fresh |= rebuilt
     protected = guarded_modules(ROOT, ordered)
     direct_root = f"FivePointEnergy.Tasks.G6.Batches.{pot}_root0_{path}"
     direct = {m for m in ordered if m == direct_root or m.startswith(direct_root + ".")}

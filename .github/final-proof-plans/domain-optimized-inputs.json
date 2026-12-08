@@ -1,0 +1,72 @@
+{
+  "G6-6": {
+    "FivePointEnergy.Tasks.G6.Batches.g4_root0_1023120": {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "name": "accepted-g4-1023120",
+      "id": 16141431992,
+      "digest": "sha256:e399f728364e9dca0c755fb3c39d3078aff627a70032022fb84efe362d37ef89"
+    },
+    "FivePointEnergy.Tasks.G6.Batches.g4_root0_1133120": {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "name": "accepted-g4-1133120",
+      "id": 16142615865,
+      "digest": "sha256:366eaafb402cc055b27dc3fc06933835118aa769ba0e2915839a07a9473a07b5"
+    },
+    "FivePointEnergy.Tasks.G6.Batches.g4_root0_1012031": {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "name": "accepted-g4-1012031",
+      "id": 16143592891,
+      "digest": "sha256:a7dbe6fd3411989f8cf3db855a1df6b431ca32fafedef1f5555bed4b8a2c820c"
+    },
+    "FivePointEnergy.Tasks.G6.Batches.g4_root0_1133020": {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "name": "accepted-g4-1133020",
+      "id": 16149778140,
+      "digest": "sha256:100d5d50df43dba9203949fd30a0a4a910860c5c18b12bdb1c3c7abcf182fd3d"
+    },
+    "FivePointEnergy.Tasks.G6.Batches.g4_root0_1023031": {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "name": "accepted-g4-1023031",
+      "id": 16149192760,
+      "digest": "sha256:4d0be6f421b19cc0037eca3e4a0ca08b78702aa57fc6494fb1e044c88505cf23"
+    },
+    "FivePointEnergy.Tasks.G6.Batches.g4_root0_1023020": {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "name": "accepted-g4-1023020",
+      "id": 16148844539,
+      "digest": "sha256:d48afb7ab69210754c7bec498069242489e01f8fdf38a79d5739ce155af9ef53"
+    }
+  },
+  "G6-8": {
+    "FivePointEnergy.Tasks.G6.Batches.g6_root0_1023120": {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "name": "accepted-g6-1023120",
+      "id": 16141076374,
+      "digest": "sha256:8fbccdf80aea84be001b23030ec692189297946732a11d981bc0afcee75b77fd"
+    },
+    "FivePointEnergy.Tasks.G6.Batches.g6_root0_0023120": {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "name": "accepted-g6-0023120",
+      "id": 16142271071,
+      "digest": "sha256:4b5623c0bee1d0ab62723d9ef10240818008acd82e318fb2cab27b99a4646dbd"
+    },
+    "FivePointEnergy.Tasks.G6.Batches.g6_root0_1023020": {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "name": "accepted-g6-1023020",
+      "id": 16141951919,
+      "digest": "sha256:af2925db948341c77c2d61a0aa7982cb3391a8e2fc2fe5872e44caf7a486526b"
+    },
+    "FivePointEnergy.Tasks.G6.Batches.g6_root0_1133120": {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "name": "accepted-g6-1133120",
+      "id": 16142685274,
+      "digest": "sha256:de798239c8dd544f94b0777670903a78ad43e50785e99317f2d9567c32af9158"
+    },
+    "FivePointEnergy.Tasks.G6.Batches.g6_root0_1133020": {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "name": "accepted-g6-1133020",
+      "id": 16149054133,
+      "digest": "sha256:0c93aabc027ea480cadfed79b118fcbafa95188bfe73ea443c52b0249ed04cc9"
+    }
+  }
+}

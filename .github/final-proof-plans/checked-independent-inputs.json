@@ -47,6 +47,24 @@
       "name": "g6-next-g4-1023020-accepted-root",
       "id": 16148844539,
       "digest": "sha256:d48afb7ab69210754c7bec498069242489e01f8fdf38a79d5739ce155af9ef53"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16151028357,
+      "name": "flat-next-1022031-accepted",
+      "digest": "sha256:6da149edca2fdabf6f90ee6d970d116180436a1c4d69e550862a646b405f967f"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16152236762,
+      "name": "flat-next-1133120-accepted",
+      "digest": "sha256:1b1082d5dcba7d38242bdb48525aacd556aa55475ca406035800fc5270cb1b76"
+    },
+    {
+      "repository": "Phat-137/Schwartz-5PointEnergy",
+      "id": 16141568828,
+      "name": "g6-cubic-1133120-compact-root",
+      "digest": "sha256:a67a54c9a01deac81e246bf2387abaa9224dc991661becc8483df4eae32d499b"
     }
   ]
 }

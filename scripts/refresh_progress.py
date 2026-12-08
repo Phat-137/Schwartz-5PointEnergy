@@ -22,7 +22,7 @@ HOST_LOGIN = REPO.split("/", 1)[0]
 # Repository maintenance committed with the delegated Codex identity.
 HOST_DELEGATED_COMMITS = {"53fb007c6a6f30250cceecea0147acf076811929"}
 # The maintainer opened this assembly PR for its Lean author.
-ADOPTED_LEAN_PR_AUTHORS = {345: "qq290637843", 347: "qq290637843"}
+ADOPTED_LEAN_PR_AUTHORS = {345: "qq290637843", 347: "qq290637843", 348: "qq290637843"}
 REPO_URL = f"https://github.com/{REPO}"
 API = f"https://api.github.com/repos/{REPO}"
 RAW = f"https://raw.githubusercontent.com/{REPO}"

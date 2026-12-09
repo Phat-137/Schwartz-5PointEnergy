@@ -49,7 +49,7 @@ NAMED_SLICE_ROW = re.compile(
 )
 SHARED_SLICE_SUPPORT = {("G4-4", "BoxSoundness")}
 SHARD_MANIFEST = f"scripts/g6/{MANIFEST.name}"
-BLAME_SPAN = re.compile(rb"(?m)^([0-9a-f]{40}) [0-9]+ [0-9]+ ([0-9]+)$")
+BLAME_SPAN = re.compile(rb"(?m)^([0-9a-f]{40}) ([0-9]+) [0-9]+ ([0-9]+)$")
 
 
 def get_bytes(url):
@@ -495,34 +495,52 @@ for root, original in FINAL_G6_ROOT_SOURCES.items():
     files.update((f"{G6_BATCHES}/{root}.lean", f"{G6_BATCHES}/{root}/"))
 
 
+# The README update temporarily removed the proof tree. The restoration
+# reproduced the earlier Lean blobs byte for byte.
+PROOF_RESTORE = "e4ef9b11613d3058f71b8dca38092a46f0848471"
+BEFORE_PROOF_RESTORE = "117569c3547c104d142183cc9003262d15b1a088"
+
+
 def retained_lean_lines(repo, revision, adopted_changes=None, certificate_migration=None):
     """Attribute each tracked Lean line to its adoption commit on the main branch."""
     adopted_changes = adopted_changes or {}
     paths = git(repo, "ls-tree", "-r", "--name-only", "-z", revision).split("\0")
     lean_paths = [path for path in paths if path.endswith(".lean")]
-
-    def blame_counts(path, at_revision):
-        blame = git_bytes(repo, "blame", "--incremental", "--first-parent", "-w", "-M",
-                          at_revision, "--", path)
-        counts = Counter()
-        owners = adopted_changes.get(path, {})
-        for sha, line_count in BLAME_SPAN.findall(blame):
-            commit = sha.decode("ascii")
-            counts[owners.get(commit, commit)] += int(line_count)
-        return counts
-
     migration, migrated_paths = certificate_migration or (None, set())
 
+    def blame_spans(path, at_revision):
+        blame = git_bytes(repo, "blame", "--incremental", "--first-parent", "-w", "-M",
+                          at_revision, "--", path)
+        return [(sha.decode("ascii"), int(start), int(length))
+                for sha, start, length in BLAME_SPAN.findall(blame)]
+
     def file_counts(path):
-        counts = blame_counts(path, revision)
-        if path in migrated_paths and migration in counts:
-            # Each migrated file represents the same certificate as before the
-            # rewrite. Assign its replacement lines to the prior certificate's
-            # principal author, using the existing proof-adoption overrides.
-            previous = blame_counts(path, f"{migration}^1").most_common(2)
-            if not previous or (len(previous) == 2 and previous[0][1] == previous[1][1]):
-                raise ValueError(f"Ambiguous certificate attribution: {path}")
-            counts[previous[0][0]] += counts.pop(migration)
+        fresh = blame_spans(path, revision)
+        owners = adopted_changes.get(path, {})
+        counts = Counter()
+        migrated = path in migrated_paths
+        if migrated or any(commit == PROOF_RESTORE for commit, _, _ in fresh):
+            original = blame_spans(path, BEFORE_PROOF_RESTORE)
+            previous = Counter()
+            for commit, _, length in original:
+                previous[owners.get(commit, commit)] += length
+            if migrated:
+                # The compact file still delivers the original certificate.
+                ranked = previous.most_common(2)
+                if not ranked or (len(ranked) == 2 and ranked[0][1] == ranked[1][1]):
+                    raise ValueError(f"Ambiguous certificate attribution: {path}")
+                owners = {**owners, migration: ranked[0][0], PROOF_RESTORE: ranked[0][0]}
+        for commit, start, length in fresh:
+            if commit == PROOF_RESTORE and not migrated:
+                # The restored line numbers are the original line numbers.
+                for original_commit, original_start, original_length in original:
+                    overlap = min(start + length, original_start + original_length) - max(start, original_start)
+                    if overlap > 0:
+                        counts[owners.get(original_commit, original_commit)] += overlap
+            else:
+                counts[owners.get(commit, commit)] += length
+        if counts.total() != sum(length for _, _, length in fresh):
+            raise ValueError(f"Unaccounted Lean lines: {path}")
         return counts
 
     totals = Counter()

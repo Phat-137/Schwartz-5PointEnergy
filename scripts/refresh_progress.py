@@ -374,6 +374,9 @@ FINAL_G6_ROOT_SOURCES = {
 }
 ADOPTED_PROOF_FILES = {
     (FINAL_G6_ASSEMBLY, 300): {f"{G6_BATCHES}/g3_root0_1023131/"},
+    (FINAL_G6_ASSEMBLY, 324): {"FivePointEnergy/Tasks/G6/Task_G6_6/Certificate.lean"},
+    (FINAL_G6_ASSEMBLY, 345): {"FivePointEnergy/Tasks/G6/Task_G6_7/Certificate.lean"},
+    (FINAL_G6_ASSEMBLY, 325): {"FivePointEnergy/Tasks/G6/Task_G6_8/Certificate.lean"},
     (371, 311): {f"{G6_BATCHES}/g10Sharp_root0_1133020/"},
     (371, 313): {f"{G6_BATCHES}/g10Sharp_root0_1133120/"},
     (SHARP_1023120_FOLLOWUP, 328): {f"{G6_BATCHES}/g10Sharp_root0_1023120/"},

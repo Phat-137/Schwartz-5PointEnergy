@@ -331,8 +331,49 @@ CUBIC_REUSE_COMMIT = "6db960f98356f6205a8cd3484caa8b5eff90da67"
 CUBIC_1133023_REUSE_COMMIT = "6af2568ea839b5647ba14b6d5ed501e2f79d3479"
 SAME_PATH_REUSE_COMMIT = "1e231cee56b8157a5acdfce4ff62f00bd1657ff2"
 SHARP_1023120_FOLLOWUP = "1173420d94a3b65e4e9a445b389e3cd3017e240e"
-DIRECT_ADOPTION_COMMITS = (CUBIC_REUSE_COMMIT, CUBIC_1133023_REUSE_COMMIT, SAME_PATH_REUSE_COMMIT, SHARP_1023120_FOLLOWUP)
+FINAL_G6_OPTIMIZATION = "a5d7f1a6ccc428fd1c05a92206e551f6027a4563"
+FINAL_G6_ASSEMBLY = "cc943859ef33db7ed9a04e46071d1b851910aeda"
+SHARED_DETERMINANT_ADOPTION = "ad0f0360f6621b35c36072ec00a73ed6143be693"
+DIRECT_ADOPTION_COMMITS = (
+    CUBIC_REUSE_COMMIT, CUBIC_1133023_REUSE_COMMIT, SAME_PATH_REUSE_COMMIT,
+    SHARP_1023120_FOLLOWUP, FINAL_G6_OPTIMIZATION, FINAL_G6_ASSEMBLY,
+    SHARED_DETERMINANT_ADOPTION,
+)
+# Original delivery for each rewritten certificate in the final optimization.
+FINAL_G6_ROOT_SOURCES = {
+    "g10Sharp_root0_0023120": 322,
+    "g10Sharp_root0_0133120": 334,
+    "g10Sharp_root0_1023020": 315,
+    "g10Sharp_root0_1023031": 316,
+    "g10Sharp_root0_1023131": 310,
+    "g10Sharp_root0_1133020": 311,
+    "g10Sharp_root0_1133031": 309,
+    "g10Sharp_root0_1133120": 313,
+    "g10Sharp_root0_1133131": 308,
+    "g3_root0_0023120": 304,
+    "g3_root0_0023131": 299,
+    "g3_root0_0133120": 294,
+    "g3_root0_1012023": 191,
+    "g3_root0_1012031": 215,
+    "g3_root0_1022031": 298,
+    "g3_root0_1023031": 336,
+    "g3_root0_1023120": 303,
+    "g3_root0_1133031": 307,
+    "g3_root0_1133131": 305,
+    "g4_root0_0133120": 244,
+    "g4_root0_1133031": 280,
+    "g5Flat_root0_0133131": 330,
+    "g5Flat_root0_1023031": 323,
+    "g5Flat_root0_1023131": 321,
+    "g5Flat_root0_1133020": 331,
+    "g5Flat_root0_1133131": 318,
+    "g6_root0_0133120": 296,
+    "g6_root0_1023131": SHARED_DETERMINANT_ADOPTION,
+    "g6_root0_1133031": SHARED_DETERMINANT_ADOPTION,
+    "g6_root0_1133131": SHARED_DETERMINANT_ADOPTION,
+}
 ADOPTED_PROOF_FILES = {
+    (FINAL_G6_ASSEMBLY, 300): {f"{G6_BATCHES}/g3_root0_1023131/"},
     (371, 311): {f"{G6_BATCHES}/g10Sharp_root0_1133020/"},
     (371, 313): {f"{G6_BATCHES}/g10Sharp_root0_1133120/"},
     (SHARP_1023120_FOLLOWUP, 328): {f"{G6_BATCHES}/g10Sharp_root0_1023120/"},
@@ -443,6 +484,12 @@ ADOPTED_PROOF_FILES = {
         f"{G6_BATCHES}/g3_root0_1033131/",
     },
 }
+
+
+# Several roots in the same final merge share an original delivery.
+for root, original in FINAL_G6_ROOT_SOURCES.items():
+    files = ADOPTED_PROOF_FILES.setdefault((FINAL_G6_OPTIMIZATION, original), set())
+    files.update((f"{G6_BATCHES}/{root}.lean", f"{G6_BATCHES}/{root}/"))
 
 
 def retained_lean_lines(repo, revision, adopted_changes=None):

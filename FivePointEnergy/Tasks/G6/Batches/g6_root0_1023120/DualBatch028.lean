@@ -1,5 +1,7 @@
 module
 
+public import FivePointEnergy.Tasks.G6.GeometryDual.RuleCertificate
+
 public import FivePointEnergy.Tasks.G6.GeometryDual.Sharp
 public import FivePointEnergy.Tasks.G6.GeometryDual.PowerIntervals
 import FivePointEnergy.Tasks.G6.GeometryDual.BlockEquality
@@ -36,578 +38,55 @@ private theorem valueBounds (x : Configuration) (hx : Contains box x) (i : Fin 5
     (lo i : ℝ) ≤ values x i ∧ values x i ≤ (hi i : ℝ) :=
   PowerIntervals.check_sound hx bounds_checked i
 
-private def r0 : Term ℚ 50 := ⟨⟨sparseFast [(10, (1 / 1 : ℚ)), (0, (-3958452558096587226288575686738109328009016024803359832153 / 24519928653854221733733552434404946937899825954937634816 : ℚ))], (-1751681050470279601240753649613393206015995766511000276159534311935805 / 6739986666787659948666753771754907668409286105635143120275902562304 : ℚ)⟩, (1 / 1 : ℚ)⟩
-private theorem r0_valid (x : Configuration) (_hx : Contains box x) :
-    (r0.row.rhs : ℝ) ≤ dot (fun i => (r0.row.weights i : ℝ)) (values x) := by
-  change ((-1751681050470279601240753649613393206015995766511000276159534311935805 / 6739986666787659948666753771754907668409286105635143120275902562304 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(10, (1 / 1 : ℚ)), (0, (-3958452558096587226288575686738109328009016024803359832153 / 24519928653854221733733552434404946937899825954937634816 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-1751681050470279601240753649613393206015995766511000276159534311935805 / 6739986666787659948666753771754907668409286105635143120275902562304 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 0 1)) + (((-3958452558096587226288575686738109328009016024803359832153 / 24519928653854221733733552434404946937899825954937634816 : ℚ) : ℝ) * (chordBase x 0 1) + (0))
-  have h := sextic_tangent x 0 1 (t := (265509972611 / 137438953472 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
+private def witnesses : Rules.Witness := [
+  (.tangent 0 (265509972611/137438953472), 1),
+  (.pair 0 true, (9879415/65536)),
+  (.pair 1 false, (700597/65536)),
+  (.tangent 2 (2235108554707/1099511627776), 1),
+  (.pair 2 true, (12949167/65536)),
+  (.tangent 3 (141666843663/68719476736), 1),
+  (.north 0 true, (12665535/65536)),
+  (.tangent 4 (528081049509/274877906944), (1985/16384)),
+  (.tangent 4 (133647918665/68719476736), (14399/16384)),
+  (.pair 3 true, (10161277/65536)),
+  (.tangent 5 (616629801211/549755813888), (59609/65536)),
+  (.tangent 5 (38841986095/34359738368), (5927/65536)),
+  (.tangent 6 (18963542969/17179869184), 1),
+  (.north 1 false, (14059/16384)),
+  (.tangent 7 (1106825081825/549755813888), (379/512)),
+  (.tangent 7 (560253565243/274877906944), (133/512)),
+  (.pair 5 true, (6260229/32768)),
+  (.tangent 8 (549207631887/274877906944), (17863/32768)),
+  (.tangent 8 (1103225118751/549755813888), (14905/32768)),
+  (.north 2 true, (11945491/65536)),
+  (.tangent 9 (429855969669/549755813888), 1),
+  (.north 3 false, (585677/65536)),
+  (.product 0 0 1, (19758831/65536)),
+  (.product 0 2 0, (19758831/65536)),
+  (.product 1 0 2, (700597/32768)),
+  (.product 1 2 3, (700597/32768)),
+  (.product 2 0 0, (25898335/65536)),
+  (.product 2 2 0, (25898335/65536)),
+  (.product 3 0 0, (10161277/32768)),
+  (.product 3 1 0, (10161277/32768)),
+  (.product 3 2 1, (10161277/32768)),
+  (.product 5 0 0, (25040915/65536)),
+  (.product 5 1 0, (25040915/65536)),
+  (.product 5 2 0, (14355275/65536)),
+  (.product 5 2 1, (10685641/65536)),
+  (.supportLower 0 (1089/1024), (699965/32768)),
+  (.supportUpper 1, (713707/32768)),
+  (.supportLower 2 (113/128), (833115/16384)),
+  (.supportLower 3 (3969/16384), (981647/32768)),
+  (.firstMoment 15, (700597/65536))]
 
-private def r1 : Term ℚ 50 := ⟨⟨sparseFast [(0, (1 / 1 : ℚ)), (32, (-2 / 1 : ℚ)), (33, (-2 / 1 : ℚ)), (34, (-2 / 1 : ℚ))], (2 / 1 : ℚ)⟩, (9879415 / 65536 : ℚ)⟩
-private theorem r1_valid (x : Configuration) (_hx : Contains box x) :
-    (r1.row.rhs : ℝ) ≤ dot (fun i => (r1.row.weights i : ℝ)) (values x) := by
-  change ((2 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(0, (1 / 1 : ℚ)), (32, (-2 / 1 : ℚ)), (33, (-2 / 1 : ℚ)), (34, (-2 / 1 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((2 / 1 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (chordBase x 0 1) + (((-2 / 1 : ℚ) : ℝ) * (product x 0 1 0) + (((-2 / 1 : ℚ) : ℝ) * (product x 0 1 1) + (((-2 / 1 : ℚ) : ℝ) * (product x 0 1 2) + (0))))
-  have h := pair_eq x 0 1
-  norm_num at *
-  linarith only [h]
-
-private def r2 : Term ℚ 50 := ⟨⟨sparseFast [(1, (-1 / 1 : ℚ)), (35, (2 / 1 : ℚ)), (36, (2 / 1 : ℚ)), (37, (2 / 1 : ℚ))], (-2 / 1 : ℚ)⟩, (700597 / 65536 : ℚ)⟩
-private theorem r2_valid (x : Configuration) (_hx : Contains box x) :
-    (r2.row.rhs : ℝ) ≤ dot (fun i => (r2.row.weights i : ℝ)) (values x) := by
-  change ((-2 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(1, (-1 / 1 : ℚ)), (35, (2 / 1 : ℚ)), (36, (2 / 1 : ℚ)), (37, (2 / 1 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-2 / 1 : ℚ) : ℝ) ≤ ((-1 / 1 : ℚ) : ℝ) * (chordBase x 0 2) + (((2 / 1 : ℚ) : ℝ) * (product x 0 2 0) + (((2 / 1 : ℚ) : ℝ) * (product x 0 2 1) + (((2 / 1 : ℚ) : ℝ) * (product x 0 2 2) + (0))))
-  have h := pair_eq x 0 2
-  norm_num at *
-  linarith only [h]
-
-private def r3 : Term ℚ 50 := ⟨⟨sparseFast [(12, (1 / 1 : ℚ)), (2, (-167345623375180028089740088617616025261915580641311469513670921 / 803469022129495137770981046170581301261101496891396417650688 : ℚ))], (-623392723997734312999317719275663093005070224295743978002872174023872625245 / 1766847064778384329583297500742918515827483896875618958121606201292619776 : ℚ)⟩, (1 / 1 : ℚ)⟩
-private theorem r3_valid (x : Configuration) (_hx : Contains box x) :
-    (r3.row.rhs : ℝ) ≤ dot (fun i => (r3.row.weights i : ℝ)) (values x) := by
-  change ((-623392723997734312999317719275663093005070224295743978002872174023872625245 / 1766847064778384329583297500742918515827483896875618958121606201292619776 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(12, (1 / 1 : ℚ)), (2, (-167345623375180028089740088617616025261915580641311469513670921 / 803469022129495137770981046170581301261101496891396417650688 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-623392723997734312999317719275663093005070224295743978002872174023872625245 / 1766847064778384329583297500742918515827483896875618958121606201292619776 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 0 3)) + (((-167345623375180028089740088617616025261915580641311469513670921 / 803469022129495137770981046170581301261101496891396417650688 : ℚ) : ℝ) * (chordBase x 0 3) + (0))
-  have h := sextic_tangent x 0 3 (t := (2235108554707 / 1099511627776 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
-
-private def r4 : Term ℚ 50 := ⟨⟨sparseFast [(2, (1 / 1 : ℚ)), (38, (-2 / 1 : ℚ)), (39, (-2 / 1 : ℚ)), (40, (-2 / 1 : ℚ))], (2 / 1 : ℚ)⟩, (12949167 / 65536 : ℚ)⟩
-private theorem r4_valid (x : Configuration) (_hx : Contains box x) :
-    (r4.row.rhs : ℝ) ≤ dot (fun i => (r4.row.weights i : ℝ)) (values x) := by
-  change ((2 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(2, (1 / 1 : ℚ)), (38, (-2 / 1 : ℚ)), (39, (-2 / 1 : ℚ)), (40, (-2 / 1 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((2 / 1 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (chordBase x 0 3) + (((-2 / 1 : ℚ) : ℝ) * (product x 0 3 0) + (((-2 / 1 : ℚ) : ℝ) * (product x 0 3 1) + (((-2 / 1 : ℚ) : ℝ) * (product x 0 3 2) + (0))))
-  have h := pair_eq x 0 3
-  norm_num at *
-  linarith only [h]
-
-private def r5 : Term ℚ 50 := ⟨⟨sparseFast [(13, (1 / 1 : ℚ)), (3, (-171183674499495719966435412507492465797257024276209403629 / 766247770432944429179173513575154591809369561091801088 : ℚ))], (-40418418088296566554704388651809749947083975853943922190266679755045 / 105312291668557186697918027683670432318895095400549111254310977536 : ℚ)⟩, (1 / 1 : ℚ)⟩
-private theorem r5_valid (x : Configuration) (_hx : Contains box x) :
-    (r5.row.rhs : ℝ) ≤ dot (fun i => (r5.row.weights i : ℝ)) (values x) := by
-  change ((-40418418088296566554704388651809749947083975853943922190266679755045 / 105312291668557186697918027683670432318895095400549111254310977536 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(13, (1 / 1 : ℚ)), (3, (-171183674499495719966435412507492465797257024276209403629 / 766247770432944429179173513575154591809369561091801088 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-40418418088296566554704388651809749947083975853943922190266679755045 / 105312291668557186697918027683670432318895095400549111254310977536 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 0 4)) + (((-171183674499495719966435412507492465797257024276209403629 / 766247770432944429179173513575154591809369561091801088 : ℚ) : ℝ) * (chordBase x 0 4) + (0))
-  have h := sextic_tangent x 0 4 (t := (141666843663 / 68719476736 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
-
-private def r6 : Term ℚ 50 := ⟨⟨sparseFast [(3, (1 / 1 : ℚ)), (22, (-2 / 1 : ℚ))], (2 / 1 : ℚ)⟩, (12665535 / 65536 : ℚ)⟩
-private theorem r6_valid (x : Configuration) (_hx : Contains box x) :
-    (r6.row.rhs : ℝ) ≤ dot (fun i => (r6.row.weights i : ℝ)) (values x) := by
-  change ((2 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(3, (1 / 1 : ℚ)), (22, (-2 / 1 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((2 / 1 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (chordBase x 0 4) + (((-2 / 1 : ℚ) : ℝ) * (coord x 0 2) + (0))
-  have h := north_eq x 0
-  norm_num at *
-  linarith only [h]
-
-private def r7 : Term ℚ 50 := ⟨⟨sparseFast [(14, (1 / 1 : ℚ)), (4, (-123203818712103192417933347883581098612409197625722204219647 / 784637716923335095479473677900958302012794430558004314112 : ℚ))], (-108436003148340044287952689505285850840927121155259954297326693529172205 / 431359146674410236714672241392314090778194310760649159697657763987456 : ℚ)⟩, (1985 / 16384 : ℚ)⟩
-private theorem r7_valid (x : Configuration) (_hx : Contains box x) :
-    (r7.row.rhs : ℝ) ≤ dot (fun i => (r7.row.weights i : ℝ)) (values x) := by
-  change ((-108436003148340044287952689505285850840927121155259954297326693529172205 / 431359146674410236714672241392314090778194310760649159697657763987456 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(14, (1 / 1 : ℚ)), (4, (-123203818712103192417933347883581098612409197625722204219647 / 784637716923335095479473677900958302012794430558004314112 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-108436003148340044287952689505285850840927121155259954297326693529172205 / 431359146674410236714672241392314090778194310760649159697657763987456 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 1 2)) + (((-123203818712103192417933347883581098612409197625722204219647 / 784637716923335095479473677900958302012794430558004314112 : ℚ) : ℝ) * (chordBase x 1 2) + (0))
-  have h := sextic_tangent x 1 2 (t := (528081049509 / 274877906944 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
-
-private def r8 : Term ℚ 50 := ⟨⟨sparseFast [(14, (1 / 1 : ℚ)), (4, (-127918174643428410258035389000676532494993912623817746875 / 766247770432944429179173513575154591809369561091801088 : ℚ))], (-28493329667533642584860275553090088074775293256696851626889263203125 / 105312291668557186697918027683670432318895095400549111254310977536 : ℚ)⟩, (14399 / 16384 : ℚ)⟩
-private theorem r8_valid (x : Configuration) (_hx : Contains box x) :
-    (r8.row.rhs : ℝ) ≤ dot (fun i => (r8.row.weights i : ℝ)) (values x) := by
-  change ((-28493329667533642584860275553090088074775293256696851626889263203125 / 105312291668557186697918027683670432318895095400549111254310977536 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(14, (1 / 1 : ℚ)), (4, (-127918174643428410258035389000676532494993912623817746875 / 766247770432944429179173513575154591809369561091801088 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-28493329667533642584860275553090088074775293256696851626889263203125 / 105312291668557186697918027683670432318895095400549111254310977536 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 1 2)) + (((-127918174643428410258035389000676532494993912623817746875 / 766247770432944429179173513575154591809369561091801088 : ℚ) : ℝ) * (chordBase x 1 2) + (0))
-  have h := sextic_tangent x 1 2 (t := (133647918665 / 68719476736 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
-
-private def r9 : Term ℚ 50 := ⟨⟨sparseFast [(4, (1 / 1 : ℚ)), (41, (-2 / 1 : ℚ)), (42, (-2 / 1 : ℚ)), (43, (-2 / 1 : ℚ))], (2 / 1 : ℚ)⟩, (10161277 / 65536 : ℚ)⟩
-private theorem r9_valid (x : Configuration) (_hx : Contains box x) :
-    (r9.row.rhs : ℝ) ≤ dot (fun i => (r9.row.weights i : ℝ)) (values x) := by
-  change ((2 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(4, (1 / 1 : ℚ)), (41, (-2 / 1 : ℚ)), (42, (-2 / 1 : ℚ)), (43, (-2 / 1 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((2 / 1 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (chordBase x 1 2) + (((-2 / 1 : ℚ) : ℝ) * (product x 1 2 0) + (((-2 / 1 : ℚ) : ℝ) * (product x 1 2 1) + (((-2 / 1 : ℚ) : ℝ) * (product x 1 2 2) + (0))))
-  have h := pair_eq x 1 2
-  norm_num at *
-  linarith only [h]
-
-private def r10 : Term ℚ 50 := ⟨⟨sparseFast [(15, (1 / 1 : ℚ)), (5, (-267450740502834277966040504055046283300168206434461530221153 / 25108406941546723055343157692830665664409421777856138051584 : ℚ))], (-274863494916662411673793789040395715121311850294240707466827405428693805 / 27606985387162255149739023449108101809804435888681546220650096895197184 : ℚ)⟩, (59609 / 65536 : ℚ)⟩
-private theorem r10_valid (x : Configuration) (_hx : Contains box x) :
-    (r10.row.rhs : ℝ) ≤ dot (fun i => (r10.row.weights i : ℝ)) (values x) := by
-  change ((-274863494916662411673793789040395715121311850294240707466827405428693805 / 27606985387162255149739023449108101809804435888681546220650096895197184 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(15, (1 / 1 : ℚ)), (5, (-267450740502834277966040504055046283300168206434461530221153 / 25108406941546723055343157692830665664409421777856138051584 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-274863494916662411673793789040395715121311850294240707466827405428693805 / 27606985387162255149739023449108101809804435888681546220650096895197184 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 1 3)) + (((-267450740502834277966040504055046283300168206434461530221153 / 25108406941546723055343157692830665664409421777856138051584 : ℚ) : ℝ) * (chordBase x 1 3) + (0))
-  have h := sextic_tangent x 1 3 (t := (616629801211 / 549755813888 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
-
-private def r11 : Term ℚ 50 := ⟨⟨sparseFast [(15, (1 / 1 : ℚ)), (5, (-265233512647189474397459657978728070101273927332178125 / 23945242826029513411849172299223580994042798784118784 : ℚ))], (-17170327350283567008960810897555352507766445212037505295521953125 / 1645504557321206042154969182557350504982735865633579863348609024 : ℚ)⟩, (5927 / 65536 : ℚ)⟩
-private theorem r11_valid (x : Configuration) (_hx : Contains box x) :
-    (r11.row.rhs : ℝ) ≤ dot (fun i => (r11.row.weights i : ℝ)) (values x) := by
-  change ((-17170327350283567008960810897555352507766445212037505295521953125 / 1645504557321206042154969182557350504982735865633579863348609024 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(15, (1 / 1 : ℚ)), (5, (-265233512647189474397459657978728070101273927332178125 / 23945242826029513411849172299223580994042798784118784 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-17170327350283567008960810897555352507766445212037505295521953125 / 1645504557321206042154969182557350504982735865633579863348609024 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 1 3)) + (((-265233512647189474397459657978728070101273927332178125 / 23945242826029513411849172299223580994042798784118784 : ℚ) : ℝ) * (chordBase x 1 3) + (0))
-  have h := sextic_tangent x 1 3 (t := (38841986095 / 34359738368 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
-
-private def r12 : Term ℚ 50 := ⟨⟨sparseFast [(16, (1 / 1 : ℚ)), (6, (-7357303216691007780189543604132539025708726067657547 / 748288838313422294120286634350736906063837462003712 : ℚ))], (-232534226142803073392562861835777549641828037437123822852728405 / 25711008708143844408671393477458601640355247900524685364822016 : ℚ)⟩, (1 / 1 : ℚ)⟩
-private theorem r12_valid (x : Configuration) (_hx : Contains box x) :
-    (r12.row.rhs : ℝ) ≤ dot (fun i => (r12.row.weights i : ℝ)) (values x) := by
-  change ((-232534226142803073392562861835777549641828037437123822852728405 / 25711008708143844408671393477458601640355247900524685364822016 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(16, (1 / 1 : ℚ)), (6, (-7357303216691007780189543604132539025708726067657547 / 748288838313422294120286634350736906063837462003712 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-232534226142803073392562861835777549641828037437123822852728405 / 25711008708143844408671393477458601640355247900524685364822016 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 1 4)) + (((-7357303216691007780189543604132539025708726067657547 / 748288838313422294120286634350736906063837462003712 : ℚ) : ℝ) * (chordBase x 1 4) + (0))
-  have h := sextic_tangent x 1 4 (t := (18963542969 / 17179869184 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
-
-private def r13 : Term ℚ 50 := ⟨⟨sparseFast [(6, (-1 / 1 : ℚ)), (25, (2 / 1 : ℚ))], (-2 / 1 : ℚ)⟩, (14059 / 16384 : ℚ)⟩
-private theorem r13_valid (x : Configuration) (_hx : Contains box x) :
-    (r13.row.rhs : ℝ) ≤ dot (fun i => (r13.row.weights i : ℝ)) (values x) := by
-  change ((-2 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(6, (-1 / 1 : ℚ)), (25, (2 / 1 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-2 / 1 : ℚ) : ℝ) ≤ ((-1 / 1 : ℚ) : ℝ) * (chordBase x 1 4) + (((2 / 1 : ℚ) : ℝ) * (coord x 1 2) + (0))
-  have h := north_eq x 1
-  norm_num at *
-  linarith only [h]
-
-private def r14 : Term ℚ 50 := ⟨⟨sparseFast [(17, (1 / 1 : ℚ)), (7, (-4983290619950082786627465307436320704700484925900222451171875 / 25108406941546723055343157692830665664409421777856138051584 : ℚ))], (-9192718413640008929540780507825924074928426483711154627173354356689453125 / 27606985387162255149739023449108101809804435888681546220650096895197184 : ℚ)⟩, (379 / 512 : ℚ)⟩
-private theorem r14_valid (x : Configuration) (_hx : Contains box x) :
-    (r14.row.rhs : ℝ) ≤ dot (fun i => (r14.row.weights i : ℝ)) (values x) := by
-  change ((-9192718413640008929540780507825924074928426483711154627173354356689453125 / 27606985387162255149739023449108101809804435888681546220650096895197184 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(17, (1 / 1 : ℚ)), (7, (-4983290619950082786627465307436320704700484925900222451171875 / 25108406941546723055343157692830665664409421777856138051584 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-9192718413640008929540780507825924074928426483711154627173354356689453125 / 27606985387162255149739023449108101809804435888681546220650096895197184 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 2 3)) + (((-4983290619950082786627465307436320704700484925900222451171875 / 25108406941546723055343157692830665664409421777856138051584 : ℚ) : ℝ) * (chordBase x 2 3) + (0))
-  have h := sextic_tangent x 2 3 (t := (1106825081825 / 549755813888 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
-
-private def r15 : Term ℚ 50 := ⟨⟨sparseFast [(17, (1 / 1 : ℚ)), (7, (-165593924647290457011260083699624045015225426269003709303329 / 784637716923335095479473677900958302012794430558004314112 : ℚ))], (-154624311110375283033882146814414934530848612140922926197969399964323245 / 431359146674410236714672241392314090778194310760649159697657763987456 : ℚ)⟩, (133 / 512 : ℚ)⟩
-private theorem r15_valid (x : Configuration) (_hx : Contains box x) :
-    (r15.row.rhs : ℝ) ≤ dot (fun i => (r15.row.weights i : ℝ)) (values x) := by
-  change ((-154624311110375283033882146814414934530848612140922926197969399964323245 / 431359146674410236714672241392314090778194310760649159697657763987456 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(17, (1 / 1 : ℚ)), (7, (-165593924647290457011260083699624045015225426269003709303329 / 784637716923335095479473677900958302012794430558004314112 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-154624311110375283033882146814414934530848612140922926197969399964323245 / 431359146674410236714672241392314090778194310760649159697657763987456 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 2 3)) + (((-165593924647290457011260083699624045015225426269003709303329 / 784637716923335095479473677900958302012794430558004314112 : ℚ) : ℝ) * (chordBase x 2 3) + (0))
-  have h := sextic_tangent x 2 3 (t := (560253565243 / 274877906944 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
-
-private def r16 : Term ℚ 50 := ⟨⟨sparseFast [(7, (1 / 1 : ℚ)), (47, (-2 / 1 : ℚ)), (48, (-2 / 1 : ℚ)), (49, (-2 / 1 : ℚ))], (2 / 1 : ℚ)⟩, (6260229 / 32768 : ℚ)⟩
-private theorem r16_valid (x : Configuration) (_hx : Contains box x) :
-    (r16.row.rhs : ℝ) ≤ dot (fun i => (r16.row.weights i : ℝ)) (values x) := by
-  change ((2 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(7, (1 / 1 : ℚ)), (47, (-2 / 1 : ℚ)), (48, (-2 / 1 : ℚ)), (49, (-2 / 1 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((2 / 1 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (chordBase x 2 3) + (((-2 / 1 : ℚ) : ℝ) * (product x 2 3 0) + (((-2 / 1 : ℚ) : ℝ) * (product x 2 3 1) + (((-2 / 1 : ℚ) : ℝ) * (product x 2 3 2) + (0))))
-  have h := pair_eq x 2 3
-  norm_num at *
-  linarith only [h]
-
-private def r17 : Term ℚ 50 := ⟨⟨sparseFast [(18, (1 / 1 : ℚ)), (8, (-149900842211430760224241568715690427214973670438864774224621 / 784637716923335095479473677900958302012794430558004314112 : ℚ))], (-137211144281344559974706375074950539184885043681308831100878360033483045 / 431359146674410236714672241392314090778194310760649159697657763987456 : ℚ)⟩, (17863 / 32768 : ℚ)⟩
-private theorem r17_valid (x : Configuration) (_hx : Contains box x) :
-    (r17.row.rhs : ℝ) ≤ dot (fun i => (r17.row.weights i : ℝ)) (values x) := by
-  change ((-137211144281344559974706375074950539184885043681308831100878360033483045 / 431359146674410236714672241392314090778194310760649159697657763987456 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(18, (1 / 1 : ℚ)), (8, (-149900842211430760224241568715690427214973670438864774224621 / 784637716923335095479473677900958302012794430558004314112 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-137211144281344559974706375074950539184885043681308831100878360033483045 / 431359146674410236714672241392314090778194310760649159697657763987456 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 2 4)) + (((-149900842211430760224241568715690427214973670438864774224621 / 784637716923335095479473677900958302012794430558004314112 : ℚ) : ℝ) * (chordBase x 2 4) + (0))
-  have h := sextic_tangent x 2 4 (t := (549207631887 / 274877906944 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
-
-private def r18 : Term ℚ 50 := ⟨⟨sparseFast [(18, (1 / 1 : ℚ)), (8, (-4902774992486878538776918549958020234236090827003885486156253 / 25108406941546723055343157692830665664409421777856138051584 : ℚ))], (-9014774205492949514585798875958819331633286897318972271671895970777000005 / 27606985387162255149739023449108101809804435888681546220650096895197184 : ℚ)⟩, (14905 / 32768 : ℚ)⟩
-private theorem r18_valid (x : Configuration) (_hx : Contains box x) :
-    (r18.row.rhs : ℝ) ≤ dot (fun i => (r18.row.weights i : ℝ)) (values x) := by
-  change ((-9014774205492949514585798875958819331633286897318972271671895970777000005 / 27606985387162255149739023449108101809804435888681546220650096895197184 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(18, (1 / 1 : ℚ)), (8, (-4902774992486878538776918549958020234236090827003885486156253 / 25108406941546723055343157692830665664409421777856138051584 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-9014774205492949514585798875958819331633286897318972271671895970777000005 / 27606985387162255149739023449108101809804435888681546220650096895197184 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 2 4)) + (((-4902774992486878538776918549958020234236090827003885486156253 / 25108406941546723055343157692830665664409421777856138051584 : ℚ) : ℝ) * (chordBase x 2 4) + (0))
-  have h := sextic_tangent x 2 4 (t := (1103225118751 / 549755813888 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
-
-private def r19 : Term ℚ 50 := ⟨⟨sparseFast [(8, (1 / 1 : ℚ)), (28, (-2 / 1 : ℚ))], (2 / 1 : ℚ)⟩, (11945491 / 65536 : ℚ)⟩
-private theorem r19_valid (x : Configuration) (_hx : Contains box x) :
-    (r19.row.rhs : ℝ) ≤ dot (fun i => (r19.row.weights i : ℝ)) (values x) := by
-  change ((2 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(8, (1 / 1 : ℚ)), (28, (-2 / 1 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((2 / 1 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (chordBase x 2 4) + (((-2 / 1 : ℚ) : ℝ) * (coord x 2 2) + (0))
-  have h := north_eq x 2
-  norm_num at *
-  linarith only [h]
-
-private def r20 : Term ℚ 50 := ⟨⟨sparseFast [(19, (1 / 1 : ℚ)), (9, (-44028720708033430199462300887460759367012540089570328118047 / 25108406941546723055343157692830665664409421777856138051584 : ℚ))], (-31543347388728817294096825717315473268157083453141649177922648472527405 / 27606985387162255149739023449108101809804435888681546220650096895197184 : ℚ)⟩, (1 / 1 : ℚ)⟩
-private theorem r20_valid (x : Configuration) (_hx : Contains box x) :
-    (r20.row.rhs : ℝ) ≤ dot (fun i => (r20.row.weights i : ℝ)) (values x) := by
-  change ((-31543347388728817294096825717315473268157083453141649177922648472527405 / 27606985387162255149739023449108101809804435888681546220650096895197184 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(19, (1 / 1 : ℚ)), (9, (-44028720708033430199462300887460759367012540089570328118047 / 25108406941546723055343157692830665664409421777856138051584 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-31543347388728817294096825717315473268157083453141649177922648472527405 / 27606985387162255149739023449108101809804435888681546220650096895197184 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (sexticEnergy (chordBase x 3 4)) + (((-44028720708033430199462300887460759367012540089570328118047 / 25108406941546723055343157692830665664409421777856138051584 : ℚ) : ℝ) * (chordBase x 3 4) + (0))
-  have h := sextic_tangent x 3 4 (t := (429855969669 / 549755813888 : ℝ)) (by norm_num)
-  norm_num at h ⊢
-  linarith only [h]
-
-private def r21 : Term ℚ 50 := ⟨⟨sparseFast [(9, (-1 / 1 : ℚ)), (31, (2 / 1 : ℚ))], (-2 / 1 : ℚ)⟩, (585677 / 65536 : ℚ)⟩
-private theorem r21_valid (x : Configuration) (_hx : Contains box x) :
-    (r21.row.rhs : ℝ) ≤ dot (fun i => (r21.row.weights i : ℝ)) (values x) := by
-  change ((-2 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(9, (-1 / 1 : ℚ)), (31, (2 / 1 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-2 / 1 : ℚ) : ℝ) ≤ ((-1 / 1 : ℚ) : ℝ) * (chordBase x 3 4) + (((2 / 1 : ℚ) : ℝ) * (coord x 3 2) + (0))
-  have h := north_eq x 3
-  norm_num at *
-  linarith only [h]
-
-private def r22 : Term ℚ 50 := ⟨⟨sparseFast [(32, (1 / 1 : ℚ)), (20, (0 / 1 : ℚ)), (23, (-8846047171 / 8589934592 : ℚ))], (0 / 1 : ℚ)⟩, (19758831 / 65536 : ℚ)⟩
-private theorem r22_valid (x : Configuration) (_hx : Contains box x) :
-    (r22.row.rhs : ℝ) ≤ dot (fun i => (r22.row.weights i : ℝ)) (values x) := by
-  change ((0 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(32, (1 / 1 : ℚ)), (20, (0 / 1 : ℚ)), (23, (-8846047171 / 8589934592 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((0 / 1 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (product x 0 1 0) + (((0 / 1 : ℚ) : ℝ) * (coord x 0 0) + (((-8846047171 / 8589934592 : ℚ) : ℝ) * (coord x 1 0) + (0)))
-  have h1 := valueBounds x _hx 20
-  change (lo 20 : ℝ) ≤ coord x 0 0 ∧ coord x 0 0 ≤ (hi 20 : ℝ) at h1
-  have h2 := valueBounds x _hx 23
-  change (lo 23 : ℝ) ≤ coord x 1 0 ∧ coord x 1 0 ≤ (hi 23 : ℝ) at h2
-  have h := (productRows h1 h2).2.1
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r23 : Term ℚ 50 := ⟨⟨sparseFast [(34, (1 / 1 : ℚ)), (22, (16448019161 / 34359738368 : ℚ)), (25, (-2113945095 / 68719476736 : ℚ))], (34770209427861965295 / 2361183241434822606848 : ℚ)⟩, (19758831 / 65536 : ℚ)⟩
-private theorem r23_valid (x : Configuration) (_hx : Contains box x) :
-    (r23.row.rhs : ℝ) ≤ dot (fun i => (r23.row.weights i : ℝ)) (values x) := by
-  change ((34770209427861965295 / 2361183241434822606848 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(34, (1 / 1 : ℚ)), (22, (16448019161 / 34359738368 : ℚ)), (25, (-2113945095 / 68719476736 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((34770209427861965295 / 2361183241434822606848 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (product x 0 1 2) + (((16448019161 / 34359738368 : ℚ) : ℝ) * (coord x 0 2) + (((-2113945095 / 68719476736 : ℚ) : ℝ) * (coord x 1 2) + (0)))
-  have h1 := valueBounds x _hx 22
-  change (lo 22 : ℝ) ≤ coord x 0 2 ∧ coord x 0 2 ≤ (hi 22 : ℝ) at h1
-  have h2 := valueBounds x _hx 25
-  change (lo 25 : ℝ) ≤ coord x 1 2 ∧ coord x 1 2 ≤ (hi 25 : ℝ) at h2
-  have h := (productRows h1 h2).1
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r24 : Term ℚ 50 := ⟨⟨sparseFast [(35, (-1 / 1 : ℚ)), (20, (-68585520641 / 68719476736 : ℚ)), (26, (8846047171 / 8589934592 : ℚ))], (-606710750837880156611 / 590295810358705651712 : ℚ)⟩, (700597 / 32768 : ℚ)⟩
-private theorem r24_valid (x : Configuration) (_hx : Contains box x) :
-    (r24.row.rhs : ℝ) ≤ dot (fun i => (r24.row.weights i : ℝ)) (values x) := by
-  change ((-606710750837880156611 / 590295810358705651712 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(35, (-1 / 1 : ℚ)), (20, (-68585520641 / 68719476736 : ℚ)), (26, (8846047171 / 8589934592 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-606710750837880156611 / 590295810358705651712 : ℚ) : ℝ) ≤ ((-1 / 1 : ℚ) : ℝ) * (product x 0 2 0) + (((-68585520641 / 68719476736 : ℚ) : ℝ) * (coord x 0 0) + (((8846047171 / 8589934592 : ℚ) : ℝ) * (coord x 2 0) + (0)))
-  have h1 := valueBounds x _hx 20
-  change (lo 20 : ℝ) ≤ coord x 0 0 ∧ coord x 0 0 ≤ (hi 20 : ℝ) at h1
-  have h2 := valueBounds x _hx 26
-  change (lo 26 : ℝ) ≤ coord x 2 0 ∧ coord x 2 0 ≤ (hi 26 : ℝ) at h2
-  have h := (productRows h1 h2).2.2.1
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r25 : Term ℚ 50 := ⟨⟨sparseFast [(37, (-1 / 1 : ℚ)), (22, (266354561 / 34359738368 : ℚ)), (28, (2113945095 / 68719476736 : ℚ))], (563058917756828295 / 2361183241434822606848 : ℚ)⟩, (700597 / 32768 : ℚ)⟩
-private theorem r25_valid (x : Configuration) (_hx : Contains box x) :
-    (r25.row.rhs : ℝ) ≤ dot (fun i => (r25.row.weights i : ℝ)) (values x) := by
-  change ((563058917756828295 / 2361183241434822606848 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(37, (-1 / 1 : ℚ)), (22, (266354561 / 34359738368 : ℚ)), (28, (2113945095 / 68719476736 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((563058917756828295 / 2361183241434822606848 : ℚ) : ℝ) ≤ ((-1 / 1 : ℚ) : ℝ) * (product x 0 2 2) + (((266354561 / 34359738368 : ℚ) : ℝ) * (coord x 0 2) + (((2113945095 / 68719476736 : ℚ) : ℝ) * (coord x 2 2) + (0)))
-  have h1 := valueBounds x _hx 22
-  change (lo 22 : ℝ) ≤ coord x 0 2 ∧ coord x 0 2 ≤ (hi 22 : ℝ) at h1
-  have h2 := valueBounds x _hx 28
-  change (lo 28 : ℝ) ≤ coord x 2 2 ∧ coord x 2 2 ≤ (hi 28 : ℝ) at h2
-  have h := (productRows h1 h2).2.2.2
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r26 : Term ℚ 50 := ⟨⟨sparseFast [(38, (1 / 1 : ℚ)), (20, (0 / 1 : ℚ)), (29, (-4160995839 / 4294967296 : ℚ))], (0 / 1 : ℚ)⟩, (25898335 / 65536 : ℚ)⟩
-private theorem r26_valid (x : Configuration) (_hx : Contains box x) :
-    (r26.row.rhs : ℝ) ≤ dot (fun i => (r26.row.weights i : ℝ)) (values x) := by
-  change ((0 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(38, (1 / 1 : ℚ)), (20, (0 / 1 : ℚ)), (29, (-4160995839 / 4294967296 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((0 / 1 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (product x 0 3 0) + (((0 / 1 : ℚ) : ℝ) * (coord x 0 0) + (((-4160995839 / 4294967296 : ℚ) : ℝ) * (coord x 3 0) + (0)))
-  have h1 := valueBounds x _hx 20
-  change (lo 20 : ℝ) ≤ coord x 0 0 ∧ coord x 0 0 ≤ (hi 20 : ℝ) at h1
-  have h2 := valueBounds x _hx 29
-  change (lo 29 : ℝ) ≤ coord x 3 0 ∧ coord x 3 0 ≤ (hi 29 : ℝ) at h2
-  have h := (productRows h1 h2).1
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r27 : Term ℚ 50 := ⟨⟨sparseFast [(40, (1 / 1 : ℚ)), (22, (10479441651 / 17179869184 : ℚ)), (31, (-2113945095 / 68719476736 : ℚ))], (22152964276470151845 / 1180591620717411303424 : ℚ)⟩, (25898335 / 65536 : ℚ)⟩
-private theorem r27_valid (x : Configuration) (_hx : Contains box x) :
-    (r27.row.rhs : ℝ) ≤ dot (fun i => (r27.row.weights i : ℝ)) (values x) := by
-  change ((22152964276470151845 / 1180591620717411303424 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(40, (1 / 1 : ℚ)), (22, (10479441651 / 17179869184 : ℚ)), (31, (-2113945095 / 68719476736 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((22152964276470151845 / 1180591620717411303424 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (product x 0 3 2) + (((10479441651 / 17179869184 : ℚ) : ℝ) * (coord x 0 2) + (((-2113945095 / 68719476736 : ℚ) : ℝ) * (coord x 3 2) + (0)))
-  have h1 := valueBounds x _hx 22
-  change (lo 22 : ℝ) ≤ coord x 0 2 ∧ coord x 0 2 ≤ (hi 22 : ℝ) at h1
-  have h2 := valueBounds x _hx 31
-  change (lo 31 : ℝ) ≤ coord x 3 2 ∧ coord x 3 2 ≤ (hi 31 : ℝ) at h2
-  have h := (productRows h1 h2).1
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r28 : Term ℚ 50 := ⟨⟨sparseFast [(41, (1 / 1 : ℚ)), (23, (68585520641 / 68719476736 : ℚ)), (26, (3166340181 / 34359738368 : ℚ))], (-217165089840403176021 / 2361183241434822606848 : ℚ)⟩, (10161277 / 32768 : ℚ)⟩
-private theorem r28_valid (x : Configuration) (_hx : Contains box x) :
-    (r28.row.rhs : ℝ) ≤ dot (fun i => (r28.row.weights i : ℝ)) (values x) := by
-  change ((-217165089840403176021 / 2361183241434822606848 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(41, (1 / 1 : ℚ)), (23, (68585520641 / 68719476736 : ℚ)), (26, (3166340181 / 34359738368 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-217165089840403176021 / 2361183241434822606848 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (product x 1 2 0) + (((68585520641 / 68719476736 : ℚ) : ℝ) * (coord x 1 0) + (((3166340181 / 34359738368 : ℚ) : ℝ) * (coord x 2 0) + (0)))
-  have h1 := valueBounds x _hx 23
-  change (lo 23 : ℝ) ≤ coord x 1 0 ∧ coord x 1 0 ≤ (hi 23 : ℝ) at h1
-  have h2 := valueBounds x _hx 26
-  change (lo 26 : ℝ) ≤ coord x 2 0 ∧ coord x 2 0 ≤ (hi 26 : ℝ) at h2
-  have h := (productRows h1 h2).1
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r29 : Term ℚ 50 := ⟨⟨sparseFast [(42, (1 / 1 : ℚ)), (24, (-133956095 / 2147483648 : ℚ)), (27, (7721289521 / 8589934592 : ℚ))], (1034313792597580495 / 18446744073709551616 : ℚ)⟩, (10161277 / 32768 : ℚ)⟩
-private theorem r29_valid (x : Configuration) (_hx : Contains box x) :
-    (r29.row.rhs : ℝ) ≤ dot (fun i => (r29.row.weights i : ℝ)) (values x) := by
-  change ((1034313792597580495 / 18446744073709551616 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(42, (1 / 1 : ℚ)), (24, (-133956095 / 2147483648 : ℚ)), (27, (7721289521 / 8589934592 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((1034313792597580495 / 18446744073709551616 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (product x 1 2 1) + (((-133956095 / 2147483648 : ℚ) : ℝ) * (coord x 1 1) + (((7721289521 / 8589934592 : ℚ) : ℝ) * (coord x 2 1) + (0)))
-  have h1 := valueBounds x _hx 24
-  change (lo 24 : ℝ) ≤ coord x 1 1 ∧ coord x 1 1 ≤ (hi 24 : ℝ) at h1
-  have h2 := valueBounds x _hx 27
-  change (lo 27 : ℝ) ≤ coord x 2 1 ∧ coord x 2 1 ≤ (hi 27 : ℝ) at h2
-  have h := (productRows h1 h2).1
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r30 : Term ℚ 50 := ⟨⟨sparseFast [(43, (1 / 1 : ℚ)), (25, (-266354561 / 34359738368 : ℚ)), (28, (14918093689 / 34359738368 : ℚ))], (3973502295490465529 / 1180591620717411303424 : ℚ)⟩, (10161277 / 32768 : ℚ)⟩
-private theorem r30_valid (x : Configuration) (_hx : Contains box x) :
-    (r30.row.rhs : ℝ) ≤ dot (fun i => (r30.row.weights i : ℝ)) (values x) := by
-  change ((3973502295490465529 / 1180591620717411303424 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(43, (1 / 1 : ℚ)), (25, (-266354561 / 34359738368 : ℚ)), (28, (14918093689 / 34359738368 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((3973502295490465529 / 1180591620717411303424 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (product x 1 2 2) + (((-266354561 / 34359738368 : ℚ) : ℝ) * (coord x 1 2) + (((14918093689 / 34359738368 : ℚ) : ℝ) * (coord x 2 2) + (0)))
-  have h1 := valueBounds x _hx 25
-  change (lo 25 : ℝ) ≤ coord x 1 2 ∧ coord x 1 2 ≤ (hi 25 : ℝ) at h1
-  have h2 := valueBounds x _hx 28
-  change (lo 28 : ℝ) ≤ coord x 2 2 ∧ coord x 2 2 ≤ (hi 28 : ℝ) at h2
-  have h := (productRows h1 h2).2.1
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r31 : Term ℚ 50 := ⟨⟨sparseFast [(47, (1 / 1 : ℚ)), (26, (0 / 1 : ℚ)), (29, (68585520641 / 68719476736 : ℚ))], (0 / 1 : ℚ)⟩, (25040915 / 65536 : ℚ)⟩
-private theorem r31_valid (x : Configuration) (_hx : Contains box x) :
-    (r31.row.rhs : ℝ) ≤ dot (fun i => (r31.row.weights i : ℝ)) (values x) := by
-  change ((0 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(47, (1 / 1 : ℚ)), (26, (0 / 1 : ℚ)), (29, (68585520641 / 68719476736 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((0 / 1 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (product x 2 3 0) + (((0 / 1 : ℚ) : ℝ) * (coord x 2 0) + (((68585520641 / 68719476736 : ℚ) : ℝ) * (coord x 3 0) + (0)))
-  have h1 := valueBounds x _hx 26
-  change (lo 26 : ℝ) ≤ coord x 2 0 ∧ coord x 2 0 ≤ (hi 26 : ℝ) at h1
-  have h2 := valueBounds x _hx 29
-  change (lo 29 : ℝ) ≤ coord x 3 0 ∧ coord x 3 0 ≤ (hi 29 : ℝ) at h2
-  have h := (productRows h1 h2).1
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r32 : Term ℚ 50 := ⟨⟨sparseFast [(48, (1 / 1 : ℚ)), (27, (-54283573531 / 68719476736 : ℚ)), (30, (-133956095 / 2147483648 : ℚ))], (-7271615532858121445 / 147573952589676412928 : ℚ)⟩, (25040915 / 65536 : ℚ)⟩
-private theorem r32_valid (x : Configuration) (_hx : Contains box x) :
-    (r32.row.rhs : ℝ) ≤ dot (fun i => (r32.row.weights i : ℝ)) (values x) := by
-  change ((-7271615532858121445 / 147573952589676412928 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(48, (1 / 1 : ℚ)), (27, (-54283573531 / 68719476736 : ℚ)), (30, (-133956095 / 2147483648 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-7271615532858121445 / 147573952589676412928 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (product x 2 3 1) + (((-54283573531 / 68719476736 : ℚ) : ℝ) * (coord x 2 1) + (((-133956095 / 2147483648 : ℚ) : ℝ) * (coord x 3 1) + (0)))
-  have h1 := valueBounds x _hx 27
-  change (lo 27 : ℝ) ≤ coord x 2 1 ∧ coord x 2 1 ≤ (hi 27 : ℝ) at h1
-  have h2 := valueBounds x _hx 30
-  change (lo 30 : ℝ) ≤ coord x 3 1 ∧ coord x 3 1 ≤ (hi 30 : ℝ) at h2
-  have h := (productRows h1 h2).1
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r33 : Term ℚ 50 := ⟨⟨sparseFast [(49, (1 / 1 : ℚ)), (28, (10479441651 / 17179869184 : ℚ)), (31, (4277145855 / 68719476736 : ℚ))], (-44822100420289006605 / 1180591620717411303424 : ℚ)⟩, (14355275 / 65536 : ℚ)⟩
-private theorem r33_valid (x : Configuration) (_hx : Contains box x) :
-    (r33.row.rhs : ℝ) ≤ dot (fun i => (r33.row.weights i : ℝ)) (values x) := by
-  change ((-44822100420289006605 / 1180591620717411303424 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(49, (1 / 1 : ℚ)), (28, (10479441651 / 17179869184 : ℚ)), (31, (4277145855 / 68719476736 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-44822100420289006605 / 1180591620717411303424 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (product x 2 3 2) + (((10479441651 / 17179869184 : ℚ) : ℝ) * (coord x 2 2) + (((4277145855 / 68719476736 : ℚ) : ℝ) * (coord x 3 2) + (0)))
-  have h1 := valueBounds x _hx 28
-  change (lo 28 : ℝ) ≤ coord x 2 2 ∧ coord x 2 2 ≤ (hi 28 : ℝ) at h1
-  have h2 := valueBounds x _hx 31
-  change (lo 31 : ℝ) ≤ coord x 3 2 ∧ coord x 3 2 ≤ (hi 31 : ℝ) at h2
-  have h := (productRows h1 h2).1
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r34 : Term ℚ 50 := ⟨⟨sparseFast [(49, (1 / 1 : ℚ)), (28, (20444579527 / 34359738368 : ℚ)), (31, (-266354561 / 34359738368 : ℚ))], (5445507004743672647 / 1180591620717411303424 : ℚ)⟩, (10685641 / 65536 : ℚ)⟩
-private theorem r34_valid (x : Configuration) (_hx : Contains box x) :
-    (r34.row.rhs : ℝ) ≤ dot (fun i => (r34.row.weights i : ℝ)) (values x) := by
-  change ((5445507004743672647 / 1180591620717411303424 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(49, (1 / 1 : ℚ)), (28, (20444579527 / 34359738368 : ℚ)), (31, (-266354561 / 34359738368 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((5445507004743672647 / 1180591620717411303424 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (product x 2 3 2) + (((20444579527 / 34359738368 : ℚ) : ℝ) * (coord x 2 2) + (((-266354561 / 34359738368 : ℚ) : ℝ) * (coord x 3 2) + (0)))
-  have h1 := valueBounds x _hx 28
-  change (lo 28 : ℝ) ≤ coord x 2 2 ∧ coord x 2 2 ≤ (hi 28 : ℝ) at h1
-  have h2 := valueBounds x _hx 31
-  change (lo 31 : ℝ) ≤ coord x 3 2 ∧ coord x 3 2 ≤ (hi 31 : ℝ) at h2
-  have h := (productRows h1 h2).2.1
-  dsimp [product]
-  norm_num [lo, hi] at h ⊢
-  linarith only [h]
-
-private def r35 : Term ℚ 50 := ⟨⟨sparseFast [(20, (8576 / 8585 : ℚ)), (21, (0 / 1 : ℚ)), (22, (393 / 8585 : ℚ))], (18138057 / 18140105 : ℚ)⟩, (699965 / 32768 : ℚ)⟩
-private theorem r35_valid (x : Configuration) (_hx : Contains box x) :
-    (r35.row.rhs : ℝ) ≤ dot (fun i => (r35.row.weights i : ℝ)) (values x) := by
-  change ((18138057 / 18140105 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(20, (8576 / 8585 : ℚ)), (21, (0 / 1 : ℚ)), (22, (393 / 8585 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((18138057 / 18140105 : ℚ) : ℝ) ≤ ((8576 / 8585 : ℚ) : ℝ) * (coord x 0 0) + (((0 / 1 : ℚ) : ℝ) * (coord x 0 1) + (((393 / 8585 : ℚ) : ℝ) * (coord x 0 2) + (0)))
-  have hq : ((1089 / 1024 : ℚ) : ℝ) ≤ ((normBounds (box 0)).1 : ℝ) :=
-    Rat.cast_le.mpr (by decide +kernel)
-  have h := support_lower _hx 0 (q := ((1089 / 1024 : ℚ) : ℝ)) (by norm_num) hq
-  norm_num [centerDot, centerCoord_zero, centerCoord_one, centerCoord_two,
-    center_norm_sq, halfDiagSq, box] at h ⊢
-  linarith only [h]
-
-private def r36 : Term ℚ 50 := ⟨⟨sparseFast [(23, (256 / 5621 : ℚ)), (24, (4992 / 5621 : ℚ)), (25, (2571 / 5621 : ℚ))], (-1 / 1 : ℚ)⟩, (713707 / 32768 : ℚ)⟩
-private theorem r36_valid (x : Configuration) (_hx : Contains box x) :
-    (r36.row.rhs : ℝ) ≤ dot (fun i => (r36.row.weights i : ℝ)) (values x) := by
-  change ((-1 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(23, (256 / 5621 : ℚ)), (24, (4992 / 5621 : ℚ)), (25, (2571 / 5621 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((-1 / 1 : ℚ) : ℝ) ≤ ((256 / 5621 : ℚ) : ℝ) * (coord x 1 0) + (((4992 / 5621 : ℚ) : ℝ) * (coord x 1 1) + (((2571 / 5621 : ℚ) : ℝ) * (coord x 1 2) + (0)))
-  have h := (support _hx 1).2
-  norm_num [centerDot, centerCoord_zero, centerCoord_one, centerCoord_two,
-    center_norm_sq, box] at h ⊢
-  linarith only [h]
-
-private def r37 : Term ℚ 50 := ⟨⟨sparseFast [(26, (-992 / 997 : ℚ)), (27, (96 / 997 : ℚ)), (28, (-27 / 997 : ℚ))], (240021 / 240277 : ℚ)⟩, (833115 / 16384 : ℚ)⟩
-private theorem r37_valid (x : Configuration) (_hx : Contains box x) :
-    (r37.row.rhs : ℝ) ≤ dot (fun i => (r37.row.weights i : ℝ)) (values x) := by
-  change ((240021 / 240277 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(26, (-992 / 997 : ℚ)), (27, (96 / 997 : ℚ)), (28, (-27 / 997 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((240021 / 240277 : ℚ) : ℝ) ≤ ((-992 / 997 : ℚ) : ℝ) * (coord x 2 0) + (((96 / 997 : ℚ) : ℝ) * (coord x 2 1) + (((-27 / 997 : ℚ) : ℝ) * (coord x 2 2) + (0)))
-  have hq : ((113 / 128 : ℚ) : ℝ) ≤ ((normBounds (box 2)).1 : ℝ) :=
-    Rat.cast_le.mpr (by decide +kernel)
-  have h := support_lower _hx 2 (q := ((113 / 128 : ℚ) : ℝ)) (by norm_num) hq
-  norm_num [centerDot, centerCoord_zero, centerCoord_one, centerCoord_two,
-    center_norm_sq, halfDiagSq, box] at h ⊢
-  linarith only [h]
-
-private def r38 : Term ℚ 50 := ⟨⟨sparseFast [(29, (4096 / 81729 : ℚ)), (30, (65024 / 81729 : ℚ)), (31, (-49343 / 81729 : ℚ))], (1661300417 / 1663430337 : ℚ)⟩, (981647 / 32768 : ℚ)⟩
-private theorem r38_valid (x : Configuration) (_hx : Contains box x) :
-    (r38.row.rhs : ℝ) ≤ dot (fun i => (r38.row.weights i : ℝ)) (values x) := by
-  change ((1661300417 / 1663430337 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(29, (4096 / 81729 : ℚ)), (30, (65024 / 81729 : ℚ)), (31, (-49343 / 81729 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((1661300417 / 1663430337 : ℚ) : ℝ) ≤ ((4096 / 81729 : ℚ) : ℝ) * (coord x 3 0) + (((65024 / 81729 : ℚ) : ℝ) * (coord x 3 1) + (((-49343 / 81729 : ℚ) : ℝ) * (coord x 3 2) + (0)))
-  have hq : ((3969 / 16384 : ℚ) : ℝ) ≤ ((normBounds (box 3)).1 : ℝ) :=
-    Rat.cast_le.mpr (by decide +kernel)
-  have h := support_lower _hx 3 (q := ((3969 / 16384 : ℚ) : ℝ)) (by norm_num) hq
-  norm_num [centerDot, centerCoord_zero, centerCoord_one, centerCoord_two,
-    center_norm_sq, halfDiagSq, box] at h ⊢
-  linarith only [h]
-
-private def r39 : Term ℚ 50 := ⟨⟨sparseFast [(0, (1 / 1 : ℚ)), (1, (1 / 1 : ℚ)), (2, (1 / 1 : ℚ)), (3, (1 / 1 : ℚ)), (4, (1 / 1 : ℚ)), (5, (1 / 1 : ℚ)), (6, (1 / 1 : ℚ)), (7, (1 / 1 : ℚ)), (8, (1 / 1 : ℚ)), (9, (1 / 1 : ℚ))], (15 / 1 : ℚ)⟩, (700597 / 65536 : ℚ)⟩
-private theorem r39_valid (x : Configuration) (_hx : Contains box x) :
-    (r39.row.rhs : ℝ) ≤ dot (fun i => (r39.row.weights i : ℝ)) (values x) := by
-  change ((15 / 1 : ℚ) : ℝ) ≤ dot (fun i => (sparseFast [(0, (1 / 1 : ℚ)), (1, (1 / 1 : ℚ)), (2, (1 / 1 : ℚ)), (3, (1 / 1 : ℚ)), (4, (1 / 1 : ℚ)), (5, (1 / 1 : ℚ)), (6, (1 / 1 : ℚ)), (7, (1 / 1 : ℚ)), (8, (1 / 1 : ℚ)), (9, (1 / 1 : ℚ))] i : ℝ)) (values x)
-  rw [dot_sparseFast]
-  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
-  change ((15 / 1 : ℚ) : ℝ) ≤ ((1 / 1 : ℚ) : ℝ) * (chordBase x 0 1) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 0 2) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 0 3) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 0 4) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 1 2) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 1 3) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 1 4) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 2 3) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 2 4) + (((1 / 1 : ℚ) : ℝ) * (chordBase x 3 4) + (0))))))))))
-  have h := FivePointEnergy.Tasks.G6.TightPairBounds.firstMoment_le _hx
-  have hl : (15 / 1 : ℚ) ≤ FivePointEnergy.Tasks.G6.TightPairBounds.firstMoment box := by decide +kernel
-  have hb := (Rat.cast_le.mpr hl).trans h
-  simp [FivePointEnergy.energy, G, chordBase, Fin.sum_univ_succ] at hb ⊢
-  linarith only [hb]
-
-private def terms : List (Term ℚ 50) := [r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23, r24, r25, r26, r27, r28, r29, r30, r31, r32, r33, r34, r35, r36, r37, r38, r39]
-private theorem admissible (x : Configuration) (hx : Contains box x) :
-    ∀ t ∈ terms, (t.row.rhs : ℝ) ≤ dot (fun i => (t.row.weights i : ℝ)) (values x) := by
-  intro t ht
-  simp only [terms, List.mem_cons, List.not_mem_nil, or_false] at ht
-  rcases ht with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
-  · exact r0_valid x hx
-  · exact r1_valid x hx
-  · exact r2_valid x hx
-  · exact r3_valid x hx
-  · exact r4_valid x hx
-  · exact r5_valid x hx
-  · exact r6_valid x hx
-  · exact r7_valid x hx
-  · exact r8_valid x hx
-  · exact r9_valid x hx
-  · exact r10_valid x hx
-  · exact r11_valid x hx
-  · exact r12_valid x hx
-  · exact r13_valid x hx
-  · exact r14_valid x hx
-  · exact r15_valid x hx
-  · exact r16_valid x hx
-  · exact r17_valid x hx
-  · exact r18_valid x hx
-  · exact r19_valid x hx
-  · exact r20_valid x hx
-  · exact r21_valid x hx
-  · exact r22_valid x hx
-  · exact r23_valid x hx
-  · exact r24_valid x hx
-  · exact r25_valid x hx
-  · exact r26_valid x hx
-  · exact r27_valid x hx
-  · exact r28_valid x hx
-  · exact r29_valid x hx
-  · exact r30_valid x hx
-  · exact r31_valid x hx
-  · exact r32_valid x hx
-  · exact r33_valid x hx
-  · exact r34_valid x hx
-  · exact r35_valid x hx
-  · exact r36_valid x hx
-  · exact r37_valid x hx
-  · exact r38_valid x hx
-  · exact r39_valid x hx
-
-private theorem arithmetic : sparseCheck lo hi objective terms (387) = true := by
+private theorem arithmetic : Rules.check witnesses .sextic box lo hi objective 387 = true := by
   decide +kernel
 
 private theorem certificate : StrictOnBlock .g6 box := by
   intro x hx _
-  have h := check_sound lo hi objective (values x) terms (387)
-    (valueBounds x hx) (admissible x hx)
-    (by simpa only [sparseCheck_eq_check] using arithmetic)
+  have h : ((387 : ℚ) : ℝ) < dot (fun i => (objective i : ℝ)) (values x) :=
+    Rules.sound (m := .sextic) hx (valueBounds x hx) arithmetic
   rw [PotentialId.tbpEnergy_eq, sextic_energy_eq]
   change ((387 : ℚ) : ℝ) < dot (fun i => (sparseFast [(10,1), (11,1), (12,1), (13,1), (14,1), (15,1), (16,1), (17,1), (18,1), (19,1)] i : ℝ)) (values x) at h
   rw [dot_sparseFast] at h

@@ -19,6 +19,8 @@ jobs:
           build: false
           test: false
           lint: false
+      - name: Fetch the source baseline for proof interface checks
+        run: git fetch --no-tags --depth=1 origin 117569c3547c104d142183cc9003262d15b1a088
       - name: Restore approved proofs and check the complete theorem
         env:
           GH_TOKEN: ${{ github.token }}

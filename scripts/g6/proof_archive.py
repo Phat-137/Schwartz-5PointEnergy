@@ -39,12 +39,14 @@ def tar_members(payload):
             yield entry.name, module, archive.extractfile(entry).read()
 
 
-def source_inputs(root, modules):
-    ordered = dependency_order(root, sorted(modules))
+def source_inputs(root, modules, *, imports=None, fingerprints=None):
+    ordered = dependency_order(root, sorted(modules), imports)
+    fingerprints = fingerprints or {}
     if set(modules) - set(ordered):
         raise ValueError(f"Missing source modules: {sorted(set(modules) - set(ordered))}")
     files = {source_for(module).as_posix() for module in ordered} | set(LOCK_FILES)
-    return {file: digest((root / file).read_bytes()) for file in sorted(files)}
+    return {file: fingerprints[file] if file in fingerprints else digest((root / file).read_bytes())
+            for file in sorted(files)}
 
 
 def write_manifest(root, output, *, verified_head, source_revision, group, checks, build_seconds=None):
@@ -68,7 +70,7 @@ def write_manifest(root, output, *, verified_head, source_revision, group, check
     )
 
 
-def verify_archive(package, root, required, *, allow_legacy=False):
+def verify_archive(package, root, required, *, allow_legacy=False, reviewed_sources=None):
     """Yield selected validated members from an archive with an already pinned ZIP digest."""
     with zipfile.ZipFile(io.BytesIO(package)) as zipped:
         names = sorted(zipped.namelist())
@@ -79,7 +81,7 @@ def verify_archive(package, root, required, *, allow_legacy=False):
                     or not REVISION.fullmatch(record.get("verified_head", ""))
                     or not REVISION.fullmatch(record.get("source_revision", ""))):
                 raise ValueError("Invalid G6 proof archive manifest")
-        elif allow_legacy and names == ["shard-oleans.tar.gz"]:
+        elif allow_legacy and reviewed_sources is None and names == ["shard-oleans.tar.gz"]:
             record = None
         else:
             raise ValueError(f"Unexpected G6 proof artifact layout: {names}")
@@ -96,7 +98,8 @@ def verify_archive(package, root, required, *, allow_legacy=False):
         if record is not None:
             if paths != record["products"].keys():
                 raise ValueError("G6 proof artifact membership disagrees with its manifest")
-            for file, fingerprint in source_inputs(root, seen).items():
+            inputs = reviewed_sources(seen) if reviewed_sources else source_inputs(root, seen)
+            for file, fingerprint in inputs.items():
                 if record["inputs"].get(file) != fingerprint:
                     raise ValueError(f"Compiled proof input changed: {file}")
     if any(binary_module(name) not in seen for name in selected):

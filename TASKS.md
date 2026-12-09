@@ -114,6 +114,8 @@ G5 的输入为 $[0,\infty)$ 上的闭线段、三个 $3/2$-可接受的闭正�
 
 G6-10 的四条竞争区路径均由 `Task_G6_10.proof` 覆盖，认领已结束。 [全域定理](FivePointEnergy/Tasks/G6/Task_G6_10.lean) · [原始双高度证书](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/174)
 
+<a name="剩余大型数值任务的认领大块"></a>
+
 ### 大型数值任务的验收结果
 
 大型数值任务均已验收，剩余可认领范围为 0。G6 的六个全域比较已接入完整主定理。

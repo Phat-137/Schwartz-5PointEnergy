@@ -1,13 +1,14 @@
-name: Accept optimized G6 domains and the complete theorem
+name: Compare sparse G6 residual endpoint selection
 on: workflow_dispatch
 permissions:
   contents: read
-  actions: read
+env:
+  LEAN_NUM_THREADS: '1'
 jobs:
-  closure:
-    name: Check coverage, theorem types and transitive axioms
+  compare:
+    name: Compare original and sign-directed endpoints
     runs-on: ubuntu-24.04
-    timeout-minutes: 150
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -15,16 +16,21 @@ jobs:
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: false
+          use-github-cache: false
           use-mathlib-cache: true
           build: false
           test: false
           lint: false
-      - name: Fetch the source baseline for proof interface checks
-        run: git fetch --no-tags --depth=1 origin 117569c3547c104d142183cc9003262d15b1a088
-      - name: Restore approved proofs and check the complete theorem
-        env:
-          GH_TOKEN: ${{ github.token }}
-          LEAN_NUM_THREADS: '1'
+      - name: Check the equality proof and compare three existing exact witnesses
         run: |
-          python3 -B scripts/verify_final_proof.py assemble --part full --all-domains \
-            --plan .github/final-proof-plans/optimized-closure.json
+          set -o pipefail
+          lake env python3 -B scripts/benchmark_sparse_endpoint.py \
+            --output "$RUNNER_TEMP/sparse-endpoint" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: sparse-endpoint-timings
+          path: |
+            ${{ runner.temp }}/sparse-endpoint/results.json
+            ${{ runner.temp }}/sparse-endpoint/**/*.log
+          if-no-files-found: ignore

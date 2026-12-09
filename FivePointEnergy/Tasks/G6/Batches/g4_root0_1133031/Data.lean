@@ -1,10 +1,138 @@
 module
 
 public import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Base
-import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay37
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay00
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay01
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay02
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay03
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay04
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay05
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay07
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay08
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay09
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay10
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay11
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay12
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay13
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay15
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay16
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay17
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay21
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay22
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay23
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay24
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay25
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay26
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay27
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay30
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay35
 import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay38
 import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.Replay39
-
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch000
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch001
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch002
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch003
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch004
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch005
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch006
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch007
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch008
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch009
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch010
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch011
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch012
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch013
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch014
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch015
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch016
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch017
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch018
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch019
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch020
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch021
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch022
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch023
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch024
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch025
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch026
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch027
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch028
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch029
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch030
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch031
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch032
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch033
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch034
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch035
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch036
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch037
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch038
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch039
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch040
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch041
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch042
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch043
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch044
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch045
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch046
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch047
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch048
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch049
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch050
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch051
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch052
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch053
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch054
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch055
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch056
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch057
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch058
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch059
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch060
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch061
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch062
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch063
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch064
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch065
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch066
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch067
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch068
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch069
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch070
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch071
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch072
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch073
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch074
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch075
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch076
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch077
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch078
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch079
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch080
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch081
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch082
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch083
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch084
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch085
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch086
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch087
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch088
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch089
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch090
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch091
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch092
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch093
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch094
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch095
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch096
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch097
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch098
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch099
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch100
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch101
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch102
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch103
+import FivePointEnergy.Tasks.G6.Batches.g4_root0_1133031.DualBatch104
 /-! Generated by `scripts/g6/certificate_g4_disk_below.py`. -/
 
 @[expose] public section
@@ -35,13 +163,7 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false)]) 5
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, false), (4,
-    false)]) 6 part4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false),
-    (5, false), (4, false), (6, true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    false), (1, false), (5, false), (4, false), (6, true), (4, false)]) 0 part5 part6) part7)) part8)
+    DualReplacement.cert12 part8)
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true)]) 6
     part9 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false),
@@ -51,14 +173,7 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     true), (6, true), (4, false)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
     true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
     false), (1, false), (5, true), (6, true), (4, false), (2, false)]) 6 part10
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
-    true), (4, false), (2, false), (6, true)]) 6 part11 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false),
-    (5, true), (0, false), (1, false), (5, true), (6, true), (4, false), (2, false), (6, true), (6, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
-    true), (4, false), (2, false), (6, true), (6, true), (4, false)]) 1 part12 part13) part14)))
+    DualReplacement.cert31)
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
     true), (4, false), (2, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
@@ -78,37 +193,19 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
     true), (4, false), (2, true), (1, false), (3, true), (2, false), (6, true), (6, true), (6, true)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
-    true), (4, false), (2, true), (1, false), (3, true), (2, false), (6, true), (6, true), (6, true), (2,
-    false)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5,
-    true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, false), (6, true), (6, true), (6, true),
-    (2, false), (4, false)]) 5 part19 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    false), (1, false), (5, true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, false), (6,
-    true), (6, true), (6, true), (2, false), (4, false), (5, true)]) 1 part20 part21)) part22)
+    DualReplacement.cert69
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
     true), (4, false), (2, true), (1, false), (3, true), (2, false), (6, true), (6, true), (6, true), (2,
     true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
     false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5,
     true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, false), (6, true), (6, true), (6, true),
-    (2, true), (4, false)]) 5 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1,
-    false), (5, true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, false), (6, true), (6,
-    true), (6, true), (2, true), (4, false), (5, false)]) 4 part23 part24)
+    (2, true), (4, false)]) 5 DualReplacement.cert95
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
     true), (4, false), (2, true), (1, false), (3, true), (2, false), (6, true), (6, true), (6, true), (2, true),
-    (4, false), (5, true)]) 1 part25 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    false), (1, false), (5, true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, false), (6,
-    true), (6, true), (6, true), (2, true), (4, false), (5, true), (1, true)]) 4 part26 part27)))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
-    true), (4, false), (2, true), (1, false), (3, true), (2, false), (6, true), (6, true), (6, true), (2, true),
-    (4, true)]) 2 part28 part29)))))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
+    (4, false), (5, true)]) 1 part25 DualReplacement.cert103))
+    DualReplacement.cert79))))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
     true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
     false), (1, false), (5, true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, true)]) 6 part30
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
@@ -116,7 +213,7 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true)]) 4
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
-    true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true), (4, false)]) 6 part31
+    true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true), (4, false)]) 6 DualReplacement.cert58
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
     true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true), (4, false), (6, true)]) 2
@@ -126,93 +223,32 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     false)]) 6 part32 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
     (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false),
     (5, true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true), (4, false), (6,
-    true), (2, false), (6, true)]) 5 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    false), (1, false), (5, true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, true), (6,
-    true), (4, false), (6, true), (2, false), (6, true), (5, false)]) 4 part33 part34)
+    true), (2, false), (6, true)]) 5 DualReplacement.cert96
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
     true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true), (4, false), (6, true), (2,
-    false), (6, true), (5, true)]) 1 part35 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    false), (1, false), (5, true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, true), (6,
-    true), (4, false), (6, true), (2, false), (6, true), (5, true), (1, true)]) 4 part36 part37))))
+    false), (6, true), (5, true)]) 1 part35 DualReplacement.cert104)))
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
     true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true), (4, false), (6, true), (2,
-    true)]) 5 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5,
-    true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true), (4, false), (6, true),
-    (2, true), (5, false)]) 0 part38 part39) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
+    true)]) 5 DualReplacement.cert80 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
     (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
     false), (1, false), (5, true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, true), (6,
-    true), (4, false), (6, true), (2, true), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    false), (5, true), (0, false), (1, false), (5, true), (6, true), (4, false), (2, true), (1, false), (3,
-    true), (2, true), (6, true), (4, false), (6, true), (2, true), (5, true), (1, false)]) 6 part40 part41)
-    part42)))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5,
-    true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true), (4, true)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
-    true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true), (4, true), (0, false)]) 5 part43
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
-    true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true), (4, true), (0, false), (5,
-    true)]) 6 part44 part45)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1,
-    false), (5, true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true), (4, true),
-    (0, true)]) 5 part46 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1,
-    false), (5, true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, true), (6, true), (4, true),
-    (0, true), (5, true)]) 6 part47 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    false), (1, false), (5, true), (6, true), (4, false), (2, true), (1, false), (3, true), (2, true), (6,
-    true), (4, true), (0, true), (5, true), (6, true)]) 2 part48 part49))))))))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, false), (1, false), (5, true), (6,
-    true), (4, false), (2, true), (1, true)]) 0 part50 part51))) (QuarticShapeReplay.strictOnBlock_of_split (b
-    := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    false), (5, true), (0, false), (1, false), (5, true), (6, true), (4, true)]) 6 part52 part53)))) part54)
+    true), (4, false), (6, true), (2, true), (5, true)]) 1 DualReplacement.cert97
+    DualReplacement.cert98)))) DualReplacement.cert52))))
+    DualReplacement.cert32)) DualReplacement.cert20))) part54)
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true)]) 4
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false)]) 1
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false)]) 5
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    false)]) 6 part55 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1,
-    false), (5, false), (6, true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    true), (4, false), (1, false), (5, false), (6, true), (4, false)]) 0 part56
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    false), (6, true), (4, false), (0, true)]) 6 part57 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false),
-    (5, true), (0, true), (4, false), (1, false), (5, false), (6, true), (4, false), (0, true), (6, true)]) 2
-    part58 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false),
-    (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    false), (6, true), (4, false), (0, true), (6, true), (2, true)]) 1 part59 part60)))) part61))
+    DualReplacement.cert13
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
     true)]) 6 part62 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
     (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1,
-    false), (5, true), (6, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    true), (4, false), (1, false), (5, true), (6, true), (2, false)]) 6 part63
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, false), (6, true)]) 6 part64 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false),
-    (5, true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, false), (6, true), (6, true)]) 6
-    part65 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false),
-    (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, false), (6, true), (6, true), (6, true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split
-    (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false),
-    (6, false), (5, true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, false), (6, true), (6,
-    true), (6, true), (4, false)]) 1 part66 part67) part68)))) (QuarticShapeReplay.strictOnBlock_of_split (b :=
+    false), (5, true), (6, true)]) 2 DualReplacement.cert27 (QuarticShapeReplay.strictOnBlock_of_split (b :=
     boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
     false), (5, true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true)]) 1
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
@@ -229,207 +265,21 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
     true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6, true)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6, true), (2, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6, true), (2, false), (4,
-    false)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6, true), (2,
-    false), (4, false), (0, false)]) 5 part72 part73) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false),
-    (5, true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, false), (6,
-    true), (6, true), (6, true), (2, false), (4, false), (0, true)]) 5 part74 part75))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6, true), (2, false), (4,
-    true)]) 0 part76 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6, true), (2,
-    false), (4, true), (0, true)]) 5 part77 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, false), (6, true), (6,
-    true), (6, true), (2, false), (4, true), (0, true), (5, true)]) 4 part78 part79))))
+    DualReplacement.cert59
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
     true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6, true), (2, true)]) 3 part80
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6, true), (2, true), (3, true)])
-    2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6, true), (2, true), (3, true),
-    (2, false)]) 3 part81 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4,
-    false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6,
-    true), (2, true), (3, true), (2, false), (3, true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    false), (5, true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2,
-    false), (6, true), (6, true), (6, true), (2, true), (3, true), (2, false), (3, true), (4, false)]) 5 part82
-    part83) part84)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6, true), (2, true),
-    (3, true), (2, true)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4,
-    false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6,
-    true), (2, true), (3, true), (2, true), (3, false)]) 4 part85 part86)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, false), (6, true), (6, true), (6, true), (2, true), (3, true),
-    (2, true), (3, true)]) 4 part87 part88)))))))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
+    DualReplacement.cert70))))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
     true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5,
     true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true)]) 3 part89
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true)]) 3 (QuarticShapeReplay.strictOnBlock_of_split
-    (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false),
-    (6, false), (5, true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2,
-    true), (3, true), (3, false)]) 6 part90 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3,
-    false), (6, true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4,
-    false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, false), (6,
-    true), (4, false)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4,
-    false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, false), (6,
-    true), (4, false), (0, false)]) 6 part91 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3,
-    false), (6, true), (4, false), (0, false), (6, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    false), (5, true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2,
-    true), (3, true), (3, false), (6, true), (4, false), (0, false), (6, true), (2, false)]) 6 part92 part93)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, false), (6, true), (4, false), (0,
-    false), (6, true), (2, true)]) 5 part94 part95))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false),
-    (5, true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3,
-    true), (3, false), (6, true), (4, false), (0, true)]) 5 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    false), (5, true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2,
-    true), (3, true), (3, false), (6, true), (4, false), (0, true), (5, false)]) 3 part96 part97)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, false), (6, true), (4, false), (0, true),
-    (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, false), (6, true), (4,
-    false), (0, true), (5, true), (1, false)]) 6 part98 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false),
-    (5, true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3,
-    true), (3, false), (6, true), (4, false), (0, true), (5, true), (1, false), (6, true)]) 2 part99 part100))
-    part101))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, false), (6, true), (4,
-    true)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, false), (6, true), (4, true),
-    (0, false)]) 5 part102 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4,
-    false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, false), (6,
-    true), (4, true), (0, false), (5, true)]) 6 part103 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false),
-    (5, true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3,
-    true), (3, false), (6, true), (4, true), (0, false), (5, true), (6, true)]) 2 part104 part105)))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, false), (6, true), (4, true), (0, true)])
-    5 part106 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, false), (6, true), (4, true),
-    (0, true), (5, true)]) 6 part107 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3,
-    false), (6, true), (4, true), (0, true), (5, true), (6, true)]) 2 part108 part109))))))
+    true), (6, true), (2, true), (1, false), (2, true), (3, true)]) 3 DualReplacement.cert48
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
     true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true)]) 6 part110
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, false)]) 6 part111
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, false), (6, true)])
-    2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, false), (6, true),
-    (2, false)]) 6 part112 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4,
-    false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true),
-    (4, false), (6, true), (2, false), (6, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5,
-    true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true),
-    (3, true), (6, true), (4, false), (6, true), (2, false), (6, true), (2, false)]) 5 part113 part114)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, false), (6, true),
-    (2, false), (6, true), (2, true)]) 5 part115 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5,
-    true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true),
-    (3, true), (6, true), (4, false), (6, true), (2, false), (6, true), (2, true), (5, true)]) 1 part116
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, false), (6, true),
-    (2, false), (6, true), (2, true), (5, true), (1, true)]) 0 part117 part118)))))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, false), (6, true),
-    (2, true)]) 5 part119 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4,
-    false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true),
-    (4, false), (6, true), (2, true), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5,
-    true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true),
-    (3, true), (6, true), (4, false), (6, true), (2, true), (5, true), (1, false)]) 6 part120
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, false), (6, true),
-    (2, true), (5, true), (1, false), (6, true)]) 2 part121 part122)) (QuarticShapeReplay.strictOnBlock_of_split
-    (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false),
-    (6, false), (5, true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2,
-    true), (3, true), (3, true), (6, true), (4, false), (6, true), (2, true), (5, true), (1, true)]) 6 part123
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, false), (6, true),
-    (2, true), (5, true), (1, true), (6, true)]) 1 part124 part125))))))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, true)]) 3
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, true), (3, false)])
-    5 part126 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, true),
-    (3, false), (5, true)]) 6 part127 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true),
-    (6, true), (4, true), (3, false), (5, true), (6, true)]) 2 part128 part129)))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, true), (3, true)])
-    5 part130 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true), (6, true), (4, true),
-    (3, true), (5, true)]) 6 part131 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, false), (2, true), (3, true), (3, true),
-    (6, true), (4, true), (3, true), (5, true), (6, true)]) 2 part132 part133)))))))))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (1, true)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5,
-    true), (0, true), (4, false), (1, false), (5, true), (6, true), (2, true), (1, true), (0, false)]) 2 part134
-    part135) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (1, true), (0, true)]) 2 part136 part137)))))) part138)
+    DualReplacement.cert53))))
+    DualReplacement.cert33)))) part138)
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, true)]) 1
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
@@ -441,34 +291,8 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     false), (4, false), (5, true)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
     true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
     true), (4, true), (1, false), (4, false), (5, true), (0, false)]) 2 part140
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, true), (1, false), (4,
-    false), (5, true), (0, false), (2, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5,
-    true), (0, true), (4, true), (1, false), (4, false), (5, true), (0, false), (2, true), (1, false)]) 6
-    part141 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, true), (1,
-    false), (4, false), (5, true), (0, false), (2, true), (1, false), (6, true)]) 6 part142
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, true), (1, false), (4,
-    false), (5, true), (0, false), (2, true), (1, false), (6, true), (6, true)]) 6 part143 part144))) part145))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, true), (1, false), (4,
-    false), (5, true), (0, true)]) 2 part146 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0,
-    true), (4, true), (1, false), (4, false), (5, true), (0, true), (2, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, true), (1, false), (4,
-    false), (5, true), (0, true), (2, true), (1, false)]) 6 part147 (QuarticShapeReplay.strictOnBlock_of_split
-    (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false),
-    (6, false), (5, true), (0, true), (4, true), (1, false), (4, false), (5, true), (0, true), (2, true), (1,
-    false), (6, true)]) 6 part148 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4,
-    true), (1, false), (4, false), (5, true), (0, true), (2, true), (1, false), (6, true), (6, true)]) 6 part149
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, false), (5, true), (0, true), (4, true), (1, false), (4,
-    false), (5, true), (0, true), (2, true), (1, false), (6, true), (6, true), (6, true)]) 2 part150 part151))))
-    part152)))) part153) part154)))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
+    DualReplacement.cert34)
+    DualReplacement.cert28)) DualReplacement.cert14) part154)))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
     true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true)]) 4
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false)]) 0
@@ -478,31 +302,13 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false)]) 5 part155
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5,
-    true), (2, false), (6, false)]) 5 part156 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    false), (1, false), (5, true), (2, false), (6, false), (5, true)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    false), (6, false), (5, true), (6, false)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, false), (1, false), (5, true), (2, false), (6, false), (5, true), (6, false), (4, false)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    false), (6, false), (5, true), (6, false), (4, false), (1, false)]) 2 part157
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    false), (6, false), (5, true), (6, false), (4, false), (1, false), (2, true)]) 6 part158 part159)) part160)
-    part161) part162)) part163) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
+    DualReplacement.cert15 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
     (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false),
     (1, false), (5, true), (2, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
     true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
     false), (1, false), (5, true), (2, true), (6, false)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b :=
     boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    true), (4, false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, false)]) 5 part164
+    true), (4, false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, false)]) 5 DualReplacement.cert35
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
     true), (6, false), (2, false), (5, true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
@@ -517,26 +323,7 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
     true), (6, false), (2, false), (5, true), (4, false), (1, false), (6, false), (2, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    true), (6, false), (2, false), (5, true), (4, false), (1, false), (6, false), (2, false), (0, false)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    true), (6, false), (2, false), (5, true), (4, false), (1, false), (6, false), (2, false), (0, false), (6,
-    false)]) 5 part165 part166) part167) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    false), (1, false), (5, true), (2, true), (6, false), (2, false), (5, true), (4, false), (1, false), (6,
-    false), (2, false), (0, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    false), (1, false), (5, true), (2, true), (6, false), (2, false), (5, true), (4, false), (1, false), (6,
-    false), (2, false), (0, true), (6, false)]) 5 part168 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, false), (5, true), (4, false), (1,
-    false), (6, false), (2, false), (0, true), (6, false), (5, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    true), (6, false), (2, false), (5, true), (4, false), (1, false), (6, false), (2, false), (0, true), (6,
-    false), (5, true), (1, false)]) 4 part169 part170) part171)) part172))
+    DualReplacement.cert60 DualReplacement.cert61)
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
     true), (6, false), (2, false), (5, true), (4, false), (1, false), (6, false), (2, true)]) 0
@@ -546,56 +333,31 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
     true), (6, false), (2, false), (5, true), (4, false), (1, false), (6, false), (2, true), (0, false), (6,
-    false)]) 5 part173 part174) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
+    false)]) 5 DualReplacement.cert81 part174) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
     (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false),
     (1, false), (5, true), (2, true), (6, false), (2, false), (5, true), (4, false), (1, false), (6, false), (2,
-    true), (0, false), (6, true)]) 4 part175 part176)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
+    true), (0, false), (6, true)]) 4 part175 DualReplacement.cert82)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
     [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
     false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, false), (5, true), (4, false), (1,
     false), (6, false), (2, true), (0, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
     true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
     false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, false), (5, true), (4, false), (1,
-    false), (6, false), (2, true), (0, true), (6, false)]) 5 part177 (QuarticShapeReplay.strictOnBlock_of_split
+    false), (6, false), (2, true), (0, true), (6, false)]) 5 DualReplacement.cert83 (QuarticShapeReplay.strictOnBlock_of_split
     (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false),
     (6, true), (4, false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, false), (5, true), (4,
-    false), (1, false), (6, false), (2, true), (0, true), (6, false), (5, true)]) 1 part178 part179))
+    false), (1, false), (6, false), (2, true), (0, true), (6, false), (5, true)]) 1 part178 DualReplacement.cert99))
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
     true), (6, false), (2, false), (5, true), (4, false), (1, false), (6, false), (2, true), (0, true), (6,
-    true)]) 5 part180 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
+    true)]) 5 DualReplacement.cert84 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
     (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false),
     (5, true), (2, true), (6, false), (2, false), (5, true), (4, false), (1, false), (6, false), (2, true), (0,
-    true), (6, true), (5, true)]) 1 part181 part182))))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
+    true), (6, true), (5, true)]) 1 part181 DualReplacement.cert100))))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
     [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
     false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, false), (5, true), (4, false), (1,
-    false), (6, true)]) 0 part183 part184)) part185) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, false), (5, true), (4, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    true), (6, false), (2, false), (5, true), (4, true), (1, false)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    true), (6, false), (2, false), (5, true), (4, true), (1, false), (6, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    true), (6, false), (2, false), (5, true), (4, true), (1, false), (6, false), (4, false)]) 5 part186
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    true), (6, false), (2, false), (5, true), (4, true), (1, false), (6, false), (4, false), (5, true)]) 2
-    part187 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5,
-    true), (2, true), (6, false), (2, false), (5, true), (4, true), (1, false), (6, false), (4, false), (5,
-    true), (2, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1,
-    false), (5, true), (2, true), (6, false), (2, false), (5, true), (4, true), (1, false), (6, false), (4,
-    false), (5, true), (2, true), (1, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, false), (5, true), (4, true), (1,
-    false), (6, false), (4, false), (5, true), (2, true), (1, false), (6, false)]) 4 part188 part189) part190)
-    part191))) part192) part193) part194))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
+    false), (6, true)]) 0 part183 DualReplacement.cert54)) part185) DualReplacement.cert42)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
     (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    false), (1, false), (5, true), (2, true), (6, false), (2, true)]) 5 part195
+    false), (1, false), (5, true), (2, true), (6, false), (2, true)]) 5 DualReplacement.cert36
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
     true), (6, false), (2, true), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
@@ -613,48 +375,33 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
     true), (6, false), (2, true), (5, true), (1, false), (4, false), (6, false), (2, false), (6, false)]) 5
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    true), (6, false), (2, true), (5, true), (1, false), (4, false), (6, false), (2, false), (6, false), (5,
-    false)]) 4 part196 part197) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
+    DualReplacement.cert71 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
     (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false),
     (1, false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, false), (6, false), (2,
-    false), (6, false), (5, true)]) 1 part198 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    false), (1, false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, false), (6,
-    false), (2, false), (6, false), (5, true), (1, true)]) 4 part199 part200)))
+    false), (6, false), (5, true)]) 1 part198 DualReplacement.cert85))
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
     true), (6, false), (2, true), (5, true), (1, false), (4, false), (6, false), (2, false), (6, true)]) 0
     part201 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
     false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5,
     true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, false), (6, false), (2, false), (6,
-    true), (0, true)]) 5 part202 part203))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
+    true), (0, true)]) 5 DualReplacement.cert86 part203))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
     (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
     false), (1, false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, false), (6,
     false), (2, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
     false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1,
     false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, false), (6, false), (2,
-    true), (6, false)]) 5 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1,
-    false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, false), (6, false), (2,
-    true), (6, false), (5, false)]) 5 part204 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    false), (1, false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, false), (6,
-    false), (2, true), (6, false), (5, false), (5, true)]) 0 part205 part206))
+    true), (6, false)]) 5 DualReplacement.cert72
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
     true), (6, false), (2, true), (5, true), (1, false), (4, false), (6, false), (2, true), (6, false), (5,
-    true)]) 1 part207 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false),
-    (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, false), (6, false), (2, true), (6,
-    false), (5, true), (1, true)]) 1 part208 part209))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
+    true)]) 1 part207 DualReplacement.cert87)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
     [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
     false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4,
     false), (6, false), (2, true), (6, true)]) 0 part210 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
     [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
     false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4,
-    false), (6, false), (2, true), (6, true), (0, true)]) 5 part211 part212))))
+    false), (6, false), (2, true), (6, true), (0, true)]) 5 DualReplacement.cert88 part212))))
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
     true), (6, false), (2, true), (5, true), (1, false), (4, false), (6, true)]) 2
@@ -676,46 +423,15 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     false), (6, true), (2, true)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
     true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
     false), (1, false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, false), (6,
-    true), (2, true), (0, false)]) 6 part218 part219) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
+    true), (2, true), (0, false)]) 6 part218 DualReplacement.cert73) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
     [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
     false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4,
     false), (6, true), (2, true), (0, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
     true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
     false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4,
-    false), (6, true), (2, true), (0, true), (6, false)]) 1 part220 part221) part222))))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    true), (6, false), (2, true), (5, true), (1, false), (4, true)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    true), (6, false), (2, true), (5, true), (1, false), (4, true), (6, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    true), (6, false), (2, true), (5, true), (1, false), (4, true), (6, false), (4, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5, true), (2,
-    true), (6, false), (2, true), (5, true), (1, false), (4, true), (6, false), (4, false), (2, false)]) 5
-    part223 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5,
-    true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, true), (6, false), (4, false), (2,
-    false), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1,
-    false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, true), (6, false), (4,
-    false), (2, false), (5, true), (1, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, false), (1, false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4,
-    true), (6, false), (4, false), (2, false), (5, true), (1, false), (6, false)]) 2 part224 part225) part226)
-    part227)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false), (5,
-    true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, true), (6, false), (4, false), (2,
-    true)]) 5 part228 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1, false),
-    (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, true), (6, false), (4, false), (2,
-    true), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, false), (1,
-    false), (5, true), (2, true), (6, false), (2, true), (5, true), (1, false), (4, true), (6, false), (4,
-    false), (2, true), (5, true), (1, false)]) 6 part229 part230) part231))) part232) part233)) part234)))
-    part235))) part236) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
+    false), (6, true), (2, true), (0, true), (6, false)]) 1 part220 DualReplacement.cert89) DualReplacement.cert74))))
+    DualReplacement.cert46) DualReplacement.cert43)))
+    DualReplacement.cert21))) part236) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
     false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true)]) 1
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false)]) 5 part237
@@ -723,24 +439,11 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true)]) 6
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, false), (6, false)]) 5 part238
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, false), (6, false), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, false), (6, false), (5, true), (1, false)]) 2
-    part239 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, false), (6, false), (5, true), (1, false), (2, true)]) 4 part240 part241)) part242))
-    part243) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
+    false)]) 2 DualReplacement.cert22 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
     false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
     true), (6, false), (2, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
     true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, false)]) 5 part244
+    true), (1, false), (5, true), (6, false), (2, true), (2, false)]) 5 DualReplacement.cert37
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
     false), (2, true), (2, false), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
@@ -752,118 +455,12 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
     false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, false)]) 3 part245
+    DualReplacement.cert55)
+    DualReplacement.cert49) DualReplacement.cert47)
+    DualReplacement.cert44))
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, false), (3, true)]) 3
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, false), (3, true), (3, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, false), (3, true), (3, false), (0,
-    false)]) 2 part246 part247) part248) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6, false), (4,
-    false), (3, true), (3, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6, false), (4,
-    false), (3, true), (3, true), (2, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6,
-    false), (4, false), (3, true), (3, true), (2, false), (6, false)]) 5 part249
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, false), (3, true), (3, true), (2,
-    false), (6, false), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6, false), (4,
-    false), (3, true), (3, true), (2, false), (6, false), (5, true), (1, false)]) 4 part250 part251) part252))
-    part253) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, false), (3, true), (3,
-    true), (2, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1,
-    false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, false), (3,
-    true), (3, true), (2, true), (6, false)]) 5 part254 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6,
-    false), (4, false), (3, true), (3, true), (2, true), (6, false), (5, true)]) 1 part255
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, false), (3, true), (3, true), (2,
-    true), (6, false), (5, true), (1, true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6,
-    false), (4, false), (3, true), (3, true), (2, true), (6, false), (5, true), (1, true), (4, false)]) 0
-    part256 part257) part258))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1,
-    false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, false), (3,
-    true), (3, true), (2, true), (6, true)]) 3 part259 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6,
-    false), (4, false), (3, true), (3, true), (2, true), (6, true), (3, true)]) 4 part260 part261))))))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, true), (4, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, true), (4, false), (0, false)]) 5
-    part262 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, true), (4, false), (0,
-    false), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1,
-    false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, true), (4,
-    false), (0, false), (5, true), (1, false)]) 2 part263 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6,
-    false), (4, true), (4, false), (0, false), (5, true), (1, false), (2, true)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, true), (4, false), (0, false), (5,
-    true), (1, false), (2, true), (6, false)]) 2 part264 part265) part266)) part267))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, true), (4, false), (0, true)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, true), (4, false), (0, true), (2,
-    false)]) 5 part268 part269) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1,
-    false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, true), (4,
-    false), (0, true), (2, true)]) 5 part270 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6, false), (4,
-    true), (4, false), (0, true), (2, true), (5, true)]) 1 part271 part272))))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, true), (4, true)]) 5 part273
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, false), (4, true), (4, true), (5, true)]) 0
-    part274 part275)))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1,
-    false), (5, true), (6, false), (2, true), (2, false), (5, true), (1, false), (6, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, false), (6, true), (4, false)]) 0 part276 part277) part278))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, false), (5, true), (1, true)]) 4 part279 part280)))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true)]) 5 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, false), (4, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    true), (4, false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, false), (4,
-    false), (6, false)]) 5 part281 part282) part283) part284) (QuarticShapeReplay.strictOnBlock_of_split (b :=
+    false), (2, true), (2, true)]) 5 DualReplacement.cert38 (QuarticShapeReplay.strictOnBlock_of_split (b :=
     boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
     true), (4, false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true)]) 1
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
@@ -877,65 +474,7 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
     false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, false)]) 3 part285
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, false), (3, true)]) 3
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, false), (3, true), (3,
-    false)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, false), (3,
-    true), (3, false), (0, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4,
-    false), (2, false), (3, true), (3, false), (0, false), (6, false)]) 5 part286 part287) part288)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, false), (3, true), (3,
-    false), (0, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1,
-    false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2,
-    false), (3, true), (3, false), (0, true), (6, false)]) 5 part289 part290) part291))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, false), (3, true), (3,
-    true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, false), (3,
-    true), (3, true), (6, false)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4,
-    false), (2, false), (3, true), (3, true), (6, false), (3, false)]) 5 part292
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, false), (3, true), (3,
-    true), (6, false), (3, false), (5, true)]) 1 part293 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    false), (4, false), (2, false), (3, true), (3, true), (6, false), (3, false), (5, true), (1, true)]) 0
-    part294 part295))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, false), (3,
-    true), (3, true), (6, false), (3, true)]) 5 part296 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    false), (4, false), (2, false), (3, true), (3, true), (6, false), (3, true), (5, true)]) 1 part297
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, false), (3, true), (3,
-    true), (6, false), (3, true), (5, true), (1, true)]) 0 part298 part299))))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, false), (3, true), (3,
-    true), (6, true)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1,
-    false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2,
-    false), (3, true), (3, true), (6, true), (3, false)]) 0 part300 part301)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, false), (3, true), (3,
-    true), (6, true), (3, true)]) 0 part302 part303))))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
+    DualReplacement.cert62) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
     [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
     false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
     false), (4, false), (2, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
@@ -944,195 +483,11 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     false), (2, true), (6, false)]) 3 part304 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
     (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
     true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4,
-    false), (2, true), (6, false), (3, true)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    false), (4, false), (2, true), (6, false), (3, true), (3, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, true), (6, false), (3,
-    true), (3, false), (0, false)]) 5 part305 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4,
-    false), (2, true), (6, false), (3, true), (3, false), (0, false), (5, true)]) 1 part306 part307))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, true), (6, false), (3,
-    true), (3, false), (0, true)]) 2 part308 part309)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    false), (4, false), (2, true), (6, false), (3, true), (3, true)]) 3
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, true), (6, false), (3,
-    true), (3, true), (3, false)]) 5 part310 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4,
-    false), (2, true), (6, false), (3, true), (3, true), (3, false), (5, true)]) 1 part311
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, true), (6, false), (3,
-    true), (3, true), (3, false), (5, true), (1, true)]) 0 part312 part313)))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, true), (6, false), (3,
-    true), (3, true), (3, true)]) 5 part314 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4,
-    false), (2, true), (6, false), (3, true), (3, true), (3, true), (5, true)]) 1 part315
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, true), (6, false), (3,
-    true), (3, true), (3, true), (5, true), (1, true)]) 0 part316 part317))))))
+    false), (2, true), (6, false), (3, true)]) 3 DualReplacement.cert90 DualReplacement.cert91))
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
     false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, true), (6, true)]) 3
-    part318 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, true), (6,
-    true), (3, true)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1,
-    false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2,
-    true), (6, true), (3, true), (3, false)]) 0 part319 part320) (QuarticShapeReplay.strictOnBlock_of_split (b
-    := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    true), (4, false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1,
-    false), (6, false), (4, false), (2, true), (6, true), (3, true), (3, true)]) 3
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, true), (6, true), (3,
-    true), (3, true), (3, false)]) 0 part321 part322) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    false), (4, false), (2, true), (6, true), (3, true), (3, true), (3, true)]) 5 part323
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, false), (2, true), (6, true), (3,
-    true), (3, true), (3, true), (5, true)]) 1 part324 part325))))))) (QuarticShapeReplay.strictOnBlock_of_split
-    (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false),
-    (6, true), (4, false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1,
-    false), (6, false), (4, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4,
-    true), (2, false)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1,
-    false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2,
-    false), (4, false)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1,
-    false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2,
-    false), (4, false), (0, false)]) 5 part326 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    false), (4, true), (2, false), (4, false), (0, false), (5, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, false), (4, false), (0,
-    false), (5, true), (1, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4,
-    true), (2, false), (4, false), (0, false), (5, true), (1, false), (6, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, false), (4, false), (0,
-    false), (5, true), (1, false), (6, false), (2, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    true), (4, false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1,
-    false), (6, false), (4, true), (2, false), (4, false), (0, false), (5, true), (1, false), (6, false), (2,
-    false), (6, false)]) 2 part327 part328) part329) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    false), (4, true), (2, false), (4, false), (0, false), (5, true), (1, false), (6, false), (2, true)]) 6
-    part330 part331)) part332) part333)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4,
-    true), (2, false), (4, false), (0, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    false), (4, true), (2, false), (4, false), (0, true), (6, false)]) 5 part334
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, false), (4, false), (0,
-    true), (6, false), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4,
-    true), (2, false), (4, false), (0, true), (6, false), (5, true), (1, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, false), (4, false), (0,
-    true), (6, false), (5, true), (1, false), (2, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    true), (4, false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1,
-    false), (6, false), (4, true), (2, false), (4, false), (0, true), (6, false), (5, true), (1, false), (2,
-    false), (6, false)]) 2 part335 part336) part337) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    false), (4, true), (2, false), (4, false), (0, true), (6, false), (5, true), (1, false), (2, true)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, false), (4, false), (0,
-    true), (6, false), (5, true), (1, false), (2, true), (6, false)]) 2 part338 part339) part340)) part341))
-    part342)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, false), (4,
-    true)]) 5 part343 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, false), (4,
-    true), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1,
-    false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2,
-    false), (4, true), (5, true), (1, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    false), (4, true), (2, false), (4, true), (5, true), (1, false), (6, false)]) 0 part344 part345) part346)
-    part347))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, true)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, true), (6, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, true), (6, false), (0,
-    false)]) 5 part348 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, true), (6,
-    false), (0, false), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4,
-    true), (2, true), (6, false), (0, false), (5, true), (1, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, true), (6, false), (0,
-    false), (5, true), (1, false), (4, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    false), (4, true), (2, true), (6, false), (0, false), (5, true), (1, false), (4, false), (6, false)]) 2
-    part349 part350) part351) part352) part353)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    false), (4, true), (2, true), (6, false), (0, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    true), (4, false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1,
-    false), (6, false), (4, true), (2, true), (6, false), (0, true), (6, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, true), (6, false), (0,
-    true), (6, false), (2, false)]) 5 part354 part355) part356) (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    true), (4, false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1,
-    false), (6, false), (4, true), (2, true), (6, false), (0, true), (6, true)]) 5 part357 part358)))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, true), (6, true)]) 0 part359
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, true), (6, true), (0,
-    true)]) 5 part360 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2, true), (6, true),
-    (0, true), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1,
-    false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, false), (4, true), (2,
-    true), (6, true), (0, true), (5, true), (1, false)]) 2 part361 part362) part363))))))
+    part318 DualReplacement.cert75))) DualReplacement.cert50)
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
     false), (2, true), (2, true), (5, true), (1, false), (6, true)]) 0
@@ -1142,69 +497,10 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
     false), (2, true), (2, true), (5, true), (1, false), (6, true), (0, false), (4, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, true), (0, false), (4, false), (2, false)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, true), (0, false), (4, false), (2, false), (6,
-    false)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, true), (0, false), (4, false), (2,
-    false), (6, false), (1, false)]) 5 part364 part365) part366) part367)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, true), (0, false), (4, false), (2, true)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, true), (0, false), (4, false), (2, true), (6,
-    false)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, false), (2, true), (2, true), (5, true), (1, false), (6, true), (0, false), (4, false), (2,
-    true), (6, false), (1, false)]) 5 part368 part369) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    false), (0, true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, false), (6,
-    true), (0, false), (4, false), (2, true), (6, false), (1, true)]) 1 part370 part371)) part372)) part373)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, true), (0, true)]) 3 part374
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, true), (0, true), (3, true)]) 3 part375
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, true), (0, true), (3, true), (3, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, false), (6, true), (0, true), (3, true), (3, true), (4,
-    false)]) 2 part376 part377) part378))))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0,
-    true), (1, false), (5, true), (6, false), (2, true), (2, true), (5, true), (1, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    false), (2, true), (2, true), (5, true), (1, true), (1, false)]) 2 part379 part380) part381)))))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5, true), (6,
-    true)]) 2 part382 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, false), (0, true), (1, false), (5,
-    true), (6, true), (2, true)]) 2 part383 part384)))) part385)) (QuarticShapeReplay.strictOnBlock_of_split (b
-    := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6,
-    true), (4, true)]) 5 part386 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, true), (5, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, true), (5, true), (4, false)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, true), (5, true), (4, false), (1, false)]) 0
-    part387 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, true), (5, true), (4, false), (1,
-    false), (0, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4, true), (5, true), (4,
-    false), (1, false), (0, true), (6, false)]) 5 part388 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, false), (6, true), (4,
-    true), (5, true), (4, false), (1, false), (0, true), (6, false), (5, true)]) 0 part389
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, false), (6, true), (4, true), (5, true), (4, false), (1, false), (0,
-    true), (6, false), (5, true), (0, true)]) 2 part390 part391))) part392)) part393) part394))))
+    DualReplacement.cert63
+    DualReplacement.cert64) DualReplacement.cert56)
+    DualReplacement.cert51)) DualReplacement.cert45))))
+    DualReplacement.cert16)) part385)) DualReplacement.cert3))
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
     true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false)]) 6
@@ -1220,64 +516,10 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6, true), (4, false), (2,
     false)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
     false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6, true), (4,
-    false), (2, false), (1, false)]) 5 part397 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
+    false), (2, false), (1, false)]) 5 DualReplacement.cert29 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
     true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6,
     false), (5, true), (6, true), (4, false), (2, false), (1, false), (5, true)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6, true), (4, false), (2,
-    false), (1, false), (5, true), (0, false)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6,
-    false), (5, true), (6, true), (4, false), (2, false), (1, false), (5, true), (0, false), (2, false)]) 6
-    part398 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6, true), (4,
-    false), (2, false), (1, false), (5, true), (0, false), (2, false), (6, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6, true), (4, false), (2,
-    false), (1, false), (5, true), (0, false), (2, false), (6, true), (4, false)]) 6 part399
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6, true), (4, false), (2,
-    false), (1, false), (5, true), (0, false), (2, false), (6, true), (4, false), (6, true)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6, true), (4, false), (2,
-    false), (1, false), (5, true), (0, false), (2, false), (6, true), (4, false), (6, true), (2, false)]) 5
-    part400 part401) part402)) part403)) part404) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6,
-    false), (5, true), (6, true), (4, false), (2, false), (1, false), (5, true), (0, true)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6, true), (4, false), (2,
-    false), (1, false), (5, true), (0, true), (2, false)]) 6 part405 (QuarticShapeReplay.strictOnBlock_of_split
-    (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1,
-    false), (6, false), (5, true), (6, true), (4, false), (2, false), (1, false), (5, true), (0, true), (2,
-    false), (6, true)]) 3 part406 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6,
-    true), (4, false), (2, false), (1, false), (5, true), (0, true), (2, false), (6, true), (3, true)]) 3
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6, true), (4, false), (2,
-    false), (1, false), (5, true), (0, true), (2, false), (6, true), (3, true), (3, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6, true), (4, false), (2,
-    false), (1, false), (5, true), (0, true), (2, false), (6, true), (3, true), (3, false), (4, false)]) 0
-    part407 part408) part409) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6,
-    true), (4, false), (2, false), (1, false), (5, true), (0, true), (2, false), (6, true), (3, true), (3,
-    true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6, true), (4,
-    false), (2, false), (1, false), (5, true), (0, true), (2, false), (6, true), (3, true), (3, true), (4,
-    false)]) 5 part410 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6, true), (4,
-    false), (2, false), (1, false), (5, true), (0, true), (2, false), (6, true), (3, true), (3, true), (4,
-    false), (5, true)]) 6 part411 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, false), (5, true), (6,
-    true), (4, false), (2, false), (1, false), (5, true), (0, true), (2, false), (6, true), (3, true), (3,
-    true), (4, false), (5, true), (6, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6,
-    false), (5, true), (6, true), (4, false), (2, false), (1, false), (5, true), (0, true), (2, false), (6,
-    true), (3, true), (3, true), (4, false), (5, true), (6, true), (2, false)]) 1 part412 part413) part414)))
-    part415)))) part416))) part417) part418) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, false), (5,
-    true), (6, true), (4, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, false), (5,
-    true), (6, true), (4, true), (2, false)]) 1 part419 part420) part421))))
+    DualReplacement.cert39 DualReplacement.cert40)) DualReplacement.cert23) part418) DualReplacement.cert10)))
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, true), (1, false), (6, true)]) 4
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
@@ -1306,14 +548,14 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     false), (6, false), (6, false), (2, false), (5, true), (2, false), (2, false)]) 6
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, false), (5, true), (1,
-    false), (6, false), (6, false), (2, false), (5, true), (2, false), (2, false), (6, false)]) 5 part424
+    false), (6, false), (6, false), (2, false), (5, true), (2, false), (2, false), (6, false)]) 5 DualReplacement.cert65
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, false), (5, true), (1,
     false), (6, false), (6, false), (2, false), (5, true), (2, false), (2, false), (6, false), (5, true)]) 1
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, false), (5, true), (1,
     false), (6, false), (6, false), (2, false), (5, true), (2, false), (2, false), (6, false), (5, true), (1,
-    false)]) 4 part425 part426) part427)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
+    false)]) 4 part425 part426) DualReplacement.cert76)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
     true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4,
     false), (0, false), (5, true), (1, false), (6, false), (6, false), (2, false), (5, true), (2, false), (2,
     false), (6, true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
@@ -1325,7 +567,7 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     true), (4, false), (2, false)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
     true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4,
     false), (0, false), (5, true), (1, false), (6, false), (6, false), (2, false), (5, true), (2, false), (2,
-    false), (6, true), (4, false), (2, false), (1, false)]) 5 part428 part429) part430) part431) part432))
+    false), (6, true), (4, false), (2, false), (1, false)]) 5 DualReplacement.cert101 part429) DualReplacement.cert92) part431) part432))
     part433) part434)) part435) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
     (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0,
     false), (5, true), (1, false), (6, false), (6, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b :=
@@ -1348,7 +590,7 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, false), (5, true), (1,
     false), (6, false), (6, true), (2, false), (2, false), (5, true), (2, false), (4, false), (2, false), (6,
-    false)]) 1 part437 part438) part439) part440) part441) part442)) part443) part444)) part445) part446))
+    false)]) 1 part437 DualReplacement.cert93) part439) part440) part441) part442)) part443) part444)) DualReplacement.cert24) DualReplacement.cert17))
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true)]) 5 part447
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
@@ -1360,9 +602,7 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     true), (2, false), (1, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
     true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4,
     false), (0, true), (5, true), (2, false), (1, false), (6, false)]) 5
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
-    false), (1, false), (6, false), (5, false)]) 6 part448 part449) (QuarticShapeReplay.strictOnBlock_of_split
+    DualReplacement.cert41 (QuarticShapeReplay.strictOnBlock_of_split
     (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1,
     false), (6, true), (4, false), (0, true), (5, true), (2, false), (1, false), (6, false), (5, true)]) 2
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
@@ -1382,47 +622,12 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
     false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, false), (2, false), (4, false), (1,
-    false)]) 5 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5,
-    true), (2, false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, false), (2, false), (4,
-    false), (1, false), (5, false)]) 0 part450 part451) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
+    false)]) 5 DualReplacement.cert94 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
     [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6,
     true), (4, false), (0, true), (5, true), (2, false), (1, false), (6, false), (5, true), (2, false), (6,
     false), (6, false), (2, false), (4, false), (1, false), (5, true)]) 3 part452
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
-    false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, false), (2, false), (4, false), (1,
-    false), (5, true), (3, true)]) 3 part453 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4,
-    false), (0, true), (5, true), (2, false), (1, false), (6, false), (5, true), (2, false), (6, false), (6,
-    false), (2, false), (4, false), (1, false), (5, true), (3, true), (3, true)]) 6 part454 part455))))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
-    false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, false), (2, false), (4, false), (1,
-    true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5,
-    true), (2, false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, false), (2, false), (4,
-    false), (1, true), (1, false)]) 3 part456 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4,
-    false), (0, true), (5, true), (2, false), (1, false), (6, false), (5, true), (2, false), (6, false), (6,
-    false), (2, false), (4, false), (1, true), (1, false), (3, true)]) 3 part457
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
-    false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, false), (2, false), (4, false), (1,
-    true), (1, false), (3, true), (3, true)]) 5 part458 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6,
-    true), (4, false), (0, true), (5, true), (2, false), (1, false), (6, false), (5, true), (2, false), (6,
-    false), (6, false), (2, false), (4, false), (1, true), (1, false), (3, true), (3, true), (5, true)]) 3
-    part459 part460)))) part461)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0,
-    true), (5, true), (2, false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, false), (2,
-    false), (4, true)]) 5 part462 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0,
-    true), (5, true), (2, false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, false), (2,
-    false), (4, true), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4,
-    false), (0, true), (5, true), (2, false), (1, false), (6, false), (5, true), (2, false), (6, false), (6,
-    false), (2, false), (4, true), (5, true), (1, false)]) 6 part463 part464) part465))) part466)
+    DualReplacement.cert102))
+    DualReplacement.cert77) DualReplacement.cert66) DualReplacement.cert57)
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
     false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, true)]) 2
@@ -1432,31 +637,7 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
     false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, true), (2, false), (2, false)]) 3
-    part467 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5,
-    true), (2, false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, true), (2, false), (2,
-    false), (3, true)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0,
-    true), (5, true), (2, false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, true), (2,
-    false), (2, false), (3, true), (3, false)]) 0 part468 part469) (QuarticShapeReplay.strictOnBlock_of_split (b
-    := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1,
-    false), (6, true), (4, false), (0, true), (5, true), (2, false), (1, false), (6, false), (5, true), (2,
-    false), (6, false), (6, true), (2, false), (2, false), (3, true), (3, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
-    false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, true), (2, false), (2, false), (3,
-    true), (3, true), (4, false)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4,
-    false), (0, true), (5, true), (2, false), (1, false), (6, false), (5, true), (2, false), (6, false), (6,
-    true), (2, false), (2, false), (3, true), (3, true), (4, false), (3, false)]) 1 part470 part471)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
-    false), (1, false), (6, false), (5, true), (2, false), (6, false), (6, true), (2, false), (2, false), (3,
-    true), (3, true), (4, false), (3, true)]) 5 part472 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6,
-    true), (4, false), (0, true), (5, true), (2, false), (1, false), (6, false), (5, true), (2, false), (6,
-    false), (6, true), (2, false), (2, false), (3, true), (3, true), (4, false), (3, true), (5, true)]) 1
-    part473 part474))) part475))) part476) part477)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
+    part467 DualReplacement.cert78) part476) part477)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
     true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6,
     true), (4, false), (0, true), (5, true), (2, false), (1, false), (6, false), (5, true), (2, false), (6,
     true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
@@ -1465,45 +646,9 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
     false), (1, false), (6, false), (5, true), (2, false), (6, true), (2, false), (2, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
-    false), (1, false), (6, false), (5, true), (2, false), (6, true), (2, false), (2, false), (0, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
-    false), (1, false), (6, false), (5, true), (2, false), (6, true), (2, false), (2, false), (0, false), (4,
-    false)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5,
-    true), (2, false), (1, false), (6, false), (5, true), (2, false), (6, true), (2, false), (2, false), (0,
-    false), (4, false), (1, false)]) 5 part478 part479) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6,
-    true), (4, false), (0, true), (5, true), (2, false), (1, false), (6, false), (5, true), (2, false), (6,
-    true), (2, false), (2, false), (0, false), (4, false), (1, true)]) 1 part480 part481)) part482)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
-    false), (1, false), (6, false), (5, true), (2, false), (6, true), (2, false), (2, false), (0, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
-    false), (1, false), (6, false), (5, true), (2, false), (6, true), (2, false), (2, false), (0, true), (4,
-    false)]) 3 part483 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5,
-    true), (2, false), (1, false), (6, false), (5, true), (2, false), (6, true), (2, false), (2, false), (0,
-    true), (4, false), (3, true)]) 3 part484 part485)) part486)) part487) part488)) part489)) part490)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0, true), (5, true), (2,
-    false), (1, true)]) 0 part491 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, false), (0,
-    true), (5, true), (2, false), (1, true), (0, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1,
-    false), (6, true), (4, false), (0, true), (5, true), (2, false), (1, true), (0, true), (2, false)]) 6
-    part492 part493) part494))) part495))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4,
-    true)]) 5 part496 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, true), (5, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, true), (5, true), (4, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, false), (5, true), (2, true), (1, false), (6, true), (4, true), (5, true), (4, false), (2,
-    false)]) 0 part497 part498) part499) part500)))) part501))) (QuarticShapeReplay.strictOnBlock_of_split (b :=
+    DualReplacement.cert67
+    DualReplacement.cert68) part487) part488)) part489)) DualReplacement.cert30)
+    DualReplacement.cert25) part495))) DualReplacement.cert4)) part501))) (QuarticShapeReplay.strictOnBlock_of_split (b :=
     boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true)]) 5 part502
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, true), (5, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
@@ -1517,703 +662,33 @@ private theorem checkedComparison : StrictOnBlock .g4 checkedRoot :=
     false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, false), (0, false)]) 1
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, false), (0, false), (1, false)]) 6
-    part504 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, false), (0, false), (1,
-    false), (6, true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, false), (0,
-    false), (1, false), (6, true), (4, false)]) 5 part505 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5,
-    true), (3, false), (0, false), (1, false), (6, true), (4, false), (5, true)]) 2 part506
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, false), (0, false), (1, false), (6,
-    true), (4, false), (5, true), (2, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5,
-    true), (3, false), (0, false), (1, false), (6, true), (4, false), (5, true), (2, true), (1, false)]) 2
-    part507 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, false), (0, false), (1,
-    false), (6, true), (4, false), (5, true), (2, true), (1, false), (2, true)]) 6 part508
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, false), (0, false), (1, false), (6,
-    true), (4, false), (5, true), (2, true), (1, false), (2, true), (6, true)]) 4 part509 part510))) part511)))
-    part512)) part513) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, false), (0, true)]) 4
-    part514 part515)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
+    part504 DualReplacement.cert18) part513) DualReplacement.cert7) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
     (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true)]) 4
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false)]) 1
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false)]) 5
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    false)]) 3 part516 part517) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
+    DualReplacement.cert19 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
     (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4,
-    false), (1, false), (5, true)]) 6 part518 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3,
-    true), (4, false), (1, false), (5, true), (6, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6,
-    false), (5, true), (3, true), (4, false), (1, false), (5, true), (6, true), (2, false)]) 6 part519 part520)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3,
-    true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, false), (0, false)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6,
-    false), (5, true), (3, true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, false), (0,
-    false), (1, false)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4,
-    false), (1, false), (5, true), (6, true), (2, true), (3, false), (0, false), (1, false), (2, false)]) 6
-    part521 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (3, false), (0, false), (1, false), (2, false), (6, true)]) 6
-    part522 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (3, false), (0, false), (1, false), (2, false), (6, true), (6,
-    true)]) 4 part523 part524))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4,
-    false), (1, false), (5, true), (6, true), (2, true), (3, false), (0, false), (1, false), (2, true)]) 6
-    part525 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (3, false), (0, false), (1, false), (2, true), (6, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, false), (0, false), (1, false), (2, true), (6, true), (4, false)]) 5
-    part526 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (3, false), (0, false), (1, false), (2, true), (6, true), (4,
-    false), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4,
-    false), (1, false), (5, true), (6, true), (2, true), (3, false), (0, false), (1, false), (2, true), (6,
-    true), (4, false), (5, true), (1, false)]) 6 part527 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5,
-    true), (3, true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, false), (0, false), (1,
-    false), (2, true), (6, true), (4, false), (5, true), (1, false), (6, true)]) 2 part528 part529))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, false), (0, false), (1, false), (2, true), (6, true), (4, false), (5,
-    true), (1, true)]) 0 part530 part531))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3,
-    true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, false), (0, false), (1, false), (2,
-    true), (6, true), (4, true)]) 3 part532 part533)))) part534) (QuarticShapeReplay.strictOnBlock_of_split (b
-    := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6,
-    false), (5, true), (3, true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, false), (0,
-    true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (3, false), (0, true), (1, false)]) 2 part535
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, false), (0, true), (1, false), (2, true)]) 6 part536
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, false), (0, true), (1, false), (2, true), (6, true)]) 4 part537 part538)))
-    part539)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (3, true)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6,
-    false), (5, true), (3, true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, true), (0,
-    false)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (3, true), (0, false), (1, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, false)]) 6 part540
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, false), (6, true)]) 6 part541
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, false), (6, true), (6, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, false), (6, true), (6, true), (4,
-    false)]) 6 part542 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, false), (6, true), (6,
-    true), (4, false), (6, true)]) 3 part543 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3,
-    true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, true), (0, false), (1, false), (2,
-    false), (6, true), (6, true), (4, false), (6, true), (3, true)]) 2 part544 part545))) part546)))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true), (4, false)]) 6 part547
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true), (4, false), (6, true)]) 5
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true), (4, false), (6, true), (5,
-    false)]) 3 part548 part549) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4,
-    false), (1, false), (5, true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true), (4,
-    false), (6, true), (5, true)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3,
-    true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, true), (0, false), (1, false), (2,
-    true), (4, false), (6, true), (5, true), (3, false)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6,
-    false), (5, true), (3, true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, true), (0,
-    false), (1, false), (2, true), (4, false), (6, true), (5, true), (3, false), (1, false)]) 6 part550
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true), (4, false), (6, true), (5, true),
-    (3, false), (1, false), (6, true)]) 2 part551 part552)) (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6,
-    false), (5, true), (3, true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, true), (0,
-    false), (1, false), (2, true), (4, false), (6, true), (5, true), (3, false), (1, true)]) 0 part553 part554))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true), (4, false), (6, true), (5, true),
-    (3, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true), (4, false), (6,
-    true), (5, true), (3, true), (1, false)]) 6 part555 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5,
-    true), (3, true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, true), (0, false), (1,
-    false), (2, true), (4, false), (6, true), (5, true), (3, true), (1, false), (6, true)]) 2 part556 part557))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true), (4, false), (6, true), (5, true),
-    (3, true), (1, true)]) 6 part558 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3,
-    true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, true), (0, false), (1, false), (2,
-    true), (4, false), (6, true), (5, true), (3, true), (1, true), (6, true)]) 2 part559 part560))))))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true), (4, true)]) 6 part561
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true), (4, true), (6, true)]) 3
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true), (4, true), (6, true), (3,
-    false)]) 5 part562 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (3, true), (0, false), (1, false), (2, true), (4, true), (6, true),
-    (3, false), (5, true)]) 6 part563 part564)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5,
-    true), (3, true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, true), (0, false), (1,
-    false), (2, true), (4, true), (6, true), (3, true)]) 5 part565 (QuarticShapeReplay.strictOnBlock_of_split (b
-    := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6,
-    false), (5, true), (3, true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, true), (0,
-    false), (1, false), (2, true), (4, true), (6, true), (3, true), (5, true)]) 6 part566 part567))))))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, false), (1, true)]) 2 part568 part569))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5,
-    true), (3, true), (4, false), (1, false), (5, true), (6, true), (2, true), (3, true), (0, true), (4,
-    false)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1,
-    false), (5, true), (6, true), (2, true), (3, true), (0, true), (4, false), (1, false)]) 2 part570
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, true), (4, false), (1, false), (2, true)]) 6 part571
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, true), (4, false), (1, false), (2, true), (6, true)]) 5 part572
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, true), (4, false), (1, false), (2, true), (6, true), (5, true)])
-    3 part573 part574)))) part575) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4,
-    false), (1, false), (5, true), (6, true), (2, true), (3, true), (0, true), (4, true)]) 6 part576
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, false), (1, false), (5,
-    true), (6, true), (2, true), (3, true), (0, true), (4, true), (6, true)]) 3 part577 part578)))))))) part579)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, true), (1, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, true), (1, false), (4,
-    false)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, true), (1,
-    false), (4, false), (3, false)]) 5 part580 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5,
-    true), (3, true), (4, true), (1, false), (4, false), (3, false), (5, true)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, true), (1, false), (4,
-    false), (3, false), (5, true), (0, false)]) 2 part581 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5,
-    true), (3, true), (4, true), (1, false), (4, false), (3, false), (5, true), (0, false), (2, true)]) 6
-    part582 part583)) part584)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4,
-    true), (1, false), (4, false), (3, true)]) 5 part585 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5,
-    true), (3, true), (4, true), (1, false), (4, false), (3, true), (5, true)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, true), (1, false), (4,
-    false), (3, true), (5, true), (2, false)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5,
-    true), (3, true), (4, true), (1, false), (4, false), (3, true), (5, true), (2, false), (0, false)]) 3
-    part586 part587) part588) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4,
-    true), (1, false), (4, false), (3, true), (5, true), (2, true)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4, true), (1, false), (4,
-    false), (3, true), (5, true), (2, true), (0, false)]) 6 part589 (QuarticShapeReplay.strictOnBlock_of_split
-    (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6,
-    false), (5, true), (3, true), (4, true), (1, false), (4, false), (3, true), (5, true), (2, true), (0,
-    false), (6, true)]) 6 part590 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, false), (5, true), (3, true), (4,
-    true), (1, false), (4, false), (3, true), (5, true), (2, true), (0, false), (6, true), (6, true)]) 3 part591
-    part592))) part593)))) part594) part595)))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true)]) 3
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, false), (4, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, false), (4, false), (0, false)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, false), (4, false), (0, false), (1, false)]) 5
-    part596 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, false), (4, false), (0, false), (1,
-    false), (5, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, false), (4, false), (0,
-    false), (1, false), (5, true), (6, false)]) 2 part597 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3,
-    false), (4, false), (0, false), (1, false), (5, true), (6, false), (2, true)]) 2 part598
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, false), (4, false), (0, false), (1, false), (5,
-    true), (6, false), (2, true), (2, true)]) 4 part599 part600))) part601)) part602)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, false), (4, false), (0, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, false), (4, false), (0, true), (1, false)]) 5
-    part603 part604) part605)) part606) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false)]) 5 part607
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1,
-    false), (2, false), (6, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4,
-    false), (5, true), (1, false), (2, false), (6, false), (6, false)]) 5 part608 part609) part610) part611)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1,
-    false), (2, true), (6, false)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4,
-    false), (5, true), (1, false), (2, true), (6, false), (3, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (4, false)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3,
-    true), (4, false), (5, true), (1, false), (2, true), (6, false), (3, false), (4, false), (2, false)]) 0
-    part612 part613) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1,
-    false), (2, true), (6, false), (3, false), (4, false), (2, true)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (4, false), (2, true), (0, false)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (4, false), (2, true), (0, false), (6, false)]) 5 part614
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (4, false), (2, true), (0, false), (6, false), (5, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (4, false), (2, true), (0, false), (6, false), (5, true), (1, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (4, false), (2, true), (0, false), (6, false), (5, true), (1, false), (2,
-    false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1,
-    false), (2, true), (6, false), (3, false), (4, false), (2, true), (0, false), (6, false), (5, true), (1,
-    false), (2, false), (6, false)]) 3 part615 part616) part617) (QuarticShapeReplay.strictOnBlock_of_split (b
-    := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6,
-    true), (3, true), (4, false), (5, true), (1, false), (2, true), (6, false), (3, false), (4, false), (2,
-    true), (0, false), (6, false), (5, true), (1, false), (2, true)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (4, false), (2, true), (0, false), (6, false), (5, true), (1, false), (2,
-    true), (6, false)]) 6 part618 part619) part620)) part621)) part622) part623))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (4, true)]) 5 part624 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3,
-    true), (4, false), (5, true), (1, false), (2, true), (6, false), (3, false), (4, true), (5, true)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (4, true), (5, true), (6, false)]) 2 part625
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (4, true), (5, true), (6, false), (2, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (4, true), (5, true), (6, false), (2, true), (1, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (4, true), (5, true), (6, false), (2, true), (1, false), (0, false)]) 2
-    part626 part627) part628) part629)) part630))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3,
-    true), (4, false), (5, true), (1, false), (2, true), (6, false), (3, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3,
-    true), (4, false), (5, true), (1, false), (2, true), (6, false), (3, true), (4, false), (2, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, false), (0, false)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, false), (0, false), (6, false)]) 5 part631
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, false), (0, false), (6, false), (5, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, false), (0, false), (6, false), (5, true), (1, false)]) 3
-    part632 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1,
-    false), (2, true), (6, false), (3, true), (4, false), (2, false), (0, false), (6, false), (5, true), (1,
-    false), (3, true)]) 2 part633 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5,
-    true), (1, false), (2, true), (6, false), (3, true), (4, false), (2, false), (0, false), (6, false), (5,
-    true), (1, false), (3, true), (2, true)]) 4 part634 part635))) part636)) part637) part638)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, true)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6,
-    true), (3, true), (4, false), (5, true), (1, false), (2, true), (6, false), (3, true), (4, false), (2,
-    true), (0, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5,
-    true), (1, false), (2, true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, false)]) 5
-    part639 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1,
-    false), (2, true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, false), (5, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, false), (5, true), (1, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, false), (5, true), (1, false), (2,
-    false)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1,
-    false), (2, true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, false), (5, true), (1,
-    false), (2, false), (3, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4,
-    false), (5, true), (1, false), (2, true), (6, false), (3, true), (4, false), (2, true), (0, false), (6,
-    false), (5, true), (1, false), (2, false), (3, false), (6, false)]) 4 part640 part641) part642)
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, false), (5, true), (1, false), (2,
-    false), (3, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5,
-    true), (1, false), (2, true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, false), (5,
-    true), (1, false), (2, false), (3, true), (6, false)]) 4 part643 part644) part645))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, false), (5, true), (1, false), (2,
-    true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1,
-    false), (2, true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, false), (5, true), (1,
-    false), (2, true), (6, false)]) 3 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4,
-    false), (5, true), (1, false), (2, true), (6, false), (3, true), (4, false), (2, true), (0, false), (6,
-    false), (5, true), (1, false), (2, true), (6, false), (3, false)]) 5 part646
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, false), (5, true), (1, false), (2,
-    true), (6, false), (3, false), (5, true)]) 1 part647 part648)) (QuarticShapeReplay.strictOnBlock_of_split (b
-    := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6,
-    true), (3, true), (4, false), (5, true), (1, false), (2, true), (6, false), (3, true), (4, false), (2,
-    true), (0, false), (6, false), (5, true), (1, false), (2, true), (6, false), (3, true)]) 5 part649
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (5, true)]) 1 part650 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3,
-    true), (4, false), (5, true), (1, false), (2, true), (6, false), (3, true), (4, false), (2, true), (0,
-    false), (6, false), (5, true), (1, false), (2, true), (6, false), (3, true), (5, true), (1, true)]) 0
-    part651 part652)))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5,
-    true), (1, false), (2, true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, false), (5,
-    true), (1, false), (2, true), (6, true)]) 3 part653 part654))) part655))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, true), (0, false), (6, true), (1, false)]) 5 part656 part657)
-    part658)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1,
-    false), (2, true), (6, false), (3, true), (4, false), (2, true), (0, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, true), (0, true), (1, false)]) 5 part659
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, true), (0, true), (1, false), (5, true)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, false), (2, true), (0, true), (1, false), (5, true), (6, false)]) 3
-    part660 part661) part662)) part663))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4,
-    false), (5, true), (1, false), (2, true), (6, false), (3, true), (4, true)]) 5 part664
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, true), (5, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, false), (6,
-    true), (3, true), (4, false), (5, true), (1, false), (2, true), (6, false), (3, true), (4, true), (5, true),
-    (6, false)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1,
-    false), (2, true), (6, false), (3, true), (4, true), (5, true), (6, false), (2, false)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, true), (5, true), (6, false), (2, false), (1, false)]) 4 part665 part666)
-    part667) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1,
-    false), (2, true), (6, false), (3, true), (4, true), (5, true), (6, false), (2, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, true), (5, true), (6, false), (2, true), (1, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1, false), (2,
-    true), (6, false), (3, true), (4, true), (5, true), (6, false), (2, true), (1, false), (2, false)]) 6
-    part668 part669) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, false), (5, true), (1,
-    false), (2, true), (6, false), (3, true), (4, true), (5, true), (6, false), (2, true), (1, false), (2,
-    true)]) 6 part670 part671)) part672)) part673)))) part674)) part675))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, true)]) 5 part676
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, true), (5, true)]) 3 part677
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, false), (6, true), (3, true), (4, true), (5, true), (3, true)]) 4 part678
-    part679)))))) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
+    false), (1, false), (5, true)]) 6 part518 DualReplacement.cert26)) part579)
+    DualReplacement.cert8))) DualReplacement.cert2) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
     false), (1, false), (0, true), (5, true), (2, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b :=
     boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1,
     false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
     false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, false)]) 5 part680
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, false), (5, true)]) 3 part681
+    false), (0, true), (5, true), (2, true), (1, false), (6, false), (5, true)]) 3 DualReplacement.cert9
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, true), (5, true), (2, true), (1, false), (6, false), (5, true), (3, true)]) 6 part682
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, false), (5, true), (3, true), (6, true)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, false), (5, true), (3, true), (6, true), (2,
-    false)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, false), (5, true), (3, true), (6,
-    true), (2, false), (4, false)]) 5 part683 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true),
-    (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, false), (5,
-    true), (3, true), (6, true), (2, false), (4, false), (5, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, false), (5, true), (3, true), (6, true), (2,
-    false), (4, false), (5, true), (1, false)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6,
-    false), (5, true), (3, true), (6, true), (2, false), (4, false), (5, true), (1, false), (0, false)]) 6
-    part684 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, false), (5, true), (3, true), (6,
-    true), (2, false), (4, false), (5, true), (1, false), (0, false), (6, true)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, false), (5, true), (3, true), (6, true), (2,
-    false), (4, false), (5, true), (1, false), (0, false), (6, true), (2, false)]) 3 part685
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, false), (5, true), (3, true), (6, true), (2,
-    false), (4, false), (5, true), (1, false), (0, false), (6, true), (2, false), (3, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, false), (5, true), (3, true), (6, true), (2,
-    false), (4, false), (5, true), (1, false), (0, false), (6, true), (2, false), (3, true), (4, false)]) 5
-    part686 part687) part688)) part689)) part690) part691)) part692) part693))))
+    DualReplacement.cert11)))
     (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
     false), (0, true), (5, true), (2, true), (1, false), (6, true)]) 3
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, false), (4, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, false), (4, false), (0, false)]) 5
-    part694 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, false), (4, false), (0,
-    false), (5, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, false), (4,
-    false), (0, false), (5, true), (2, false)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6,
-    true), (3, false), (4, false), (0, false), (5, true), (2, false), (1, false)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, false), (4, false), (0, false), (5,
-    true), (2, false), (1, false), (6, false)]) 5 part695 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6,
-    true), (3, false), (4, false), (0, false), (5, true), (2, false), (1, false), (6, false), (5, true)]) 6
-    part696 part697)) part698) part699) part700)) part701) part702) (QuarticShapeReplay.strictOnBlock_of_split
-    (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1,
-    false), (6, true), (3, true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3,
-    true), (4, false)]) 5 part703 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4,
-    false), (5, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4,
-    false), (5, true), (2, false)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3,
-    true), (4, false), (5, true), (2, false), (1, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1,
-    false), (6, true), (3, true), (4, false), (5, true), (2, false), (1, false), (6, false)]) 3
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, false)]) 5 part704 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1,
-    false), (6, true), (3, true), (4, false), (5, true), (2, false), (1, false), (6, false), (3, false), (5,
-    true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5,
-    true), (2, false), (1, false), (6, false), (3, false), (5, true), (6, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, false), (5, true), (6, false), (0, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, false), (5, true), (6, false), (0, false), (4, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, false), (5, true), (6, false), (0, false), (4, false), (2, false)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, false), (5, true), (6, false), (0, false), (4, false), (2, false), (6,
-    false)]) 5 part705 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5,
-    true), (2, false), (1, false), (6, false), (3, false), (5, true), (6, false), (0, false), (4, false), (2,
-    false), (6, false), (5, true)]) 1 part706 part707)) part708) part709) part710) part711) part712))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, true)]) 5 part713 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt
-    [(3, true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6,
-    true), (3, true), (4, false), (5, true), (2, false), (1, false), (6, false), (3, true), (5, true)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, true), (5, true), (6, false)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, true), (5, true), (6, false), (4, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, true), (5, true), (6, false), (4, false), (0, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, true), (5, true), (6, false), (4, false), (0, false), (2, false)]) 6
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, true), (5, true), (6, false), (4, false), (0, false), (2, false), (6,
-    false)]) 5 part714 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5,
-    true), (2, false), (1, false), (6, false), (3, true), (5, true), (6, false), (4, false), (0, false), (2,
-    false), (6, false), (5, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3,
-    true), (4, false), (5, true), (2, false), (1, false), (6, false), (3, true), (5, true), (6, false), (4,
-    false), (0, false), (2, false), (6, false), (5, true), (2, false)]) 3 part715 part716) part717))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, true), (5, true), (6, false), (4, false), (0, false), (2, false), (6,
-    true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5,
-    true), (2, false), (1, false), (6, false), (3, true), (5, true), (6, false), (4, false), (0, false), (2,
-    false), (6, true), (2, false)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3,
-    true), (4, false), (5, true), (2, false), (1, false), (6, false), (3, true), (5, true), (6, false), (4,
-    false), (0, false), (2, false), (6, true), (2, false), (2, false)]) 3 part718 part719) part720) part721))
-    part722) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5,
-    true), (2, false), (1, false), (6, false), (3, true), (5, true), (6, false), (4, false), (0, true)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, true), (5, true), (6, false), (4, false), (0, true), (2, false)]) 3
-    part723 part724) part725)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
-    false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4,
-    false), (5, true), (2, false), (1, false), (6, false), (3, true), (5, true), (6, false), (4, true)]) 0
-    part726 part727)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5,
-    true), (2, false), (1, false), (6, false), (3, true), (5, true), (6, true)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, true), (5, true), (6, true), (2, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, false), (6, false), (3, true), (5, true), (6, true), (2, false), (2, false)]) 0 part728 part729)
-    part730) part731)))) part732) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
-    (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4,
-    false), (5, true), (2, false), (1, true)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6,
-    true), (3, true), (4, false), (5, true), (2, false), (1, true), (0, false)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, false), (5, true), (2,
-    false), (1, true), (0, false), (2, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6,
-    true), (3, true), (4, false), (5, true), (2, false), (1, true), (0, false), (2, false), (6, false)]) 3
-    part733 part734) part735) part736) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, false), (1, false), (0, true), (5, true), (2, true), (1, false), (6, true), (3,
-    true), (4, false), (5, true), (2, false), (1, true), (0, true)]) 2 part737 part738))) part739))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, false), (1,
-    false), (0, true), (5, true), (2, true), (1, false), (6, true), (3, true), (4, true)]) 5 part740 part741))))
+    DualReplacement.cert5 DualReplacement.cert6))
     part742)))) part743) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4,
     false), (0, true)]) 5 part744 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true),
     (4, false), (0, true), (5, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, true), (5, true), (1, false)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, true), (5, true), (1, false), (6, false)]) 5 part745
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, false), (5, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3,
-    true), (3, true), (4, false), (0, true), (5, true), (1, false), (6, false), (5, true), (2, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, false), (5, true), (2, false), (0, false)]) 3 part746
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, false), (5, true), (2, false), (0, false), (3, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, false), (5, true), (2, false), (0, false), (3, true), (4, false)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, false), (5, true), (2, false), (0, false), (3, true), (4, false), (1, false)]) 6
-    part747 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true),
-    (5, true), (1, false), (6, false), (5, true), (2, false), (0, false), (3, true), (4, false), (1, false), (6,
-    true)]) 5 part748 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, true), (5, true), (1, false), (6, false), (5, true), (2, false), (0, false), (3, true), (4, false), (1,
-    false), (6, true), (5, true)]) 3 part749 part750))) part751) part752)) part753) part754))
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, true)]) 2 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, true), (5, true), (1, false), (6, true), (2, false)]) 3 part755
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, true), (2, false), (3, true)]) 4 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, true), (5, true), (1, false), (6, true), (2, false), (3, true),
-    (4, false)]) 0 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0,
-    true), (5, true), (1, false), (6, true), (2, false), (3, true), (4, false), (0, false)]) 5 part756
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, true), (2, false), (3, true), (4, false), (0, false), (5, true)]) 1
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, true), (2, false), (3, true), (4, false), (0, false), (5, true), (1, false)]) 3
-    part757 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true),
-    (5, true), (1, false), (6, true), (2, false), (3, true), (4, false), (0, false), (5, true), (1, false), (3,
-    true)]) 2 part758 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, true), (5, true), (1, false), (6, true), (2, false), (3, true), (4, false), (0, false), (5, true), (1,
-    false), (3, true), (2, true)]) 6 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3,
-    true), (4, false), (0, true), (5, true), (1, false), (6, true), (2, false), (3, true), (4, false), (0,
-    false), (5, true), (1, false), (3, true), (2, true), (6, false)]) 4 part759 part760) part761))) part762))
-    part763) part764)) (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, true), (5, true), (1, false), (6, true), (2, true)]) 1 (QuarticShapeReplay.strictOnBlock_of_split (b :=
-    boxAt [(3, true), (3, true), (4, false), (0, true), (5, true), (1, false), (6, true), (2, true), (1,
-    false)]) 3 part765 (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false),
-    (0, true), (5, true), (1, false), (6, true), (2, true), (1, false), (3, true)]) 4
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, true), (2, true), (1, false), (3, true), (4, false)]) 0
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, true), (2, true), (1, false), (3, true), (4, false), (0, false)]) 5 part766
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, true), (2, true), (1, false), (3, true), (4, false), (0, false), (5, true)]) 2
-    (QuarticShapeReplay.strictOnBlock_of_split (b := boxAt [(3, true), (3, true), (4, false), (0, true), (5,
-    true), (1, false), (6, true), (2, true), (1, false), (3, true), (4, false), (0, false), (5, true), (2,
-    false)]) 3 part767 part768) part769)) part770) part771)) part772))) part773))) part774)))
+    true), (4, false), (0, true), (5, true), (1, false)]) 6 DualReplacement.cert0
+    DualReplacement.cert1) part773))) part774)))
 
 private theorem rootComparison : StrictOnBlock .g4 shardRoot :=
   PairBatches.SecondMomentReplay.full_root_sound (cutoff := 3/2)

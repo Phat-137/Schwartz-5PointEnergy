@@ -50,57 +50,6 @@ theorem part40 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5
   sound _ (.plain (.exclude 5))
     (by decide +kernel)
 
-theorem part41 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, false), (6, true), (6, false)]) :=
-  sound _ (.plain (.exclude 5))
-    (by decide +kernel)
-
-theorem part42 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, false), (6, true), (6, true), (6, false)]) :=
-  sound _ (.plain (.exclude 5))
-    (by decide +kernel)
-
-theorem part43 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, false), (6, true), (6, true), (6, true), (4, false), (2, false)]) :=
-  sound _ (.plain (.squarePyramid))
-    (by decide +kernel)
-
-theorem part44 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, false), (6, true), (6, true), (6, true), (4, false), (2, true), (1, false)]) :=
-  sound _ (.split 0 (.plain (.squarePyramid)) (.split 2 (.plain (.squarePyramid)) (.plain (.squarePyramid))))
-    (by decide +kernel)
-
-theorem part45 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, false), (6, true), (6, true), (6, true), (4, false), (2, true), (1, true)]) :=
-  sound _ (.split 0 (.split 5 (.split 4 (.plain (.squarePyramid)) (.plain (.squarePyramid))) (.split 4 (.plain
-    (.squarePyramid)) (.split 4 (.split 2 (.plain (.squarePyramid)) (.plain (.squarePyramid))) (.split 2
-    (.plain (.squarePyramid)) (.split 1 (.plain (.squarePyramid)) (.disk (.squarePyramid))))))) (.split 2
-    (.plain (.squarePyramid)) (.split 5 (.split 4 (.plain (.squarePyramid)) (.plain (.squarePyramid))) (.split
-    6 (.plain (.exclude 5)) (.split 4 (.split 3 (.plain (.squarePyramid)) (.plain (.squarePyramid))) (.split 3
-    (.split 4 (.plain (.squarePyramid)) (.disk (.squarePyramid))) (.split 4 (.plain (.squarePyramid)) (.split
-    3 (.plain (.squarePyramid)) (.plain (.squarePyramid))))))))))
-    (by decide +kernel)
-
-theorem part46 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, false), (6, true), (6, true), (6, true), (4, true), (4, false), (2, false)]) :=
-  sound _ (.plain (.squarePyramid))
-    (by decide +kernel)
-
-theorem part47 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, false), (6, true), (6, true), (6, true), (4, true), (4, false), (2, true)]) :=
-  sound _ (.split 3 (.split 5 (.plain (.squarePyramid)) (.split 1 (.disk (.squarePyramid)) (.split 4 (.split 2
-    (.plain (.squarePyramid)) (.split 1 (.disk (.squarePyramid)) (.split 2 (.plain (.squarePyramid)) (.split 3
-    (.disk (.squarePyramid)) (.disk (.squarePyramid)))))) (.split 2 (.plain (.squarePyramid)) (.split 1 (.disk
-    (.squarePyramid)) (.disk (.squarePyramid))))))) (.split 5 (.plain (.squarePyramid)) (.split 1 (.split 2
-    (.plain (.squarePyramid)) (.plain (.squarePyramid))) (.split 4 (.split 3 (.split 2 (.plain
-    (.squarePyramid)) (.split 1 (.disk (.squarePyramid)) (.disk (.squarePyramid)))) (.split 0 (.plain
-    (.squarePyramid)) (.plain (.squarePyramid)))) (.split 3 (.split 1 (.disk (.squarePyramid)) (.plain
-    (.squarePyramid))) (.disk (.squarePyramid)))))))
-    (by decide +kernel)
-
-theorem part48 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, false), (6, true), (6, true), (6, true), (4, true), (4, true)]) :=
-  sound _ (.split 3 (.split 2 (.plain (.squarePyramid)) (.split 1 (.split 5 (.plain (.secondMoment
-    (1817/1024))) (.disk (.squarePyramid))) (.split 5 (.plain (.secondMoment (57/32))) (.split 4 (.split 1
-    (.split 2 (.plain (.squarePyramid)) (.disk (.squarePyramid))) (.disk (.squarePyramid))) (.split 2 (.plain
-    (.squarePyramid)) (.disk (.squarePyramid))))))) (.split 5 (.plain (.secondMoment (113/64))) (.split 2
-    (.plain (.secondMoment (1897/1024))) (.split 1 (.disk (.squarePyramid)) (.split 2 (.plain (.secondMoment
-    (951/512))) (.split 2 (.plain (.secondMoment (1919/1024))) (.split 5 (.plain (.secondMoment (949/512)))
-    (.plain (.secondMoment (15/8))))))))))
-    (by decide +kernel)
-
 theorem part49 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, true), (4, false), (6, false)]) :=
   sound _ (.split 2 (.plain (.exclude 5)) (.split 2 (.plain (.exclude 5)) (.split 1 (.plain (.exclude 5))
     (.plain (.secondMoment (1973/1024))))))
@@ -137,45 +86,5 @@ theorem part54 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5
     false (68851701001/68719476736) (1/64)))))
     (by decide +kernel)
 
-theorem part55 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, true), (4, false), (6, true), (3, false), (2, true), (6, false)]) :=
-  sound _ (.split 2 (.plain (.exclude 5)) (.split 1 (.plain (.exclude 5)) (.split 2 (.plain (.exclude 5))
-    (.split 5 (.plain (.secondMoment (241/128))) (.disk (.squarePyramid))))))
-    (by decide +kernel)
-
-theorem part56 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, true), (4, false), (6, true), (3, false), (2, true), (6, true), (1, false)]) :=
-  sound _ (.split 2 (.split 1 (.plain (.squarePyramid)) (.split 3 (.split 5 (.disk (.squarePyramid)) (.disk
-    (.squarePyramid))) (.disk (.squarePyramid)))) (.disk (.squarePyramid)))
-    (by decide +kernel)
-
-theorem part57 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, true), (4, false), (6, true), (3, false), (2, true), (6, true), (1, true), (2, false)]) :=
-  sound _ (.split 6 (.plain (.exclude 5)) (.split 5 (.split 4 (.split 3 (.disk (.squarePyramid)) (.disk
-    (.squarePyramid))) (.split 3 (.disk (.squarePyramid)) (.disk (.squarePyramid)))) (.split 6 (.plain
-    (.exclude 5)) (.split 1 (.split 0 (.plain (.squarePyramid)) (.split 3 (.split 1 (.split 2 (.disk
-    (.squarePyramid)) (.plain (.squarePyramid))) (.determinant true (2167933579/2147483648) (1/32))) (.split 4
-    (.split 1 (.plain (.squarePyramid)) (.determinant false (4355273875/4294967296) (1/32))) (.split 1 (.split
-    0 (.plain (.squarePyramid)) (.plain (.squarePyramid))) (.determinant false (69630790243/68719476736)
-    (1/32)))))) (.plain (.shape (11/64) (1/32)))))))
-    (by decide +kernel)
-
-theorem part58 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, true), (4, false), (6, true), (3, false), (2, true), (6, true), (1, true), (2, true)]) :=
-  sound _ (.split 6 (.split 2 (.plain (.exclude 5)) (.split 5 (.disk (.squarePyramid)) (.split 3 (.disk
-    (.squarePyramid)) (.plain (.squarePyramid))))) (.split 5 (.split 4 (.disk (.squarePyramid)) (.disk
-    (.squarePyramid))) (.split 0 (.plain (.squarePyramid)) (.split 1 (.split 3 (.split 4 (.disk
-    (.squarePyramid)) (.split 4 (.split 2 (.disk (.squarePyramid)) (.plain (.squarePyramid))) (.disk
-    (.squarePyramid)))) (.split 4 (.plain (.squarePyramid)) (.split 0 (.plain (.squarePyramid)) (.plain
-    (.squarePyramid))))) (.split 2 (.determinant false (34889385051/34359738368) (1/64)) (.split 4 (.plain
-    (.squarePyramid)) (.determinant false (34888734975/34359738368) (1/64))))))))
-    (by decide +kernel)
-
-theorem part59 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, true), (4, false), (6, true), (3, true), (2, false), (6, false)]) :=
-  sound _ (.plain (.exclude 5))
-    (by decide +kernel)
-
-theorem part60 : StrictOnBlock .g4 (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (4, false), (6, false), (5, true), (3, false), (1, true), (2, false), (5, true), (6, true), (3, false), (0, true), (1, true), (2, true), (4, false), (6, true), (3, true), (2, false), (6, true), (1, false)]) :=
-  sound _ (.split 0 (.split 2 (.split 1 (.plain (.squarePyramid)) (.plain (.squarePyramid))) (.plain
-    (.squarePyramid))) (.split 2 (.split 4 (.plain (.squarePyramid)) (.split 5 (.plain (.squarePyramid))
-    (.split 1 (.plain (.squarePyramid)) (.plain (.squarePyramid))))) (.split 1 (.plain (.squarePyramid))
-    (.split 4 (.plain (.squarePyramid)) (.split 5 (.plain (.squarePyramid)) (.plain (.squarePyramid)))))))
-    (by decide +kernel)
 
 end FivePointEnergy.Tasks.G6.Batches.g4_root0_0023131

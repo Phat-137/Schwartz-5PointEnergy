@@ -44,7 +44,7 @@ theorem sparseEndpointCheck_eq {n : Nat} (lo hi objective : Fin n → ℚ)
           ((accumulate objective rows)[i.val] * hi i) :=
       Finset.sum_congr rfl fun i _ => residualEndpoint_eq _ _ _ (hbox i)
     rw [hsum]
-  · rw [Bool.eq_false_iff.mpr hv]
+  · simp [Bool.eq_false_iff.mpr hv]
 
 namespace Rules
 

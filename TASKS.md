@@ -164,6 +164,8 @@ G4-4 的三个指数段和 G4-9 的两侧均已验收并合并。中段的双割
 
 ### G6 根盒认领快照
 
+[#384](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/384) 已合并。三次势 `1023120`、`1133120` 和锐十次势 `0023131` 的登记叶数分别更新为 14697、21274 和 19638，合计退出 625 个旧 Replay。90 个改动分组和三条原整根定理均已通过验收，汇总使用新旧已验收归档。 [分组与整根验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48332879875)
+
 [#383](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/383) 已合并。58 个根盒的 5396 个 `DualBatch` 和 `Followup` 模块改用共享规则检查器和稀疏残量累加，沿用原精确见证和数学声明。193 组分片通过验收，随后复用已验收归档核对六个全域比较的覆盖、完整主定理类型和传递公理。 [分片验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48247136326) · [汇总验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48299384258)
 
 六个 G6 全域比较及完整主定理均已通过验收。云端恢复了 11813 个数值模块和 356 个辅助模块，数值重放为 0。 [云端验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48226633376/job/148039859411)

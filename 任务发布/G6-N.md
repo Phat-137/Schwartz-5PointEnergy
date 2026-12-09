@@ -8,7 +8,7 @@ $G_3$ 在 $\Omega^*\setminus\Omega_0$ 上的严格比较，基准为 $51$。两�
 
 **直接依赖**　现有的 $\Omega^*$ 定义（G0-N 共用）、G6-4 的参数化检查。
 
-**当前状态**　三次势全域严格比较已验收并合并，普通母根覆盖 656/656，扩展母根 1280 盒由解析定理覆盖。 [云端验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48226633376/job/148039859411)
+**当前状态**　三次势全域严格比较已验收并合并，普通母根覆盖 656/656，扩展母根 1280 盒由解析定理覆盖。 [云端验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48226633376/job/148039859411) [#384 精简根盒验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48332879875)
 
 **实现策略**　先用 `shard_manifest.py retained` 选择尚需数值证明的路径。A 区和 B− 区的数值比较均已交齐。B+ 整块调用 `Regional.ordinaryUpper`，含两区共有的零高度面。原 Issue 既有登记与新清单的交集由原认领人继续交付。根盒的子树沿用相同的解析判据。 [整盒解析证明](../执行说明/G6.md#普通母根的整盒解析证明) 将 A、B− 的根盒比较与 B+ 的整块定理汇总。扩展母根直接调用 CubicTail 的整根定理。 [数学归约和实现步骤](../执行说明/G6.md#各势的执行策略)
 

@@ -22,7 +22,7 @@ Lean 已验收正指数相变、闭右端点、负指数全局最优和辅助势
 
 ## 独立验证
 
-独立验证从指定提交的源码编译项目证明，重放仓库随附的精确数值证书，再用自己生成的编译产物组装主定理。项目使用 Lean 4.36.0，库依赖以 `lake-manifest.json` 为准。[Lean 安装](https://lean-lang.org/install/manual/)
+独立验证从下方固定的 #383 合并提交编译项目源码，重放共享检查器版的精确数值证书，再用本轮验证生成的编译产物组装主定理。项目使用 Lean 4.36.0，库依赖以 `lake-manifest.json` 为准。[Lean 安装](https://lean-lang.org/install/manual/)
 
 ### 在本机从源码验证
 
@@ -31,7 +31,7 @@ Lean 已验收正指数相变、闭右端点、负指数全局最优和辅助势
 ~~~bash
 git clone https://github.com/Phat-137/Schwartz-5PointEnergy.git
 cd Schwartz-5PointEnergy
-git checkout --detach 117569c3547c104d142183cc9003262d15b1a088
+git checkout --detach e1fb7264f7b2301ba35ca6f8ef81a73bc655e4f2
 lean --version
 export LEAN_NUM_THREADS=1
 lake exe cache get

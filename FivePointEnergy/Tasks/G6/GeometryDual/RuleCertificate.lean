@@ -1,6 +1,7 @@
 module
 
 public import FivePointEnergy.Tasks.G6.GeometryDual.SparseAccumulator
+public import FivePointEnergy.Tasks.G6.GeometryDual.PowerIntervals
 import all FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval
 import Mathlib.Tactic.FinCases
 
@@ -14,7 +15,7 @@ open FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval (normBounds)
 noncomputable section
 
 inductive Mode where
-  | cubic | sharp
+  | cubic | quartic | flat | sextic | sharp
 
 def pairs : Fin 10 → Fin 5 × Fin 5 :=
   ![(0,1),(0,2),(0,3),(0,4),(1,2),(1,3),(1,4),(2,3),(2,4),(3,4)]
@@ -30,11 +31,17 @@ def productIndex (i : Fin 6) (k : Fin 3) : Fin 50 := ⟨32 + 3 * i.val + k.val, 
 noncomputable def values (m : Mode) (x : Configuration) : Fin 50 → ℝ :=
   match m with
   | .cubic => CubicIntervals.values x
+  | .quartic => PowerIntervals.values 4 x
+  | .flat => FlatIntervals.values x
+  | .sextic => PowerIntervals.values 6 x
   | .sharp => SharpIntervals.values x
 
 noncomputable def energyAt (m : Mode) (t : ℝ) : ℝ :=
   match m with
   | .cubic => t ^ 3
+  | .quartic => t ^ 4
+  | .flat => Flat.flatEnergy t
+  | .sextic => t ^ 6
   | .sharp => sharpEnergy t
 
 private theorem valChord (m : Mode) (x : Configuration) (i : Fin 10) :
@@ -74,11 +81,17 @@ inductive Rule where
 def slope (m : Mode) (t : ℚ) : ℚ :=
   match m with
   | .cubic => 3 * t ^ 2
+  | .quartic => 4 * t ^ 3
+  | .flat => 5 * t ^ 4 - 25
+  | .sextic => 6 * t ^ 5
   | .sharp => 10 * t ^ 9 + 65 * t ^ 4 + 136 * t
 
 def intercept (m : Mode) (t : ℚ) : ℚ :=
   match m with
   | .cubic => -(2 * t ^ 3)
+  | .quartic => -(3 * t ^ 4)
+  | .flat => -(4 * t ^ 5)
+  | .sextic => -(5 * t ^ 6)
   | .sharp => -(9 * t ^ 10 + 52 * t ^ 5 + 68 * t ^ 2)
 
 def midpointX (r : Rect) : ℚ := (r.xlo + r.xhi) / 2
@@ -141,13 +154,13 @@ private theorem firstMoment_valid (m : Mode) {x : Configuration} {b : Block}
     (hx : Contains b x) (lower : ℚ) (h : lower ≤ TightPairBounds.firstMoment b) :
     ((Rule.firstMoment lower).row m b 0 0 0).Valid (values m x) := by
   have hb := (Rat.cast_le.mpr h).trans (TightPairBounds.firstMoment_le hx)
-  have hc (i : Fin 10) :
-      values m x (chordIndex i) = chordBase x (pairs i).1 (pairs i).2 := valChord m x i
-  simp [SparseWitness.Valid, Rule.row, FivePointEnergy.energy, G, chordBase,
+  simp [SparseWitness.Valid, Rule.row, FivePointEnergy.energy, G,
     Fin.sum_univ_succ] at hb ⊢
   cases m <;>
     simp [values, CubicIntervals.values, SharpIntervals.values, SharpIntervals.value,
-      CubicIntervals.slots, CubicIntervals.Slot.value, chordBase] <;>
+      CubicIntervals.slots, CubicIntervals.Slot.value, PowerIntervals.values,
+      PowerIntervals.value, FlatIntervals.values, FlatIntervals.Slot.value,
+      FlatIntervals.slots, chordBase] <;>
     linarith only [hb]
 
 theorem Rule.row_valid {m : Mode} {lo hi : Fin 50 → ℚ} {x : Configuration} {b : Block}
@@ -157,13 +170,13 @@ theorem Rule.row_valid {m : Mode} {lo hi : Fin 50 → ℚ} {x : Configuration} {
   cases r with
   | tangent i t =>
     have ht : 0 ≤ (t : ℝ) := Rat.cast_nonneg.mpr (of_decide_eq_true h)
-    cases m
-    · have a := Cubic.tangent x (pairs i).1 (pairs i).2 ht
+    cases m <;>
       simp [SparseWitness.Valid, Rule.row, valChord, valEnergy, energyAt, slope, intercept]
-      linarith only [a]
-    · have a := sharp_tangent x (pairs i).1 (pairs i).2 ht
-      simp [SparseWitness.Valid, Rule.row, valChord, valEnergy, energyAt, slope, intercept]
-      linarith only [a]
+    · linarith only [Cubic.tangent x (pairs i).1 (pairs i).2 ht]
+    · linarith only [Power.quartic_tangent x (pairs i).1 (pairs i).2 ht]
+    · linarith only [Flat.flat_tangent x (pairs i).1 (pairs i).2 ht]
+    · linarith only [Power.sextic_tangent x (pairs i).1 (pairs i).2 ht]
+    · linarith only [sharp_tangent x (pairs i).1 (pairs i).2 ht]
   | pair i sign =>
     have a := pair_eq x (inner i).1 (inner i).2
     cases sign <;>

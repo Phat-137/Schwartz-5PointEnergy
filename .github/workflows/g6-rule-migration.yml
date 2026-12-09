@@ -1,0 +1,106 @@
+name: G6 dual certificate migration
+run-name: G6 changed dual certificates on ${{ github.sha }}
+
+on:
+  push:
+    branches: [optimize/g6-rule-certificates]
+    paths:
+      - 'FivePointEnergy/Tasks/G6/**'
+      - 'scripts/accept_g6_rule_certificates.py'
+      - 'scripts/migrate_g6_rule_certificates.py'
+      - '.github/workflows/g6-rule-migration.yml'
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      groups: ${{ steps.plan.outputs.groups }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Select only changed DualBatch and Followup modules
+        id: plan
+        run: |
+          git fetch --no-tags --depth=1 origin 117569c3547c104d142183cc9003262d15b1a088
+          groups="$(python3 -B scripts/accept_g6_rule_certificates.py plan)"
+          printf 'groups=%s\n' "$groups" >> "$GITHUB_OUTPUT"
+
+  accept:
+    needs: plan
+    name: Accept ${{ matrix.group }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        group: ${{ fromJSON(needs.plan.outputs.groups) }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Build targeted shared definitions
+        env:
+          GROUP: ${{ matrix.group }}
+        run: |
+          git fetch --no-tags --depth=1 origin 117569c3547c104d142183cc9003262d15b1a088
+          support="$(python3 -B scripts/accept_g6_rule_certificates.py support --group "$GROUP")"
+          mapfile -t modules <<< "$support"
+          lake build "${modules[@]}"
+      - name: Compile changed modules and audit every original theorem
+        env:
+          GROUP: ${{ matrix.group }}
+          LEAN_NUM_THREADS: '1'
+        run: |
+          lake env python3 -B scripts/accept_g6_rule_certificates.py accept \
+            --group "$GROUP" --lean-executable "$(elan which lean)" \
+            --output "$RUNNER_TEMP/g6-dual"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: g6-rule-proof-${{ matrix.group }}
+          path: ${{ runner.temp }}/g6-dual/archive/
+          compression-level: 0
+          retention-days: 90
+          if-no-files-found: error
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: g6-rule-timing-${{ matrix.group }}
+          path: ${{ runner.temp }}/g6-dual/timing.json
+          retention-days: 90
+          if-no-files-found: error
+
+  summary:
+    needs: [plan, accept]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Summarize accepted fragments and same-runner timing pairs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GROUPS_JSON: ${{ needs.plan.outputs.groups }}
+        run: |
+          mkdir -p timing
+          gh run download "$GITHUB_RUN_ID" --pattern 'g6-rule-timing-*' --dir timing || true
+          python3 -B scripts/accept_g6_rule_certificates.py summary \
+            --timing timing --expected "$GROUPS_JSON" | tee result.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: g6-rule-acceptance-summary
+          path: result.md

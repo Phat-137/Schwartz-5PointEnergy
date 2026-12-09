@@ -33,14 +33,19 @@ def raw_row(entries, rhs):
     return {k: v for k, v in row.items() if v}, rhs
 
 
-def row_data(body, lo, hi, box, original, sharp):
+def row_data(body, lo, hi, box, original, potential):
     proof = re.search(r"^  have h := (.+)$", body, re.M)[1]
     coeff, rhs = original
-    if match := re.match(r"(?:Cubic\.tangent|sharp_tangent) x (\d) (\d) \(t := (.+?) : ℝ\)", proof):
+    if match := re.match(r"(?:Cubic\.tangent|tangent|sharp_tangent|quartic_tangent|flat_tangent|sextic_tangent) x (\d) (\d) \(t := (.+?) : ℝ\)", proof):
         i, j, t = int(match[1]), int(match[2]), rationals(match[3])[0]
         p = PAIRS.index((i, j))
-        a = 10*t**9+65*t**4+136*t if sharp else 3*t**2
-        c = -(9*t**10+52*t**5+68*t**2) if sharp else -2*t**3
+        if potential == "sharp":
+            a, c = 10*t**9 + 65*t**4 + 136*t, -(9*t**10 + 52*t**5 + 68*t**2)
+        elif potential == "flat":
+            a, c = 5*t**4 - 25, -4*t**5
+        else:
+            degree = {"cubic": 3, "quartic": 4, "sextic": 6}[potential]
+            a, c = degree*t**(degree-1), -(degree-1)*t**degree
         result = (f".tangent {p} {lean_rat(t)}", {10+p: 1, p: -a}, c)
     elif match := re.fullmatch(r"pair_eq x (\d) (\d)", proof):
         i, j = map(int, match.groups())
@@ -103,7 +108,7 @@ def rules(path, previous):
     for i, row in enumerate(rows):
         end = rows[i+1].start() if i+1 < len(rows) else old.index("private def terms")
         bound = raw_row(rationals(row[2]), rationals(row[3])[0])
-        recipe = row_data(old[row.end():end], lo, hi, box, bound, path.parent == SHARP)
+        recipe = row_data(old[row.end():end], lo, hi, box, bound, "sharp" if path.parent == SHARP else "cubic")
         encoded.append(f"  ({recipe}, {lean_rat(rationals(row[4])[0])})")
     mode = ".sharp" if path.parent == SHARP else ".cubic"
     compact = compact.replace("GeometryDual.CompactCertificate", "GeometryDual.RuleCertificate")

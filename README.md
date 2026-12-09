@@ -10,6 +10,8 @@
 
 ## 论文主定理
 
+Lean 已验收正指数相变、闭右端点、负指数全局最优和辅助势结论。完整证明的入口为 `FivePointEnergy.Tasks.MainTheorems`。 [Lean 源码](FivePointEnergy/Tasks/MainTheorems.lean) · [云端验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48226633376/job/148039859411)
+
 设 <i>s</i><sub>+</sub> = 15 + 25/512。Schwartz 在 2026 v4 的定理 1.1 中证明存在临界指数 <i>s</i><sub>∗</sub>，满足 15 &lt; <i>s</i><sub>∗</sub> &lt; <i>s</i><sub>+</sub>。下列极小构型按球面等距和重标号计。
 
 - **0 &lt; <i>s</i> &lt; <i>s</i><sub>∗</sub>**　唯一极小构型是三角双锥，由两极和赤道上的等边三角形组成。

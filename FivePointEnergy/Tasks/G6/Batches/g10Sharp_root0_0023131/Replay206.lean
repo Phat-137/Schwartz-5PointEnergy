@@ -311,17 +311,5 @@ theorem part4847 : StrictOnBlock .g10Sharp (boxAt [(0, true), (4, false), (3, fa
     (139251212389/68719476736)))
     (by decide +kernel)
 
-theorem part4848 : StrictOnBlock .g10Sharp (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (6, true), (4, false), (5, true), (1, true), (2, false), (3, false), (6, true), (2, false), (1, true), (0, true), (5, true), (4, false), (1, true), (3, true), (6, false), (2, false), (0, false), (5, true), (4, false), (3, false), (6, true), (1, true), (0, true), (5, true), (4, false), (2, true), (1, false), (2, false)]) :=
-  sound _ (.split 1 (.leaf false (.grouped (30069964005/17179869184) (120401201485/68719476736)
-    (139470445417/68719476736))) (.split 3 (.split 2 (.leaf true (.grouped (30528491059/17179869184)
-    (120924803801/68719476736) (139217691057/68719476736))) (.split 6 (.leaf false (.grouped
-    (121531338669/68719476736) (118549976311/68719476736) (139563759415/68719476736))) (.split 4 (.split 3
-    (.leaf false (.grouped (15266206267/8589934592) (121021218811/68719476736) (69616218003/34359738368)))
-    (.leaf false (.grouped (30227172123/17179869184) (121021218811/68719476736) (69684728517/34359738368))))
-    (.leaf false (.grouped (121537062595/68719476736) (121021218811/68719476736) (8705389421/4294967296))))))
-    (.split 0 (.leaf false (.grouped (118485682975/68719476736) (59884868081/34359738368)
-    (34948992043/17179869184))) (.leaf false (.grouped (14955340217/8589934592) (60171398857/34359738368)
-    (34891923709/17179869184))))))
-    (by decide +kernel)
 
 end FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0023131

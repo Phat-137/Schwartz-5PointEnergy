@@ -13,6 +13,7 @@ import all FivePointEnergy.Tasks.G6.Batches.g4_root0_0022020.PairInterval
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 /-! Frame moment certificates using tight stereographic intervals, with chart
 constraints applied to each closed leaf before checking it. -/
@@ -58,8 +59,41 @@ private theorem entry_mem {b : Block} {x : Configuration} (hx : Contains b x) (k
     simpa [Encloses, sqBounds, pow_two] using square_mem hk.1 hk.2
   · exact mulBounds_mem hk hl
 
+private theorem mulBounds_swap (a b : Interval) : mulBounds a b = mulBounds b a := by
+  apply Prod.ext
+  · simp only [mulBounds, mul_comm b.1 a.1, mul_comm b.1 a.2, mul_comm b.2 a.1, mul_comm b.2 a.2]
+    rw [min_assoc, min_assoc, min_left_comm (a.1 * b.2) (a.2 * b.1)]
+  · simp only [mulBounds, mul_comm b.1 a.1, mul_comm b.1 a.2, mul_comm b.2 a.1, mul_comm b.2 a.2]
+    rw [max_assoc, max_assoc, max_left_comm (a.1 * b.2) (a.2 * b.1)]
+
+private theorem entry_swap (b : Block) (k l : Fin 3) : entry b k l = entry b l k := by
+  by_cases h : k = l
+  · subst l
+    rfl
+  · unfold entry
+    apply congrArg sumBounds
+    funext i
+    simp only [h, Ne.symm h, ite_false]
+    exact mulBounds_swap _ _
+
+def entrySq (b : Block) (k l : Fin 3) : ℚ :=
+  (sqBounds (subConst (entry b k l) (if k = l then 5/3 else 0))).1
+
+private theorem entrySq_swap (b : Block) (k l : Fin 3) : entrySq b k l = entrySq b l k := by
+  by_cases h : k = l
+  · subst l
+    rfl
+  · simp only [entrySq, h, Ne.symm h, ite_false, entry_swap b k l]
+
+/-- Evaluate the three off-diagonal intervals once using symmetry. -/
 def frameSq (b : Block) : ℚ :=
-  ∑ k, ∑ l, (sqBounds (subConst (entry b k l) (if k = l then 5/3 else 0))).1
+  entrySq b 0 0 + entrySq b 1 1 + entrySq b 2 2 +
+    2 * (entrySq b 0 1 + entrySq b 0 2 + entrySq b 1 2)
+
+private theorem frameSq_eq_full (b : Block) : frameSq b = ∑ k, ∑ l, entrySq b k l := by
+  simp only [frameSq, Fin.sum_univ_three,
+    entrySq_swap b 1 0, entrySq_swap b 2 0, entrySq_swap b 2 1]
+  ring
 
 /-- Combine the tightened centroid and frame bounds with the global quadratic minimum. -/
 def lower (b : Block) : ℚ :=
@@ -73,7 +107,7 @@ theorem lower_sound {b : Block} {x : Configuration} (hx : Contains b x) :
   change (TightPairBounds.firstMoment b : ℝ) ≤ energy (G 1) X at hfirst
   have hframe : (frameSq b : ℝ) ≤ ∑ k : Fin 3, ∑ l : Fin 3,
       (HemisphereMoment.moment X k l - if k = l then 5/3 else 0)^2 := by
-    simp only [frameSq, Rat.cast_sum]
+    simp only [frameSq_eq_full, Rat.cast_sum, entrySq]
     apply Finset.sum_le_sum
     intro k _
     apply Finset.sum_le_sum

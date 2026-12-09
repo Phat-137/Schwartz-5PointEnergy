@@ -159,6 +159,9 @@ def run(args):
         checks = list(numerical_checks(args.group))
     else:
         checks = main_checks(args.part)
+        if args.all_domains:
+            checks += coverage_checks()
+            checks += [check for group in POTENTIALS for check in numerical_checks(group)]
     targets = verify_task.required_modules(checks)
     modules = dependency_order(ROOT, targets, imports)
     missing_targets = set(targets) - set(modules)
@@ -188,6 +191,8 @@ def run(args):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("analytical", "numerical", "assemble", "inventory"))
+    parser.add_argument("--all-domains", action="store_true",
+                        help="Also audit every G6 full-domain theorem and coverage interface")
     parser.add_argument("--part", choices=("positive", "full"), default="full",
                         help="Limit final assembly or its inventory to the positive phase theorem")
     parser.add_argument("--group", choices=GROUPS)

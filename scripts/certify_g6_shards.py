@@ -6,6 +6,7 @@ import os
 import re
 import subprocess
 import time
+from urllib.error import HTTPError
 
 import certify_g6_assembly as assembly
 from g6.proof_archive import REVISION, verify_archive, write_manifest
@@ -62,11 +63,21 @@ def restore_inputs(group, required):
     restored = set()
     for artifact in group.get("artifacts", []):
         # Do not fetch an unrelated or redundant archive once its required inputs are present.
-        target = required - restored
-        if not target:
+        remaining = required - restored
+        if not remaining:
             break
+        target = remaining & set(artifact["modules"]) if "modules" in artifact else remaining
+        if not target:
+            continue
         artifact_ref = (artifact["id"], artifact["digest"], artifact.get("name", ""))
-        package = assembly.download_artifact(artifact["repository"], artifact_ref)
+        for attempt in range(4):
+            try:
+                package = assembly.download_artifact(artifact["repository"], artifact_ref)
+                break
+            except HTTPError as error:
+                if error.code not in {429, 502, 503, 504} or attempt == 3:
+                    raise
+                time.sleep(5 * (attempt + 1))
         legacy = artifact.get("legacy_source")
         selected = verify_archive(package, ROOT, target, allow_legacy=legacy is not None)
         modules = {name.removeprefix(LIB.as_posix() + "/").removesuffix(".olean").replace("/", ".")
@@ -77,7 +88,11 @@ def restore_inputs(group, required):
             path = ROOT / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
+        if "modules" in artifact and target - modules:
+            raise ValueError(f"Archive {artifact['id']} is missing its assigned proof modules")
         restored.update(modules)
+        if "modules" in artifact:
+            print(f"Restored {len(modules)} proof modules from archive {artifact['id']}", flush=True)
     return restored
 
 

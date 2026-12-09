@@ -16,10 +16,6 @@ set_option Elab.async false
 set_option maxRecDepth 12000
 set_option maxHeartbeats 0
 
-theorem part2127 : StrictOnBlock .g10Sharp (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (6, true), (4, false), (5, true), (1, true), (2, false), (3, false), (6, false), (4, false), (1, true), (3, false), (5, true), (2, true), (3, false), (0, true), (1, true), (2, false), (6, true), (5, true), (4, false), (1, true), (6, false), (0, true), (2, false), (4, false), (5, true), (0, true), (3, false), (6, true), (1, true), (2, true), (3, true), (4, false), (5, true), (0, false), (1, true), (6, true), (2, true), (3, true), (4, false), (5, true), (0, false), (1, true), (6, true), (2, false), (0, false), (6, false), (6, true)]) :=
-  sound _ (.leaf false (.upsilon))
-    (by decide +kernel)
-
 theorem part2128 : StrictOnBlock .g10Sharp (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (6, true), (4, false), (5, true), (1, true), (2, false), (3, false), (6, false), (4, false), (1, true), (3, false), (5, true), (2, true), (3, false), (0, true), (1, true), (2, false), (6, true), (5, true), (4, false), (1, true), (6, false), (0, true), (2, false), (4, false), (5, true), (0, true), (3, false), (6, true), (1, true), (2, true), (3, true), (4, false), (5, true), (0, false), (1, true), (6, true), (2, true), (3, true), (4, false), (5, true), (0, false), (1, true), (6, true), (2, false), (0, false), (6, true)]) :=
   sound _ (.leaf false (.upsilon))
     (by decide +kernel)
@@ -283,30 +279,5 @@ theorem part2145 : StrictOnBlock .g10Sharp (boxAt [(0, true), (4, false), (3, fa
     (4193077515/2147483648) (44113077631/34359738368) (138604015489/68719476736)))))
     (by decide +kernel)
 
-theorem part2146 : StrictOnBlock .g10Sharp (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (6, true), (4, false), (5, true), (1, true), (2, false), (3, false), (6, false), (4, false), (1, true), (3, false), (5, true), (2, true), (3, false), (0, true), (1, true), (2, false), (6, true), (5, true), (4, false), (1, true), (6, false), (0, true), (2, false), (4, false), (5, true), (0, true), (3, false), (6, true), (1, true), (2, true), (3, true), (4, false), (5, true), (0, false), (1, true), (6, true), (2, true), (3, true), (4, true), (5, false)]) :=
-  sound _ (.leaf false (.grouped (66953818941/34359738368) (88236262049/68719476736)
-    (69346952029/34359738368)))
-    (by decide +kernel)
-
-theorem part2147 : StrictOnBlock .g10Sharp (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (6, true), (4, false), (5, true), (1, true), (2, false), (3, false), (6, false), (4, false), (1, true), (3, false), (5, true), (2, true), (3, false), (0, true), (1, true), (2, false), (6, true), (5, true), (4, false), (1, true), (6, false), (0, true), (2, false), (4, false), (5, true), (0, true), (3, false), (6, true), (1, true), (2, true), (3, true), (4, false), (5, true), (0, false), (1, true), (6, true), (2, true), (3, true), (4, true), (5, true), (0, false), (5, false)]) :=
-  sound _ (.leaf false (.grouped (133633961679/68719476736) (44114484027/34359738368)
-    (138792505545/68719476736)))
-    (by decide +kernel)
-
-theorem part2148 : StrictOnBlock .g10Sharp (boxAt [(0, true), (4, false), (3, false), (5, true), (0, true), (6, true), (4, false), (5, true), (1, true), (2, false), (3, false), (6, false), (4, false), (1, true), (3, false), (5, true), (2, true), (3, false), (0, true), (1, true), (2, false), (6, true), (5, true), (4, false), (1, true), (6, false), (0, true), (2, false), (4, false), (5, true), (0, true), (3, false), (6, true), (1, true), (2, true), (3, true), (4, false), (5, true), (0, false), (1, true), (6, true), (2, true), (3, true), (4, true), (5, true), (0, false), (5, true), (6, false)]) :=
-  sound _ (.split 1 (.leaf false (.grouped (133633961679/68719476736) (87888037661/68719476736)
-    (69401023045/34359738368))) (.split 2 (.split 4 (.split 5 (.leaf false (.grouped
-    (133632038991/68719476736) (44110210211/34359738368) (69397887671/34359738368))) (.split 3 (.split 6
-    (.leaf true (.grouped (33477080763/17179869184) (88049074931/68719476736) (138701345591/68719476736)))
-    (.leaf true (.grouped (33477080763/17179869184) (88391033103/68719476736) (34673348989/17179869184))))
-    (.split 6 (.leaf false (.grouped (133494435057/68719476736) (88049074931/68719476736)
-    (69425000381/34359738368))) (.split 2 (.leaf false (.grouped (133494435057/68719476736)
-    (88560515623/68719476736) (138836160865/68719476736))) (.leaf false (.grouped (133494435057/68719476736)
-    (88221860957/68719476736) (69423310701/34359738368))))))) (.leaf false (.grouped (16704419597/8589934592)
-    (88220295983/68719476736) (34698113643/17179869184)))) (.split 4 (.split 3 (.leaf true (.grouped
-    (33477080763/17179869184) (87541829631/68719476736) (270929389/134217728))) (.leaf false (.grouped
-    (133494435057/68719476736) (87541829631/68719476736) (138866024293/68719476736)))) (.leaf false (.grouped
-    (16704419597/8589934592) (87541829631/68719476736) (138813225241/68719476736))))))
-    (by decide +kernel)
 
 end FivePointEnergy.Tasks.G6.Batches.g10Sharp_root0_0023131

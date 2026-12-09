@@ -2,15 +2,17 @@
 from argparse import ArgumentParser
 import json
 import os
+import re
 from pathlib import Path
 
 import certify_g6_assembly as assembly
 from certify_g6_shards import ARTIFACT_DIGEST, REPOSITORY, restore_inputs
-from g6.proof_archive import REVISION, write_manifest
+from g6.proof_archive import REVISION, digest, write_manifest
 from g6.proof_imports import (LIB, certificate_module, dependency_order, dependency_reader,
                               guarded_modules, source_for, write_archive)
 from verify_analytical_theorems import (NEGATIVE, PHASE, analytical_checks, analytical_dependencies,
                                         comparison)
+from migrate_g6_rule_certificates import BASELINE as RULE_BASELINE, originals, render, shape
 import verify_task
 
 ROOT = assembly.ROOT
@@ -120,13 +122,65 @@ def replay_dependents(modules, required, imports):
     return dependent
 
 
+FOLLOWUP_ROOT = f"{TASKS}.G6.Batches.g3_root0_1023031"
+RULE_SUPPORT = {
+    f"{TASKS}.G6.GeometryDual.{name}" for name in ("RuleCertificate", "CompactCertificate", "SparseAccumulator")
+}
+
+
+def reviewed_replay_inputs(modules, required, plan, imports):
+    migration = plan.get("rule_migration")
+    if migration is None:
+        return set(), {}
+    rebound = set(migration["replay_imports"])
+    if migration["baseline"] != RULE_BASELINE or not rebound or not rebound <= required:
+        raise ValueError("Invalid rule migration replay list")
+    changed = changed_modules(modules, imports, RULE_BASELINE)
+    followups = set()
+    for replay in sorted(rebound):
+        if not re.fullmatch(rf"{re.escape(FOLLOWUP_ROOT)}\.Replay\d+", replay):
+            raise ValueError(f"Unexpected replay in the rule migration: {replay}")
+        path = source_for(replay)
+        baseline = assembly.git("rev-parse", f"{RULE_BASELINE}:{path.as_posix()}")
+        if assembly.git("hash-object", str(path)) != baseline:
+            raise ValueError(f"Replay source changed: {replay}")
+        modified = changed.intersection(imports(replay))
+        plain_imports = set(re.findall(r"(?m)^import ([\w.]+)$", (ROOT / path).read_text(encoding="utf-8")))
+        if not modified or not modified <= plain_imports or any(
+            not re.fullmatch(rf"{re.escape(FOLLOWUP_ROOT)}\.Followup\d+", item) for item in modified
+        ):
+            raise ValueError(f"Replay imports something other than the reviewed opaque theorems: {replay}")
+        followups.update(modified)
+    # Reconstruct the exact reviewed rewrite. Each Followup exports only opaque cert
+    # theorems of the original closed-box proposition. The arithmetic and data stay private.
+    overrides = {}
+    for path, old in originals(sorted(source_for(module) for module in followups)):
+        new = (ROOT / path).read_text(encoding="utf-8")
+        exports = shape(old)
+        if (not exports or any(
+            not (entry.startswith("namespace ") or re.fullmatch(
+                r"theorem cert\d+ : StrictOnBlock \.g3 \(boxAt [\s\S]+\) :=(?: by)?", entry
+            )) for entry in exports
+        ) or render(old)[0] != new or shape(new) != exports):
+            raise ValueError(f"Followup export changed: {path}")
+        overrides[path.as_posix()] = digest(old.encode("utf-8"))
+    if changed.intersection(dependency_order(ROOT, sorted(followups), imports)) - followups - RULE_SUPPORT:
+        raise ValueError("An input to a Followup theorem changed outside the reviewed rule migration")
+    overrides.update((source_for(module).as_posix(), None) for module in RULE_SUPPORT)
+    print(f"Verified {len(followups)} opaque Followup interfaces for {len(rebound)} archived Replay modules.",
+          flush=True)
+    return rebound, overrides
+
+
 def build_from_archives(modules, required, plan, imports, changed):
     fresh = required & changed
     # A sealed domain can contain reassembled Data/root modules whose imports were
     # made explicit to match independently compiled Replay shards.
     direct = replay_dependents(modules, required, imports)
     optional = {module for module in direct if certificate_module(module)} - changed
-    restored = restore_inputs(plan, (required - fresh) | optional)
+    rebound, reviewed_inputs = reviewed_replay_inputs(modules, required, plan, imports)
+    restored = restore_inputs(plan, (required - fresh) | optional,
+                              rebound=rebound, reviewed_inputs=reviewed_inputs)
     missing = sorted(required - fresh - restored)
     if missing:
         raise ValueError(f"Missing {len(missing)} archived numerical modules. First 20: {missing[:20]}")

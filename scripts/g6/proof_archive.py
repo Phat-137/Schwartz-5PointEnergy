@@ -68,8 +68,9 @@ def write_manifest(root, output, *, verified_head, source_revision, group, check
     )
 
 
-def verify_archive(package, root, required, *, allow_legacy=False):
+def verify_archive(package, root, required, *, allow_legacy=False, reviewed_inputs=None):
     """Yield selected validated members from an archive with an already pinned ZIP digest."""
+    reviewed_inputs = reviewed_inputs or {}
     with zipfile.ZipFile(io.BytesIO(package)) as zipped:
         names = sorted(zipped.namelist())
         expected = ["shard-manifest.json", "shard-oleans.tar.gz"]
@@ -79,7 +80,7 @@ def verify_archive(package, root, required, *, allow_legacy=False):
                     or not REVISION.fullmatch(record.get("verified_head", ""))
                     or not REVISION.fullmatch(record.get("source_revision", ""))):
                 raise ValueError("Invalid G6 proof archive manifest")
-        elif allow_legacy and names == ["shard-oleans.tar.gz"]:
+        elif allow_legacy and not reviewed_inputs and names == ["shard-oleans.tar.gz"]:
             record = None
         else:
             raise ValueError(f"Unexpected G6 proof artifact layout: {names}")
@@ -97,7 +98,8 @@ def verify_archive(package, root, required, *, allow_legacy=False):
             if paths != record["products"].keys():
                 raise ValueError("G6 proof artifact membership disagrees with its manifest")
             for file, fingerprint in source_inputs(root, seen).items():
-                if record["inputs"].get(file) != fingerprint:
+                archived_fingerprint = reviewed_inputs.get(file, fingerprint)
+                if record["inputs"].get(file) != archived_fingerprint:
                     raise ValueError(f"Compiled proof input changed: {file}")
     if any(binary_module(name) not in seen for name in selected):
         raise ValueError("Orphan compiled proof auxiliary member")

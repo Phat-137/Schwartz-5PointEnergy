@@ -109,7 +109,7 @@ def audit(checks):
 
 
 def shard(name, modules, output):
-    order, required, imports, changed = context(modules)
+    order, required, imports, changed = context([*modules, "Verification.AxiomAudit"])
     if (required & changed) - set(modules):
         raise ValueError(f"{name} imports a changed proof from another group")
     build(order, required | set(modules), old_plan(), imports, changed)

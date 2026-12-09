@@ -52,7 +52,7 @@ noncomputable def Endpoint.s (e : Endpoint) : ℝ := (e.n : ℝ) / 1024
 
 def dyadic (k : ℕ) : ℚ := (k : ℚ) / (powerDen : ℚ)
 
-private def Endpoint.checkExact (e : Endpoint) : Bool :=
+def Endpoint.checkExact (e : Endpoint) : Bool :=
   let g := Nat.gcd e.n 2048
   rpowPointCheck (2 / 3) (e.n / g : ℕ) (2048 / g) (dyadic e.uLo) (dyadic e.uHi) &&
   rpowPointCheck (1 / 2) (e.n / g : ℕ) (2048 / g) (dyadic e.vLo) (dyadic e.vHi)
@@ -125,19 +125,19 @@ private theorem covers_sound {lo hi : ℕ} {b : DyadicPower.Bounds} {x : ℝ}
     exact_mod_cast h.2
   constructor
   · apply (div_le_iff₀ hd).2
-    apply (mul_le_mul_iff_right₀ hs).1
+    apply (mul_le_mul_iff_left₀ hs).1
     calc
       (lo : ℝ) * DyadicPower.scale ≤ (b.lo : ℝ) * powerDen := hlo
       _ ≤ (x * DyadicPower.scale) * powerDen := mul_le_mul_of_nonneg_right hb.1 hd.le
       _ = (x * powerDen) * DyadicPower.scale := by ring
   · apply (le_div_iff₀ hd).2
-    apply (mul_le_mul_iff_right₀ hs).1
+    apply (mul_le_mul_iff_left₀ hs).1
     calc
       (x * powerDen) * DyadicPower.scale = (x * DyadicPower.scale) * powerDen := by ring
       _ ≤ (b.hi : ℝ) * powerDen := mul_le_mul_of_nonneg_right hb.2 hd.le
       _ ≤ (hi : ℝ) * DyadicPower.scale := hhi
 
-private def Endpoint.checkFixed (e : Endpoint) : Bool :=
+def Endpoint.checkFixed (e : Endpoint) : Bool :=
   covers e.uLo e.uHi (DyadicPower.power uRoot e.n) &&
     covers e.vLo e.vHi (DyadicPower.power vRoot e.n)
 
@@ -149,11 +149,11 @@ private theorem Endpoint.checkFixed_sound {e : Endpoint} (h : e.checkFixed = tru
     norm_num [Endpoint.s] <;> ring
   have hu : (DyadicPower.power uRoot e.n).Holds ((2 / 3 : ℝ) ^ ((e.n : ℝ) / 2^11)) := by
     rw [uRoot_eq]
-    simpa only [DyadicPower.value, Rat.cast_div, Rat.cast_ofNat] using
+    simpa only [DyadicPower.value, Rat.cast_div, Rat.cast_ofNat, Rat.cast_one] using
       (DyadicPower.value_sound (q := 2 / 3) (by norm_num) 11 e.n)
   have hv : (DyadicPower.power vRoot e.n).Holds ((1 / 2 : ℝ) ^ ((e.n : ℝ) / 2^11)) := by
     rw [vRoot_eq]
-    simpa only [DyadicPower.value, Rat.cast_div, Rat.cast_ofNat] using
+    simpa only [DyadicPower.value, Rat.cast_div, Rat.cast_ofNat, Rat.cast_one] using
       (DyadicPower.value_sound (q := 1 / 2) (by norm_num) 11 e.n)
   rw [u, v, he]
   exact ⟨covers_sound hu h.1, covers_sound hv h.2⟩

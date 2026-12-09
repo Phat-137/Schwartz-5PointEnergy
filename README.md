@@ -20,6 +20,56 @@ Lean 已验收正指数相变、闭右端点、负指数全局最优和辅助势
 
 对 −2 &lt; <i>s</i> &lt; 0，定理 1.2 采用势函数 <i>R</i><sub>s</sub>(<i>d</i>) = −<i>d</i><sup>−s</sup>，证明三角双锥是唯一极小构型。 [Schwartz 2026 v4 §1.2](https://arxiv.org/html/2301.05090v4#S1.SS2)
 
+## 独立验证
+
+独立验证从指定提交的源码编译项目证明，重放仓库随附的精确数值证书，再用自己生成的编译产物组装主定理。项目使用 Lean 4.36.0，库依赖以 `lake-manifest.json` 为准。[Lean 安装](https://lean-lang.org/install/manual/)
+
+### 在本机从源码验证
+
+安装 Git、Python 3 和 Elan。使用 Bash 执行以下命令。Windows 用户可在 PowerShell 使用同样的 Git、Lean 和 Python 命令，并以 `$env:LEAN_NUM_THREADS = '1'` 设置线程数。
+
+~~~bash
+git clone https://github.com/Phat-137/Schwartz-5PointEnergy.git
+cd Schwartz-5PointEnergy
+git checkout --detach 117569c3547c104d142183cc9003262d15b1a088
+lean --version
+export LEAN_NUM_THREADS=1
+lake exe cache get
+python -B scripts/verify_final_proof.py analytical
+python -B scripts/verify_final_proof.py numerical --group G6-6 --slice batch-g4-root0-1012023 --source
+~~~
+
+Mathlib 缓存用于准备库依赖。`--source` 让 Lean 从当前源码重放所选范围。数值见证随仓库提供，重放直接使用这些见证。先跑通示例批次，再按需求扩展范围。可用 `python -B scripts/verify_task.py G6-6 --slice batch-g4-root0-1012023 --show` 查看批次的正式声明，或将 `numerical` 换成 `inventory` 并去掉 `--source` 查看其数值模块。 [批次命名与交付范围](TASKS.md#保留分片清单)
+
+从源码核验完整证明时，在**同一份 checkout** 依次运行所有数值组，保留 Lake 自己生成的 `.lake/build`。整势构建会继续编译该势下尚缺的分片和汇总层。最后两条命令核对正指数和负指数主入口的类型与传递公理。
+
+~~~bash
+for group in interpolation local critical G6-6 G6-7 G6-8 G6-9 G6-10 G6-N; do
+  python -B scripts/verify_final_proof.py numerical --group "$group" --source || exit 1
+done
+python -B scripts/verify_task.py G0-4 &&
+python -B scripts/verify_task.py G0-N-A
+~~~
+
+### 在自己的 GitHub fork 验证
+
+1. Fork 本仓库或同步已有 fork，确保默认分支包含 [Independent verification from source](.github/workflows/independent-source-verification.yml)。进入 **Actions → Independent verification from source → Run workflow**，选择要验证的分支或标签。
+2. `parallel` 填同时运行的数值 runner 上限，默认 **20**。`shards` 填数值作业数，默认 **192**。工作流先从源码编译公共依赖，再按预估工作量从大到小安排数值作业。每台 runner 按导入顺序串行编译本组。Mathlib 使用锁定版本的库缓存，本项目的证明全部从选定提交的源码编译。
+3. 确认 **Assemble and audit the complete theorem** 通过。这一步取回**本轮**各组生成的编译产物，接合覆盖定理，核对六个 G6 全域比较、主定理类型和传递公理。个别 runner 失败时，在同一次运行选择 **Re-run failed jobs**，复用已经通过的作业。
+
+[GitHub 手动运行说明](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
+
+### 耗时、内存与并行设置
+
+| 已记录的验证 | 耗时和内存 |
+| --- | --- |
+| 本机 G6 小样本 | 两个已缓存公共依赖的样本分别用时 **15.70 秒、21.76 秒**，峰值工作集约 **2414–2800 MiB**。[分级基准](G6分级基准.md) |
+| 历史重型根盒 | G6-7 的 `0133131` 在当时版本分三段重放，累计约 **11 小时 46 分钟**，进程树峰值约 **19.72 GiB**。该记录用于估计长根盒的风险，整套当前源码的耗时随分片、机器和缓存而变。[重型根盒实测](docs/g6-7-a-0133131.md) |
+
+- **本机**从一份分片、`LEAN_NUM_THREADS=1` 和一套构建目录开始。轻量样本建议留出至少 **8 GiB 可用内存**，准备从源码验证大型根盒时优先用 **32 GiB 或以上的机器**，并为源码、依赖和产物预留约 **40 GiB** 磁盘空间。这些是起始预算。根据所选分片的实测峰值调高并发，并行验证使用独立 checkout 或独立构建目录；在同一目录顺序执行可复用已编译模块。
+- **GitHub Actions** 通过 `parallel` 调整并行 runner 数，通过 `shards` 调整每份作业的大小。GitHub 根据账户额度和 runner 可用量排队。标准公开仓库的 Linux runner 为 **4 vCPU、16 GB RAM**，单作业上限为 **6 小时**。重放耗时和队列等待时间分别记录在 Actions 中。[托管 runner 规格](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) · [Actions 限额](https://docs.github.com/en/actions/reference/limits)
+- **恢复验收**时保留已通过分片的编译产物和输入摘要，按失败日志补跑相应分片。汇总日志分别记录已恢复和重新编译的模块数。维护者也可按已登记的分片计划启动仓库的分片验收工作流。[分组重放与交接](TASKS.md#g6-分组验收与产物交接)
+
 ## 论文沿革
 
 - **1977 年｜数值观察。** T. W. Melnyk、O. Knop 和 W. R. Smith 研究球面点能量的数值极小构型，在五点情形观察到极小构型从三角双锥转为正方形底棱锥。 [原论文书目](https://doi.org/10.1139/v77-246) · [Schwartz 对问题的回顾](https://arxiv.org/html/2301.05090v4#S1.SS1)

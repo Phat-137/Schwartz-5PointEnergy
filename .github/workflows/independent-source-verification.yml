@@ -1,0 +1,120 @@
+name: Independent verification from source
+run-name: Independent source verification at ${{ github.sha }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      parallel:
+        description: Maximum simultaneous numerical runners
+        required: true
+        type: number
+        default: 20
+      shards:
+        description: Target number of numerical jobs (1–256)
+        required: true
+        type: number
+        default: 192
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  LEAN_NUM_THREADS: '1'
+
+jobs:
+  support:
+    name: Compile shared dependencies from source
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    outputs:
+      matrix: ${{ steps.support.outputs.matrix }}
+      parallel: ${{ steps.support.outputs.parallel }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: false
+          use-github-cache: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Order numerical jobs and build their shared inputs
+        id: support
+        env:
+          SHARDS: ${{ inputs.shards }}
+          PARALLEL: ${{ inputs.parallel }}
+        run: |
+          [[ "$PARALLEL" =~ ^[1-9][0-9]{0,2}$ && "$PARALLEL" -le 256 ]]
+          printf 'parallel=%s\n' "$PARALLEL" >> "$GITHUB_OUTPUT"
+          python3 -B scripts/verify_from_source_ci.py support --shards "$SHARDS" \
+            --output "$RUNNER_TEMP/source-proof" --matrix-output "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: source-proof-support
+          path: ${{ runner.temp }}/source-proof/
+          compression-level: 0
+          if-no-files-found: error
+
+  numerical:
+    name: Replay numerical group ${{ matrix.id }}
+    needs: support
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: ${{ fromJSON(needs.support.outputs.parallel) }}
+      matrix:
+        id: ${{ fromJSON(needs.support.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: false
+          use-github-cache: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Compile only this group's modules
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHARD: ${{ matrix.id }}
+        run: |
+          lake env python3 -B scripts/verify_from_source_ci.py shard \
+            --id "$SHARD" --run "$GITHUB_RUN_ID" --output "$RUNNER_TEMP/source-shard"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: source-proof-${{ matrix.id }}
+          path: ${{ runner.temp }}/source-shard/proof.tar.gz
+          compression-level: 0
+          if-no-files-found: error
+
+  assemble:
+    name: Assemble and audit the complete theorem
+    needs: [support, numerical]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: false
+          use-github-cache: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Import this run's proofs and check coverage, types and axioms
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          lake env python3 -B scripts/verify_from_source_ci.py assemble \
+            --run "$GITHUB_RUN_ID"

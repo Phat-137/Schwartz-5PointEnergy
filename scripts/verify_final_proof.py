@@ -7,8 +7,8 @@ from pathlib import Path
 
 import certify_g6_assembly as assembly
 from certify_g6_shards import ARTIFACT_DIGEST, REPOSITORY, restore_inputs
-from g6.proof_archive import REVISION, digest, write_manifest
-from g6.proof_imports import (LIB, certificate_module, dependency_order, dependency_reader,
+from g6.proof_archive import REVISION, digest, source_inputs, write_manifest
+from g6.proof_imports import (IMPORT, LIB, certificate_module, dependency_order, dependency_reader,
                               guarded_modules, source_for, write_archive)
 from verify_analytical_theorems import (NEGATIVE, PHASE, analytical_checks, analytical_dependencies,
                                         comparison)
@@ -131,7 +131,7 @@ RULE_SUPPORT = {
 def reviewed_replay_inputs(modules, required, plan, imports):
     migration = plan.get("rule_migration")
     if migration is None:
-        return set(), {}
+        return set(), None
     rebound = set(migration["replay_imports"])
     if migration["baseline"] != RULE_BASELINE or not rebound or not rebound <= required:
         raise ValueError("Invalid rule migration replay list")
@@ -153,7 +153,8 @@ def reviewed_replay_inputs(modules, required, plan, imports):
         followups.update(modified)
     # Reconstruct the exact reviewed rewrite. Each Followup exports only opaque cert
     # theorems of the original closed-box proposition. The arithmetic and data stay private.
-    overrides = {}
+    fingerprints = {}
+    archived_imports = {}
     for path, old in originals(sorted(source_for(module) for module in followups)):
         new = (ROOT / path).read_text(encoding="utf-8")
         exports = shape(old)
@@ -163,13 +164,21 @@ def reviewed_replay_inputs(modules, required, plan, imports):
             )) for entry in exports
         ) or render(old)[0] != new or shape(new) != exports):
             raise ValueError(f"Followup export changed: {path}")
-        overrides[path.as_posix()] = digest(old.encode("utf-8"))
+        fingerprints[path.as_posix()] = digest(old.encode("utf-8"))
+        archived_imports[".".join(path.with_suffix("").parts)] = IMPORT.findall(old)
     if changed.intersection(dependency_order(ROOT, sorted(followups), imports)) - followups - RULE_SUPPORT:
         raise ValueError("An input to a Followup theorem changed outside the reviewed rule migration")
-    overrides.update((source_for(module).as_posix(), None) for module in RULE_SUPPORT)
+    def imports_at_archive_time(module):
+        if module in archived_imports:
+            return archived_imports[module]
+        return imports(module)
+
+    def reviewed_sources(seen):
+        return source_inputs(ROOT, seen, imports=imports_at_archive_time, fingerprints=fingerprints)
+
     print(f"Verified {len(followups)} opaque Followup interfaces for {len(rebound)} archived Replay modules.",
           flush=True)
-    return rebound, overrides
+    return rebound, reviewed_sources
 
 
 def build_from_archives(modules, required, plan, imports, changed):
@@ -178,9 +187,9 @@ def build_from_archives(modules, required, plan, imports, changed):
     # made explicit to match independently compiled Replay shards.
     direct = replay_dependents(modules, required, imports)
     optional = {module for module in direct if certificate_module(module)} - changed
-    rebound, reviewed_inputs = reviewed_replay_inputs(modules, required, plan, imports)
+    rebound, reviewed_sources = reviewed_replay_inputs(modules, required, plan, imports)
     restored = restore_inputs(plan, (required - fresh) | optional,
-                              rebound=rebound, reviewed_inputs=reviewed_inputs)
+                              rebound=rebound, reviewed_sources=reviewed_sources)
     missing = sorted(required - fresh - restored)
     if missing:
         raise ValueError(f"Missing {len(missing)} archived numerical modules. First 20: {missing[:20]}")

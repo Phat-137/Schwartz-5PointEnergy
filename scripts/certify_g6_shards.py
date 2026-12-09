@@ -59,7 +59,7 @@ def compare_legacy_sources(revision, modules):
             raise ValueError(f"Legacy proof inputs changed since {revision}: {changed}")
 
 
-def restore_inputs(group, required, *, rebound=(), reviewed_inputs=None):
+def restore_inputs(group, required, *, rebound=(), reviewed_sources=None):
     restored = set()
     for artifact in group.get("artifacts", []):
         # Do not fetch an unrelated or redundant archive once its required inputs are present.
@@ -80,7 +80,7 @@ def restore_inputs(group, required, *, rebound=(), reviewed_inputs=None):
                 time.sleep(5 * (attempt + 1))
         legacy = artifact.get("legacy_source")
         selected = verify_archive(package, ROOT, target, allow_legacy=legacy is not None,
-                                  reviewed_inputs=reviewed_inputs if target.intersection(rebound) else None)
+                                  reviewed_sources=reviewed_sources if target.intersection(rebound) else None)
         modules = {name.removeprefix(LIB.as_posix() + "/").removesuffix(".olean").replace("/", ".")
                    for name in selected if name.endswith(".olean")}
         if legacy and modules:

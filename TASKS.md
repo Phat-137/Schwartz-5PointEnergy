@@ -114,9 +114,9 @@ G5 的输入为 $[0,\infty)$ 上的闭线段、三个 $3/2$-可接受的闭正�
 
 G6-10 的四条竞争区路径均由 `Task_G6_10.proof` 覆盖，认领已结束。 [全域定理](FivePointEnergy/Tasks/G6/Task_G6_10.lean) · [原始双高度证书](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/174)
 
-### 剩余大型数值任务的认领大块
+### 大型数值任务的验收结果
 
-本表按 `main` 的已合并证明划分 **5 项、10 个待闭合的大块**，全部属于 G6。这里按证明的交付单位计数，包含已经登记且正在实现的范围。已有整项认领或在审 PR 覆盖的范围沿用其登记。在原 Issue 用下表的范围查重。同一大块内部的子区间、网格叶和系数表随证书重放，最后合成这一大块的 Lean 结论。
+大型数值任务均已验收，剩余可认领范围为 0。G6 的六个全域比较已接入完整主定理。
 
 [G2、G4 与其他 G6 数值任务的复核](docs/其余大型数值任务的闭域复核.md)列出已采用的指数端面、四势中心正定证书和竞争区起算盒的同域对照。
 
@@ -130,7 +130,7 @@ G4-4 的三个指数段和 G4-9 的两侧均已验收并合并。中段的双割
 
 按 Lean 导出的保留清单统计，固定母树共含 **4564 个保留根盒**。三次势的扩展母根解析覆盖 1280 盒。普通母根上，G6-6 至 G6-9、G6-N 各有 593/656 盒由解析定理直接覆盖，包含此前采用的全部 104 个普通根盒证书。整盒解析归约留下的几何路径及有理端点在五势间完全相同，A 区 7 盒、B− 区 56 盒。B+ 整块及其公共面直接引用 `Regional.ordinaryUpper`。按四次、平五次、六次、锐十次、三次势的顺序，A 区与 B− 区的保留根盒比较均已验收。G6-10 的四个竞争区根盒已全部覆盖。 [#301](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/301) · [#303](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/303) · [#311](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/311) · [#313](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/313)
 
-在原任务 Issue 将新清单与已登记路径取交集，交集由原认领人继续交付。新认领者只登记余下的空闲路径。
+普通母根、扩展母根与四个竞争区根盒均已完成覆盖验收。
 
 ### G6 整势汇总验收
 
@@ -161,6 +161,8 @@ G4-4 的三个指数段和 G4-9 的两侧均已验收并合并。中段的双割
 `artifacts` 列出每组复用的编译产物，每条填写 `repository`、`id`、`name`、`digest`。旧归档还登记 `legacy_source`，用对应提交核对归档所覆盖的 Lean 源依赖。纯汇总组设 `assemble_only: true`，已有数值产物缺失时终止。已验收组上传 `shard-oleans.tar.gz` 与 `shard-manifest.json`，记录编译模块、输入源码和工具链摘要及核验的批次。整势计划在 `artifact_inputs` 中登记这些归档，按实际导入的模块核对源码闭包并复用。
 
 ### G6 根盒认领快照
+
+[#383](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/383) 已合并。58 个根盒的 5396 个 `DualBatch` 和 `Followup` 模块改用共享规则检查器和稀疏残量累加，沿用原精确见证和数学声明。193 组分片通过验收，随后复用已验收归档核对六个全域比较的覆盖、完整主定理类型和传递公理。 [分片验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48247136326) · [汇总验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48299384258)
 
 六个 G6 全域比较及完整主定理均已通过验收。云端恢复了 11813 个数值模块和 356 个辅助模块，数值重放为 0。 [云端验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48226633376/job/148039859411)
 

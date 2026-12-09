@@ -495,20 +495,34 @@ for root, original in FINAL_G6_ROOT_SOURCES.items():
     files.update((f"{G6_BATCHES}/{root}.lean", f"{G6_BATCHES}/{root}/"))
 
 
-def retained_lean_lines(repo, revision, adopted_changes=None):
+def retained_lean_lines(repo, revision, adopted_changes=None, certificate_migration=None):
     """Attribute each tracked Lean line to its adoption commit on the main branch."""
     adopted_changes = adopted_changes or {}
     paths = git(repo, "ls-tree", "-r", "--name-only", "-z", revision).split("\0")
     lean_paths = [path for path in paths if path.endswith(".lean")]
 
-    def file_counts(path):
+    def blame_counts(path, at_revision):
         blame = git_bytes(repo, "blame", "--incremental", "--first-parent", "-w", "-M",
-                          revision, "--", path)
+                          at_revision, "--", path)
         counts = Counter()
         owners = adopted_changes.get(path, {})
         for sha, line_count in BLAME_SPAN.findall(blame):
             commit = sha.decode("ascii")
             counts[owners.get(commit, commit)] += int(line_count)
+        return counts
+
+    migration, migrated_paths = certificate_migration or (None, set())
+
+    def file_counts(path):
+        counts = blame_counts(path, revision)
+        if path in migrated_paths and migration in counts:
+            # Each migrated file represents the same certificate as before the
+            # rewrite. Assign its replacement lines to the prior certificate's
+            # principal author, using the existing proof-adoption overrides.
+            previous = blame_counts(path, f"{migration}^1").most_common(2)
+            if not previous or (len(previous) == 2 and previous[0][1] == previous[1][1]):
+                raise ValueError(f"Ambiguous certificate attribution: {path}")
+            counts[previous[0][0]] += counts.pop(migration)
         return counts
 
     totals = Counter()
@@ -599,7 +613,13 @@ def read_contributors(pulls, output, repo, revision):
                     files = (path,)
                 for file in files:
                     adopted_changes.setdefault(file, {})[by_reference[adaptation]] = by_reference[original]
-    counts = retained_lean_lines(repo, revision, adopted_changes)
+    certificate_migration = None
+    if migration := by_reference.get(383):
+        paths = git(repo, "diff", "--name-only", "--diff-filter=M", "-z",
+                    f"{migration}^1", migration, "--", G6_BATCHES).split("\0")
+        migrated = {path for path in paths if re.search(r"/(?:DualBatch|Followup)[0-9]+\.lean$", path)}
+        certificate_migration = migration, migrated
+    counts = retained_lean_lines(repo, revision, adopted_changes, certificate_migration)
     direct = counts.keys() - merged.keys() - source_authors.keys()
     delegated = direct & HOST_DELEGATED_COMMITS
     direct_authors = dict(commit_authors(revision, direct - delegated))

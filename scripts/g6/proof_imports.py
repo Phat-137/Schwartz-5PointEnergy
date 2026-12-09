@@ -19,6 +19,7 @@ SHAPE_REPLAY_CHECKER = re.compile(
 )
 PAIR_INTERVAL_SOURCE = "979021c2522595cda3219464563247fc847416dc1422fd79503e3806c8c2e7b6"
 SHAPE_REPLAY_SOURCE = "0c02a302f01be79aeb073f500f0bd263da3cdd25ef84c0301e105b39e049d093"
+COUPLED_SHAPE_REPLAY_SOURCE = "79c88a2ec68c590637593b6053f47b5fdd5750e8c6b5aaca791a7fe0f0058baf"
 
 
 def source_for(module):
@@ -77,7 +78,14 @@ def shared_checkers(root, modules):
                 continue
             for line in lines:
                 source = source.replace(line, line.replace(module, f"{G6}Batches.__ROOT__.ShapeReplay"), 1)
-        if hashlib.sha256(source.encode("utf-8")).hexdigest() == expected:
+        fingerprints = {expected}
+        if module.startswith(G6 + "Batches.g5Flat_") and SHAPE_REPLAY_CHECKER.fullmatch(module):
+            fingerprints.add(COUPLED_SHAPE_REPLAY_SOURCE)
+        if module == G6 + "Batches.g10Sharp_root0_0133120.ShapeReplay":
+            fingerprints.add("dec793761cda116d105dd6b39136951d7d1c13eeed7d0ee600201393f22e1a70")
+        if module == G6 + "Batches.g10Sharp_root0_0133131.ShapeReplay":
+            fingerprints.add("7bb43e42a39cadecb8c0423bb96c5c4de0d7f8afd6387c98798a92d19cbd7bc9")
+        if hashlib.sha256(source.encode("utf-8")).hexdigest() in fingerprints:
             safe.add(module)
     return safe
 

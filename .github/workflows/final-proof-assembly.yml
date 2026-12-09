@@ -1,13 +1,14 @@
-name: Accept optimized G6 domains and the complete theorem
+name: G6 试点 共用分组切线的区间与角点计算
 on: workflow_dispatch
 permissions:
   contents: read
-  actions: read
+env:
+  LEAN_NUM_THREADS: '1'
 jobs:
-  closure:
-    name: Check coverage, theorem types and transitive axioms
+  compare:
+    name: Same-runner baseline and candidate
     runs-on: ubuntu-24.04
-    timeout-minutes: 150
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -15,16 +16,22 @@ jobs:
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: false
+          use-github-cache: false
           use-mathlib-cache: true
           build: false
           test: false
           lint: false
-      - name: Fetch the source baseline for proof interface checks
-        run: git fetch --no-tags --depth=1 origin 117569c3547c104d142183cc9003262d15b1a088
-      - name: Restore approved proofs and check the complete theorem
-        env:
-          GH_TOKEN: ${{ github.token }}
-          LEAN_NUM_THREADS: '1'
+      - name: Compile only the benchmark support and exact samples
         run: |
-          python3 -B scripts/verify_final_proof.py assemble --part full --all-domains \
-            --plan .github/final-proof-plans/optimized-closure.json
+          set -o pipefail
+          git fetch --no-tags --depth=1 origin 521bdad5f48dab048322a26cf5686ef7c9dfc70a
+          python3 -B scripts/benchmark_grouped_opposite.py --sample sharp --rounds 2 --output "$RUNNER_TEMP/lean-pilot" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: lean-pilot-timings
+          path: |
+            ${{ runner.temp }}/lean-pilot/**/*.json
+            ${{ runner.temp }}/lean-pilot/**/*.log
+          if-no-files-found: ignore
+

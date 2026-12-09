@@ -1,2 +1,0 @@
-# Preserve the exact bytes recorded in Vendor/SphericalGeometry.sha256.
-Vendor/SphericalGeometry/** -text

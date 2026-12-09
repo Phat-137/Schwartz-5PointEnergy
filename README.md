@@ -20,6 +20,110 @@ Lean 已验收正指数相变、闭右端点、负指数全局最优和辅助势
 
 对 −2 &lt; <i>s</i> &lt; 0，定理 1.2 采用势函数 <i>R</i><sub>s</sub>(<i>d</i>) = −<i>d</i><sup>−s</sup>，证明三角双锥是唯一极小构型。 [Schwartz 2026 v4 §1.2](https://arxiv.org/html/2301.05090v4#S1.SS2)
 
+## 独立验证
+
+下面的命令以已验收源码提交 `117569c3547c104d142183cc9003262d15b1a088` 为基准。项目使用 Lean 4.36.0，Mathlib 和其他依赖以 `lake-manifest.json` 为准。每次复核记录 Git 提交、Lean 版本、操作系统、输入分片、墙钟时间和峰值内存。[已验收源码](https://github.com/Phat-137/Schwartz-5PointEnergy/tree/117569c3547c104d142183cc9003262d15b1a088) · [Lean 安装](https://lean-lang.org/install/manual/)
+
+| 验证范围 | Lean 核对的内容 |
+| --- | --- |
+| 解析部分 | 主结论的条件推导、几何归约及覆盖接口 |
+| 数值源码重放 | 仓库现有证书的精确计算、目标命题的类型和传递公理 |
+| 归档组装 | 已验收编译产物的来源与摘要、覆盖、六个 G6 全域比较和完整主定理。该过程复用数值证明 |
+
+### 在本机从源码验证
+
+安装 Git、Python 3 和 Elan。使用 Bash 执行以下命令。Windows 用户可在 PowerShell 使用同样的 Git、Lean 和 Python 命令，并以 `$env:LEAN_NUM_THREADS = '1'` 设置线程数。
+
+~~~bash
+git clone https://github.com/Phat-137/Schwartz-5PointEnergy.git
+cd Schwartz-5PointEnergy
+git checkout --detach 117569c3547c104d142183cc9003262d15b1a088
+lean --version
+export LEAN_NUM_THREADS=1
+lake exe cache get
+python -B scripts/verify_final_proof.py analytical
+python -B scripts/verify_final_proof.py numerical --group G6-6 --slice batch-g4-root0-1012023 --source
+~~~
+
+Mathlib 缓存用于准备库依赖。`--source` 让 Lean 从当前源码重放所选范围。数值见证随仓库提供，重放直接使用这些见证。先跑通示例批次，再按需求扩展范围。可用 `python -B scripts/verify_task.py G6-6 --slice batch-g4-root0-1012023 --show` 查看批次的正式声明，或将 `numerical` 换成 `inventory` 并去掉 `--source` 查看其数值模块。 [批次命名与交付范围](TASKS.md#保留分片清单)
+
+从源码核验完整证明时，在**同一份 checkout** 依次运行所有数值组，保留 Lake 自己生成的 `.lake/build`。整势构建会继续编译该势下尚缺的分片和汇总层。最后两条命令核对正指数和负指数主入口的类型与传递公理。
+
+~~~bash
+for group in interpolation local critical G6-6 G6-7 G6-8 G6-9 G6-10 G6-N; do
+  python -B scripts/verify_final_proof.py numerical --group "$group" --source || exit 1
+done
+python -B scripts/verify_task.py G0-4 &&
+python -B scripts/verify_task.py G0-N-A
+~~~
+
+Linux x86-64 上也可复核已验收归档，Windows 用户可在 WSL2 的 Ubuntu 环境运行。确保本地 Git 历史包含计划引用的源码提交。脚本按需下载归档，核对 SHA-256、源码与工具链，再导入编译产物。公开归档可由脚本通过只读镜像获取，也可在当前环境配置能读取相应 Actions 归档的 `GH_TOKEN`。遇到归档过期时，按对应分片从源码重放。本节上一段的源码验证可独立完成整个证明。[固定归档计划](.github/final-proof-plans/optimized-closure.json)
+
+~~~bash
+python -B scripts/verify_final_proof.py assemble --all-domains \
+  --plan .github/final-proof-plans/optimized-closure.json
+~~~
+
+### 在自己的 GitHub fork 验证
+
+1. Fork 仓库，在自己 fork 的 **Actions** 页面启用工作流。有写权限的用户可以手动启动默认分支上登记了 `workflow_dispatch` 的工作流。执行时选择含所需源码的分支或标签。[GitHub 手动运行说明](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
+2. **复核已验收归档。** 在 fork 的 Actions 中选择 **Accept optimized G6 domains and the complete theorem → Run workflow**，选择与上述已验收源码相同的 ref。工作流运行在 Linux x86-64，校验固定计划中的公开归档，并核对最终定理。[组装工作流](.github/workflows/final-proof-assembly.yml) · [已验收日志](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48226633376/job/148039859411)
+3. **在自己的运行器上从源码重算指定分片。** 将以下文件保存为 fork 默认分支的 `.github/workflows/verify-proof-slice.yml`，然后从 Actions 选择 **Verify one proof slice → Run workflow**。`group` 填数值组名，`slice` 填登记的根盒或批次 ID。轻量组可将 `slice` 留空以验收整组。用独立的作业处理不同重型分片。
+
+~~~yaml
+name: Verify one proof slice
+on:
+  workflow_dispatch:
+    inputs:
+      group: {type: string, required: true, default: G6-6}
+      slice: {type: string, required: false, default: batch-g4-root0-1012023}
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      LEAN_NUM_THREADS: '1'
+      GROUP: ${{ inputs.group }}
+      SLICE: ${{ inputs.slice }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          auto-config: false
+          use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
+      - name: Replay and verify
+        run: |
+          args=(numerical --group "$GROUP" --source --output "$RUNNER_TEMP/proof")
+          if [[ -n "$SLICE" ]]; then args+=(--slice "$SLICE"); fi
+          /usr/bin/time -v python3 -B scripts/verify_final_proof.py "${args[@]}"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: checked-proof
+          path: ${{ runner.temp }}/proof/
+          if-no-files-found: error
+~~~
+
+同一提交产生的分片归档可供后续组装。文件包含 `shard-manifest.json` 和 `shard-oleans.tar.gz`。按固定计划的格式登记归档的仓库、ID 和 GitHub 提供的摘要，用 `python -B scripts/verify_final_proof.py inventory --all-domains` 核对最终组装所需的数值模块。所有依赖归档到齐后，用自己的计划运行上面的 `assemble` 命令，完成覆盖、类型和公理验收。分片日志和归档应对应同一工具链、平台及源码。 [归档组装流程](TASKS.md#g6-整势汇总验收)
+
+### 耗时、内存与并行设置
+
+| 已记录的验证 | 耗时和内存 |
+| --- | --- |
+| GitHub 已验收归档组装 | 一次完整运行用时 **31 分 46 秒**，恢复 11813 个数值模块和 356 个辅助模块。计划列出的压缩归档合计约 **9.6 GB**，运行还需要 Mathlib 缓存和解包空间。[云端记录](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48226633376/job/148039859411) |
+| 本机 G6 小样本 | 两个已缓存公共依赖的样本分别用时 **15.70 秒、21.76 秒**，峰值工作集约 **2414–2800 MiB**。[分级基准](G6分级基准.md) |
+| 历史重型根盒 | G6-7 的 `0133131` 在当时版本分三段重放，累计约 **11 小时 46 分钟**，进程树峰值约 **19.72 GiB**。该记录用于估计长根盒的风险，整套当前源码的耗时随分片、机器和缓存而变。[重型根盒实测](docs/g6-7-a-0133131.md) |
+
+- **本机**从一份分片、`LEAN_NUM_THREADS=1` 和一套构建目录开始。轻量样本建议留出至少 **8 GiB 可用内存**，准备从源码验证大型根盒时优先用 **32 GiB 或以上的机器**，并为源码、依赖和产物预留约 **40 GiB** 磁盘空间。这些是起始预算。根据所选分片的实测峰值调高并发，并行验证使用独立 checkout 或独立构建目录；在同一目录顺序执行可复用已编译模块。
+- **GitHub Actions** 把并行放在矩阵作业，每台 runner 同一时间重放一份重型分片。一轮验证多片时，可在示例的 `replay.strategy.matrix.include` 为每片填写 `group` 和 `slice`，将作业环境变量改为读取对应的 `matrix.group` 和 `matrix.slice`。在 `strategy` 中设置 `max-parallel: 4` 和 `fail-fast: false`，按实测资源和账户额度调整。标准公开仓库的 Linux runner 为 **4 vCPU、16 GB RAM**，单作业平台上限为 **6 小时**。预计超出单机资源的根盒按已有独立 Lean 分片分配到多个 runner，最后只核验汇总层。[托管 runner 规格](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) · [Actions 限额](https://docs.github.com/en/actions/reference/limits)
+- **恢复验收**时保留已通过分片的编译产物和输入摘要，按失败日志补跑相应分片。汇总日志分别记录已恢复和重新编译的模块数。维护者也可按已登记的分片计划启动仓库的分片验收工作流。[分组重放与交接](TASKS.md#g6-分组验收与产物交接)
+
 ## 论文沿革
 
 - **1977 年｜数值观察。** T. W. Melnyk、O. Knop 和 W. R. Smith 研究球面点能量的数值极小构型，在五点情形观察到极小构型从三角双锥转为正方形底棱锥。 [原论文书目](https://doi.org/10.1139/v77-246) · [Schwartz 对问题的回顾](https://arxiv.org/html/2301.05090v4#S1.SS1)

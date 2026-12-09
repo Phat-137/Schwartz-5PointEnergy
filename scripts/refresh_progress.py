@@ -49,7 +49,7 @@ NAMED_SLICE_ROW = re.compile(
 )
 SHARED_SLICE_SUPPORT = {("G4-4", "BoxSoundness")}
 SHARD_MANIFEST = f"scripts/g6/{MANIFEST.name}"
-BLAME_SPAN = re.compile(rb"(?m)^([0-9a-f]{40}) ([0-9]+) [0-9]+ ([0-9]+)$")
+BLAME_SPAN = re.compile(rb"(?m)^([0-9a-f]{40}) ([0-9]+) ([0-9]+) ([0-9]+)$")
 
 
 def get_bytes(url):
@@ -511,18 +511,18 @@ def retained_lean_lines(repo, revision, adopted_changes=None, certificate_migrat
     def blame_spans(path, at_revision):
         blame = git_bytes(repo, "blame", "--incremental", "--first-parent", "-w", "-M",
                           at_revision, "--", path)
-        return [(sha.decode("ascii"), int(start), int(length))
-                for sha, start, length in BLAME_SPAN.findall(blame)]
+        return [(sha.decode("ascii"), int(source), int(target), int(length))
+                for sha, source, target, length in BLAME_SPAN.findall(blame)]
 
     def file_counts(path):
         fresh = blame_spans(path, revision)
         owners = adopted_changes.get(path, {})
         counts = Counter()
         migrated = path in migrated_paths
-        if migrated or any(commit == PROOF_RESTORE for commit, _, _ in fresh):
+        if migrated or any(commit == PROOF_RESTORE for commit, _, _, _ in fresh):
             original = blame_spans(path, BEFORE_PROOF_RESTORE)
             previous = Counter()
-            for commit, _, length in original:
+            for commit, _, _, length in original:
                 previous[owners.get(commit, commit)] += length
             if migrated:
                 # The compact file still delivers the original certificate.
@@ -530,16 +530,16 @@ def retained_lean_lines(repo, revision, adopted_changes=None, certificate_migrat
                 if not ranked or (len(ranked) == 2 and ranked[0][1] == ranked[1][1]):
                     raise ValueError(f"Ambiguous certificate attribution: {path}")
                 owners = {**owners, migration: ranked[0][0], PROOF_RESTORE: ranked[0][0]}
-        for commit, start, length in fresh:
+        for commit, start, _, length in fresh:
             if commit == PROOF_RESTORE and not migrated:
                 # The restored line numbers are the original line numbers.
-                for original_commit, original_start, original_length in original:
+                for original_commit, _, original_start, original_length in original:
                     overlap = min(start + length, original_start + original_length) - max(start, original_start)
                     if overlap > 0:
                         counts[owners.get(original_commit, original_commit)] += overlap
             else:
                 counts[owners.get(commit, commit)] += length
-        if counts.total() != sum(length for _, _, length in fresh):
+        if counts.total() != sum(length for _, _, _, length in fresh):
             raise ValueError(f"Unaccounted Lean lines: {path}")
         return counts
 

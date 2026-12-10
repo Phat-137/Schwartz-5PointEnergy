@@ -1,6 +1,7 @@
 module
 
 public import FivePointEnergy.Shared.PowerLogBounds
+public import FivePointEnergy.Tasks.G4.Task_G4_4.DyadicPower
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
@@ -11,7 +12,8 @@ import Mathlib.Tactic.Ring
 After the common factor `2^{-s/2}` every coefficient row of G1-2 reads
 `(a₀ + a₁ s) + (b₀ + b₁ s) u + c₀ v` with `u = (2/3)^{s/2}` and `v = (1/2)^{s/2}`.
 On a cell `[lo/1024, hi/1024]` the two powers are enclosed by their endpoint values with
-denominator `2^30`, checked exactly by `rpowPointCheck` at the reduced rational exponent.
+denominator `2^30`. The checker tries a 64-bit fixed-point enclosure with two fixed
+root intervals and falls back to `rpowPointCheck` at the reduced rational exponent.
 The linear coefficients are bounded at the cell ends. A positive integer lower bound proves the row positive on the closed cell.
 Adjacent cells are chained and the resulting closed intervals are glued.
 -/
@@ -50,15 +52,15 @@ noncomputable def Endpoint.s (e : Endpoint) : ℝ := (e.n : ℝ) / 1024
 
 def dyadic (k : ℕ) : ℚ := (k : ℚ) / (powerDen : ℚ)
 
-def Endpoint.check (e : Endpoint) : Bool :=
+def Endpoint.checkExact (e : Endpoint) : Bool :=
   let g := Nat.gcd e.n 2048
   rpowPointCheck (2 / 3) (e.n / g : ℕ) (2048 / g) (dyadic e.uLo) (dyadic e.uHi) &&
   rpowPointCheck (1 / 2) (e.n / g : ℕ) (2048 / g) (dyadic e.vLo) (dyadic e.vHi)
 
-theorem Endpoint.check_sound {e : Endpoint} (h : e.check = true) :
+private theorem Endpoint.checkExact_sound {e : Endpoint} (h : e.checkExact = true) :
     u e.s ∈ Set.Icc ((e.uLo : ℝ) / powerDen) ((e.uHi : ℝ) / powerDen) ∧
       v e.s ∈ Set.Icc ((e.vLo : ℝ) / powerDen) ((e.vHi : ℝ) / powerDen) := by
-  simp only [Endpoint.check, Bool.and_eq_true] at h
+  simp only [Endpoint.checkExact, Bool.and_eq_true] at h
   let g := Nat.gcd e.n 2048
   have hg : (g : ℝ) ≠ 0 :=
     Nat.cast_ne_zero.mpr (Nat.ne_of_gt (Nat.gcd_pos_of_pos_right e.n (by decide)))
@@ -78,6 +80,91 @@ theorem Endpoint.check_sound {e : Endpoint} (h : e.check = true) :
   · have hv := rpowPointCheck_sound h.2
     rw [v, hexp]
     simpa [dyadic] using hv
+
+open FivePointEnergy.Tasks.G4.Task_G4_4
+
+private def uRoot : DyadicPower.Bounds := ⟨18443092330189839054, 18443092330189839056⟩
+
+private def vRoot : DyadicPower.Bounds := ⟨18440501815349552981, 18440501815349552983⟩
+
+private theorem bounds_ext (a b : DyadicPower.Bounds) (hl : a.lo = b.lo) (hh : a.hi = b.hi) :
+    a = b := by
+  cases a with
+  | mk alo ahi =>
+    cases b with
+    | mk blo bhi =>
+      change alo = blo at hl
+      change ahi = bhi at hh
+      subst blo
+      subst bhi
+      rfl
+
+private theorem uRoot_eq : uRoot = DyadicPower.roots (DyadicPower.enclose (2 / 3)) 11 := by
+  apply bounds_ext
+  · decide +kernel
+  · decide +kernel
+
+private theorem vRoot_eq : vRoot = DyadicPower.roots (DyadicPower.enclose (1 / 2)) 11 := by
+  apply bounds_ext
+  · decide +kernel
+  · decide +kernel
+
+private def covers (lo hi : ℕ) (b : DyadicPower.Bounds) : Bool :=
+  decide (lo * DyadicPower.scale ≤ b.lo * powerDen ∧ b.hi * powerDen ≤ hi * DyadicPower.scale)
+
+private theorem covers_sound {lo hi : ℕ} {b : DyadicPower.Bounds} {x : ℝ}
+    (hb : b.Holds x) (hc : covers lo hi b = true) :
+    x ∈ Set.Icc ((lo : ℝ) / powerDen) ((hi : ℝ) / powerDen) := by
+  have h : lo * DyadicPower.scale ≤ b.lo * powerDen ∧
+      b.hi * powerDen ≤ hi * DyadicPower.scale := of_decide_eq_true hc
+  have hs : (0 : ℝ) < DyadicPower.scale := by norm_num [DyadicPower.scale]
+  have hd : (0 : ℝ) < powerDen := by norm_num [powerDen]
+  have hlo : (lo : ℝ) * DyadicPower.scale ≤ (b.lo : ℝ) * powerDen := by
+    exact_mod_cast h.1
+  have hhi : (b.hi : ℝ) * powerDen ≤ (hi : ℝ) * DyadicPower.scale := by
+    exact_mod_cast h.2
+  constructor
+  · apply (div_le_iff₀ hd).2
+    apply (mul_le_mul_iff_left₀ hs).1
+    calc
+      (lo : ℝ) * DyadicPower.scale ≤ (b.lo : ℝ) * powerDen := hlo
+      _ ≤ (x * DyadicPower.scale) * powerDen := mul_le_mul_of_nonneg_right hb.1 hd.le
+      _ = (x * powerDen) * DyadicPower.scale := by ring
+  · apply (le_div_iff₀ hd).2
+    apply (mul_le_mul_iff_left₀ hs).1
+    calc
+      (x * powerDen) * DyadicPower.scale = (x * DyadicPower.scale) * powerDen := by ring
+      _ ≤ (b.hi : ℝ) * powerDen := mul_le_mul_of_nonneg_right hb.2 hd.le
+      _ ≤ (hi : ℝ) * DyadicPower.scale := hhi
+
+def Endpoint.checkFixed (e : Endpoint) : Bool :=
+  covers e.uLo e.uHi (DyadicPower.power uRoot e.n) &&
+    covers e.vLo e.vHi (DyadicPower.power vRoot e.n)
+
+private theorem Endpoint.checkFixed_sound {e : Endpoint} (h : e.checkFixed = true) :
+    u e.s ∈ Set.Icc ((e.uLo : ℝ) / powerDen) ((e.uHi : ℝ) / powerDen) ∧
+      v e.s ∈ Set.Icc ((e.vLo : ℝ) / powerDen) ((e.vHi : ℝ) / powerDen) := by
+  simp only [Endpoint.checkFixed, Bool.and_eq_true] at h
+  have he : e.s / 2 = (e.n : ℝ) / (2 : ℝ)^11 := by
+    norm_num [Endpoint.s] <;> ring
+  have hu : (DyadicPower.power uRoot e.n).Holds ((2 / 3 : ℝ) ^ ((e.n : ℝ) / 2^11)) := by
+    rw [uRoot_eq]
+    simpa only [DyadicPower.value, Rat.cast_div, Rat.cast_ofNat, Rat.cast_one] using
+      (DyadicPower.value_sound (q := 2 / 3) (by norm_num) 11 e.n)
+  have hv : (DyadicPower.power vRoot e.n).Holds ((1 / 2 : ℝ) ^ ((e.n : ℝ) / 2^11)) := by
+    rw [vRoot_eq]
+    simpa only [DyadicPower.value, Rat.cast_div, Rat.cast_ofNat, Rat.cast_one] using
+      (DyadicPower.value_sound (q := 1 / 2) (by norm_num) 11 e.n)
+  rw [u, v, he]
+  exact ⟨covers_sound hu h.1, covers_sound hv h.2⟩
+
+def Endpoint.check (e : Endpoint) : Bool := e.checkFixed || e.checkExact
+
+theorem Endpoint.check_sound {e : Endpoint} (h : e.check = true) :
+    u e.s ∈ Set.Icc ((e.uLo : ℝ) / powerDen) ((e.uHi : ℝ) / powerDen) ∧
+      v e.s ∈ Set.Icc ((e.vLo : ℝ) / powerDen) ((e.vHi : ℝ) / powerDen) := by
+  simp only [Endpoint.check, Bool.or_eq_true] at h
+  exact h.elim Endpoint.checkFixed_sound Endpoint.checkExact_sound
 
 /-- A lower bound for `2048 (a + b s)` on `[lo/1024, hi/1024]`. -/
 def linLower (a b : ℤ) (lo hi : ℕ) : ℤ := 2048 * a + 2 * min (b * lo) (b * hi)

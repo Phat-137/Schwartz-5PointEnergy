@@ -45,6 +45,8 @@ jobs:
           printf 'Verified PR #%s head %s, merge %s\n' "$PR_NUMBER" "$PR_HEAD" "$(git rev-parse HEAD)"
       - name: Check vendored source bytes
         run: cd Vendor && sha256sum --check SphericalGeometry.sha256
+      - name: Select the original crowdsourcing build
+        run: cp lakefile.crowd.toml lakefile.toml
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
         with:
           auto-config: false

@@ -87,6 +87,8 @@ jobs:
             git fetch --no-tags --depth=1 "https://github.com/$repository.git" "$revision"
           done < <(python3 -B scripts/certify_g6_shards.py "$plan" "$REVIEWED_HEAD" --group "$SHARD_GROUP" --legacy-sources)
           python3 -B scripts/certify_g6_shards.py "$plan" "$REVIEWED_HEAD" --group "$SHARD_GROUP" --check-only
+      - name: Select the original crowdsourcing build
+        run: cp lakefile.crowd.toml lakefile.toml
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: false

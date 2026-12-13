@@ -28,7 +28,7 @@
 
 ## 独立检查
 
-从本目录运行。工具链由 lean-toolchain 固定为 Lean 4.36.0，依赖由 lake-manifest.json 锁定。首次准备 Mathlib 后，可只选一个目标。Lake 根据 lakefile.toml 区分两个源码目录，编译产物共用同一构建目录。请使用 Lake 构建，单独运行 lean --src-deps 在同名前缀下可能误报源文件位置。
+推荐在仓库根目录运行 `lake exe cache get` 和 `lake build`，默认构建本校对版。以下命令也可在本目录独立运行。请在同一目录完成后续步骤，避免重复构建。工具链由 lean-toolchain 固定为 Lean 4.36.0，依赖由 lake-manifest.json 锁定。首次准备 Mathlib 后，可只选一个目标。Lake 根据 lakefile.toml 区分两个源码目录，同一入口下的两部分共用编译产物。请使用 Lake 构建，单独运行 lean --src-deps 在同名前缀下可能误报源文件位置。
 
 ~~~sh
 lake exe cache get

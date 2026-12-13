@@ -56,6 +56,8 @@ jobs:
           git switch --detach "$merge"
           python3 -B scripts/certify_g6_assembly.py "$plan" "$PR_HEAD" --check-only
           printf 'Accepted source plan for PR head %s and merge %s\n' "$PR_HEAD" "$merge"
+      - name: Select the original crowdsourcing build
+        run: cp lakefile.crowd.toml lakefile.toml
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           auto-config: false

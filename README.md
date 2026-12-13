@@ -30,17 +30,20 @@
 
 ### 论文校对版
 
-在仓库根目录执行以下命令，单独核对解析推导和数值前提的衔接。
+仓库根目录默认构建论文校对版。首次运行先获取 Mathlib 缓存，此后直接执行 `lake build`。
 
 ~~~sh
-cd SchwartzReview
 lake exe cache get
-lake build +Verification.SchwartzV4
+lake build
 ~~~
+
+默认目标 `Review` 包含解析主线、各专项验收和勘误反例。它核对数值前提与后续推理的衔接，不重放大型数值证书。只检查解析总入口可用 `lake build +Verification.SchwartzV4`。
 
 要从源码核验全部数值证书和主定理，请在同一目录执行 `lake build +Verification.SchwartzV4Complete`。在干净环境中，这一步计算量很大，请先阅读[资源与并行建议](SchwartzReview/README.md#独立检查)。
 
 ## 原众包版独立验证
+
+从当前仓库根目录运行 `lake -f lakefile.crowd.toml build` 可构建原众包版的默认目标。两版使用独立的项目编译目录。下列原众包版复现流程仍按指定的历史提交执行。
 
 [原众包版主定理](FivePointEnergy/Tasks/MainTheorems.lean) · [原众包版云端验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48226633376/job/148039859411)
 

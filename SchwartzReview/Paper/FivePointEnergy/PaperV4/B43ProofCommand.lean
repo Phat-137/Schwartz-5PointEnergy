@@ -133,7 +133,10 @@ private def combine (stem : Name) (x y : Block) : CommandElabM Block := do
 
 /-- Compile the concrete numerator into typed row and packed-equality declarations. -/
 elab "#certify_b43_coefficients " table:str : command => do
-  let rows ← readRows (System.FilePath.mk table.getString)
+  -- The table path is relative to the Lean source invoking this command.
+  let some dir := (System.FilePath.mk (← getFileName)).parent
+    | throwError "Cannot locate the B43 source directory"
+  let rows ← readRows (dir / table.getString)
   if rows.size != 102218 then throwError "Expected the original 102218-term numerator table"
   let start ← IO.monoMsNow
   let stem ← getCurrNamespace

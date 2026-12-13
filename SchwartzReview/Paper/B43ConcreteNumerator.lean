@@ -11,6 +11,6 @@ set_option maxHeartbeats 0
 set_option exponentiation.threshold 1000000
 set_option Elab.async false
 
-#certify_b43_coefficients "Paper/FivePointEnergy/PaperV4/B43/phi.tsv"
+#certify_b43_coefficients "FivePointEnergy/PaperV4/B43/phi.tsv"
 
 end FivePointEnergy.PaperV4.B43Actual

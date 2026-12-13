@@ -1,0 +1,24 @@
+import FivePointEnergy.PaperV4.EnergyRadius
+import Verification.AxiomAudit
+
+open FivePointEnergy.PaperV4
+open FivePointEnergy.Tasks.G5.Task_G5_2.DirectedReplacement (replacementSegmentPowers)
+
+#check EnergyComponent.ofSegment
+#check EnergyComponent.ofSquare
+#check EnergyComponent.atNorthPole
+#check lemma91_components
+#check lemma93_components
+#check lemma99_components
+#check replacementSegmentPowers
+#check lemma96_paper_reduction
+#check theorem81_pointwise
+#check EnergyComponent.ofSquareAtRadius
+#check theorem81_components
+
+#audit_axioms diagonalWeights_spec diagonalWeights_unique
+#audit_axioms paperBlockWeights_square paperBlockWeights_segment paperBlockWeights_pole
+#audit_axioms lemma91_components lemma93_components lemma99_components replacementSegmentPowers
+#audit_axioms lemma91_averaging lemma97 theorem81_pointwise theorem81
+#audit_axioms lemma96_support_reduction lemma96_via_support lemma96_paper_reduction
+#audit_axioms radiusSquareWeights_spec EnergyComponent.ofSquareAtRadius componentBasisAverage theorem81_components

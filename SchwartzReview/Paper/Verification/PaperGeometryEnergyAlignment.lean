@@ -1,0 +1,46 @@
+import FivePointEnergy.PaperV4.SphericalSections
+import FivePointEnergy.PaperV4.EnergyProjection
+import FivePointEnergy.PaperV4.EnergyRealCoefficients
+import FivePointEnergy.PaperV4.DyadicSubdivision
+import Verification.AxiomAudit
+
+open FivePointEnergy.PaperV4
+
+#check inverseStereo_finiteCircle_plane_iff
+#check finiteCircleSection_nontangent
+#check finiteCircleSection_radiusSq
+#check inverseStereo_finiteCircle_image
+#check inverseStereo_axisSlice_plane_iff
+#check inverseStereo_axisSlice_image
+#check rectangleVertex_finiteCircle
+#check rectangleVertex_diagonals_cross
+#check squareVertices_cyclicQuadrilateral
+
+#check nearestPoint_closedConvex
+#check nearestConvexHullPoint_unique
+#check paperBlockWeights_nearestPoint
+
+#check theorem81_realCoefficients_pointwise
+#check theorem81_realCoefficients
+#check realHybrid_integerSpecialization
+
+#check vertexNormSq_extrema_attained
+#check vertexNormSq_extrema
+#check vertexNormSq_diskTests
+
+#check partition_leaf_dyadic
+#check motherBox_dyadic
+#check motherBox_dyadicSubdivision
+#check bisect_sharedBoundary
+#check quarter_sharedVerticalBoundary
+#check quarter_sharedHorizontalBoundary
+#check quarter_sharedCenter
+
+#audit_axioms inverseStereo_finiteCircle_plane_iff finiteCircleSection_nontangent
+  finiteCircleSection_radiusSq inverseStereo_finiteCircle_image inverseStereo_axisSlice_plane_iff
+  inverseStereo_axisSlice_image rectangleVertex_finiteCircle rectangleVertex_diagonals_cross
+  squareVertices_cyclicQuadrilateral nearestPoint_closedConvex nearestConvexHullPoint_unique
+  paperBlockWeights_nearestPoint theorem81_realCoefficients_pointwise theorem81_realCoefficients
+  realHybrid_integerSpecialization vertexNormSq_extrema_attained vertexNormSq_extrema
+  vertexNormSq_diskTests partition_leaf_dyadic motherBox_dyadic motherBox_dyadicSubdivision
+  bisect_sharedBoundary quarter_sharedVerticalBoundary quarter_sharedHorizontalBoundary quarter_sharedCenter

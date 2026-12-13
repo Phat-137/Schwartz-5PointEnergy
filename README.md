@@ -2,6 +2,12 @@
 
 本项目用 Lean 形式化 Richard Evan Schwartz 对 Melnyk–Knop–Smith 五点能量相变猜想的证明。
 
+**[论文校对版 · 2026 v4](SchwartzReview/README.md)**　[English](SchwartzReview/Docs/Review.en.md) · [逐条命题对照](SchwartzReview/Docs/命题对照.md) · [勘误建议](SchwartzReview/Docs/勘误.md) · [数值方法与计算规模](SchwartzReview/Docs/数值改动.md)
+
+校对版以 [Schwartz 论文 v4](https://arxiv.org/abs/2301.05090v4) 为准，按原文编号对照 67 条命题及 §10 的四项判据。[解析主线](SchwartzReview/Paper/FivePointEnergy/PaperV4/MainResults.lean) 将三项大型计算列为前提。[完整证明](SchwartzReview/Numerics/FivePointEnergy/PaperV4/RepositoryBridge.lean) 代入已核验的数值结论，得到定理 1.1、1.2、1.3 和较窄的相变区间。
+
+本次在 Lean 4.36.0 下完成本地组装，复用了摘要核对通过的数值编译产物。[验收记录](SchwartzReview/Docs/Verification.md) 列出了最终声明、传递公理和复用范围。
+
 网页展示各组任务与依赖。数值路线图按解析覆盖、证书覆盖和待交根盒显示进度，贡献人员的 Lean 行数随已采用源码更新。 [众包进度查询](https://phat-137.github.io/Schwartz-5PointEnergy/)
 
 设 <i>P</i> 为单位球面上五个互异点的构型，<i>d</i><sub>ij</sub> 为第 <i>i</i> 点和第 <i>j</i> 点之间的欧氏弦长。对正指数 <i>s</i>，Riesz 能量为
@@ -10,7 +16,7 @@
 
 ## 论文主定理
 
-Lean 已验收正指数相变、闭右端点、负指数全局最优和辅助势结论。完整证明的入口为 `FivePointEnergy.Tasks.MainTheorems`。 [Lean 源码](FivePointEnergy/Tasks/MainTheorems.lean) · [云端验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48226633376/job/148039859411)
+校对版的最终声明为 `RepositoryBridge.mainTheorems`，较窄区间见 `RepositoryBridge.phaseTransitionNarrow`。[Lean 验收入口](SchwartzReview/Numerics/Verification/SchwartzV4Complete.lean)
 
 设 <i>s</i><sub>+</sub> = 15 + 25/512。Schwartz 在 2026 v4 的定理 1.1 中证明存在临界指数 <i>s</i><sub>∗</sub>，满足 15 &lt; <i>s</i><sub>∗</sub> &lt; <i>s</i><sub>+</sub>。下列极小构型按球面等距和重标号计。
 
@@ -21,6 +27,22 @@ Lean 已验收正指数相变、闭右端点、负指数全局最优和辅助势
 对 −2 &lt; <i>s</i> &lt; 0，定理 1.2 采用势函数 <i>R</i><sub>s</sub>(<i>d</i>) = −<i>d</i><sup>−s</sup>，证明三角双锥是唯一极小构型。 [Schwartz 2026 v4 §1.2](https://arxiv.org/html/2301.05090v4#S1.SS2)
 
 ## 独立验证
+
+### 论文校对版
+
+在仓库根目录执行以下命令，单独核对解析推导和数值前提的衔接。
+
+~~~sh
+cd SchwartzReview
+lake exe cache get
+lake build +Verification.SchwartzV4
+~~~
+
+要从源码核验全部数值证书和主定理，请在同一目录执行 `lake build +Verification.SchwartzV4Complete`。在干净环境中，这一步计算量很大，请先阅读[资源与并行建议](SchwartzReview/README.md#独立检查)。
+
+## 原众包版独立验证
+
+[原众包版主定理](FivePointEnergy/Tasks/MainTheorems.lean) · [原众包版云端验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48226633376/job/148039859411)
 
 独立验证从下方固定的 #383 合并提交编译项目源码，重放共享检查器版的精确数值证书，再用本轮验证生成的编译产物组装主定理。项目使用 Lean 4.36.0，库依赖以 `lake-manifest.json` 为准。[Lean 安装](https://lean-lang.org/install/manual/)
 

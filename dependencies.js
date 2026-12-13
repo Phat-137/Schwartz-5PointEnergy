@@ -93,7 +93,7 @@ function setupDependencies(tasks) {
     const task = taskById.get(id);
     if (!task) return;
     selector.value = id;
-    get("dependency-link").href = approvedLink(task.url) || "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/main/TASKS.md";
+    get("dependency-link").href = approvedLink(task.url) || "https://github.com/Phat-137/Schwartz-5PointEnergy/blob/crowdsourcing-final/TASKS.md";
     const name = element("div", "dependency-task-name");
     name.append(element("h3", "", id + " · " + task.title),
       element("span", "tag " + task.status, STATES[task.status]));

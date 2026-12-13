@@ -8,8 +8,6 @@
 
 本次在 Lean 4.36.0 下完成本地组装，复用了摘要核对通过的数值编译产物。[验收记录](SchwartzReview/Docs/Verification.md) 列出了最终声明、传递公理和复用范围。
 
-网页展示各组任务与依赖。数值路线图按解析覆盖、证书覆盖和待交根盒显示进度，贡献人员的 Lean 行数随已采用源码更新。 [众包进度查询](https://phat-137.github.io/Schwartz-5PointEnergy/)
-
 设 <i>P</i> 为单位球面上五个互异点的构型，<i>d</i><sub>ij</sub> 为第 <i>i</i> 点和第 <i>j</i> 点之间的欧氏弦长。对正指数 <i>s</i>，Riesz 能量为
 
 **<i>E</i><sub>s</sub>(<i>P</i>) = ∑<sub>0 ≤ i &lt; j ≤ 4</sub> <i>d</i><sub>ij</sub><sup>−s</sup>**
@@ -41,59 +39,9 @@ lake build
 
 要从源码核验全部数值证书和主定理，请在同一目录执行 `lake build +Verification.SchwartzV4Complete`。在干净环境中，这一步计算量很大，请先阅读[资源与并行建议](SchwartzReview/README.md#独立检查)。
 
-## 原众包版独立验证
+## 论文资料
 
-从当前仓库根目录运行 `lake -f lakefile.crowd.toml build` 可构建原众包版的默认目标。两版使用独立的项目编译目录。下列原众包版复现流程仍按指定的历史提交执行。
-
-[原众包版主定理](FivePointEnergy/Tasks/MainTheorems.lean) · [原众包版云端验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/48226633376/job/148039859411)
-
-独立验证从下方固定的 #383 合并提交编译项目源码，重放共享检查器版的精确数值证书，再用本轮验证生成的编译产物组装主定理。项目使用 Lean 4.36.0，库依赖以 `lake-manifest.json` 为准。[Lean 安装](https://lean-lang.org/install/manual/)
-
-### 在本机从源码验证
-
-安装 Git、Python 3 和 Elan。使用 Bash 执行以下命令。Windows 用户可在 PowerShell 使用同样的 Git、Lean 和 Python 命令，并以 `$env:LEAN_NUM_THREADS = '1'` 设置线程数。
-
-~~~bash
-git clone https://github.com/Phat-137/Schwartz-5PointEnergy.git
-cd Schwartz-5PointEnergy
-git checkout --detach e1fb7264f7b2301ba35ca6f8ef81a73bc655e4f2
-lean --version
-export LEAN_NUM_THREADS=1
-lake exe cache get
-python -B scripts/verify_final_proof.py analytical
-python -B scripts/verify_final_proof.py numerical --group G6-6 --slice batch-g4-root0-1012023 --source
-~~~
-
-Mathlib 缓存用于准备库依赖。`--source` 让 Lean 从当前源码重放所选范围。数值见证随仓库提供，重放直接使用这些见证。先跑通示例批次，再按需求扩展范围。可用 `python -B scripts/verify_task.py G6-6 --slice batch-g4-root0-1012023 --show` 查看批次的正式声明，或将 `numerical` 换成 `inventory` 并去掉 `--source` 查看其数值模块。 [批次命名与交付范围](TASKS.md#保留分片清单)
-
-从源码核验完整证明时，在**同一份 checkout** 依次运行所有数值组，保留 Lake 自己生成的 `.lake/build`。整势构建会继续编译该势下尚缺的分片和汇总层。最后两条命令核对正指数和负指数主入口的类型与传递公理。
-
-~~~bash
-for group in interpolation local critical G6-6 G6-7 G6-8 G6-9 G6-10 G6-N; do
-  python -B scripts/verify_final_proof.py numerical --group "$group" --source || exit 1
-done
-python -B scripts/verify_task.py G0-4 &&
-python -B scripts/verify_task.py G0-N-A
-~~~
-
-### 在自己的 GitHub fork 验证
-
-1. Fork 本仓库或同步已有 fork，确保默认分支包含 [Independent verification from source](.github/workflows/independent-source-verification.yml)。进入 **Actions → Independent verification from source → Run workflow**，选择要验证的分支或标签。
-2. `parallel` 填同时运行的数值 runner 上限，默认 **20**。`shards` 填数值作业数，默认 **192**。工作流先从源码编译公共依赖，再按预估工作量从大到小安排数值作业。每台 runner 按导入顺序串行编译本组。Mathlib 使用锁定版本的库缓存，本项目的证明全部从选定提交的源码编译。
-3. 确认 **Assemble and audit the complete theorem** 通过。这一步取回**本轮**各组生成的编译产物，接合覆盖定理，核对六个 G6 全域比较、主定理类型和传递公理。个别 runner 失败时，在同一次运行选择 **Re-run failed jobs**，复用已经通过的作业。
-
-[GitHub 手动运行说明](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
-
-### 耗时、内存与并行设置
-
-| 已记录的验证 | 耗时和内存 |
-| --- | --- |
-| 本机 G6 小样本 | 两个已缓存公共依赖的样本分别用时 **15.70 秒、21.76 秒**，峰值工作集约 **2414–2800 MiB**。[分级基准](G6分级基准.md) |
-| 历史重型根盒 | G6-7 的 `0133131` 在当时版本分三段重放，累计约 **11 小时 46 分钟**，进程树峰值约 **19.72 GiB**。该记录用于估计长根盒的风险，整套当前源码的耗时随分片、机器和缓存而变。[重型根盒实测](docs/g6-7-a-0133131.md) |
-
-- **本机**从一份分片、`LEAN_NUM_THREADS=1` 和一套构建目录开始。轻量样本建议留出至少 **8 GiB 可用内存**，准备从源码验证大型根盒时优先用 **32 GiB 或以上的机器**，并为源码、依赖和产物预留约 **40 GiB** 磁盘空间。这些是起始预算。根据所选分片的实测峰值调高并发，并行验证使用独立 checkout 或独立构建目录；在同一目录顺序执行可复用已编译模块。
-- **GitHub Actions** 通过 `parallel` 调整并行 runner 数，通过 `shards` 调整每份作业的大小。GitHub 根据账户额度和 runner 可用量排队。标准公开仓库的 Linux runner 为 **4 vCPU、16 GB RAM**，单作业上限为 **6 小时**。重放耗时和队列等待时间分别记录在 Actions 中。[托管 runner 规格](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) · [Actions 限额](https://docs.github.com/en/actions/reference/limits)
-- **恢复验收**时保留已通过分片的编译产物和输入摘要，按失败日志补跑相应分片。汇总日志分别记录已恢复和重新编译的模块数。维护者也可按已登记的分片计划启动仓库的分片验收工作流。[分组重放与交接](TASKS.md#g6-分组验收与产物交接)
+[原论文、TeX 与配套程序索引](参考文献/文献索引.md) · [2026 v4 全文](参考文献/01_Schwartz_2026_Divide_and_Conquer.pdf)
 
 ## 论文沿革
 
@@ -105,149 +53,9 @@ python -B scripts/verify_task.py G0-N-A
 - **2024 年｜按审阅任务编成七篇。** Schwartz 在作者网页回顾，完整稿曾多次尝试发表而未果。虽然重写稿已经给出证明的依赖图，各部分共用的背景材料和每位审阅者应阅读的范围仍需明确。他把相关背景补入对应分册，使审阅者能够逐篇核对。Paper 0 负责汇合其余六篇的结果。 [作者对审阅困难和拆分缘由的说明](https://www.math.brown.edu/reschwar/energy_suite.html)
 - **2025 年 v3、2026 年 v4｜合订稿的后续修订。** v3 于 2025 年 1 月 15 日发布，将完整证明整理为七个可分别核对的部分。2026 年 9 月 28 日发布的 v4 根据审稿意见修订，并补充局部估计的细节、统一记号、复核计算程序。 [2025 年 v3](https://arxiv.org/abs/2301.05090v3) · [2026 年 v4 版本记录](https://arxiv.org/abs/2301.05090v4) · [作者的修订说明](https://arxiv.org/html/2301.05090v4#S1.SS4)
 
-## 七篇分册与 Lean 工程
+## 众包项目归档
 
-本项目以 **2026 v4** 的陈述、常数和适用范围为准，用七篇分册定位证明步骤和核对勘误。分册标题链接到 Schwartz 在 Brown University 发布的 PDF。
-
-| 作者分册 | 内容 | 工程分组 |
-| --- | --- | --- |
-| [Paper 0 · Main](https://www.math.brown.edu/reschwar/Papers/five_point0.pdf) | 主定理与证明组装 | G0 |
-| [Paper 1 · Energy Lemma](https://www.math.brown.edu/reschwar/Papers/five_point1.pdf) | 闭盒几何能量下界 | G5 |
-| [Paper 2 · Big Calculation](https://www.math.brown.edu/reschwar/Papers/five_point2.pdf) | 分治计算与区域排除 | G6 |
-| [Paper 3 · Local Analysis](https://www.math.brown.edu/reschwar/Papers/five_point3.pdf) | 三角双锥附近的局部凸性 | G2 |
-| [Paper 4 · Interpolation](https://www.math.brown.edu/reschwar/Papers/five_point4.pdf) | 用辅助势建立 Riesz 比较 | G1 |
-| [Paper 5 · Symmetrization](https://www.math.brown.edu/reschwar/Papers/five_point5.pdf) | 竞争构型的对称化 | G3 |
-| [Paper 6 · Endgame](https://www.math.brown.edu/reschwar/Papers/five_point6.pdf) | 临界指数与极小构型比较 | G4 |
-
-项目使用 Lean 4.36.0 和 Mathlib 4.36.0。仓库随附 Schwartz 2016 年完整相变论文（v3）的 PDF 与 TeX、2024 年七篇分册 PDF、2026 v4 主稿的 PDF 与 TeX，以及含 Java 源码的作者配套计算归档。v4 归档的大规模计算入口为 `TBP/6BigCalculation/Main`。 [文献与程序索引](参考文献/文献索引.md) · [勘误](ERRATA.md)
-
-## 任务入口
-
-可从任意一组选题。任务目录收录 G0 至 G6 的 56 项工作和 C-1 至 C-3 的 3 份共享成果。任务清单登记编号、直接依赖、Lean 类型与交付声明。 [任务卡目录](任务发布/README.md) · [登记清单](TASKS.md) · [入门任务](入门任务.md)
-
-## 参与方式
-
-| 方式 | 交付内容 | 入口 |
-| --- | --- | --- |
-| 数学审阅 | 原文核对、反例、证明推导或勘误 | 按任务编号提交数学证据 |
-| 网页大模型 | 候选 Lean 证明、封闭计算或数学推导 | 提交候选成果，由维护者协助 Lean 核验 |
-| 编程代理 | Lean 实现和本地验收记录 | 使用下方的编程代理指令 |
-
-### 认领任务
-
-**先查 Issue 和 PR，当场登记，随即开工。** GitHub 上的登记是认领记录。本地任务表用于选题和查题面。
-
-1. **按任务编号查占用。** 在本仓库的 Issues 和 Pull requests 分别搜索编号，看看同一交付范围是否已有有效认领、进行中的 PR 或已合并的实现。已有认领或投稿时，在原 Issue 协作，或改选空闲范围。 [任务 Issues](https://github.com/Phat-137/Schwartz-5PointEnergy/issues) · [投稿 PR](https://github.com/Phat-137/Schwartz-5PointEnergy/pulls)
-2. **在原 Issue 立即登记。** 留言写明任务编号和范围，例如 `claim G0-3 · 整项`，模型与档位可附在后面。范围空闲且留言发布成功，即可开始。还没有对应 Issue 时，用任务模板新建，标题写上编号，正文同时登记认领。 [任务 Issue 模板](https://github.com/Phat-137/Schwartz-5PointEnergy/issues/new?template=task.yml)
-3. **以交付范围判重。** 同一范围以最早且仍有效的登记为准。任务 Issue 重复时在先开的 Issue 汇合。整项认领覆盖各部分，原认领者可在原 Issue 释放具名范围。大型数值任务按下节选择可独立验收的闭域、计算批次或证明模块。 [大型数值任务认领](#大型数值任务认领)
-4. **关联投稿或释放。** 提交前再对照原 Issue 和已开的 PR。同一投稿的修订沿用原 PR 分支。完成整项时在提交到默认分支的 PR 描述写 `Closes #编号`，部分交付在正文写 `Refs #编号` 并列出所交范围。会自动关闭 Issue 的关键词和 Development 栏关联留给整项汇总 PR。退出时在原 Issue 留言 `disclaim 任务编号 · 范围`，该范围即重新开放。
-
-按上述步骤先查重并登记，再开始证明、改文件或生成正式证书。先给出任务编号、拟交付范围和对应 Issue。已有认领时，核对登记链接和交付范围；范围空闲且用户授权在 GitHub 留言时，当场登记并返回链接。只有读取权限时，给出可复制的留言和对应 Issue 链接，收到用户发出的登记链接后继续。读不到在线状态时，请用户核对 Issue 和 PR。发现范围重叠时，给出已有认领或 PR 链接，再协作或改选。
-
-**所有数值任务都先按已有对称性和任务指定的化简确定认领范围。** 五势共用普通母根的几何划分。A 区 `0022020` 五势均已验收，开工前核对已有批次和开放 PR，各势待交范围以闭域计算表为准。 [剩余闭域与 Lean 交付](TASKS.md#g6-的闭域计算) · [跨势复核和重放方法](执行说明/G6.md#现有闭子树的跨势复核)
-
-G6-10 的四个竞争区根盒已通过双高度证书一并覆盖，认领结束。B+ 整块直接引用 `Regional.ordinaryUpper`。运行 `python -B scripts/g6/shard_manifest.py retained 势名 root0`。将输出与原任务 Issue 中的登记取交集，交集由原认领人继续完成。新认领者从其余空闲路径选择范围，在同一 Issue 登记后开工。 [区域判据与余盒](执行说明/G6.md#普通母根的整盒解析证明) 每次优先领取归约后尚未认领的一整块，可采用代表域、同类情形或完整子树。一次登记代表范围、覆盖范围和交付定理。范围内的逐点、逐盒和逐系数计算按同类结果成批提交。**完整闭域优先一次交付，按登记的 Lean 定理验收。** 同类轻量计算确需分开投稿时，以每个常规部分交付 PR 256 个终端叶为组批标准。收尾或资源受限的批次按实际范围提交，附覆盖范围或重放记录。 [认领范围](TASKS.md#归约后的认领范围) · [数值证书投稿规范](CONTRIBUTING.md#数值证书)
-
-### 大型数值任务认领
-
-G6 认领先用 `retained` 确认目标势与根路径，再查同一路径在其他势中的已交证书。沿原分裂先试圆盘裁剪和矩估计。难解的四次、六次势分支可在祖先盒尝试加权 Gram 判定。四个三次势根盒已用同路径分区和目标势的矩估计交付，复现命令和适用范围见[固定分区的计算实例](Schwartz五点能量相变_Lean数值验证实现指南.md#g6-固定分区上的圆盘裁剪矩估计与加权-gram-判定)。
-
-
-#### 数值任务认领前必读
-
-确定认领范围前，先逐项阅读以下资料。网页模型和编程代理都按这一步选题，即使参与者已经给了任务编号。
-
-1. 从任务表读取归约规则和仍待交付的完整范围，再打开该编号的任务卡、Lean 题面和分组执行说明。找出可以直接调用的定理、对称代表域、目标域排除和论文中已替换的计算。 [归约后的认领范围](TASKS.md#归约后的认领范围) · [大型数值任务的验收结果](TASKS.md#大型数值任务的验收结果) · [分组执行说明](执行说明/README.md) · [原文策略调整表](docs/Schwartz五点能量相变_数值证明策略调整.md)
-2. 按编号阅读实现策略和对应的证书生成要求。先取得有证明的解析归约，再为剩余部分选择共享表、批次核验、检查器和精度。G4-4 三段与 G4-9 两侧以[双割线估计](执行说明/G4.md#g4-4-中段的双割线估计)消去指数维。各片通过坐标交换复用对角子方格，并核验共享空间顶点。 [实现策略表](Schwartz五点能量相变_Lean数值验证实现指南.md#按任务选择实现策略) · [生成证书前的检查](Schwartz五点能量相变_Lean数值验证实现指南.md#生成证书前的检查) · [对称覆盖与共享幂表](Schwartz五点能量相变_Lean数值验证实现指南.md#g4-4-上段证书的对称覆盖与共享幂表)
-3. 阅读同类轻量结果的合批、完整小范围及收尾的例外，以及 PR 的重放预算。用现有重放记录确定批次规模，交付时记录实际耗时和峰值内存。 [长数值任务的拆分与重放](CONTRIBUTING.md#长数值任务的拆分与重放) · [数值证书](CONTRIBUTING.md#数值证书) · [PR 与发布的重放范围](Schwartz五点能量相变_Lean数值验证实现指南.md#pr-与发布的重放范围)
-4. G1-10 的 Tumanov 极小定理、G1-4 与 G1-N 的插值、G2-5 的六势局部比较均已闭合。G4-4 的三个指数段和 G4-9 的两侧已合成完整的 Critical II。G6 的六个全域比较与主定理已通过验收。58 个根盒的证书已迁移到共享检查器。 [大型数值任务的验收结果](TASKS.md#大型数值任务的验收结果) · [#383](https://github.com/Phat-137/Schwartz-5PointEnergy/pull/383)
-5. G6 另读已证的裁剪覆盖、固定母树批次规则、各势的执行策略和性能基准。新认领从 `retained` 输出的保留路径中选择，并查对原 Issue 与开放 PR。 [G6 的闭域计算](TASKS.md#g6-的闭域计算) · [G6 批次规则](TASKS.md#g6-计算批次的认领与提交) · [G6 分片优化](执行说明/G6.md#分片优化与交付) · [G6 专项开销](Schwartz五点能量相变_G6大型数值计算认证专项方案.md#9-缩减计算和分片开销) · [测量入口](G6分级基准.md#测量入口与报告)
-
-登记时写明代表范围、由它覆盖的原范围、所用归约及 Lean 声明、仍需生成的证书范围和交付批次。使用批次例外时，附完整范围、收尾范围或相应的重放记录。已有登记覆盖该范围时，按原 Issue 协作或改选。
-
-#### 登记与交付
-
-1. **先核对数学归约。** 对照任务的目标域和已证结果，复用现有解析定理与检查器。已合并的 G4-3 归约到固定指数，G4-7 提取平方偏差，G4-4、G4-9 用双割线估计消去指数维，并复用空间镜像。G6 先使用已证的域缩减和区域判定，再为仍需能量下界的闭子树生成证书。
-2. **登记完整的交付范围。** 从现行清单选取归约后的代表域或完整子树。G6 用祖先路径或同一规则覆盖的叶盒集合说明范围，展开成精确叶盒 ID 查重，并附域版本和母根。范围空闲且留言发布成功即可开始。整项用 `python scripts/verify_task.py 任务编号 --show` 查询，具名分片附 `--slice 模块尾名`，G6 附 `--slice 叶盒ID`。 [登记格式](TASKS.md#g6-计算批次的认领与提交)
-3. **G6 以保留路径为准。** 从[闭域计算表](TASKS.md#g6-的闭域计算)选一个完整的空闲大块，用下列命令导出同一势、同一母根的精确叶盒清单。先用已证的区域排除、对称性和祖先盒结论缩小计算，再对剩余的子树生成证书。在原 Issue 一次登记全部保留路径，用展开后的 ID 查重。旧初筛叶盒及其投稿记录留在 Git 历史，认领和进度以现行保留清单为准。
-
-~~~sh
-python -B scripts/g6/shard_manifest.py retained g4 root0 --region A
-python -B scripts/g6/shard_manifest.py retained g4 root0 --region A --json
-~~~
-
-4. **一份轻量批次只写一个 Lean 结论。** 同类区域判定使用共用解码器、检查函数和正确性定理。把本批路径、操作码和必要数据写成表，在批次入口用一次或分块的闭项检查证明全部根盒结论。批次表只记录路径和变化的数据，根盒、解码等式与严格比较统一由共用定理生成。实质性单盒计算可沿用独立模块。每批提交一个 PR，用 `Refs #编号` 关联原 Issue。完整闭域直接交付，例如四次势 A 区可直接引用已交付的 `0022020`，再用其余 6 个根盒的比较汇总整区。只有轻量计算拆成部分交付时才采用 256 叶组批标准。根盒内的终端叶用于估算重放成本。
-5. **提交前核验本批。** 用 `python -B scripts/verify_task.py 任务编号 --slice batch-势-母根-首路径` 核验批次，完整文件命名和 Lean 类型见任务表。Actions 按改动核对保留路径、根盒结论和传递公理。整势汇总 PR 复用已通过的批次与 Lean 的裁剪覆盖定理。 [批次文件和验收命令](TASKS.md#保留分片清单) · [证书实现规范](Schwartz五点能量相变_Lean数值验证实现指南.md#生成证书前的检查)
-
-
-### 提交者自行核验 Lean
-
-1. **本地。** 整项运行 `python scripts/verify_task.py G0-3`，用本次编号替换示例。具名分片附 `--slice 模块尾名`，G6 叶盒附 `--slice 叶盒ID`。分片命令只核验本次交付。 [分片验收](CONTRIBUTING.md#数值证书)
-2. **自己的 GitHub fork。** 可在 fork 的 **Actions** 页面启用工作流，然后把任务分支向自己 fork 的默认分支开一个 Draft PR。确认 **base repository** 是自己的 fork，随后在 PR 的 **Checks** 查看 **Lean build / build**。普通 PR 构建公共数学、题面、检查器和小样本。改动具名分片、G6 批次清单或相应的 Lean 交付文件时，Actions 自动选择对应 `--slice` 验收。改动整项交付文件时，执行整项验收。G6 整势覆盖随汇总模块的 PR 验收。 [Lean 工作流](.github/workflows/lean.yml)
-3. **提交到本仓库。** PR 打开或任务分支更新后，打开 PR 的 **Checks → Lean build / build** 查看结果。失败时查看日志，修复后推送到同一分支。若显示 **Awaiting approval**，由本仓库有写权限的维护者批准运行。绿色检查表示当前提交通过该工作流，最终合并由维护者审阅决定。 [GitHub 的 fork 工作流批准规则](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks)
-
-4. **超时重放。** 在原 PR 记录超时的 Actions 运行链接和当前提交 SHA，由维护者按该提交发起云端重放。 [云端验收规则](CONTRIBUTING.md#公共接口审阅)
-
-### 独立核验解析推导
-
-`python -B scripts/verify_analytical_theorems.py` 核对正指数相变、右端点结论、负指数分类及辅助势最小值的条件定理和传递公理。插值、局部比较、临界区域和全域能量比较作为数学前提。这个入口只构建解析与几何依赖。
-
-### 大模型执行数值任务
-
-接到数值任务后，先参考已有解析策略，用现成证书、代表闭域或少量多项式做一次简短复核。检查因式分解、对称性、单调性或凸性是否能让一个通用引理覆盖多组系数、多项式或闭盒。根据现有证据估计可省下的独立不等式、终端叶或重放开销，并指出仍需验证的范围。在投入较长的证明搜索或批量生成证书前，主动在当前对话询问认领者：「你希望先探索可复用的通用解析证明，还是沿现有归约直接实现数值证书？」根据复核结果给出简短建议。认领者已明确偏好时直接按其选择执行。登记照常进行，等待答复时先核对题面、直接依赖和现有验收入口。 [原文策略调整表](docs/Schwartz五点能量相变_数值证明策略调整.md) · [已有证书跨势复核](执行说明/G6.md#现有闭子树的跨势复核)
-
-1. 对照最新的 [任务表](TASKS.md#归约后的认领范围)和任务卡，先找已证的解析归约、对称传递和闭域覆盖定理。在原 Issue 一次登记完整代表域、由它覆盖的范围和预期 Lean 声明。G6 用 `python -B scripts/g6/shard_manifest.py retained 势 母根 --region 区域 --json` 导出实际保留路径。
-2. 优先交付完整闭域。使用一份证书表和共用检查器，给出覆盖公共边界的 Lean 定理。完整范围按数学结论验收，叶数较少也直接提交。
-3. 只有完整范围的重放确实过重时才沿真实子树或参数子域分批。常规的同类轻量部分交付按 256 个终端叶组织。收尾时一次交齐剩余范围。重计算按实际时间和峰值内存划分，在 PR 记录依据。
-4. 提交前运行任务表的 `python -B scripts/verify_task.py 任务编号 --slice 交付ID`，整项用原编号验收。PR 写明本次覆盖、剩余范围、终端叶数及实际核验结果，部分交付用 `Refs #编号`。汇总时用 Lean 覆盖定理把所有批次合回原登记闭域。
-
-### 网页大模型
-
-用下方提示让模型先核对或选择范围，再按上面的步骤登记。已有认领时附登记链接。保存模型提供的 Lean 代码或数学推导，标记待 Lean 核验。
-
-~~~text
-任务编号 = 〈已选编号，或留空让模型选择〉
-认领范围 = 〈整项、具体范围，或由模型拟定〉
-认领链接 = 〈已有登记时填写〉
-
-先按 README 核对认领范围。选择数值任务或分片之前，逐项阅读「数值任务认领前必读」指向的通用要求和该任务的小节。按「大模型执行数值任务」给出归约、完整闭域和 Lean 交付声明，再按 Issue 登记。简短复核后，主动询问认领者优先探索通用解析证明还是直接实现数值证书。需要拆开提交时，按 256 叶标准组织同类轻量结果。已有有效登记时，完成候选成果，附实际使用的上游命题、证书或数学推导以及验收命令。标记待 Lean 核验的结果。
-~~~
-
-### 编程代理
-
-开始实现前，按贡献指南核对 Lean 题面、模块拆分和数值证书的重放方式。 [Lean 证明写作](CONTRIBUTING.md#lean-证明写作)
-
-1. 用能读写文件和运行终端的编程助手打开含 `lean-toolchain` 的项目目录。用分享包时先解压。
-2. 在助手客户端选择模型和思考档位，复制下方提示并填写任务编号。
-
-```text
-任务编号 = 〈已选编号〉
-认领范围 = 〈整项或具体范围〉
-认领链接 = 〈已有登记时填写〉
-模型 = 〈选填，客户端显示的模型名称〉
-思考档位 = 〈选填，客户端显示的档位〉
-
-请在当前工程中实际完成并核验这个任务，将工作成果和实际验证记录留在本地。
-
-0. 从任务卡与 TASKS.md 识别交付范围。选择数值任务或分片之前，逐项阅读 README「数值任务认领前必读」所列资料。先确定可复用的归约、代表范围与覆盖范围、剩余证书和交付批次，再选择归约后可独立验收的完整范围。从 GitHub Issues 和 Pull requests 核对实时占用。已有本人登记时，核对链接和范围后开始；范围空闲时，按 README 登记并返回链接，或者请用户发布准备好的认领留言。范围已被占用时，先给出原 Issue 或 PR 链接，再协作或改选。
-1. 打开任务发布/ 中同编号的卡片，读取 TASKS.md 和 CONTRIBUTING.md，按「Lean 证明写作」组织证明。用 python scripts/verify_task.py 任务编号 --show 查找交付文件、声明名和类型。按编号打开 Lean 题面和执行说明的对应小节，只取证明涉及的上游接口。整项交付文件缺少时，用 python scripts/verify_task.py 任务编号 --init 生成个人草稿。具名分片使用原 Issue 登记的 Lean 文件，在 --show 命令附加 --slice 模块尾名，按其中的 Statement 开始。按题面的真实声明实现，使用执行说明中的论文位置、直接依赖和验收条件。核对当前工程的已有证明与依赖，记录本次交付范围。
-2. 配置项目需要的工具与依赖。以 lean-toolchain、lakefile.toml 和 lake-manifest.json 为准，确认 Lean 4.36.0，按需运行 lake exe cache get。工具缺失时按官方安装方式配置。遇到工具链或系统权限问题时，记录具体阻碍并继续推进适合本地完成的工作。
-3. 按任务说明复用现有定义、引理与证明，只修改本任务相关文件，并保留我已有的改动。上游证明尚在进行时，使用任务表登记的条件签名或先提交候选推导。若发现原文与现行命题有实质冲突，记录准确位置、反例或推导及影响，查 ERRATA.md 的现有记录，按登记流程处理受影响的结论。
-4. 对所有数值任务，按 README「大模型执行数值任务」简短复核多项式验证的化简空间，主动询问我优先探索通用解析证明还是直接实现数值证书。按选定路线推进，依据 TASKS.md 的「归约后的认领范围」确定代表域、覆盖范围和交付定理，复用已证对称性和指定化简，再为剩余范围生成证书。一次认领一个完整闭域，优先在一个 PR 交付覆盖全域及公共边界的 Lean 定理。确需分开投稿时，同类轻量部分交付按 256 个终端叶组织，收尾一次交齐，重计算按实测划分。记录采用的策略、实际覆盖范围、已复用的定理和待生成的数据。整项内部批次由原任务汇总。具名分片按登记的 --slice 核验。G6 先按已证的比较域和区域规则处理整批叶盒，按 TASKS.md 的 G6 批次规则把轻量叶盒成批提交，为剩余重计算选择真实闭子树。用 Partition.leafBlock 重建登记叶盒的精确端点，并记录势、域版本、母根、母树哈希、路径、检查器版本和证书哈希。
-5. 整项运行 python scripts/verify_task.py 任务编号。具名分片运行 python scripts/verify_task.py 任务编号 --slice 模块尾名，记录类型和公理检查结果。G6 另外按执行说明核验路径解码和根盒定理。分别记录题面审定、实现验收和依赖闭合。
-6. 交付本地源文件、复现命令和结果。记录任务编号、Lean 声明、已验证范围及实际前提；候选推导和未闭合的部分分别注明。
-```
-
-本地构建、单任务核验和正式验收的命令见贡献指南。 [贡献指南](CONTRIBUTING.md#本地构建与交付) · [Lean 官方安装说明](https://lean-lang.org/install/manual/)
-
-## 数学资料
-
-- [分组执行说明](执行说明/README.md)提供数学推导和 Lean 步骤。[原文策略调整表](docs/Schwartz五点能量相变_数值证明策略调整.md)定位计算在 2026 v4 中的出处、现行策略及形式化状态。
-- 众包蓝图记录七组证明路线和新旧稿的对应关系。文献索引提供随附原文、作者程序和补充下载入口。 [众包蓝图](docs/Schwartz五点能量相变_众包蓝图.md) · [数学文献索引](参考文献/文献索引.md)
-- [勘误登记](ERRATA.md)保存复现证据及修复记录。
-- G6 的固定母树和保留路径见分片登记，已核验样本和性能数据见相应报告。 [分片登记](TASKS.md#保留分片清单) · [样本核验](G6样本核验.md) · [分级基准](G6分级基准.md)
-
-[Schwartz v4](https://arxiv.org/html/2301.05090v4) · [Tumanov v2](https://arxiv.org/pdf/1208.5044v2)
+原众包已结束。[众包最终版](https://github.com/Phat-137/Schwartz-5PointEnergy/tree/crowdsourcing-final) 保存原 Lean 工程、形式化指南、任务卡、认领规则、数值实验和验收工作流。[历史进度与贡献人员](https://phat-137.github.io/Schwartz-5PointEnergy/) 保留当时的验收和署名记录。
 
 ## 项目归属
 

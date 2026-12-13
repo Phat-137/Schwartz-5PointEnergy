@@ -1,2 +1,2 @@
-# Preserve the exact bytes recorded in Vendor/SphericalGeometry.sha256.
-Vendor/SphericalGeometry/** -text
+# Preserve exact review sources, tables and dependencies on all platforms.
+SchwartzReview/** -text

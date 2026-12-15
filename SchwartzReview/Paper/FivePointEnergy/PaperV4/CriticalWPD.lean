@@ -9,6 +9,8 @@ import Mathlib.Tactic.Ring
 
 namespace FivePointEnergy.PaperV4.CriticalWPD
 
+variable {A : Type*}
+
 /-! Bivariate integer polynomials in coefficient order and the rectangular
 partial-sum test used in Lemmas C1–C3. -/
 
@@ -74,7 +76,7 @@ def atom (c : ℤ) : Poly := [⟨[c]⟩]
 def X : Poly := [0, ⟨[1]⟩]
 def Y : Poly := [⟨[0, 1]⟩]
 
-instance : OfNat Poly n := ⟨atom n⟩
+instance {n : ℕ} : OfNat Poly n := ⟨atom n⟩
 instance : Add Poly := ⟨addCoeffs⟩
 instance : Neg Poly := ⟨List.map Neg.neg⟩
 instance : Sub Poly := ⟨fun a b => a + -b⟩

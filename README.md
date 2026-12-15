@@ -6,7 +6,7 @@
 
 校对版以 [Schwartz 论文 v4](https://arxiv.org/abs/2301.05090v4) 为准，按原文编号对照 67 条命题及 §10 的四项判据。[解析主线](SchwartzReview/Paper/FivePointEnergy/PaperV4/MainResults.lean) 将三项大型计算列为前提。[完整证明](SchwartzReview/Numerics/FivePointEnergy/PaperV4/RepositoryBridge.lean) 代入已核验的数值结论，得到定理 1.1、1.2、1.3 和较窄的相变区间。
 
-本次在 Lean 4.36.0 下完成本地组装，复用了摘要核对通过的数值编译产物。[验收记录](SchwartzReview/Docs/Verification.md) 列出了最终声明、传递公理和复用范围。
+**[云端从源码独立验证已通过](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/49533644513)**，全程 8 小时 38 分 17 秒。详见[实测记录](SchwartzReview/Docs/云端独立验证.md#云端实测)。此前的本地组装复用了摘要核对通过的数值编译产物。[验收记录](SchwartzReview/Docs/Verification.md) 列出了最终声明、传递公理和复用范围。
 
 设 <i>P</i> 为单位球面上五个互异点的构型，<i>d</i><sub>ij</sub> 为第 <i>i</i> 点和第 <i>j</i> 点之间的欧氏弦长。对正指数 <i>s</i>，Riesz 能量为
 
@@ -48,6 +48,20 @@ lake build
 3. 点击 **Run workflow** 后，工作流从源码编译共享模块，再跨机器并行核验数值证书。每台机器串行编译重型分片。最后用本轮产物组装主定理，检查定理类型和传递公理。确认 **Assemble and audit the complete theorem** 成功。
 
 **仅手动触发。** 推送、PR 和合并均不会启动大型数值重放。若只有汇总失败且归档仍可用，选择 **Re-run failed jobs** 即可复用本轮成功的分组。
+
+### 完整独立验证实测
+
+2026 年 12 月 16 日（北京时间），[提交 `a64c91f`](https://github.com/Phat-137/Schwartz-5PointEnergy/tree/a64c91ff4c62557972656df4e20f141b5b3ef8ff) 在 GitHub Actions 上完成从源码验证。Lean 和 Mathlib 均为 4.36.0。仅复用外部依赖缓存，全部 13229 个项目模块由本轮构建。**194 个作业首次运行全部通过。**
+
+| 阶段 | 模块数 | 实际经过时间 | 进程峰值 RSS |
+|---|---:|---:|---:|
+| 解析证明及共享依赖 | 584 | 1 小时 1 分 28 秒 | 未采集 |
+| 数值验证（192 组） | 12360 | 6 小时 23 分 43 秒 | 最高 9.45 GiB |
+| [汇总及主定理验收](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/49533644513/job/152831628557) | 285 | 1 小时 12 分 58 秒 | 4.30 GiB |
+
+本次使用 `ubuntu-24.04`，设置 `shards=192`、`parallel=256`，实际最多 **20 台 Runner** 同时运行，每台串行核验重型模块。全程含调度共 **8 小时 38 分 17 秒**。表中内存取自编译步骤的进程记录，整机还需为系统和其他进程预留空间。
+
+三项数值输入、定理 1.1–1.3 的合取及较窄相变区间均通过类型和传递公理检查。详见[分组耗时、内存与复现方法](SchwartzReview/Docs/云端独立验证.md#云端实测)。
 
 ## 论文资料
 

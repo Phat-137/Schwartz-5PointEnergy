@@ -39,6 +39,16 @@ lake build
 
 要从源码核验全部数值证书和主定理，请在同一目录执行 `lake build +Verification.SchwartzV4Complete`。在干净环境中，这一步计算量很大，请先阅读[资源与并行建议](SchwartzReview/README.md#独立检查)。
 
+### 在自己的 GitHub fork 云端独立验证
+
+[云端独立验证指南](SchwartzReview/Docs/云端独立验证.md) · [分组预览](SchwartzReview/Docs/分组预览.csv) · [工作流配置](.github/workflows/independent-source-verification.yml)
+
+1. Fork 本仓库，在自己的 fork 打开 **Actions** 并启用工作流。已有 fork 请先同步主线。
+2. 选择 **Independent verification from source → Run workflow**，选择 `main`。建议先用 `shards=192` 组，按账户可用并发数设置 `parallel`，默认上限为 20 台机器。
+3. 点击 **Run workflow** 后，工作流从源码编译共享模块，再跨机器并行核验数值证书。每台机器串行编译重型分片。最后用本轮产物组装主定理，检查定理类型和传递公理。确认 **Assemble and audit the complete theorem** 成功。
+
+**仅手动触发。** 推送、PR 和合并均不会启动大型数值重放。若只有汇总失败且归档仍可用，选择 **Re-run failed jobs** 即可复用本轮成功的分组。
+
 ## 论文资料
 
 [原论文、TeX 与配套程序索引](参考文献/文献索引.md) · [2026 v4 全文](参考文献/01_Schwartz_2026_Divide_and_Conquer.pdf)

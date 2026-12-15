@@ -50,4 +50,3 @@ The [complete source build](https://github.com/Phat-137/Schwartz-5PointEnergy/ac
 - [Proposed errata](Errata.en.md) gives the original text, suggested edits, and supporting arguments. The appendix explains the separate convex hull estimate.
 - [Reducing the numerical work](Numerical-Certificates.en.md) compares the Java partitions with the analytical reductions and the remaining Lean certificates.
 - [Independent verification](Independent-Verification.en.md) gives local and distributed build instructions, resource measurements and the final checks.
-- [Proof concordance in Chinese](命题对照.md) links each numbered statement to the corresponding Lean declarations.

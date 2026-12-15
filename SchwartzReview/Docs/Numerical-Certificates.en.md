@@ -33,13 +33,15 @@ External search supplies partitions and rational weights. Lean verifies that the
 
 The analytical proof uses the resulting theorems as inputs. Its steps can be checked independently of the numerical search. The counts above refer to [revision 36cab2c][repo], including [the shared checker migration][pr383] and [the three revised proof trees][pr384].
 
+The [complete source build](https://github.com/Phat-137/Schwartz-5PointEnergy/actions/runs/49533644513) verified the assembled results at [revision a64c91f](https://github.com/Phat-137/Schwartz-5PointEnergy/tree/a64c91ff4c62557972656df4e20f141b5b3ef8ff). The Lean source links in this report point to the corresponding modules in the review edition. See [Independent verification](Independent-Verification.en.md) for the measured time, memory use and instructions for reproducing the run.
+
 [paper]: https://arxiv.org/html/2301.05090v4
-[pair]: https://github.com/Phat-137/Schwartz-5PointEnergy/blob/36cab2c2bf4d80048254f0ce8220b9ab4d4fd63a/FivePointEnergy/Tasks/G6/PairTangent.lean
-[pair-compression]: https://github.com/Phat-137/Schwartz-5PointEnergy/blob/36cab2c2bf4d80048254f0ce8220b9ab4d4fd63a/FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131/PairCompression.lean
-[two]: https://github.com/Phat-137/Schwartz-5PointEnergy/blob/36cab2c2bf4d80048254f0ce8220b9ab4d4fd63a/FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131/TwoVariables.lean
-[secant]: https://github.com/Phat-137/Schwartz-5PointEnergy/blob/36cab2c2bf4d80048254f0ce8220b9ab4d4fd63a/FivePointEnergy/Tasks/G4/Task_G4_4/Secant.lean
-[dual]: https://github.com/Phat-137/Schwartz-5PointEnergy/blob/36cab2c2bf4d80048254f0ce8220b9ab4d4fd63a/FivePointEnergy/Tasks/G6/GeometryDual/Dual.lean
-[sparse]: https://github.com/Phat-137/Schwartz-5PointEnergy/blob/36cab2c2bf4d80048254f0ce8220b9ab4d4fd63a/FivePointEnergy/Tasks/G6/GeometryDual/SparseAccumulator.lean
+[pair]: ../Numerics/FivePointEnergy/Tasks/G6/PairTangent.lean
+[pair-compression]: ../Numerics/FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131/PairCompression.lean
+[two]: ../Numerics/FivePointEnergy/Tasks/G6/Batches/g10SharpSharp_root0_0023131/TwoVariables.lean
+[secant]: ../Numerics/FivePointEnergy/Tasks/G4/Task_G4_4/Secant.lean
+[dual]: ../Numerics/FivePointEnergy/Tasks/G6/GeometryDual/Dual.lean
+[sparse]: ../Numerics/FivePointEnergy/Tasks/G6/GeometryDual/SparseAccumulator.lean
 [repo]: https://github.com/Phat-137/Schwartz-5PointEnergy/tree/36cab2c2bf4d80048254f0ce8220b9ab4d4fd63a
 [pr383]: https://github.com/Phat-137/Schwartz-5PointEnergy/pull/383
 [pr384]: https://github.com/Phat-137/Schwartz-5PointEnergy/pull/384

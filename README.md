@@ -1,8 +1,10 @@
 # Schwartz 五点球面能量相变
 
+**English**　[Overview](SchwartzReview/Docs/Review.en.md) · [Theorem concordance](SchwartzReview/Docs/Concordance.en.md) · [Proposed errata](SchwartzReview/Docs/Errata.en.md) · [Numerical methods](SchwartzReview/Docs/Numerical-Certificates.en.md) · [Independent verification](SchwartzReview/Docs/Independent-Verification.en.md)
+
 本项目用 Lean 形式化 Richard Evan Schwartz 对 Melnyk–Knop–Smith 五点能量相变猜想的证明。
 
-**[论文校对版 · 2026 v4](SchwartzReview/README.md)**　[English](SchwartzReview/Docs/Review.en.md) · [逐条命题对照](SchwartzReview/Docs/命题对照.md) · [勘误建议](SchwartzReview/Docs/勘误.md) · [数值方法与计算规模](SchwartzReview/Docs/数值改动.md)
+**[论文校对版 · 2026 v4](SchwartzReview/README.md)**　[逐条命题对照](SchwartzReview/Docs/命题对照.md) · [勘误建议](SchwartzReview/Docs/勘误.md) · [数值方法与计算规模](SchwartzReview/Docs/数值改动.md)
 
 校对版以 [Schwartz 论文 v4](https://arxiv.org/abs/2301.05090v4) 为准，按原文编号对照 67 条命题及 §10 的四项判据。[解析主线](SchwartzReview/Paper/FivePointEnergy/PaperV4/MainResults.lean) 将三项大型计算列为前提。[完整证明](SchwartzReview/Numerics/FivePointEnergy/PaperV4/RepositoryBridge.lean) 代入已核验的数值结论，得到定理 1.1、1.2、1.3 和较窄的相变区间。
 

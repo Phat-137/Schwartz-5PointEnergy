@@ -8,13 +8,11 @@ Lean 4.36.0 verified Theorems 1.1–1.3 of [Schwartz’s *Divide and Conquer*, v
 
 The [errata](Errata.en.md) quote each passage, propose a minimal edit and give the mathematical evidence. Items 1–9 concern the text. Items 10–11 compare the formulas with the accompanying Java and Mathematica code.
 
-Two changes affect how to read the estimates. In Lemma 7.9 the corrected first derivative bound requires a tighter second derivative bound on the diagonal. In the remark after Theorem 8.1 the circle argument gives $4/\sqrt{13}$ at radius $3/2$. The [appendix](Errata.en.md#appendix) gives a separate proof that $16/13$ can be used in the error estimate.
-
 ## What Lean checked
 
 The [statement guide](Main-Statements.en.md) places the Lean definitions alongside [the three theorems on page 3](https://arxiv.org/pdf/2301.05090v4#page=3). It explains the quantifiers, the meaning of uniqueness and the endpoints of the transition intervals. The [concordance](Concordance.en.md) links all 67 numbered results and four computational tests to their Lean sources.
 
-The [analytical proof](../Paper/FivePointEnergy/PaperV4/MainResults.lean) uses [three numerical comparisons](../Paper/FivePointEnergy/PaperV4/Calculation.lean). The [assembly](../Numerics/FivePointEnergy/PaperV4/RepositoryBridge.lean) supplies all three proofs. The [numerical report](Numerical-Certificates.en.md) explains where analytical estimates replace subdivision and how Lean verifies the remaining regions independently of the Java program.
+The [analytical proof](../Paper/FivePointEnergy/PaperV4/MainResults.lean) uses [three numerical comparisons](../Paper/FivePointEnergy/PaperV4/Calculation.lean). The [assembly](../Numerics/FivePointEnergy/PaperV4/RepositoryBridge.lean) supplies all three proofs. The [numerical report](Numerical-Certificates.en.md) derives the moment bounds that exclude whole regions, the two-variable reduction for the doubly sharp decic and the secant bounds that cover intervals of Riesz exponents.
 
 The [final audit](../Numerics/Verification/SchwartzV4Complete.lean) checks the types and transitive axioms of the three comparisons and two unconditional results.
 
